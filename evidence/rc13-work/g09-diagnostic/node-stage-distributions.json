@@ -1,0 +1,66 @@
+{
+  "1": {
+    "parseAndRenderMs": {
+      "rc6": [
+        193.2,
+        519.6
+      ],
+      "candidate": [
+        200.7,
+        540.9
+      ]
+    },
+    "integrityModelMs": {
+      "rc6": [
+        62.3,
+        205.1
+      ],
+      "candidate": [
+        70.2,
+        147.0
+      ]
+    },
+    "refreshMs": {
+      "rc6": [
+        1567.6,
+        4574.9
+      ],
+      "candidate": [
+        1292.5,
+        2265.9
+      ]
+    }
+  },
+  "2": {
+    "parseAndRenderMs": {
+      "rc6": [
+        187.9,
+        338.5
+      ],
+      "candidate": [
+        199.7,
+        242.2
+      ]
+    },
+    "integrityModelMs": {
+      "rc6": [
+        65.0,
+        175.1
+      ],
+      "candidate": [
+        73.3,
+        155.4
+      ]
+    },
+    "refreshMs": {
+      "rc6": [
+        1610.7,
+        1809.1
+      ],
+      "candidate": [
+        1248.2,
+        1495.1
+      ]
+    }
+  }
+}

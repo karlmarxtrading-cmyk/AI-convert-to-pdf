@@ -1,0 +1,139 @@
+{
+  "tool": "tests/e2e/cross-browser.mjs",
+  "candidateSha256": "bea3e293336978ad6f8aebe9d6de79e2de50cfed6fd33ef428c8b1e4d664c1b8",
+  "distQaTreeSha256": "8cf23a07d0e520306c0685a1181a1bf1b2da409ceccb3135a6961d92f45428bb",
+  "at": "2026-11-29T12:28:01.718Z",
+  "note": "Mesin otomatis di Linux headless/Xvfb. WebKitGTK bukan Safari; tidak ada perangkat fisik atau pembaca layar.",
+  "pass": false,
+  "missing": [],
+  "failed": [
+    "webkit"
+  ],
+  "renderedHtmlIdenticalAcrossEngines": null,
+  "exitCode": 1,
+  "results": [
+    {
+      "engine": "chromium",
+      "browser": "Chromium HeadlessChrome/156.0.8078.108",
+      "steps": {
+        "landing": true,
+        "studioMs": 1132,
+        "preview": {
+          "engine": {
+            "mode": "worker",
+            "started": 3,
+            "completed": 2,
+            "staleDropped": 0,
+            "cancelled": 1,
+            "timeouts": 0,
+            "errors": 0,
+            "respawns": 0,
+            "lastMs": 718,
+            "lastPhase": "references"
+          },
+          "integrityErrors": [],
+          "reports": {
+            "html": "review",
+            "print": "fix"
+          },
+          "liveHasEnd": true
+        },
+        "digest": {
+          "length": 51579,
+          "sha256": "4de52251b103e67ed7b657a63e86f5394f07e252ba54a3718ba05b7bff802a2b"
+        },
+        "layout": {
+          "status": "done",
+          "pages": 12,
+          "verification": {
+            "status": "pass",
+            "inventory": 0,
+            "structure": 0
+          },
+          "blocking": [
+            "PDF_PRIVATE_GLYPH: Baris 31. PDF memerlukan font atau pemetaan asal untuk U+E000. Simpan sumber/proyek atau ekspor HTML. Jika mengetahui maknanya, ubah salinan teks sebelum mencetak.",
+            "PDF_PRIVATE_GLYPH: Baris 31. PDF memerlukan font atau pemetaan asal untuk U+F8FF. Simpan sumber/proyek atau ekspor HTML. Jika mengetahui maknanya, ubah salinan teks sebelum mencetak."
+          ],
+          "ms": 3608
+        },
+        "large": {
+          "status": "done",
+          "pages": 86,
+          "verification": "pass",
+          "ms": 11551
+        },
+        "storage": {
+          "idb": true,
+          "save": "off",
+          "worker": true
+        }
+      },
+      "errors": [],
+      "status": "pass"
+    },
+    {
+      "engine": "firefox",
+      "browser": "Firefox firefox/153.7.0",
+      "steps": {
+        "landing": true,
+        "studioMs": 2115,
+        "preview": {
+          "engine": {
+            "mode": "worker",
+            "started": 3,
+            "completed": 2,
+            "staleDropped": 0,
+            "cancelled": 1,
+            "timeouts": 0,
+            "errors": 0,
+            "respawns": 0,
+            "lastMs": 629,
+            "lastPhase": "references"
+          },
+          "integrityErrors": [],
+          "reports": {
+            "html": "review",
+            "print": "fix"
+          },
+          "liveHasEnd": true
+        },
+        "digest": {
+          "length": 51579,
+          "sha256": "4de52251b103e67ed7b657a63e86f5394f07e252ba54a3718ba05b7bff802a2b"
+        },
+        "layout": {
+          "status": "done",
+          "pages": 11,
+          "verification": {
+            "status": "pass",
+            "inventory": 0,
+            "structure": 0
+          },
+          "blocking": [
+            "PDF_PRIVATE_GLYPH: Baris 31. PDF memerlukan font atau pemetaan asal untuk U+E000. Simpan sumber/proyek atau ekspor HTML. Jika mengetahui maknanya, ubah salinan teks sebelum mencetak.",
+            "PDF_PRIVATE_GLYPH: Baris 31. PDF memerlukan font atau pemetaan asal untuk U+F8FF. Simpan sumber/proyek atau ekspor HTML. Jika mengetahui maknanya, ubah salinan teks sebelum mencetak."
+          ],
+          "ms": 15291
+        },
+        "large": {
+          "status": "done",
+          "pages": 86,
+          "verification": "pass",
+          "ms": 13647
+        },
+        "storage": {
+          "idb": true,
+          "save": "off",
+          "worker": true
+        }
+      },
+      "errors": [],
+      "status": "pass"
+    },
+    {
+      "engine": "webkit",
+      "status": "fail",
+      "error": "TypeError: fetch failed"
+    }
+  ]
+}

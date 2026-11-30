@@ -1,0 +1,344 @@
+{
+  "scope": "scratch-only E04 controls",
+  "candidateSha256": "7d6a041fb3e7260e7bbee39d3b2c7c3f2194ec99441f9fc8031cb90b484445c5",
+  "distQaTreeSha256": "17845af1a7a900f97150a63a068db9526347be64fc6a935227bc4bcbc939cae7",
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "cases": [
+    {
+      "mode": "positive",
+      "before": {
+        "hash": "d0318c0ad03cd26a21ba1483d8cbfa9efaf08ca589fb3344a626e602f8d8acb5",
+        "revision": 1,
+        "status": "ready"
+      },
+      "after": {
+        "sameDocument": true,
+        "readyState": "complete",
+        "heading": "Uji ",
+        "meta": "d0318c0ad03cd26a21ba1483d8cbfa9efaf08ca589fb3344a626e602f8d8acb5",
+        "view": {
+          "status": "ready",
+          "revision": 1,
+          "hash": "d0318c0ad03cd26a21ba1483d8cbfa9efaf08ca589fb3344a626e602f8d8acb5"
+        },
+        "revision": 1,
+        "events": [
+          {
+            "trusted": true,
+            "nativeState": "complete"
+          },
+          {
+            "trusted": true,
+            "nativeState": "complete",
+            "revision": 0,
+            "view": "processing",
+            "meta": "93445ffbfdd08ee29315429ec292ff4e4c44d82bfcee9607da825418b6c552af"
+          },
+          {
+            "trusted": true,
+            "nativeState": "complete",
+            "heading": "Uji ",
+            "revision": 1,
+            "view": "processing",
+            "meta": "d0318c0ad03cd26a21ba1483d8cbfa9efaf08ca589fb3344a626e602f8d8acb5"
+          }
+        ]
+      },
+      "output": {
+        "htmlBytes": 953267,
+        "sourcePreserved": true,
+        "explicitGlyphDecision": true
+      },
+      "pass": true
+    },
+    {
+      "mode": "old document",
+      "before": {
+        "hash": "d0318c0ad03cd26a21ba1483d8cbfa9efaf08ca589fb3344a626e602f8d8acb5",
+        "revision": 1,
+        "status": "ready"
+      },
+      "after": {
+        "sameDocument": false,
+        "readyState": "complete",
+        "heading": "Uji arsip",
+        "meta": "67775cc2fb64b2b8b9db456caafc1a42d5d97ce61dbcf1993619879da4a2872e",
+        "view": {
+          "status": "ready",
+          "revision": 1,
+          "hash": "d0318c0ad03cd26a21ba1483d8cbfa9efaf08ca589fb3344a626e602f8d8acb5"
+        },
+        "revision": 1,
+        "events": [
+          {
+            "trusted": true,
+            "nativeState": "complete"
+          },
+          {
+            "trusted": true,
+            "nativeState": "complete",
+            "revision": 0,
+            "view": "processing",
+            "meta": "93445ffbfdd08ee29315429ec292ff4e4c44d82bfcee9607da825418b6c552af"
+          },
+          {
+            "trusted": true,
+            "nativeState": "complete",
+            "heading": "Uji ",
+            "revision": 1,
+            "view": "processing",
+            "meta": "d0318c0ad03cd26a21ba1483d8cbfa9efaf08ca589fb3344a626e602f8d8acb5"
+          },
+          {
+            "trusted": true,
+            "nativeState": "complete",
+            "heading": "Uji arsip",
+            "revision": 1,
+            "view": "ready",
+            "meta": "67775cc2fb64b2b8b9db456caafc1a42d5d97ce61dbcf1993619879da4a2872e"
+          }
+        ]
+      },
+      "error": "TimeoutError: Waiting failed: 20000ms exceeded",
+      "mutations": 1,
+      "pass": true
+    },
+    {
+      "mode": "same bytes in another document",
+      "before": {
+        "hash": "d0318c0ad03cd26a21ba1483d8cbfa9efaf08ca589fb3344a626e602f8d8acb5",
+        "revision": 1,
+        "status": "ready"
+      },
+      "after": {
+        "sameDocument": false,
+        "readyState": "complete",
+        "heading": "Uji ",
+        "meta": "d0318c0ad03cd26a21ba1483d8cbfa9efaf08ca589fb3344a626e602f8d8acb5",
+        "view": {
+          "status": "ready",
+          "revision": 1,
+          "hash": "d0318c0ad03cd26a21ba1483d8cbfa9efaf08ca589fb3344a626e602f8d8acb5"
+        },
+        "revision": 1,
+        "events": [
+          {
+            "trusted": true,
+            "nativeState": "complete"
+          },
+          {
+            "trusted": true,
+            "nativeState": "complete",
+            "revision": 0,
+            "view": "processing",
+            "meta": "93445ffbfdd08ee29315429ec292ff4e4c44d82bfcee9607da825418b6c552af"
+          },
+          {
+            "trusted": true,
+            "nativeState": "complete",
+            "heading": "Uji ",
+            "revision": 1,
+            "view": "processing",
+            "meta": "d0318c0ad03cd26a21ba1483d8cbfa9efaf08ca589fb3344a626e602f8d8acb5"
+          },
+          {
+            "trusted": true,
+            "nativeState": "complete",
+            "heading": "Uji ",
+            "revision": 1,
+            "view": "ready",
+            "meta": "d0318c0ad03cd26a21ba1483d8cbfa9efaf08ca589fb3344a626e602f8d8acb5"
+          }
+        ]
+      },
+      "error": "TimeoutError: Waiting failed: 20000ms exceeded",
+      "mutations": 1,
+      "pass": true
+    },
+    {
+      "mode": "metadata changed after load",
+      "before": {
+        "hash": "d0318c0ad03cd26a21ba1483d8cbfa9efaf08ca589fb3344a626e602f8d8acb5",
+        "revision": 1,
+        "status": "ready"
+      },
+      "after": {
+        "sameDocument": true,
+        "readyState": "complete",
+        "heading": "Uji ",
+        "meta": "0000000000000000000000000000000000000000000000000000000000000000",
+        "view": {
+          "status": "ready",
+          "revision": 1,
+          "hash": "d0318c0ad03cd26a21ba1483d8cbfa9efaf08ca589fb3344a626e602f8d8acb5"
+        },
+        "revision": 1,
+        "events": [
+          {
+            "trusted": true,
+            "nativeState": "complete"
+          },
+          {
+            "trusted": true,
+            "nativeState": "complete",
+            "revision": 0,
+            "view": "processing",
+            "meta": "93445ffbfdd08ee29315429ec292ff4e4c44d82bfcee9607da825418b6c552af"
+          },
+          {
+            "trusted": true,
+            "nativeState": "complete",
+            "heading": "Uji ",
+            "revision": 1,
+            "view": "processing",
+            "meta": "d0318c0ad03cd26a21ba1483d8cbfa9efaf08ca589fb3344a626e602f8d8acb5"
+          }
+        ]
+      },
+      "error": "TimeoutError: Waiting failed: 20000ms exceeded",
+      "mutations": 1,
+      "pass": true
+    },
+    {
+      "mode": "superseding edit",
+      "before": {
+        "hash": "d0318c0ad03cd26a21ba1483d8cbfa9efaf08ca589fb3344a626e602f8d8acb5",
+        "revision": 1,
+        "status": "ready"
+      },
+      "after": {
+        "sameDocument": false,
+        "readyState": "complete",
+        "heading": "Uji revisi berikutnya",
+        "meta": "1c14a1414880c02cb9caf187edce188446d7a1cf0613581ded8cd00017a4c960",
+        "view": {
+          "status": "ready",
+          "revision": 2,
+          "hash": "1c14a1414880c02cb9caf187edce188446d7a1cf0613581ded8cd00017a4c960"
+        },
+        "revision": 2,
+        "events": [
+          {
+            "trusted": true,
+            "nativeState": "complete"
+          },
+          {
+            "trusted": true,
+            "nativeState": "complete",
+            "revision": 0,
+            "view": "processing",
+            "meta": "93445ffbfdd08ee29315429ec292ff4e4c44d82bfcee9607da825418b6c552af"
+          },
+          {
+            "trusted": true,
+            "nativeState": "complete",
+            "heading": "Uji ",
+            "revision": 1,
+            "view": "processing",
+            "meta": "d0318c0ad03cd26a21ba1483d8cbfa9efaf08ca589fb3344a626e602f8d8acb5"
+          },
+          {
+            "trusted": true,
+            "nativeState": "complete",
+            "heading": "Uji revisi berikutnya",
+            "revision": 2,
+            "view": "processing",
+            "meta": "1c14a1414880c02cb9caf187edce188446d7a1cf0613581ded8cd00017a4c960"
+          }
+        ]
+      },
+      "error": "TimeoutError: Waiting failed: 20000ms exceeded",
+      "mutations": 1,
+      "pass": true
+    },
+    {
+      "mode": "corrupt live article",
+      "before": {
+        "hash": "d0318c0ad03cd26a21ba1483d8cbfa9efaf08ca589fb3344a626e602f8d8acb5",
+        "revision": 1,
+        "status": "ready"
+      },
+      "after": {
+        "sameDocument": true,
+        "readyState": "complete",
+        "heading": "Uji x",
+        "meta": "d0318c0ad03cd26a21ba1483d8cbfa9efaf08ca589fb3344a626e602f8d8acb5",
+        "view": {
+          "status": "ready",
+          "revision": 1,
+          "hash": "d0318c0ad03cd26a21ba1483d8cbfa9efaf08ca589fb3344a626e602f8d8acb5"
+        },
+        "revision": 1,
+        "events": [
+          {
+            "trusted": true,
+            "nativeState": "complete"
+          },
+          {
+            "trusted": true,
+            "nativeState": "complete",
+            "revision": 0,
+            "view": "processing",
+            "meta": "93445ffbfdd08ee29315429ec292ff4e4c44d82bfcee9607da825418b6c552af"
+          },
+          {
+            "trusted": true,
+            "nativeState": "complete",
+            "heading": "Uji x",
+            "revision": 1,
+            "view": "processing",
+            "meta": "d0318c0ad03cd26a21ba1483d8cbfa9efaf08ca589fb3344a626e602f8d8acb5"
+          }
+        ]
+      },
+      "error": "Error: pratinjau kehilangan U+f8ff",
+      "mutations": 1,
+      "pass": true
+    },
+    {
+      "mode": "corrupt downloaded article",
+      "before": {
+        "hash": "d0318c0ad03cd26a21ba1483d8cbfa9efaf08ca589fb3344a626e602f8d8acb5",
+        "revision": 1,
+        "status": "ready"
+      },
+      "after": {
+        "sameDocument": true,
+        "readyState": "complete",
+        "heading": "Uji ",
+        "meta": "d0318c0ad03cd26a21ba1483d8cbfa9efaf08ca589fb3344a626e602f8d8acb5",
+        "view": {
+          "status": "ready",
+          "revision": 1,
+          "hash": "d0318c0ad03cd26a21ba1483d8cbfa9efaf08ca589fb3344a626e602f8d8acb5"
+        },
+        "revision": 1,
+        "events": [
+          {
+            "trusted": true,
+            "nativeState": "complete"
+          },
+          {
+            "trusted": true,
+            "nativeState": "complete",
+            "revision": 0,
+            "view": "processing",
+            "meta": "93445ffbfdd08ee29315429ec292ff4e4c44d82bfcee9607da825418b6c552af"
+          },
+          {
+            "trusted": true,
+            "nativeState": "complete",
+            "heading": "Uji ",
+            "revision": 1,
+            "view": "processing",
+            "meta": "d0318c0ad03cd26a21ba1483d8cbfa9efaf08ca589fb3344a626e602f8d8acb5"
+          }
+        ]
+      },
+      "error": "Error: HTML: mata uang berubah",
+      "mutations": 1,
+      "pass": true
+    }
+  ],
+  "pass": true
+}

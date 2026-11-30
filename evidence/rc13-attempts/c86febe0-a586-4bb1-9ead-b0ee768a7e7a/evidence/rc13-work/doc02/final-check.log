@@ -1,0 +1,15 @@
+
+ RUN  v5.1.0 /workspace/scratch/a43bde8b2f56/work/candidate
+
+ ✓ evidence/rc13-work/doc02/probe.test.ts > plain 661ms
+ ✓ evidence/rc13-work/doc02/probe.test.ts > one-trailing 110ms
+ ✓ evidence/rc13-work/doc02/probe.test.ts > two-trailing 153ms
+ ✓ evidence/rc13-work/doc02/probe.test.ts > one-leading 111ms
+ ✓ evidence/rc13-work/doc02/probe.test.ts > two-leading 121ms
+ ✓ evidence/rc13-work/doc02/probe.test.ts > inside 146ms
+
+ Test Files  1 passed (1)
+      Tests  6 passed (6)
+   Start at  19:54:13
+   Duration  9.70s (environment 57%, transform 19%, tests 14%, import 9%)
+

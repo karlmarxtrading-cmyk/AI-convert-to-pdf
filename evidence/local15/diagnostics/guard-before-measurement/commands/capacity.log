@@ -1,0 +1,5 @@
++ ["node", "scripts/acceptance.mjs", "observe", "capacity-1", "--out", "evidence/rc15/performance/capacity.json", "--out", "examples/rc15/capacity/formal", "--", "node", "tests/e2e/perf-matrix.mjs", "--acceptance", "--sizes", "6,30,118", "--reps", "5"]
+NO_GO: Missing/stale acceptance run
++ ["node", "scripts/acceptance.mjs", "record", "G10", "FAIL", "--reason", "Inspect current observation capacity-1 for exit code, transcript and fresh outputs."]
+NO_GO: Missing/stale acceptance run
+{"section": "capacity", "unsuccessfulCommands": ["capacity-1", "G10"]}

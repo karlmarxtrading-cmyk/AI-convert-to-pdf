@@ -1,0 +1,36 @@
+{
+  "runId": "3ed3d63c-76a1-4851-b07c-357408cbab04",
+  "startedAt": "2026-11-29T19:25:37.255Z",
+  "finishedAt": "2026-11-29T19:25:46.763Z",
+  "command": "node tests/local14/render.mjs",
+  "cwd": "/workspace/scratch/a43bde8b2f56/local14/candidate",
+  "before": {
+    "candidateSha256": "03f3fa8c1d633ed9c69aaab6abe33e71ce47cb1687d5f786a7e7a470bf5cd2bd",
+    "distTreeSha256": "b56a9c0e40cc3788fb5ff24f7e9289328c409f502f70117ca483703654068df0",
+    "distQaTreeSha256": "058c3afc373b8c75f3923b476b4072171a0e2052cd1b9130f14868d998f20954"
+  },
+  "after": {
+    "candidateSha256": "03f3fa8c1d633ed9c69aaab6abe33e71ce47cb1687d5f786a7e7a470bf5cd2bd",
+    "distTreeSha256": "b56a9c0e40cc3788fb5ff24f7e9289328c409f502f70117ca483703654068df0",
+    "distQaTreeSha256": "058c3afc373b8c75f3923b476b4072171a0e2052cd1b9130f14868d998f20954"
+  },
+  "checkpointSha256": "1018d4adc3cd7ec8b431c8e2a7250cef0c22446f8f029be160d49d2fe7601acb",
+  "testSha256": "802260195e4bf88382a9bdac0b3f150771f16163eaac4551efd058e9f7c41f82",
+  "node": "v24.22.3",
+  "browser": {
+    "name": "Chromium 156.0.8078.108",
+    "executable": "/workspace/scratch/a43bde8b2f56/work/browser-install/distro/usr/lib/chromium/chromium-headless-shell",
+    "sha256": "cda5016f3e446906cb5d109602e63659aa8ab0e8f3fc48723cb134e0986d340e"
+  },
+  "exitCode": 0,
+  "nativeResult": {
+    "pass": true,
+    "preview": {
+      "styled": true,
+      "count": 231,
+      "visibleLast": true
+    },
+    "compositionPreserved": true,
+    "smallDocumentRestored": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "gate": "G13",
+  "runId": "0104596d-1f4b-414c-9aca-a11404b31e83",
+  "candidateSha256": "304aafce6f7ebafaaef2bd1dec18808fb74b096705f09ff8baefefde37d45626",
+  "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+  "operator": "",
+  "observedAt": "",
+  "platform": "",
+  "browser": "",
+  "originalPdfASha256": "",
+  "nativeActions": [],
+  "notes": {
+    "nativeDialog": "",
+    "savedBytes": "",
+    "verifiedContent": "",
+    "cancel": "",
+    "retry": ""
+  }
+}

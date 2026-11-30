@@ -1,0 +1,248 @@
+{
+  "changed": [
+    {
+      "path": "index.html",
+      "before": "4fae288addee2f1d8cf493c2631fde5ba08a40d020f1c681e662f9f2847e4a17",
+      "after": "094dbbe674c154dd819067a36fdbbd4584fc6ce78e9f1835df743f83d83baf04"
+    },
+    {
+      "path": "package-lock.json",
+      "before": "12b75fb5648c192b83655e2a154581468518cb8bb209cb29d3106d62d377fec4",
+      "after": "48ff325e2a38752d9e1e3a2cf9450a9bad5f47b85a6b19094ba1d8db3c1c881b"
+    },
+    {
+      "path": "package.json",
+      "before": "be471fd159a5746beff6e022f555234dce60ddc11aa7d3e8378261bf0b370d75",
+      "after": "852f28336ac16aa18525160f1c036808b37eb26d0980de29a91f76cbacd17d5f"
+    },
+    {
+      "path": "print.html",
+      "before": "de5f81664cee1ac4764cad95fec8f328ec3791df30c2a1f206ee259a2f41048c",
+      "after": "b13194fb3c005497ba23eb410fe0be28ddf79fb7f861162c18d2161ca8eb6118"
+    },
+    {
+      "path": "public/docs/panduan.html",
+      "before": "2fdfe1b7478c609507f43664a458ea7cf9fc42d8eb13a54185efa52270c2961b",
+      "after": "77aa53a84dd4112f07d4f3db50115eda3b351e517586a8ab7250a7cef7a4adb5"
+    },
+    {
+      "path": "public/licenses/THIRD_PARTY_NOTICES.txt",
+      "before": "4aae23278b1a3f3d1dbf1aeabc4e2b5aeb0bc51c7deb90d5925b0668a921e0bd",
+      "after": "017cdfa63851728a8d3ad9a8db2724a4aabd50ba4fad99097553d482051cdb8a"
+    },
+    {
+      "path": "scripts/acceptance-selfcheck.mjs",
+      "before": "fffbde5e5560c34b5e3b087af521bbb909c7611d07317f76831ff7b26e260356",
+      "after": "b005219265a6c582c32274dce14be5c14661077a6d62da0c25033b59add0a445"
+    },
+    {
+      "path": "scripts/acceptance.mjs",
+      "before": "d86d7f323e5690fbba1bb6a26e0b4212c5feece185d5263738d94a062c7a0aed",
+      "after": "8b970af76a4a024a4da974ae2d3f7ee8d41f9fe7f3132142a529ebf5649849b8"
+    },
+    {
+      "path": "scripts/package-release.py",
+      "before": "209f733382512060163d281338a7cc6399df975ca937e1dc2d681681e6031e3d",
+      "after": "7552982de90c34ffc9f0e6110194f42324d2e5a10935f681216c717da9db4752"
+    },
+    {
+      "path": "scripts/release-paths.mjs",
+      "before": "2f31aac9d18641b43e0bfb304d3cff5f03c8252508c53cacf1e28e7729b2bc2b",
+      "after": "5d8b7fc6b4e016dd9ffe45fe2d850fcf6b54def08cfefaca8a3a123728097c0e"
+    },
+    {
+      "path": "scripts/verify-archive.py",
+      "before": "44a0438a5063e7fd51fbe6d85dfcf3e8c6bdb0373a75fdb730e0ecf46fca3b8c",
+      "after": "5f581407065451dd023dd16724e669371442f62cf0169e6a52a1508168dc26f4"
+    },
+    {
+      "path": "scripts/verify-local-bundle.py",
+      "before": "dc13d8bbcf3079e377753855649ee1cfe4b8f76fc3f0289bb3ce9615a6893cf4",
+      "after": "72e53464f023a723ebb87a78c1b0cf4c937e0e0990e1d7fc41b7514413c7bd10"
+    },
+    {
+      "path": "src/core/assets.ts",
+      "before": "65dfeae33f4b297ed01d528f9dae4afe451c493142b9e4def67a2b6fcda53dc2",
+      "after": "5e27c74ec20539b80e09c2dc27b4f8450137b1478138f6cdee3ee20c7cf464ad"
+    },
+    {
+      "path": "src/core/clipboard-fidelity.ts",
+      "before": "6c75e85c359c9f5cbf4cf45faa2bb4dca038be069b96f49d20ad7a8cb12f447c",
+      "after": "89dc19c7811461becc7ca58e989da8254bd4b26c94788e617ce85632e8d0f752"
+    },
+    {
+      "path": "src/core/clipboard.ts",
+      "before": "9ceb375616bf17f51f39f20ea51fcd7e0d10b8598694d6125d37f8171aa9cce6",
+      "after": "bd9df0972e9e876e77b07015cb5207c3a01f318d15eee5910c0d80dd36ac1b68"
+    },
+    {
+      "path": "src/core/contracts.ts",
+      "before": "c12fa4af5d2cbfb457c3cf1fe464946165fee2569d5a619110a24c8f394c55c7",
+      "after": "6de6d57e84f9d10a2ec6357cc97cce88619b0033ed9bc2df83bef21611f81e88"
+    },
+    {
+      "path": "src/core/limits.ts",
+      "before": "9e1fd7ef39bb778f10add1bbedd69296e24832de30bf8b328a163ae05444e104",
+      "after": "68d3dd8bc7128cea106ff2fe0ff21b696bb5912154927cc1133a3c5197838606"
+    },
+    {
+      "path": "src/core/projects.ts",
+      "before": "e97b21304e27f5c38775e9399c231ed997ac3ebddf57be81556cf29793d69ac5",
+      "after": "b2bc574b0cc19a0933e9b1b664e4b2411c859af06072268cefd3ae8e66f5a446"
+    },
+    {
+      "path": "src/core/render.ts",
+      "before": "d1dbf3a8caa1322f3ea0fbd4d9b27a4479716b4253dbface3eb656c038f14eb2",
+      "after": "e49950dcf5bcd226c95b64115b8151647575d4fd817e3f21b81828560bd6c8bd"
+    },
+    {
+      "path": "src/core/zip.ts",
+      "before": "133a548dbf0a88a64246fea6ee0012faa1b9836431cafcaca40db77df46351f5",
+      "after": "113abb7757786b0d9db3adddc5f5409b5cd401b6214676cff158d5ae70434cca"
+    },
+    {
+      "path": "src/engine/analyze.ts",
+      "before": "0f8b821e7046c268fa9721e786cbb6911dca700970d2485ab5cde5422d0a591c",
+      "after": "b43f6e27949a206c55b7504e551abf004edfd92eae784fc09d85a25b9eebef52"
+    },
+    {
+      "path": "src/engine/client.ts",
+      "before": "a0fb662f04eebdc081b150dd618af09079eb5aeee421d7984fe0a2fc75d32711",
+      "after": "7af494a21d4648b449856e506ff4ff2a7b68ceaece7bd3912311d41ec911f1ca"
+    },
+    {
+      "path": "src/render/diagram-raster.ts",
+      "before": "8e6202847320cdf9439cb294de37910364cf81dc0a583113212f4506b6370481",
+      "after": "1cfd4f1c83ec46a88da0cd234c91b680c09f81bd98cf3c0bdc26070ef13ba374"
+    },
+    {
+      "path": "src/render/paginate.ts",
+      "before": "5b91dac810f2615a97839ff5f8d1b9a742093915e985128a4479e0fbb3b15656",
+      "after": "06610f10d990f072c60111f57057429a7a53ff81b4290c1b7d42a7da6081ec22"
+    },
+    {
+      "path": "src/render/print-client.ts",
+      "before": "304137780f8eae3ca17c6574970d16dd776604b2960b203b108bb166c1c345c5",
+      "after": "f33f2fa2f935461b27c6bc24875a3eec112326a0927ee58ef63635fbe5cd988e"
+    },
+    {
+      "path": "src/render/print-payload.ts",
+      "before": "c180c0610a15761ebc6d89c54b53479dfa8bb5157ab9ebf7dbc9f2741af185be",
+      "after": "873976157bed3bb05e5d26b6e605d3738741146b8afc17cfd7c01db4166e67db"
+    },
+    {
+      "path": "src/ui/compat.ts",
+      "before": "a807e878508c5d439229ea5bd5cf750acc77a4e3c92e85816e64e2905afdae69",
+      "after": "d39f136e929f86500bf715ce033c684b7013b752291c1646669736d8429274bd"
+    },
+    {
+      "path": "src/ui/i18n.ts",
+      "before": "674978b7c2b00d4e4080df0ff650004cec843d3695e4248cfa1fd2200cac152e",
+      "after": "ef4bcf0c5deb2fc85a5f7110f628dbd48ce5276dbfb4978bea787f96e3e2b63d"
+    },
+    {
+      "path": "src/ui/main.ts",
+      "before": "89f4b7cd55f4134a509c967efe5782bbf95f49c5df720ac595cacde2c853d435",
+      "after": "d3c5a889b81e6249ecbd1009228b33957186c53aa63e29516704bf831867a740"
+    },
+    {
+      "path": "tests/bench/performance-binding.mjs",
+      "before": "093dd50e79c77d8669397aa93ba01c3b83827703062694bf6c1129e76d20ace6",
+      "after": "8c57c33c366c017fe053f75c8f2450dfeef737d234f74fae167eabfcee1c5a42"
+    },
+    {
+      "path": "tests/e2e/book-markers.mjs",
+      "before": "d0060f27d3301029b2dec1d86cf5d9b63b2eff4b0f064888a4e191123b829a66",
+      "after": "eddf7d0aa38a27e4ad9f7dc7d5fda761709235985ba5a74d4a2e0e80c2bfee52"
+    },
+    {
+      "path": "tests/e2e/large-document.mjs",
+      "before": "f1439006c19f5aa941e47bf1a354e29d512d25f9adc490aa3c2896ebd964488d",
+      "after": "d8803a2130bc4bc2631a6c03ae8b2bfc9d2b7fa3eabd599d4e592c40d568f806"
+    },
+    {
+      "path": "tests/e2e/medium-print-projection.mjs",
+      "before": null,
+      "after": "30254f6f8c61641240983fee86fc31e9d2adefd0b8ea8e24614e7cbafce222fe"
+    },
+    {
+      "path": "tests/e2e/ordered-list-proof.mjs",
+      "before": "4f968c391957cfe06cfe033c3403ad91704656bfeb409d87238e4cd7ec505d72",
+      "after": "988ce08ca0967a617ee241533f99fd3ba51cfc9fc401166a4dc977238dca61d2"
+    },
+    {
+      "path": "tests/e2e/pdf-oracle.test.mjs",
+      "before": "e999dd2329072d4ee12a2189cb4f146d2b92af97dce26acc7538f94ec73043f6",
+      "after": "7beadefb6ad631634166596b432768d91a425558c718d9458a4472dc87c39a96"
+    },
+    {
+      "path": "tests/e2e/pdf-verify.mjs",
+      "before": "f11a9bc05534615b056e8efc15fa6a75f977916b228a43a5bf312d299b6056ef",
+      "after": "6615e85166a8f8113ac795fb13943a15d19a5aa487eb943d078daa1956e80f8b"
+    },
+    {
+      "path": "tests/e2e/rc11-clipboard-print.mjs",
+      "before": "6270a936d0727604144ce108cd19ca2ee499e77063de08c5b41101a8a582a04e",
+      "after": "7c0603c3f14440cff93d97116a55cbeb535ef47714d0e71b2a397f32c33b4872"
+    },
+    {
+      "path": "tests/e2e/rc12-accessible-tables.mjs",
+      "before": "7d8f937e2552bb78d5d63f44b7b8274cc49260768de62ad2d8557446f818cf9d",
+      "after": "0dad525eb2da3a1b126834368e5a7e648445d1859b54a4f6618b5bbb61372191"
+    },
+    {
+      "path": "tests/e2e/rc12-clipboard-semantics.mjs",
+      "before": "cb4169eb1ed630a9d841bffd36ea32b30d94f1d3e759752a50a2e1ea7107b361",
+      "after": "8addb6b2ea90d3b79f34e7d6f45310bc2a697cfacc5054427136a79ed760670c"
+    },
+    {
+      "path": "tests/e2e/rc13-large-print.mjs",
+      "before": null,
+      "after": "85e529c55fae7ecba9e586496697f2f92dcd8615c2cef454456af41727772b38"
+    },
+    {
+      "path": "tests/e2e/rc8-rich-export.mjs",
+      "before": "ddcc7e1432b2561be5ea2f5f87282f9cfbc5c07bce3aac6b43a816303438c485",
+      "after": "07542d5aa09365993653be003669c2159a09f0c9d71b533c63a72e1a361882f0"
+    },
+    {
+      "path": "tests/e2e/rc8-wrapper-download.mjs",
+      "before": "2e82fb2ca6c38c0c77c3d790c6d519a04e480926b8f8454c6b9d4efe562a584c",
+      "after": "8fad66fcb2c9b3bc3173eed347f532a8e73a455c9484a873a8871b14ae99f6c5"
+    },
+    {
+      "path": "tests/e2e/viewer-scale.mjs",
+      "before": null,
+      "after": "e27de27afd1b425c85e1c45f043773dfd5aa13bc2db67405e3afdec0f06b7cb1"
+    },
+    {
+      "path": "tests/scripts/release-acceptance.test.mjs",
+      "before": "379de961493219f7bc6b9c1653d4fb4ed8aa6715ec1287dd582270ec2ded8e4e",
+      "after": "2ae646aa6d24c435c7344acba28371427f3b534585cb1428a7476210de8e67d3"
+    },
+    {
+      "path": "tests/unit/core/rc13-svg-raster-budget.test.ts",
+      "before": null,
+      "after": "1c1f067d93c5c6b7e616f29b694771860650a03cdfabe3a879e7d052e01295b4"
+    },
+    {
+      "path": "tests/unit/render/code-whitespace.test.ts",
+      "before": null,
+      "after": "5423cac1a4dc65097899e8ccb077a17bc30f28d101c7fd7c4261b0310ffad38b"
+    },
+    {
+      "path": "tests/unit/render/rc13-clipboard-code.test.ts",
+      "before": null,
+      "after": "2a15d2ec5456559fa03561cf8637b75cf63c7b328ac9888383ef80135f2839d5"
+    },
+    {
+      "path": "tests/unit/ui/compat.test.ts",
+      "before": "b97eef787e14740ce82bcf8c1df81472d56157d5bbf5f055e3400217593aa258",
+      "after": "6215e0a254df20fe21c41e59245f1b6e31274c4edb0652dbbc1541b5b89da124"
+    }
+  ],
+  "removed": [],
+  "identicalDependencyEntries": true,
+  "countDependencyEntries": 439,
+  "sourceFiles": 354
+}

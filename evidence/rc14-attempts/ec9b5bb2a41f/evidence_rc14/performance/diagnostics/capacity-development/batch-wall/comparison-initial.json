@@ -1,0 +1,798 @@
+{
+  "kind": "Diagnostic instrumented same-studio repetition, independent of formal release qualification",
+  "fixedFixture": "generateStress",
+  "timeUnit": "milliseconds",
+  "evidence": [
+    {
+      "variant": "frozen",
+      "manifestSha256": "5ee882f3ab6a08f916d2a78da2b597e1770f0fcf9a98e2e75fb806d667cede91",
+      "cases": [
+        {
+          "sourceSha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+          "sourceBytes": 2852736,
+          "rep": 1,
+          "sections": 590,
+          "pages": 1000,
+          "previewMs": 6951,
+          "printReadyMs": 42490,
+          "layoutWallMs": 35539,
+          "pdfBytes": 8471391,
+          "pdfSha256": "45965a9a0412a100d2d062164d2a076e1662adf7c4fce40a31fc39db13862642",
+          "verification": "pass",
+          "paginatePassesMs": 18646,
+          "contentVerifyMs": 7387,
+          "flattenMs": 150,
+          "layoutTotalMs": 31902,
+          "firstProgressMs": 350,
+          "maxProgressGapMs": 2514,
+          "longTasks": {
+            "preview": {
+              "count": 6,
+              "maxMs": 518
+            },
+            "layout": {
+              "count": 78,
+              "maxMs": 392
+            }
+          },
+          "maxEventLoopGapMs": {
+            "preview": 1051,
+            "layout": 834,
+            "pdf": 333,
+            "reedit": 802,
+            "cancel": 1086
+          },
+          "cancelToIdleMs": 1679,
+          "cancelPreservedSource": true,
+          "reeditPreviewMs": 6918,
+          "closedProjectHeapAfterGcBytes": 13341488,
+          "SLA": {
+            "sourceAfterCancel": true,
+            "preview": true,
+            "reedit": true,
+            "print": true,
+            "firstProgress": true,
+            "progressGap": true,
+            "cancel": true,
+            "responsiveness": false,
+            "observedHeap": true
+          },
+          "rawManifest": "diagnostic.json",
+          "firstPassPhysicalBatchCount": 50,
+          "firstPassPhysicalPages": 1000,
+          "rendererWorkMs": 9413.1,
+          "scheduleToCallbackMs": 5677.0,
+          "engineWallMs": 16116.4,
+          "cssPrepareMs": 512.3,
+          "rendererMsPerPageBy10Batches": [
+            8.9,
+            9.87,
+            10.15,
+            7.53,
+            8.33
+          ],
+          "queueDelayMsPerCallbackBy10Batches": [
+            5.67,
+            5.33,
+            5.71,
+            5.06,
+            5.22
+          ],
+          "maxPerPageRendererMs": 281.3,
+          "maxPerPageScheduleDelayMs": 62.8,
+          "milestonePreview": [
+            {
+              "text": "Menyiapkan halaman…",
+              "ms": 350
+            },
+            {
+              "text": "Sumber sudah diperiksa",
+              "ms": 2864
+            },
+            {
+              "text": "Artikel sudah disiapkan",
+              "ms": 3120
+            },
+            {
+              "text": "Fon sudah dimuat",
+              "ms": 3212
+            }
+          ],
+          "visibility": [
+            [
+              "visible",
+              "visible",
+              false
+            ]
+          ],
+          "simultaneousFrameCounts": [
+            1
+          ],
+          "handlerCounts": [
+            [
+              20,
+              32,
+              19
+            ]
+          ],
+          "startingStyles": {
+            "sheets": 2,
+            "rules": 6,
+            "unmarked": 2,
+            "unmarkedRules": 6
+          },
+          "endingStyles": {
+            "sheets": 56,
+            "rules": 864,
+            "unmarked": 52,
+            "unmarkedRules": 206
+          },
+          "priorObservedFrames": [],
+          "closedObservedFrames": [
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": false
+            },
+            {
+              "elAlive": true,
+              "observerAlive": true,
+              "connected": true,
+              "disconnected": false
+            }
+          ]
+        },
+        {
+          "sourceSha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+          "sourceBytes": 2852736,
+          "rep": 2,
+          "sections": 590,
+          "pages": 1000,
+          "previewMs": 6587,
+          "printReadyMs": 60383,
+          "layoutWallMs": 53796,
+          "pdfBytes": 8471391,
+          "pdfSha256": "ea5e61762d2f8aadb02cffc33edce53d40e5f1f967046b42cd33dc8d2958e5c2",
+          "verification": "pass",
+          "paginatePassesMs": 34174,
+          "contentVerifyMs": 8951,
+          "flattenMs": 359,
+          "layoutTotalMs": 50809,
+          "firstProgressMs": 2327,
+          "maxProgressGapMs": 2327,
+          "longTasks": {
+            "preview": {
+              "count": 7,
+              "maxMs": 802
+            },
+            "layout": {
+              "count": 125,
+              "maxMs": 364
+            }
+          },
+          "maxEventLoopGapMs": {
+            "preview": 990,
+            "layout": 1058,
+            "pdf": 494,
+            "reedit": 1333,
+            "cancel": 1770
+          },
+          "cancelToIdleMs": 1692,
+          "cancelPreservedSource": true,
+          "reeditPreviewMs": 6866,
+          "closedProjectHeapAfterGcBytes": 16073940,
+          "SLA": {
+            "sourceAfterCancel": true,
+            "preview": true,
+            "reedit": true,
+            "print": false,
+            "firstProgress": false,
+            "progressGap": true,
+            "cancel": true,
+            "responsiveness": false,
+            "observedHeap": true
+          },
+          "rawManifest": "diagnostic.json",
+          "firstPassPhysicalBatchCount": 50,
+          "firstPassPhysicalPages": 1000,
+          "rendererWorkMs": 9275.7,
+          "scheduleToCallbackMs": 20905.9,
+          "engineWallMs": 31189.3,
+          "cssPrepareMs": 512.3,
+          "rendererMsPerPageBy10Batches": [
+            10.18,
+            7.67,
+            8.83,
+            10.47,
+            6.77
+          ],
+          "queueDelayMsPerCallbackBy10Batches": [
+            23.21,
+            19.16,
+            20.43,
+            18.99,
+            17.31
+          ],
+          "maxPerPageRendererMs": 162.3,
+          "maxPerPageScheduleDelayMs": 211.6,
+          "milestonePreview": [
+            {
+              "text": "Sumber sudah diperiksa",
+              "ms": 2327
+            },
+            {
+              "text": "Artikel sudah disiapkan",
+              "ms": 2518
+            },
+            {
+              "text": "Fon sudah dimuat",
+              "ms": 2628
+            },
+            {
+              "text": "Dokumen cetak sudah disusun",
+              "ms": 2632
+            }
+          ],
+          "visibility": [
+            [
+              "visible",
+              "visible",
+              false
+            ]
+          ],
+          "simultaneousFrameCounts": [
+            1
+          ],
+          "handlerCounts": [
+            [
+              20,
+              32,
+              19
+            ]
+          ],
+          "startingStyles": {
+            "sheets": 2,
+            "rules": 6,
+            "unmarked": 2,
+            "unmarkedRules": 6
+          },
+          "endingStyles": {
+            "sheets": 56,
+            "rules": 864,
+            "unmarked": 52,
+            "unmarkedRules": 206
+          },
+          "priorObservedFrames": [
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": false
+            },
+            {
+              "elAlive": true,
+              "observerAlive": true,
+              "connected": true,
+              "disconnected": false
+            }
+          ],
+          "closedObservedFrames": [
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": false
+            },
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": false
+            },
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": false
+            },
+            {
+              "elAlive": true,
+              "observerAlive": true,
+              "connected": true,
+              "disconnected": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "perPageTask",
+      "manifestSha256": "4ef4cf3a36178031b169fbfed7be6f12d2e51c8e62d3d099f23706c339e9f716",
+      "cases": [
+        {
+          "sourceSha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+          "sourceBytes": 2852736,
+          "rep": 1,
+          "sections": 590,
+          "pages": 1000,
+          "previewMs": 6667,
+          "printReadyMs": 39708,
+          "layoutWallMs": 33041,
+          "pdfBytes": 8471391,
+          "pdfSha256": "e9bdea0455b7c37742c8373585ed2516f2cd96328f3e65d287cebce995b256d7",
+          "verification": "pass",
+          "paginatePassesMs": 15804,
+          "contentVerifyMs": 7209,
+          "flattenMs": 151,
+          "layoutTotalMs": 28780,
+          "firstProgressMs": 408,
+          "maxProgressGapMs": 2914,
+          "longTasks": {
+            "preview": {
+              "count": 7,
+              "maxMs": 837
+            },
+            "layout": {
+              "count": 90,
+              "maxMs": 351
+            }
+          },
+          "maxEventLoopGapMs": {
+            "preview": 1017,
+            "layout": 627,
+            "pdf": 340,
+            "reedit": 2636,
+            "cancel": 1639
+          },
+          "cancelToIdleMs": 1601,
+          "cancelPreservedSource": true,
+          "reeditPreviewMs": 8065,
+          "closedProjectHeapAfterGcBytes": 13350372,
+          "SLA": {
+            "sourceAfterCancel": true,
+            "preview": true,
+            "reedit": true,
+            "print": true,
+            "firstProgress": true,
+            "progressGap": true,
+            "cancel": true,
+            "responsiveness": false,
+            "observedHeap": true
+          },
+          "rawManifest": "diagnostic.json",
+          "firstPassPhysicalBatchCount": 50,
+          "firstPassPhysicalPages": 1000,
+          "rendererWorkMs": 9143.5,
+          "scheduleToCallbackMs": 3948.7,
+          "engineWallMs": 14069.6,
+          "cssPrepareMs": 523.7,
+          "rendererMsPerPageBy10Batches": [
+            8.8,
+            7.34,
+            9.0,
+            11.21,
+            7.06
+          ],
+          "queueDelayMsPerCallbackBy10Batches": [
+            4.85,
+            3.29,
+            3.18,
+            4.04,
+            3.32
+          ],
+          "maxPerPageRendererMs": 234.9,
+          "maxPerPageScheduleDelayMs": 188.4,
+          "milestonePreview": [
+            {
+              "text": "Pemeriksaan revisi 1 (5902 blok) · Temuan naskah sudah diperiksa",
+              "ms": 408
+            },
+            {
+              "text": "Pemeriksaan revisi 1 (5902 blok) · Sumber sudah diperiksa",
+              "ms": 3322
+            },
+            {
+              "text": "Pemeriksaan revisi 1 (5902 blok) · Artikel sudah disiapkan",
+              "ms": 3566
+            },
+            {
+              "text": "Pemeriksaan revisi 1 (5902 blok) · Fon sudah dimuat",
+              "ms": 3658
+            }
+          ],
+          "visibility": [
+            [
+              "visible",
+              "visible",
+              false
+            ]
+          ],
+          "simultaneousFrameCounts": [
+            1
+          ],
+          "handlerCounts": [
+            [
+              20,
+              32,
+              19
+            ]
+          ],
+          "startingStyles": {
+            "sheets": 2,
+            "rules": 6,
+            "unmarked": 2,
+            "unmarkedRules": 6
+          },
+          "endingStyles": {
+            "sheets": 56,
+            "rules": 864,
+            "unmarked": 52,
+            "unmarkedRules": 206
+          },
+          "priorObservedFrames": [],
+          "closedObservedFrames": [
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": true
+            },
+            {
+              "elAlive": true,
+              "observerAlive": true,
+              "connected": true,
+              "disconnected": false
+            }
+          ]
+        },
+        {
+          "sourceSha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+          "sourceBytes": 2852736,
+          "rep": 2,
+          "sections": 590,
+          "pages": 1000,
+          "previewMs": 11214,
+          "printReadyMs": 68434,
+          "layoutWallMs": 57220,
+          "pdfBytes": 8471391,
+          "pdfSha256": "9213d11393e823977112a3ca34adabfd1f02d4118f59e96acc1542d17c913eca",
+          "verification": "pass",
+          "paginatePassesMs": 30499,
+          "contentVerifyMs": 8836,
+          "flattenMs": 289,
+          "layoutTotalMs": 47875,
+          "firstProgressMs": 2267,
+          "maxProgressGapMs": 5746,
+          "longTasks": {
+            "preview": {
+              "count": 11,
+              "maxMs": 491
+            },
+            "layout": {
+              "count": 133,
+              "maxMs": 642
+            }
+          },
+          "maxEventLoopGapMs": {
+            "preview": 1075,
+            "layout": 1017,
+            "pdf": 340,
+            "reedit": 711,
+            "cancel": 1574
+          },
+          "cancelToIdleMs": 1313,
+          "cancelPreservedSource": true,
+          "reeditPreviewMs": 6616,
+          "closedProjectHeapAfterGcBytes": 14543476,
+          "SLA": {
+            "sourceAfterCancel": true,
+            "preview": false,
+            "reedit": true,
+            "print": false,
+            "firstProgress": false,
+            "progressGap": false,
+            "cancel": true,
+            "responsiveness": false,
+            "observedHeap": true
+          },
+          "rawManifest": "diagnostic.json",
+          "firstPassPhysicalBatchCount": 50,
+          "firstPassPhysicalPages": 1000,
+          "rendererWorkMs": 8270.2,
+          "scheduleToCallbackMs": 18120.5,
+          "engineWallMs": 27416.1,
+          "cssPrepareMs": 548.1,
+          "rendererMsPerPageBy10Batches": [
+            8.98,
+            7.29,
+            7.89,
+            7.56,
+            7.55
+          ],
+          "queueDelayMsPerCallbackBy10Batches": [
+            18.05,
+            18.21,
+            16.72,
+            17.31,
+            15.84
+          ],
+          "maxPerPageRendererMs": 100.4,
+          "maxPerPageScheduleDelayMs": 215.9,
+          "milestonePreview": [
+            {
+              "text": "Pemeriksaan revisi 1 (5902 blok) · Temuan naskah sudah diperiksa",
+              "ms": 2267
+            },
+            {
+              "text": "Pemeriksaan revisi 1 (5902 blok) · Sumber sudah diperiksa",
+              "ms": 8013
+            },
+            {
+              "text": "Pemeriksaan revisi 1 (5902 blok) · Artikel sudah disiapkan",
+              "ms": 8376
+            },
+            {
+              "text": "Pemeriksaan revisi 1 (5902 blok) · Fon sudah dimuat",
+              "ms": 8691
+            }
+          ],
+          "visibility": [
+            [
+              "visible",
+              "visible",
+              false
+            ]
+          ],
+          "simultaneousFrameCounts": [
+            1
+          ],
+          "handlerCounts": [
+            [
+              20,
+              32,
+              19
+            ]
+          ],
+          "startingStyles": {
+            "sheets": 2,
+            "rules": 6,
+            "unmarked": 2,
+            "unmarkedRules": 6
+          },
+          "endingStyles": {
+            "sheets": 56,
+            "rules": 864,
+            "unmarked": 52,
+            "unmarkedRules": 206
+          },
+          "priorObservedFrames": [
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": true
+            },
+            {
+              "elAlive": true,
+              "observerAlive": true,
+              "connected": true,
+              "disconnected": false
+            }
+          ],
+          "closedObservedFrames": [
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": true
+            },
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": true
+            },
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": true
+            },
+            {
+              "elAlive": true,
+              "observerAlive": true,
+              "connected": true,
+              "disconnected": false
+            }
+          ]
+        },
+        {
+          "sourceSha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+          "sourceBytes": 2852736,
+          "rep": 3,
+          "sections": 590,
+          "pages": 1000,
+          "previewMs": 6074,
+          "printReadyMs": 57689,
+          "layoutWallMs": 51615,
+          "pdfBytes": 8471391,
+          "pdfSha256": "d77b3540b31e1da09d6bf071f0f92d12496f0dae18f5137f88a8648ba98f6c30",
+          "verification": "pass",
+          "paginatePassesMs": 31153,
+          "contentVerifyMs": 8782,
+          "flattenMs": 347,
+          "layoutTotalMs": 48831,
+          "firstProgressMs": 295,
+          "maxProgressGapMs": 1878,
+          "longTasks": {
+            "preview": {
+              "count": 6,
+              "maxMs": 689
+            },
+            "layout": {
+              "count": 137,
+              "maxMs": 397
+            }
+          },
+          "maxEventLoopGapMs": {
+            "preview": 992,
+            "layout": 828,
+            "pdf": 382,
+            "reedit": 1252,
+            "cancel": 1361
+          },
+          "cancelToIdleMs": 1366,
+          "cancelPreservedSource": true,
+          "reeditPreviewMs": 6978,
+          "closedProjectHeapAfterGcBytes": 13633872,
+          "SLA": {
+            "sourceAfterCancel": true,
+            "preview": true,
+            "reedit": true,
+            "print": true,
+            "firstProgress": true,
+            "progressGap": true,
+            "cancel": true,
+            "responsiveness": false,
+            "observedHeap": true
+          },
+          "rawManifest": "diagnostic.json",
+          "firstPassPhysicalBatchCount": 50,
+          "firstPassPhysicalPages": 1000,
+          "rendererWorkMs": 8283.1,
+          "scheduleToCallbackMs": 19005.0,
+          "engineWallMs": 28154.3,
+          "cssPrepareMs": 434.3,
+          "rendererMsPerPageBy10Batches": [
+            7.13,
+            8.81,
+            8.5,
+            7.71,
+            7.31
+          ],
+          "queueDelayMsPerCallbackBy10Batches": [
+            17.63,
+            18.83,
+            19.02,
+            17.2,
+            17.83
+          ],
+          "maxPerPageRendererMs": 268.2,
+          "maxPerPageScheduleDelayMs": 244.5,
+          "milestonePreview": [
+            {
+              "text": "Pemeriksaan revisi 1 (5902 blok) · Temuan naskah sudah diperiksa",
+              "ms": 295
+            },
+            {
+              "text": "Pemeriksaan revisi 1 (5902 blok) · Sumber sudah diperiksa",
+              "ms": 2173
+            },
+            {
+              "text": "Pemeriksaan revisi 1 (5902 blok) · Artikel sudah disiapkan",
+              "ms": 2347
+            },
+            {
+              "text": "Pemeriksaan revisi 1 (5902 blok) · Fon sudah dimuat",
+              "ms": 2439
+            }
+          ],
+          "visibility": [
+            [
+              "visible",
+              "visible",
+              false
+            ]
+          ],
+          "simultaneousFrameCounts": [
+            1
+          ],
+          "handlerCounts": [
+            [
+              20,
+              32,
+              19
+            ]
+          ],
+          "startingStyles": {
+            "sheets": 2,
+            "rules": 6,
+            "unmarked": 2,
+            "unmarkedRules": 6
+          },
+          "endingStyles": {
+            "sheets": 56,
+            "rules": 864,
+            "unmarked": 52,
+            "unmarkedRules": 206
+          },
+          "priorObservedFrames": [
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": true
+            },
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": true
+            },
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": true
+            },
+            {
+              "elAlive": true,
+              "observerAlive": true,
+              "connected": true,
+              "disconnected": false
+            }
+          ],
+          "closedObservedFrames": [
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": true
+            },
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": true
+            },
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": true
+            },
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": true
+            },
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": true
+            },
+            {
+              "elAlive": true,
+              "observerAlive": true,
+              "connected": true,
+              "disconnected": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

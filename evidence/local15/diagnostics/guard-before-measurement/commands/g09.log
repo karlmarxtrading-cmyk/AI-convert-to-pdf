@@ -1,0 +1,36 @@
+NO_GO: Missing/stale acceptance run
+g09-node-1 1 None 0
+NO_GO: Missing/stale acceptance run
+g09-node-2 1 None 0
+NO_GO: Missing/stale acceptance run
+g09-browser-1 1 None 0
+NO_GO: Missing/stale acceptance run
+g09-browser-2 1 None 0
+node:fs:483
+    return binding.readFileUtf8(path, stringToFlags(options.flag));
+                   ^
+
+Error: ENOENT: no such file or directory, open 'evidence/rc15/performance/node-1.json'
+    at readFileSync (node:fs:483:20)
+    at load (file:///workspace/scratch/a43bde8b2f56/rc15/candidate/evidence/rc15/performance/recount.mjs:12:29)
+    at file:///workspace/scratch/a43bde8b2f56/rc15/candidate/evidence/rc15/performance/recount.mjs:40:35
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'evidence/rc15/performance/node-1.json'
+}
+
+Node.js v24.22.3
+NO_GO: Missing/stale acceptance run
+Traceback (most recent call last):
+  File "/workspace/scratch/a43bde8b2f56/rc15/candidate/docs/verification-tools/qualify-g09.py", line 90, in <module>
+    sys.exit(measure(args.parse_args().rc6_directory.resolve(strict=True)))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/a43bde8b2f56/rc15/candidate/docs/verification-tools/qualify-g09.py", line 72, in measure
+    subprocess.run([*ACTIVE, 'record', 'G09', 'FAIL', '--reason',
+  File "/workspace/scratch/79c8b3d73462/audit_rc14_20261130/toolchain_locked/env/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node', 'scripts/acceptance.mjs', 'record', 'G09', 'FAIL', '--reason', 'The recorded cohorts did not pass every frozen check. See performance/execution.json and cohort-recount.json.']' returned non-zero exit status 1.

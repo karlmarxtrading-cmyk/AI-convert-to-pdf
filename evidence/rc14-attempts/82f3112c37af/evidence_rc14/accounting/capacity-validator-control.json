@@ -1,0 +1,729 @@
+{
+  "schema": 1,
+  "kind": "synthetic-positive-control-for-U06-only",
+  "runId": "24344e55-035d-4551-ab0d-cf349242bda8",
+  "capacity": {
+    "status": "PASS",
+    "before": {
+      "candidate": {
+        "candidateSha256": "82f3112c37af51895d143d2906f697b7e2d44a1d696af61edfcfd2813b3bf70a",
+        "distTreeSha256": "a5a1b51743ed74706d0837749be4d81b94629c36d09a5dbb32076eba3064f54f"
+      },
+      "qa": {
+        "candidateSha256": "82f3112c37af51895d143d2906f697b7e2d44a1d696af61edfcfd2813b3bf70a",
+        "distTreeSha256": "a5a1b51743ed74706d0837749be4d81b94629c36d09a5dbb32076eba3064f54f"
+      },
+      "protocol": "abbe39f8b456fc9d2b8f95e16f08062e38864bae6e507ac20b1ba78be01b737e"
+    },
+    "after": {
+      "candidate": {
+        "candidateSha256": "82f3112c37af51895d143d2906f697b7e2d44a1d696af61edfcfd2813b3bf70a",
+        "distTreeSha256": "a5a1b51743ed74706d0837749be4d81b94629c36d09a5dbb32076eba3064f54f"
+      },
+      "qa": {
+        "candidateSha256": "82f3112c37af51895d143d2906f697b7e2d44a1d696af61edfcfd2813b3bf70a",
+        "distTreeSha256": "a5a1b51743ed74706d0837749be4d81b94629c36d09a5dbb32076eba3064f54f"
+      },
+      "protocol": "abbe39f8b456fc9d2b8f95e16f08062e38864bae6e507ac20b1ba78be01b737e"
+    },
+    "protocol": {
+      "sections": [
+        6,
+        30,
+        118
+      ],
+      "reps": 5,
+      "heapIntervalMs": 200,
+      "previewMs": 10000,
+      "reeditPreviewMs": 10000,
+      "cancelToIdleMs": 2000,
+      "maxEventLoopGapMs": 1000,
+      "printReadyMs": 60000,
+      "afterCloseRetainedDriftBytes": 8388608,
+      "firstProgressMs": 2000,
+      "maxProgressGapMs": 5000,
+      "peakDefinition": "Maximum observed Runtime.getHeapUsage.usedSize bytes on the same page target as post-GC. Native/process/worker memory excluded. Unknown remains null. Five runs support completion checks only; estimate latency tail per size on a separate 40+40 sample per-size study before advertising a percentile SLA.",
+      "capacityClaim": "Measure the historical 6,30,118-section fixtures. Their page counts depend on actual pagination. No 500/1,000-page claim."
+    },
+    "rows": [
+      {
+        "sections": 6,
+        "closedProjectHeapDriftBytes": 0,
+        "runs": [
+          {
+            "layoutWallMs": 10,
+            "progressEvents": [
+              {
+                "text": "start",
+                "ms": 5
+              }
+            ],
+            "layoutStatus": "done",
+            "errors": [],
+            "blocking": [],
+            "printSessionAfterCancel": null,
+            "pages": 2,
+            "verification": "pass",
+            "previewMs": 15,
+            "reeditPreviewMs": 20,
+            "cancelToIdleMs": 5,
+            "printReadyMs": 60,
+            "firstProgressMs": 5,
+            "maxProgressGapMs": 5,
+            "cancelOutcome": "cancelled",
+            "maxEventLoopGapMs": {
+              "preview": 10,
+              "layout": 10,
+              "reedit": 10
+            },
+            "heapSamples": [
+              {
+                "tMs": 0,
+                "bytes": 100
+              },
+              {
+                "tMs": 200,
+                "bytes": 110
+              }
+            ],
+            "maximumSampledTargetHeapBytes": 110,
+            "heapAfterGcBytes": 100,
+            "closedProjectHeapAfterGcBytes": 100,
+            "pdfBytes": 200,
+            "timestamp": "2026-11-29T17:54:17.162Z",
+            "rep": 1,
+            "sections": 6
+          },
+          {
+            "layoutWallMs": 10,
+            "progressEvents": [
+              {
+                "text": "start",
+                "ms": 5
+              }
+            ],
+            "layoutStatus": "done",
+            "errors": [],
+            "blocking": [],
+            "printSessionAfterCancel": null,
+            "pages": 2,
+            "verification": "pass",
+            "previewMs": 15,
+            "reeditPreviewMs": 20,
+            "cancelToIdleMs": 5,
+            "printReadyMs": 60,
+            "firstProgressMs": 5,
+            "maxProgressGapMs": 5,
+            "cancelOutcome": "cancelled",
+            "maxEventLoopGapMs": {
+              "preview": 10,
+              "layout": 10,
+              "reedit": 10
+            },
+            "heapSamples": [
+              {
+                "tMs": 0,
+                "bytes": 100
+              },
+              {
+                "tMs": 200,
+                "bytes": 110
+              }
+            ],
+            "maximumSampledTargetHeapBytes": 110,
+            "heapAfterGcBytes": 100,
+            "closedProjectHeapAfterGcBytes": 100,
+            "pdfBytes": 200,
+            "timestamp": "2026-11-29T17:54:17.162Z",
+            "rep": 2,
+            "sections": 6
+          },
+          {
+            "layoutWallMs": 10,
+            "progressEvents": [
+              {
+                "text": "start",
+                "ms": 5
+              }
+            ],
+            "layoutStatus": "done",
+            "errors": [],
+            "blocking": [],
+            "printSessionAfterCancel": null,
+            "pages": 2,
+            "verification": "pass",
+            "previewMs": 15,
+            "reeditPreviewMs": 20,
+            "cancelToIdleMs": 5,
+            "printReadyMs": 60,
+            "firstProgressMs": 5,
+            "maxProgressGapMs": 5,
+            "cancelOutcome": "cancelled",
+            "maxEventLoopGapMs": {
+              "preview": 10,
+              "layout": 10,
+              "reedit": 10
+            },
+            "heapSamples": [
+              {
+                "tMs": 0,
+                "bytes": 100
+              },
+              {
+                "tMs": 200,
+                "bytes": 110
+              }
+            ],
+            "maximumSampledTargetHeapBytes": 110,
+            "heapAfterGcBytes": 100,
+            "closedProjectHeapAfterGcBytes": 100,
+            "pdfBytes": 200,
+            "timestamp": "2026-11-29T17:54:17.162Z",
+            "rep": 3,
+            "sections": 6
+          },
+          {
+            "layoutWallMs": 10,
+            "progressEvents": [
+              {
+                "text": "start",
+                "ms": 5
+              }
+            ],
+            "layoutStatus": "done",
+            "errors": [],
+            "blocking": [],
+            "printSessionAfterCancel": null,
+            "pages": 2,
+            "verification": "pass",
+            "previewMs": 15,
+            "reeditPreviewMs": 20,
+            "cancelToIdleMs": 5,
+            "printReadyMs": 60,
+            "firstProgressMs": 5,
+            "maxProgressGapMs": 5,
+            "cancelOutcome": "cancelled",
+            "maxEventLoopGapMs": {
+              "preview": 10,
+              "layout": 10,
+              "reedit": 10
+            },
+            "heapSamples": [
+              {
+                "tMs": 0,
+                "bytes": 100
+              },
+              {
+                "tMs": 200,
+                "bytes": 110
+              }
+            ],
+            "maximumSampledTargetHeapBytes": 110,
+            "heapAfterGcBytes": 100,
+            "closedProjectHeapAfterGcBytes": 100,
+            "pdfBytes": 200,
+            "timestamp": "2026-11-29T17:54:17.162Z",
+            "rep": 4,
+            "sections": 6
+          },
+          {
+            "layoutWallMs": 10,
+            "progressEvents": [
+              {
+                "text": "start",
+                "ms": 5
+              }
+            ],
+            "layoutStatus": "done",
+            "errors": [],
+            "blocking": [],
+            "printSessionAfterCancel": null,
+            "pages": 2,
+            "verification": "pass",
+            "previewMs": 15,
+            "reeditPreviewMs": 20,
+            "cancelToIdleMs": 5,
+            "printReadyMs": 60,
+            "firstProgressMs": 5,
+            "maxProgressGapMs": 5,
+            "cancelOutcome": "cancelled",
+            "maxEventLoopGapMs": {
+              "preview": 10,
+              "layout": 10,
+              "reedit": 10
+            },
+            "heapSamples": [
+              {
+                "tMs": 0,
+                "bytes": 100
+              },
+              {
+                "tMs": 200,
+                "bytes": 110
+              }
+            ],
+            "maximumSampledTargetHeapBytes": 110,
+            "heapAfterGcBytes": 100,
+            "closedProjectHeapAfterGcBytes": 100,
+            "pdfBytes": 200,
+            "timestamp": "2026-11-29T17:54:17.162Z",
+            "rep": 5,
+            "sections": 6
+          }
+        ]
+      },
+      {
+        "sections": 30,
+        "closedProjectHeapDriftBytes": 0,
+        "runs": [
+          {
+            "layoutWallMs": 10,
+            "progressEvents": [
+              {
+                "text": "start",
+                "ms": 5
+              }
+            ],
+            "layoutStatus": "done",
+            "errors": [],
+            "blocking": [],
+            "printSessionAfterCancel": null,
+            "pages": 2,
+            "verification": "pass",
+            "previewMs": 15,
+            "reeditPreviewMs": 20,
+            "cancelToIdleMs": 5,
+            "printReadyMs": 60,
+            "firstProgressMs": 5,
+            "maxProgressGapMs": 5,
+            "cancelOutcome": "cancelled",
+            "maxEventLoopGapMs": {
+              "preview": 10,
+              "layout": 10,
+              "reedit": 10
+            },
+            "heapSamples": [
+              {
+                "tMs": 0,
+                "bytes": 100
+              },
+              {
+                "tMs": 200,
+                "bytes": 110
+              }
+            ],
+            "maximumSampledTargetHeapBytes": 110,
+            "heapAfterGcBytes": 100,
+            "closedProjectHeapAfterGcBytes": 100,
+            "pdfBytes": 200,
+            "timestamp": "2026-11-29T17:54:17.162Z",
+            "rep": 1,
+            "sections": 30
+          },
+          {
+            "layoutWallMs": 10,
+            "progressEvents": [
+              {
+                "text": "start",
+                "ms": 5
+              }
+            ],
+            "layoutStatus": "done",
+            "errors": [],
+            "blocking": [],
+            "printSessionAfterCancel": null,
+            "pages": 2,
+            "verification": "pass",
+            "previewMs": 15,
+            "reeditPreviewMs": 20,
+            "cancelToIdleMs": 5,
+            "printReadyMs": 60,
+            "firstProgressMs": 5,
+            "maxProgressGapMs": 5,
+            "cancelOutcome": "cancelled",
+            "maxEventLoopGapMs": {
+              "preview": 10,
+              "layout": 10,
+              "reedit": 10
+            },
+            "heapSamples": [
+              {
+                "tMs": 0,
+                "bytes": 100
+              },
+              {
+                "tMs": 200,
+                "bytes": 110
+              }
+            ],
+            "maximumSampledTargetHeapBytes": 110,
+            "heapAfterGcBytes": 100,
+            "closedProjectHeapAfterGcBytes": 100,
+            "pdfBytes": 200,
+            "timestamp": "2026-11-29T17:54:17.162Z",
+            "rep": 2,
+            "sections": 30
+          },
+          {
+            "layoutWallMs": 10,
+            "progressEvents": [
+              {
+                "text": "start",
+                "ms": 5
+              }
+            ],
+            "layoutStatus": "done",
+            "errors": [],
+            "blocking": [],
+            "printSessionAfterCancel": null,
+            "pages": 2,
+            "verification": "pass",
+            "previewMs": 15,
+            "reeditPreviewMs": 20,
+            "cancelToIdleMs": 5,
+            "printReadyMs": 60,
+            "firstProgressMs": 5,
+            "maxProgressGapMs": 5,
+            "cancelOutcome": "cancelled",
+            "maxEventLoopGapMs": {
+              "preview": 10,
+              "layout": 10,
+              "reedit": 10
+            },
+            "heapSamples": [
+              {
+                "tMs": 0,
+                "bytes": 100
+              },
+              {
+                "tMs": 200,
+                "bytes": 110
+              }
+            ],
+            "maximumSampledTargetHeapBytes": 110,
+            "heapAfterGcBytes": 100,
+            "closedProjectHeapAfterGcBytes": 100,
+            "pdfBytes": 200,
+            "timestamp": "2026-11-29T17:54:17.162Z",
+            "rep": 3,
+            "sections": 30
+          },
+          {
+            "layoutWallMs": 10,
+            "progressEvents": [
+              {
+                "text": "start",
+                "ms": 5
+              }
+            ],
+            "layoutStatus": "done",
+            "errors": [],
+            "blocking": [],
+            "printSessionAfterCancel": null,
+            "pages": 2,
+            "verification": "pass",
+            "previewMs": 15,
+            "reeditPreviewMs": 20,
+            "cancelToIdleMs": 5,
+            "printReadyMs": 60,
+            "firstProgressMs": 5,
+            "maxProgressGapMs": 5,
+            "cancelOutcome": "cancelled",
+            "maxEventLoopGapMs": {
+              "preview": 10,
+              "layout": 10,
+              "reedit": 10
+            },
+            "heapSamples": [
+              {
+                "tMs": 0,
+                "bytes": 100
+              },
+              {
+                "tMs": 200,
+                "bytes": 110
+              }
+            ],
+            "maximumSampledTargetHeapBytes": 110,
+            "heapAfterGcBytes": 100,
+            "closedProjectHeapAfterGcBytes": 100,
+            "pdfBytes": 200,
+            "timestamp": "2026-11-29T17:54:17.162Z",
+            "rep": 4,
+            "sections": 30
+          },
+          {
+            "layoutWallMs": 10,
+            "progressEvents": [
+              {
+                "text": "start",
+                "ms": 5
+              }
+            ],
+            "layoutStatus": "done",
+            "errors": [],
+            "blocking": [],
+            "printSessionAfterCancel": null,
+            "pages": 2,
+            "verification": "pass",
+            "previewMs": 15,
+            "reeditPreviewMs": 20,
+            "cancelToIdleMs": 5,
+            "printReadyMs": 60,
+            "firstProgressMs": 5,
+            "maxProgressGapMs": 5,
+            "cancelOutcome": "cancelled",
+            "maxEventLoopGapMs": {
+              "preview": 10,
+              "layout": 10,
+              "reedit": 10
+            },
+            "heapSamples": [
+              {
+                "tMs": 0,
+                "bytes": 100
+              },
+              {
+                "tMs": 200,
+                "bytes": 110
+              }
+            ],
+            "maximumSampledTargetHeapBytes": 110,
+            "heapAfterGcBytes": 100,
+            "closedProjectHeapAfterGcBytes": 100,
+            "pdfBytes": 200,
+            "timestamp": "2026-11-29T17:54:17.162Z",
+            "rep": 5,
+            "sections": 30
+          }
+        ]
+      },
+      {
+        "sections": 118,
+        "closedProjectHeapDriftBytes": 0,
+        "runs": [
+          {
+            "layoutWallMs": 10,
+            "progressEvents": [
+              {
+                "text": "start",
+                "ms": 5
+              }
+            ],
+            "layoutStatus": "done",
+            "errors": [],
+            "blocking": [],
+            "printSessionAfterCancel": null,
+            "pages": 2,
+            "verification": "pass",
+            "previewMs": 15,
+            "reeditPreviewMs": 20,
+            "cancelToIdleMs": 5,
+            "printReadyMs": 60,
+            "firstProgressMs": 5,
+            "maxProgressGapMs": 5,
+            "cancelOutcome": "cancelled",
+            "maxEventLoopGapMs": {
+              "preview": 10,
+              "layout": 10,
+              "reedit": 10
+            },
+            "heapSamples": [
+              {
+                "tMs": 0,
+                "bytes": 100
+              },
+              {
+                "tMs": 200,
+                "bytes": 110
+              }
+            ],
+            "maximumSampledTargetHeapBytes": 110,
+            "heapAfterGcBytes": 100,
+            "closedProjectHeapAfterGcBytes": 100,
+            "pdfBytes": 200,
+            "timestamp": "2026-11-29T17:54:17.162Z",
+            "rep": 1,
+            "sections": 118
+          },
+          {
+            "layoutWallMs": 10,
+            "progressEvents": [
+              {
+                "text": "start",
+                "ms": 5
+              }
+            ],
+            "layoutStatus": "done",
+            "errors": [],
+            "blocking": [],
+            "printSessionAfterCancel": null,
+            "pages": 2,
+            "verification": "pass",
+            "previewMs": 15,
+            "reeditPreviewMs": 20,
+            "cancelToIdleMs": 5,
+            "printReadyMs": 60,
+            "firstProgressMs": 5,
+            "maxProgressGapMs": 5,
+            "cancelOutcome": "cancelled",
+            "maxEventLoopGapMs": {
+              "preview": 10,
+              "layout": 10,
+              "reedit": 10
+            },
+            "heapSamples": [
+              {
+                "tMs": 0,
+                "bytes": 100
+              },
+              {
+                "tMs": 200,
+                "bytes": 110
+              }
+            ],
+            "maximumSampledTargetHeapBytes": 110,
+            "heapAfterGcBytes": 100,
+            "closedProjectHeapAfterGcBytes": 100,
+            "pdfBytes": 200,
+            "timestamp": "2026-11-29T17:54:17.162Z",
+            "rep": 2,
+            "sections": 118
+          },
+          {
+            "layoutWallMs": 10,
+            "progressEvents": [
+              {
+                "text": "start",
+                "ms": 5
+              }
+            ],
+            "layoutStatus": "done",
+            "errors": [],
+            "blocking": [],
+            "printSessionAfterCancel": null,
+            "pages": 2,
+            "verification": "pass",
+            "previewMs": 15,
+            "reeditPreviewMs": 20,
+            "cancelToIdleMs": 5,
+            "printReadyMs": 60,
+            "firstProgressMs": 5,
+            "maxProgressGapMs": 5,
+            "cancelOutcome": "cancelled",
+            "maxEventLoopGapMs": {
+              "preview": 10,
+              "layout": 10,
+              "reedit": 10
+            },
+            "heapSamples": [
+              {
+                "tMs": 0,
+                "bytes": 100
+              },
+              {
+                "tMs": 200,
+                "bytes": 110
+              }
+            ],
+            "maximumSampledTargetHeapBytes": 110,
+            "heapAfterGcBytes": 100,
+            "closedProjectHeapAfterGcBytes": 100,
+            "pdfBytes": 200,
+            "timestamp": "2026-11-29T17:54:17.162Z",
+            "rep": 3,
+            "sections": 118
+          },
+          {
+            "layoutWallMs": 10,
+            "progressEvents": [
+              {
+                "text": "start",
+                "ms": 5
+              }
+            ],
+            "layoutStatus": "done",
+            "errors": [],
+            "blocking": [],
+            "printSessionAfterCancel": null,
+            "pages": 2,
+            "verification": "pass",
+            "previewMs": 15,
+            "reeditPreviewMs": 20,
+            "cancelToIdleMs": 5,
+            "printReadyMs": 60,
+            "firstProgressMs": 5,
+            "maxProgressGapMs": 5,
+            "cancelOutcome": "cancelled",
+            "maxEventLoopGapMs": {
+              "preview": 10,
+              "layout": 10,
+              "reedit": 10
+            },
+            "heapSamples": [
+              {
+                "tMs": 0,
+                "bytes": 100
+              },
+              {
+                "tMs": 200,
+                "bytes": 110
+              }
+            ],
+            "maximumSampledTargetHeapBytes": 110,
+            "heapAfterGcBytes": 100,
+            "closedProjectHeapAfterGcBytes": 100,
+            "pdfBytes": 200,
+            "timestamp": "2026-11-29T17:54:17.162Z",
+            "rep": 4,
+            "sections": 118
+          },
+          {
+            "layoutWallMs": 10,
+            "progressEvents": [
+              {
+                "text": "start",
+                "ms": 5
+              }
+            ],
+            "layoutStatus": "done",
+            "errors": [],
+            "blocking": [],
+            "printSessionAfterCancel": null,
+            "pages": 2,
+            "verification": "pass",
+            "previewMs": 15,
+            "reeditPreviewMs": 20,
+            "cancelToIdleMs": 5,
+            "printReadyMs": 60,
+            "firstProgressMs": 5,
+            "maxProgressGapMs": 5,
+            "cancelOutcome": "cancelled",
+            "maxEventLoopGapMs": {
+              "preview": 10,
+              "layout": 10,
+              "reedit": 10
+            },
+            "heapSamples": [
+              {
+                "tMs": 0,
+                "bytes": 100
+              },
+              {
+                "tMs": 200,
+                "bytes": 110
+              }
+            ],
+            "maximumSampledTargetHeapBytes": 110,
+            "heapAfterGcBytes": 100,
+            "closedProjectHeapAfterGcBytes": 100,
+            "pdfBytes": 200,
+            "timestamp": "2026-11-29T17:54:17.162Z",
+            "rep": 5,
+            "sections": 118
+          }
+        ]
+      }
+    ]
+  }
+}

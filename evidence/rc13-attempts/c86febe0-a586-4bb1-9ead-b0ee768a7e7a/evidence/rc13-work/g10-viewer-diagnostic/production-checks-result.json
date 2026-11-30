@@ -1,0 +1,71 @@
+{
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "rows": [
+    {
+      "width": 1100,
+      "scale": 0.9996064231738035,
+      "expected": 1,
+      "scrollHeight": 14929,
+      "overflow": 0,
+      "count": 13,
+      "hit": true,
+      "targetHash": true,
+      "targetVisible": true,
+      "hitLast": true,
+      "lastText": true
+    },
+    {
+      "width": 520,
+      "scale": 0.6143677372776291,
+      "expected": 0.6146095717884131,
+      "scrollHeight": 9176,
+      "overflow": 0,
+      "count": 13,
+      "hit": true,
+      "targetHash": true,
+      "targetVisible": true,
+      "hitLast": true,
+      "lastText": true
+    },
+    {
+      "width": 320,
+      "scale": 0.3625776545526999,
+      "expected": 0.36272040302267,
+      "scrollHeight": 5416,
+      "overflow": 0,
+      "count": 13,
+      "hit": true,
+      "targetHash": true,
+      "targetVisible": true,
+      "hitLast": true,
+      "lastText": true
+    },
+    {
+      "width": 240,
+      "scale": 0.29988194232623583,
+      "expected": 0.3,
+      "scrollHeight": 4479,
+      "overflow": 0,
+      "count": 13,
+      "hit": true,
+      "targetHash": true,
+      "targetVisible": true,
+      "hitLast": true,
+      "lastText": true
+    },
+    {
+      "width": 200,
+      "scale": 0.29988194232623583,
+      "expected": 0.3,
+      "scrollHeight": 4479,
+      "overflow": 39,
+      "count": 13,
+      "hit": true,
+      "targetHash": true,
+      "targetVisible": true,
+      "hitLast": true,
+      "lastText": true
+    }
+  ],
+  "status": "PASS"
+}

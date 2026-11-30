@@ -1,0 +1,17 @@
+
+ RUN  v5.1.0 /workspace/scratch/a43bde8b2f56/work/candidate
+
+stdout | evidence/rc13-work/sec01/admission.test.ts > refuses the archived png input at the production pixel limit
+{"name":"nested-raster-42mp.png","bytes":163364,"sha256":"1eb2f9b7175e81299f424fde8048ecb150975ebdcca8d51d8335d30573314199","admission":"refused","code":"IMAGE_PIXELS_EXCEEDED","limit":40000000}
+
+stdout | evidence/rc13-work/sec01/admission.test.ts > refuses the archived svg input at the production pixel limit
+{"name":"nested-raster-42mp.svg","bytes":217950,"sha256":"08fc8f3aacb4d7d7cd976ce593cca3f8ad8eedc76138c48a5307bf69d17bfd30","admission":"refused","code":"IMAGE_PIXELS_EXCEEDED","limit":40000000}
+
+ ✓ evidence/rc13-work/sec01/admission.test.ts > refuses the archived png input at the production pixel limit 11ms
+ ✓ evidence/rc13-work/sec01/admission.test.ts > refuses the archived svg input at the production pixel limit 53ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed (2)
+   Start at  19:54:24
+   Duration  2.88s (environment 90%, import 4%, tests 3%, transform 2%)
+

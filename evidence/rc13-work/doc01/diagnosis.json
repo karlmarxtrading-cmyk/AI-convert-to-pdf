@@ -1,0 +1,46 @@
+{
+  "finding": "DOC-01",
+  "method": "Focused jsdom/API reproduction and original-content oracle. Before uses the unchanged RC12 rendering path plus the new reproducer. See final release inventory for the frozen complete candidate hash.",
+  "rc12RenderSourceSha256": "d1dbf3a8caa1322f3ea0fbd4d9b27a4479716b4253dbface3eb656c038f14eb2",
+  "cause": "rehype-raw forwards synthetic PRE and CODE start tags to parse5. The nested synthetic CODE start does not clear the PRE initial-line-feed flag. A following LF is consumed from the payload. Separately, an already-parsed raw PRE beginning with a literal LF can lose that LF during ordinary serialization and reparsing.",
+  "changes": {
+    "src/core/render.ts": "Supply the structural LF consumed immediately by PRE during generated HAST normalization. After consuming the original HTML parsing convention, put a leading text node of an already-parsed PRE inside a neutral span when it starts with LF. Its text then round-trips across all HTML parsers. Integrity checks remain fully active.",
+    "tests/unit/render/code-whitespace.test.ts": "Use literal original fence values and the parsed original HTML DOM as independent oracles for stage one, full render, standalone HTML, normal print payload and book HTML. Remove one actual LF to demonstrate that delivery still blocks.",
+    "tests/e2e/rc12-clipboard-semantics.mjs": "Production UI regression for an imported public HTML code payload and a Markdown code edit. Check preview, reopened offline HTML, flattened print DOM, book DOM and representative PDF tokens."
+  },
+  "checks": [
+    {
+      "command": "PF_CODE_WHITESPACE_EVIDENCE=evidence/rc13-work/doc01/before.json node_modules/.bin/vitest run tests/unit/render/code-whitespace.test.ts -t 'minimal Markdown'",
+      "status": "expected regression failure",
+      "tests": {
+        "failed": 1,
+        "filtered": 2
+      },
+      "json": "before.json",
+      "log": "before.log"
+    },
+    {
+      "command": "PF_CODE_WHITESPACE_EVIDENCE=evidence/rc13-work/doc01/after.json node_modules/.bin/vitest run tests/unit/render/code-whitespace.test.ts",
+      "exit": 0,
+      "tests": {
+        "passed": 3,
+        "failed": 0,
+        "skipped": 0
+      },
+      "blocksInMatrix": 60,
+      "json": "after.json",
+      "log": "after.log"
+    },
+    {
+      "command": "node_modules/.bin/vitest run tests/unit/core/render.test.ts tests/unit/render/rc10-flow-book.test.ts tests/unit/render/rc8-source-integrity.test.ts",
+      "exit": 0,
+      "tests": {
+        "passed": 48,
+        "failed": 0,
+        "skipped": 0
+      },
+      "log": "related.log"
+    }
+  ],
+  "native": "See release browser qualification for actual target availability. These unit results are jsdom evidence."
+}

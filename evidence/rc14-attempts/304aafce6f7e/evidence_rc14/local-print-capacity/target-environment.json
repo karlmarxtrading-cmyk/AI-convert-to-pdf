@@ -1,0 +1,32 @@
+{
+  "candidateSha256": "304aafce6f7ebafaaef2bd1dec18808fb74b096705f09ff8baefefde37d45626",
+  "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+  "runId": "0104596d-1f4b-414c-9aca-a11404b31e83",
+  "timeUtc": "2026-11-29T20:54:24.469117+00:00",
+  "host": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "system": "Linux",
+  "remoteWindowsEndpointSupplied": false,
+  "nativeWindowsSessionOperated": false,
+  "nativeWindowsClipboardCaptured": false,
+  "nativeWindowsPrintFilesReceived": false,
+  "windowsAccessibilitySessionObserved": false,
+  "displayEnvironment": {
+    "x11": false,
+    "wayland": false
+  },
+  "localTools": {
+    "Xvfb": null,
+    "weston": null,
+    "wine": null,
+    "VBoxManage": null,
+    "qemu-system-x86_64": null,
+    "orca": null,
+    "wrangler": null
+  },
+  "cloudflare": {
+    "normalPreviewReceiptSupplied": false,
+    "previewDeploymentPerformed": false,
+    "rollbackPerformed": false,
+    "authorizationForCloudMutationSupplied": false
+  }
+}

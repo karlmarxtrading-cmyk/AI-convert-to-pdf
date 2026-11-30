@@ -1,0 +1,16 @@
+sections=6 rep=1: pages=12 preview=539 layout=1213 verify=105 pdf=493 sampledHeapBytes=20544972 pass 
+sections=6 rep=2: pages=12 preview=558 layout=1150 verify=114 pdf=440 sampledHeapBytes=21262000 pass 
+sections=6 rep=3: pages=12 preview=450 layout=769 verify=65 pdf=281 sampledHeapBytes=21241348 pass 
+sections=6 rep=4: pages=12 preview=452 layout=776 verify=65 pdf=366 sampledHeapBytes=21129220 pass 
+sections=6 rep=5: pages=12 preview=652 layout=973 verify=72 pdf=294 sampledHeapBytes=24072832 pass 
+sections=30 rep=1: pages=52 preview=1263 layout=3294 verify=242 pdf=1587 sampledHeapBytes=36597120 pass 
+sections=30 rep=2: pages=52 preview=1354 layout=2913 verify=237 pdf=1640 sampledHeapBytes=30779956 pass 
+sections=30 rep=3: pages=52 preview=1132 layout=2536 verify=218 pdf=1727 sampledHeapBytes=35072712 pass 
+sections=30 rep=4: pages=52 preview=1140 layout=2918 verify=263 pdf=1577 sampledHeapBytes=35272524 pass 
+sections=30 rep=5: pages=52 preview=1112 layout=3006 verify=379 pdf=1758 sampledHeapBytes=39666804 pass 
+sections=118 rep=1: pages=201 preview=2666 layout=16427 verify=1572 pdf=6859 sampledHeapBytes=87931436 pass 
+sections=118 rep=2: pages=201 preview=3380 layout=19985 verify=1859 pdf=7506 sampledHeapBytes=85237528 pass 
+sections=118 rep=3: pages=201 preview=3509 layout=18456 verify=1656 pdf=6459 sampledHeapBytes=75989532 pass 
+sections=118 rep=4: pages=201 preview=3274 layout=17820 verify=1472 pdf=6426 sampledHeapBytes=77502224 pass 
+sections=118 rep=5: pages=201 preview=2855 layout=17428 verify=2361 pdf=6776 sampledHeapBytes=95697180 pass 
+[{"sections":6,"pages":12,"reps":5,"verified":true,"closedProjectHeapDriftBytes":-2394480,"failingSLA":[]},{"sections":30,"pages":52,"reps":5,"verified":true,"closedProjectHeapDriftBytes":2037868,"failingSLA":[]},{"sections":118,"pages":201,"reps":5,"verified":true,"closedProjectHeapDriftBytes":5080744,"failingSLA":["responsiveness"]}]

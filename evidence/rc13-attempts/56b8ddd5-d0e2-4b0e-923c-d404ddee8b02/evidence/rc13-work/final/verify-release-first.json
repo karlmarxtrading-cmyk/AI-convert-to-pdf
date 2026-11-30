@@ -1,0 +1,24 @@
+{
+  "command": [
+    "npm",
+    "run",
+    "verify:release"
+  ],
+  "started": "2026-11-29T12:31:23.541140+00:00",
+  "finished": "2026-11-29T12:32:39.832672+00:00",
+  "seconds": 76.292,
+  "exitCode": 1,
+  "log": "evidence/rc13-work/final/verify-release-first.log",
+  "manifestAtExit": {
+    "app": "paperforma",
+    "version": "3.0.0-rc.13",
+    "profile": "production",
+    "candidateSha256": "bea3e293336978ad6f8aebe9d6de79e2de50cfed6fd33ef428c8b1e4d664c1b8",
+    "distTreeSha256": "bc066e9c3704b70ac3d8bfe500ab693007e9c3d6c7efa49a787d035ab9890380",
+    "node": "v24.22.3",
+    "engines": {
+      "node": "24.22.3",
+      "npm": ">=11.6.0 <12"
+    }
+  }
+}

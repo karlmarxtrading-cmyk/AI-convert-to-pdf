@@ -1,0 +1,1624 @@
+{
+  "scope": "Development only. Original worker and output oracle. Twelve measured pairs for the single small-edit flow.",
+  "schema": 1,
+  "runId": "fcc5fd32-4e25-406c-98de-ee4f1f262cd4",
+  "pid": 5,
+  "cohort": null,
+  "before": {
+    "rc6": {
+      "candidateSha256": "4e96aabbce9771cbedd945068a8ad3d8526fbb717200df11a60c96714ddcc497",
+      "distTreeSha256": "60be475033374b68db3cb1a39efab318ad303d642a652a231564ea302a7770d9",
+      "manifestSha256": "6827509a82bf2b903bda374e6782e3df77ec1cccb940739c31911fce49340279",
+      "version": "3.0.0-rc.6"
+    },
+    "candidate": {
+      "candidateSha256": "f0d1918416031d4b8d2a459723033a4eae628c3620a7a15e8abff751a85329a0",
+      "distTreeSha256": "512754e722ec9fe912baf6bf55a8d68c7f667822b33cb61d82260465ae0f2047",
+      "manifestSha256": "82e7ab2e5f2f79a92e9676e3dc66b79032dab1b994e4c47069e3e3d0e9c4eeb7",
+      "version": "3.0.0-rc.14"
+    },
+    "fixture": "1f4b9345ef5a092c40e66290821f110cee2656a093a889c0f51800bdd54bb16f",
+    "oracle": "5fc50ac50f7514df26b99583cf709521e8df67917c6ef1dc7f52336e11783c4d",
+    "acceptedReference": "a82ecec4f37617d9730b1aeaf427c446c1e0f1acaa3ea9ffa37372f0126108ff",
+    "harness": "656dbfd4542fef9d372346320b8d8ad6ff6110901509a2b9b877e5395e48e4ad",
+    "settings": "abbe39f8b456fc9d2b8f95e16f08062e38864bae6e507ac20b1ba78be01b737e",
+    "benchmarkDependencies": {
+      "rc6": "774d75eec73c9088e839e3b252e2f6cc26e3c8fef1beba192b8a95d35204130c",
+      "candidate": "ef77e877abfc9dccc5fa3dba56f968d73ededbc84368ece98d80957ae5857e68"
+    }
+  },
+  "environment": {
+    "node": "v24.22.3",
+    "nodeExecutableSha256": "acbe4b8d9153b841ed0697cbfc4f93e767386620edb745ab9358306c0a6f31aa",
+    "browserExecutableSha256": "cda5016f3e446906cb5d109602e63659aa8ab0e8f3fc48723cb134e0986d340e",
+    "os": [
+      "linux",
+      "6.18.57",
+      "x64"
+    ],
+    "cpus": 3,
+    "model": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "memoryBytes": 10451423232,
+    "initialLoad": {
+      "loadavg": [
+        6.1,
+        5.72,
+        3.23
+      ],
+      "at": "2026-11-29T17:45:12.166Z"
+    },
+    "affinity": "0-2"
+  },
+  "protocol": {
+    "schema": 1,
+    "baselineSource": "4e96aabbce9771cbedd945068a8ad3d8526fbb717200df11a60c96714ddcc497",
+    "baselineDist": "60be475033374b68db3cb1a39efab318ad303d642a652a231564ea302a7770d9",
+    "trigSource": "1f4b9345ef5a092c40e66290821f110cee2656a093a889c0f51800bdd54bb16f",
+    "referenceHtml": "a82ecec4f37617d9730b1aeaf427c446c1e0f1acaa3ea9ffa37372f0126108ff",
+    "dateFrozen": "2026-11-22",
+    "cohorts": 2,
+    "pairs": 40,
+    "warmupsPerCase": 1,
+    "order": "Even rounds start with RC6 in cohort 1 and candidate in cohort 2. Odd rounds reverse. Each cohort starts a new process and empty browser profile. Warmups and errors are retained. No trimming or reruns for a favorable timing.",
+    "medianRatio": 1.05,
+    "p95Ratio": 1.1,
+    "settings": {
+      "template": "BUS-01",
+      "paper": "A4",
+      "orientation": "portrait",
+      "viewport": [
+        1366,
+        900
+      ],
+      "locale": "id-ID",
+      "browserCache": "warm after warmup",
+      "nodeFonts": "locked local WOFF2"
+    },
+    "browserFlows": {
+      "trig": [
+        "previewMs",
+        "htmlExportMs",
+        "pageReadyMs"
+      ],
+      "long": [
+        "previewMs"
+      ],
+      "small": [
+        "smallPreviewMs",
+        "editPreviewMs"
+      ]
+    },
+    "nodeFlows": {
+      "trigonometry": [
+        "refreshMs",
+        "htmlExportMs",
+        "printPayloadMs"
+      ],
+      "long": [
+        "refreshMs"
+      ],
+      "small-edit": [
+        "editedRefreshMs",
+        "htmlExportMs",
+        "printPayloadMs"
+      ],
+      "empty-core": [
+        "refreshMs"
+      ]
+    },
+    "statistics": "Median averages both center values. p95 nearest-rank. Report spread and each cohort separately. GC, file validation and oracle run outside timed intervals. Browser polling ~12ms, clocks high-resolution monotonic. Shared Linux host; sample load separately, no outlier exclusion.",
+    "officialBrowserLifecycle": {
+      "driverSha256": "ab5f5a9ea1d8bfb40da6267aaf7bd9d6ef00343f14e544822b0c2fa38a20fa01",
+      "procedureSha256": "8bab7df86397ea5287c8a589603aa51da1c196f78ce1c1cce4a4db30f5161c7f",
+      "pairsPerBlock": 4,
+      "warmupPairsPerBrowserBlock": 1,
+      "cdpTimeoutMs": 60000,
+      "raw": "evidence/rc8/performance/recovery-cohort-{1,2}.json",
+      "scope": "Official candidate Chromium uses the separately hash-pinned fixed four-pair lifecycle. Each scheduled measured arm is attempted once, failures and incomplete pairs are retained, and the next flow still runs. Node uses one warmup pair per case."
+    },
+    "capacity": {
+      "sections": [
+        6,
+        30,
+        118
+      ],
+      "reps": 5,
+      "heapIntervalMs": 200,
+      "previewMs": 10000,
+      "reeditPreviewMs": 10000,
+      "cancelToIdleMs": 2000,
+      "maxEventLoopGapMs": 1000,
+      "printReadyMs": 60000,
+      "afterCloseRetainedDriftBytes": 8388608,
+      "firstProgressMs": 2000,
+      "maxProgressGapMs": 5000,
+      "peakDefinition": "Maximum observed Runtime.getHeapUsage.usedSize bytes on the same page target as post-GC. Native/process/worker memory excluded. Unknown remains null. Five runs support completion checks only; estimate latency tail per size on a separate 40+40 sample per-size study before advertising a percentile SLA.",
+      "capacityClaim": "Measure the historical 6,30,118-section fixtures. Their page counts depend on actual pagination. No 500/1,000-page claim."
+    }
+  },
+  "runs": [
+    {
+      "task": "small-edit",
+      "round": -1,
+      "label": "candidate",
+      "times": {
+        "refreshMs": 93.64845000000014,
+        "parseAndRenderMs": 41.250486999999794,
+        "integrityModelMs": 3.9831850000000486,
+        "editedRefreshMs": 32.81823799999984,
+        "htmlExportMs": 83.9025300000003,
+        "printPayloadMs": 17.336881999999605
+      },
+      "info": {
+        "inputSha256": "2bbc1d0eb0b410a0fe3b902335c5115efa01c84816b2141c2a9959ff0d299d87",
+        "inputBytes": 77,
+        "htmlBytes": 224411,
+        "mathCssSha256": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+        "fonts": [
+          "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+          "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+          "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+          "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+          "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+        ],
+        "bodySha256": "988c672f193be5511f1a4dfd3fb00bfbd51f35bc117ca6a8bbf92790531c9343",
+        "printBodySha256": "6490ea8b1ce17dccc7d86467bf35211e3457778b302948383e617fcaf4f74425",
+        "sourceSha256": "3c43f3795ff7613d67e5a1729cbe2406bed662bdd0669e06548a96bc40613229"
+      },
+      "oracle": {
+        "pass": true,
+        "digest": "f24ffb082dce708fd42ee80d5691a78d94eee9e2bf0fd8cd3c74ad965fbeeeda",
+        "projection": {
+          "preview": "0561b88272fa76f0d716f17813e5ed53516a78f90d516e1bcbcb4cbaa45a9a44",
+          "edited": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "html": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "print": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc"
+        }
+      },
+      "heap": {
+        "before": 47597408,
+        "beforeFinalGc": 83136112,
+        "afterGc": 49797656,
+        "rss": 298307584
+      },
+      "timestamp": "2026-11-29T17:45:18.710Z",
+      "load": [
+        6.1,
+        5.73,
+        3.25
+      ]
+    },
+    {
+      "task": "small-edit",
+      "round": -1,
+      "label": "rc6",
+      "times": {
+        "refreshMs": 104.8549950000006,
+        "parseAndRenderMs": 43.97930400000041,
+        "integrityModelMs": 2.7600499999998647,
+        "editedRefreshMs": 26.24782099999993,
+        "htmlExportMs": 322.16804299999967,
+        "printPayloadMs": 12.309009999999944
+      },
+      "info": {
+        "inputSha256": "2bbc1d0eb0b410a0fe3b902335c5115efa01c84816b2141c2a9959ff0d299d87",
+        "inputBytes": 77,
+        "htmlBytes": 219862,
+        "mathCssSha256": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+        "fonts": [
+          "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+          "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+          "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+          "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+          "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+        ],
+        "bodySha256": "988c672f193be5511f1a4dfd3fb00bfbd51f35bc117ca6a8bbf92790531c9343",
+        "printBodySha256": "6490ea8b1ce17dccc7d86467bf35211e3457778b302948383e617fcaf4f74425",
+        "sourceSha256": "3c43f3795ff7613d67e5a1729cbe2406bed662bdd0669e06548a96bc40613229"
+      },
+      "oracle": {
+        "pass": true,
+        "digest": "f24ffb082dce708fd42ee80d5691a78d94eee9e2bf0fd8cd3c74ad965fbeeeda",
+        "projection": {
+          "preview": "0561b88272fa76f0d716f17813e5ed53516a78f90d516e1bcbcb4cbaa45a9a44",
+          "edited": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "html": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "print": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc"
+        }
+      },
+      "heap": {
+        "before": 47398024,
+        "beforeFinalGc": 85657824,
+        "afterGc": 49362608,
+        "rss": 302161920
+      },
+      "timestamp": "2026-11-29T17:45:19.153Z",
+      "load": [
+        6.1,
+        5.73,
+        3.25
+      ]
+    },
+    {
+      "task": "small-edit",
+      "round": 0,
+      "label": "rc6",
+      "times": {
+        "refreshMs": 34.28161100000034,
+        "parseAndRenderMs": 7.215616000000409,
+        "integrityModelMs": 1.2482679999993707,
+        "editedRefreshMs": 28.865585999999894,
+        "htmlExportMs": 46.8205310000003,
+        "printPayloadMs": 9.870082999999795
+      },
+      "info": {
+        "inputSha256": "2bbc1d0eb0b410a0fe3b902335c5115efa01c84816b2141c2a9959ff0d299d87",
+        "inputBytes": 77,
+        "htmlBytes": 219862,
+        "mathCssSha256": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+        "fonts": [
+          "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+          "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+          "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+          "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+          "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+        ],
+        "bodySha256": "988c672f193be5511f1a4dfd3fb00bfbd51f35bc117ca6a8bbf92790531c9343",
+        "printBodySha256": "6490ea8b1ce17dccc7d86467bf35211e3457778b302948383e617fcaf4f74425",
+        "sourceSha256": "3c43f3795ff7613d67e5a1729cbe2406bed662bdd0669e06548a96bc40613229"
+      },
+      "oracle": {
+        "pass": true,
+        "digest": "f24ffb082dce708fd42ee80d5691a78d94eee9e2bf0fd8cd3c74ad965fbeeeda",
+        "projection": {
+          "preview": "0561b88272fa76f0d716f17813e5ed53516a78f90d516e1bcbcb4cbaa45a9a44",
+          "edited": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "html": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "print": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc"
+        }
+      },
+      "heap": {
+        "before": 48923672,
+        "beforeFinalGc": 84592152,
+        "afterGc": 49699648,
+        "rss": 302686208
+      },
+      "timestamp": "2026-11-29T17:45:19.806Z",
+      "load": [
+        6.1,
+        5.73,
+        3.25
+      ]
+    },
+    {
+      "task": "small-edit",
+      "round": 0,
+      "label": "candidate",
+      "times": {
+        "refreshMs": 52.897124000000076,
+        "parseAndRenderMs": 15.428384000000733,
+        "integrityModelMs": 2.1043680000002496,
+        "editedRefreshMs": 18.55701500000032,
+        "htmlExportMs": 34.59365600000001,
+        "printPayloadMs": 10.47146900000007
+      },
+      "info": {
+        "inputSha256": "2bbc1d0eb0b410a0fe3b902335c5115efa01c84816b2141c2a9959ff0d299d87",
+        "inputBytes": 77,
+        "htmlBytes": 224411,
+        "mathCssSha256": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+        "fonts": [
+          "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+          "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+          "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+          "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+          "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+        ],
+        "bodySha256": "988c672f193be5511f1a4dfd3fb00bfbd51f35bc117ca6a8bbf92790531c9343",
+        "printBodySha256": "6490ea8b1ce17dccc7d86467bf35211e3457778b302948383e617fcaf4f74425",
+        "sourceSha256": "3c43f3795ff7613d67e5a1729cbe2406bed662bdd0669e06548a96bc40613229"
+      },
+      "oracle": {
+        "pass": true,
+        "digest": "f24ffb082dce708fd42ee80d5691a78d94eee9e2bf0fd8cd3c74ad965fbeeeda",
+        "projection": {
+          "preview": "0561b88272fa76f0d716f17813e5ed53516a78f90d516e1bcbcb4cbaa45a9a44",
+          "edited": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "html": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "print": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc"
+        }
+      },
+      "heap": {
+        "before": 49364264,
+        "beforeFinalGc": 61346224,
+        "afterGc": 49833088,
+        "rss": 299003904
+      },
+      "timestamp": "2026-11-29T17:45:20.116Z",
+      "load": [
+        6.1,
+        5.73,
+        3.25
+      ]
+    },
+    {
+      "task": "small-edit",
+      "round": 1,
+      "label": "candidate",
+      "times": {
+        "refreshMs": 39.624579999999696,
+        "parseAndRenderMs": 10.48508000000038,
+        "integrityModelMs": 1.2622780000001512,
+        "editedRefreshMs": 22.266579000000092,
+        "htmlExportMs": 39.49026100000083,
+        "printPayloadMs": 5.963980000000447
+      },
+      "info": {
+        "inputSha256": "2bbc1d0eb0b410a0fe3b902335c5115efa01c84816b2141c2a9959ff0d299d87",
+        "inputBytes": 77,
+        "htmlBytes": 224411,
+        "mathCssSha256": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+        "fonts": [
+          "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+          "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+          "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+          "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+          "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+        ],
+        "bodySha256": "988c672f193be5511f1a4dfd3fb00bfbd51f35bc117ca6a8bbf92790531c9343",
+        "printBodySha256": "6490ea8b1ce17dccc7d86467bf35211e3457778b302948383e617fcaf4f74425",
+        "sourceSha256": "3c43f3795ff7613d67e5a1729cbe2406bed662bdd0669e06548a96bc40613229"
+      },
+      "oracle": {
+        "pass": true,
+        "digest": "f24ffb082dce708fd42ee80d5691a78d94eee9e2bf0fd8cd3c74ad965fbeeeda",
+        "projection": {
+          "preview": "0561b88272fa76f0d716f17813e5ed53516a78f90d516e1bcbcb4cbaa45a9a44",
+          "edited": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "html": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "print": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc"
+        }
+      },
+      "heap": {
+        "before": 49779696,
+        "beforeFinalGc": 56890248,
+        "afterGc": 50413832,
+        "rss": 299212800
+      },
+      "timestamp": "2026-11-29T17:45:20.414Z",
+      "load": [
+        6.33,
+        5.78,
+        3.28
+      ]
+    },
+    {
+      "task": "small-edit",
+      "round": 1,
+      "label": "rc6",
+      "times": {
+        "refreshMs": 56.06650699999955,
+        "parseAndRenderMs": 10.814026000000013,
+        "integrityModelMs": 1.9224560000002384,
+        "editedRefreshMs": 28.792953999998645,
+        "htmlExportMs": 56.55186499999945,
+        "printPayloadMs": 17.775009000000864
+      },
+      "info": {
+        "inputSha256": "2bbc1d0eb0b410a0fe3b902335c5115efa01c84816b2141c2a9959ff0d299d87",
+        "inputBytes": 77,
+        "htmlBytes": 219862,
+        "mathCssSha256": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+        "fonts": [
+          "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+          "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+          "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+          "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+          "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+        ],
+        "bodySha256": "988c672f193be5511f1a4dfd3fb00bfbd51f35bc117ca6a8bbf92790531c9343",
+        "printBodySha256": "6490ea8b1ce17dccc7d86467bf35211e3457778b302948383e617fcaf4f74425",
+        "sourceSha256": "3c43f3795ff7613d67e5a1729cbe2406bed662bdd0669e06548a96bc40613229"
+      },
+      "oracle": {
+        "pass": true,
+        "digest": "f24ffb082dce708fd42ee80d5691a78d94eee9e2bf0fd8cd3c74ad965fbeeeda",
+        "projection": {
+          "preview": "0561b88272fa76f0d716f17813e5ed53516a78f90d516e1bcbcb4cbaa45a9a44",
+          "edited": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "html": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "print": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc"
+        }
+      },
+      "heap": {
+        "before": 49388792,
+        "beforeFinalGc": 85055096,
+        "afterGc": 49830640,
+        "rss": 302686208
+      },
+      "timestamp": "2026-11-29T17:45:20.673Z",
+      "load": [
+        6.33,
+        5.78,
+        3.28
+      ]
+    },
+    {
+      "task": "small-edit",
+      "round": 2,
+      "label": "rc6",
+      "times": {
+        "refreshMs": 55.2788529999998,
+        "parseAndRenderMs": 8.867307999998957,
+        "integrityModelMs": 1.9016300000002957,
+        "editedRefreshMs": 44.89848200000051,
+        "htmlExportMs": 57.53322599999956,
+        "printPayloadMs": 17.82373000000007
+      },
+      "info": {
+        "inputSha256": "2bbc1d0eb0b410a0fe3b902335c5115efa01c84816b2141c2a9959ff0d299d87",
+        "inputBytes": 77,
+        "htmlBytes": 219862,
+        "mathCssSha256": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+        "fonts": [
+          "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+          "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+          "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+          "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+          "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+        ],
+        "bodySha256": "988c672f193be5511f1a4dfd3fb00bfbd51f35bc117ca6a8bbf92790531c9343",
+        "printBodySha256": "6490ea8b1ce17dccc7d86467bf35211e3457778b302948383e617fcaf4f74425",
+        "sourceSha256": "3c43f3795ff7613d67e5a1729cbe2406bed662bdd0669e06548a96bc40613229"
+      },
+      "oracle": {
+        "pass": true,
+        "digest": "f24ffb082dce708fd42ee80d5691a78d94eee9e2bf0fd8cd3c74ad965fbeeeda",
+        "projection": {
+          "preview": "0561b88272fa76f0d716f17813e5ed53516a78f90d516e1bcbcb4cbaa45a9a44",
+          "edited": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "html": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "print": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc"
+        }
+      },
+      "heap": {
+        "before": 49551336,
+        "beforeFinalGc": 84608040,
+        "afterGc": 49921976,
+        "rss": 302841856
+      },
+      "timestamp": "2026-11-29T17:45:21.024Z",
+      "load": [
+        6.33,
+        5.78,
+        3.28
+      ]
+    },
+    {
+      "task": "small-edit",
+      "round": 2,
+      "label": "candidate",
+      "times": {
+        "refreshMs": 39.03087599999981,
+        "parseAndRenderMs": 9.523846000000049,
+        "integrityModelMs": 1.4259119999996983,
+        "editedRefreshMs": 18.200190999999904,
+        "htmlExportMs": 32.1122890000006,
+        "printPayloadMs": 7.336286000000655
+      },
+      "info": {
+        "inputSha256": "2bbc1d0eb0b410a0fe3b902335c5115efa01c84816b2141c2a9959ff0d299d87",
+        "inputBytes": 77,
+        "htmlBytes": 224411,
+        "mathCssSha256": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+        "fonts": [
+          "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+          "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+          "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+          "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+          "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+        ],
+        "bodySha256": "988c672f193be5511f1a4dfd3fb00bfbd51f35bc117ca6a8bbf92790531c9343",
+        "printBodySha256": "6490ea8b1ce17dccc7d86467bf35211e3457778b302948383e617fcaf4f74425",
+        "sourceSha256": "3c43f3795ff7613d67e5a1729cbe2406bed662bdd0669e06548a96bc40613229"
+      },
+      "oracle": {
+        "pass": true,
+        "digest": "f24ffb082dce708fd42ee80d5691a78d94eee9e2bf0fd8cd3c74ad965fbeeeda",
+        "projection": {
+          "preview": "0561b88272fa76f0d716f17813e5ed53516a78f90d516e1bcbcb4cbaa45a9a44",
+          "edited": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "html": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "print": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc"
+        }
+      },
+      "heap": {
+        "before": 50117760,
+        "beforeFinalGc": 56764672,
+        "afterGc": 50516880,
+        "rss": 299245568
+      },
+      "timestamp": "2026-11-29T17:45:21.387Z",
+      "load": [
+        6.33,
+        5.78,
+        3.28
+      ]
+    },
+    {
+      "task": "small-edit",
+      "round": 3,
+      "label": "candidate",
+      "times": {
+        "refreshMs": 104.44856499999969,
+        "parseAndRenderMs": 49.451249000000644,
+        "integrityModelMs": 13.638538999999582,
+        "editedRefreshMs": 19.156871999999566,
+        "htmlExportMs": 33.100328000000445,
+        "printPayloadMs": 6.071672999999464
+      },
+      "info": {
+        "inputSha256": "2bbc1d0eb0b410a0fe3b902335c5115efa01c84816b2141c2a9959ff0d299d87",
+        "inputBytes": 77,
+        "htmlBytes": 224411,
+        "mathCssSha256": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+        "fonts": [
+          "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+          "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+          "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+          "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+          "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+        ],
+        "bodySha256": "988c672f193be5511f1a4dfd3fb00bfbd51f35bc117ca6a8bbf92790531c9343",
+        "printBodySha256": "6490ea8b1ce17dccc7d86467bf35211e3457778b302948383e617fcaf4f74425",
+        "sourceSha256": "3c43f3795ff7613d67e5a1729cbe2406bed662bdd0669e06548a96bc40613229"
+      },
+      "oracle": {
+        "pass": true,
+        "digest": "f24ffb082dce708fd42ee80d5691a78d94eee9e2bf0fd8cd3c74ad965fbeeeda",
+        "projection": {
+          "preview": "0561b88272fa76f0d716f17813e5ed53516a78f90d516e1bcbcb4cbaa45a9a44",
+          "edited": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "html": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "print": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc"
+        }
+      },
+      "heap": {
+        "before": 50210520,
+        "beforeFinalGc": 57227424,
+        "afterGc": 50825880,
+        "rss": 299495424
+      },
+      "timestamp": "2026-11-29T17:45:21.647Z",
+      "load": [
+        6.33,
+        5.78,
+        3.28
+      ]
+    },
+    {
+      "task": "small-edit",
+      "round": 3,
+      "label": "rc6",
+      "times": {
+        "refreshMs": 52.34517000000051,
+        "parseAndRenderMs": 8.511564999998882,
+        "integrityModelMs": 1.7394199999998818,
+        "editedRefreshMs": 27.911545999999362,
+        "htmlExportMs": 52.1600440000002,
+        "printPayloadMs": 16.625207000000955
+      },
+      "info": {
+        "inputSha256": "2bbc1d0eb0b410a0fe3b902335c5115efa01c84816b2141c2a9959ff0d299d87",
+        "inputBytes": 77,
+        "htmlBytes": 219862,
+        "mathCssSha256": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+        "fonts": [
+          "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+          "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+          "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+          "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+          "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+        ],
+        "bodySha256": "988c672f193be5511f1a4dfd3fb00bfbd51f35bc117ca6a8bbf92790531c9343",
+        "printBodySha256": "6490ea8b1ce17dccc7d86467bf35211e3457778b302948383e617fcaf4f74425",
+        "sourceSha256": "3c43f3795ff7613d67e5a1729cbe2406bed662bdd0669e06548a96bc40613229"
+      },
+      "oracle": {
+        "pass": true,
+        "digest": "f24ffb082dce708fd42ee80d5691a78d94eee9e2bf0fd8cd3c74ad965fbeeeda",
+        "projection": {
+          "preview": "0561b88272fa76f0d716f17813e5ed53516a78f90d516e1bcbcb4cbaa45a9a44",
+          "edited": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "html": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "print": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc"
+        }
+      },
+      "heap": {
+        "before": 49631984,
+        "beforeFinalGc": 84584720,
+        "afterGc": 50232800,
+        "rss": 302936064
+      },
+      "timestamp": "2026-11-29T17:45:21.958Z",
+      "load": [
+        6.33,
+        5.78,
+        3.28
+      ]
+    },
+    {
+      "task": "small-edit",
+      "round": 4,
+      "label": "rc6",
+      "times": {
+        "refreshMs": 52.763810000000376,
+        "parseAndRenderMs": 8.68536800000038,
+        "integrityModelMs": 2.0839360000009037,
+        "editedRefreshMs": 26.58022399999936,
+        "htmlExportMs": 52.48999299999923,
+        "printPayloadMs": 11.758568999999625
+      },
+      "info": {
+        "inputSha256": "2bbc1d0eb0b410a0fe3b902335c5115efa01c84816b2141c2a9959ff0d299d87",
+        "inputBytes": 77,
+        "htmlBytes": 219862,
+        "mathCssSha256": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+        "fonts": [
+          "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+          "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+          "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+          "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+          "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+        ],
+        "bodySha256": "988c672f193be5511f1a4dfd3fb00bfbd51f35bc117ca6a8bbf92790531c9343",
+        "printBodySha256": "6490ea8b1ce17dccc7d86467bf35211e3457778b302948383e617fcaf4f74425",
+        "sourceSha256": "3c43f3795ff7613d67e5a1729cbe2406bed662bdd0669e06548a96bc40613229"
+      },
+      "oracle": {
+        "pass": true,
+        "digest": "f24ffb082dce708fd42ee80d5691a78d94eee9e2bf0fd8cd3c74ad965fbeeeda",
+        "projection": {
+          "preview": "0561b88272fa76f0d716f17813e5ed53516a78f90d516e1bcbcb4cbaa45a9a44",
+          "edited": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "html": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "print": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc"
+        }
+      },
+      "heap": {
+        "before": 49936536,
+        "beforeFinalGc": 84548288,
+        "afterGc": 50273656,
+        "rss": 303112192
+      },
+      "timestamp": "2026-11-29T17:45:22.281Z",
+      "load": [
+        6.33,
+        5.78,
+        3.28
+      ]
+    },
+    {
+      "task": "small-edit",
+      "round": 4,
+      "label": "candidate",
+      "times": {
+        "refreshMs": 33.46100200000001,
+        "parseAndRenderMs": 8.51126899999963,
+        "integrityModelMs": 1.1139539999994668,
+        "editedRefreshMs": 17.27336000000014,
+        "htmlExportMs": 26.076396000000386,
+        "printPayloadMs": 6.054090000000542
+      },
+      "info": {
+        "inputSha256": "2bbc1d0eb0b410a0fe3b902335c5115efa01c84816b2141c2a9959ff0d299d87",
+        "inputBytes": 77,
+        "htmlBytes": 224411,
+        "mathCssSha256": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+        "fonts": [
+          "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+          "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+          "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+          "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+          "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+        ],
+        "bodySha256": "988c672f193be5511f1a4dfd3fb00bfbd51f35bc117ca6a8bbf92790531c9343",
+        "printBodySha256": "6490ea8b1ce17dccc7d86467bf35211e3457778b302948383e617fcaf4f74425",
+        "sourceSha256": "3c43f3795ff7613d67e5a1729cbe2406bed662bdd0669e06548a96bc40613229"
+      },
+      "oracle": {
+        "pass": true,
+        "digest": "f24ffb082dce708fd42ee80d5691a78d94eee9e2bf0fd8cd3c74ad965fbeeeda",
+        "projection": {
+          "preview": "0561b88272fa76f0d716f17813e5ed53516a78f90d516e1bcbcb4cbaa45a9a44",
+          "edited": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "html": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "print": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc"
+        }
+      },
+      "heap": {
+        "before": 50537360,
+        "beforeFinalGc": 57183240,
+        "afterGc": 50696600,
+        "rss": 299597824
+      },
+      "timestamp": "2026-11-29T17:45:22.615Z",
+      "load": [
+        6.33,
+        5.78,
+        3.28
+      ]
+    },
+    {
+      "task": "small-edit",
+      "round": 5,
+      "label": "candidate",
+      "times": {
+        "refreshMs": 32.02222499999971,
+        "parseAndRenderMs": 5.913477999999486,
+        "integrityModelMs": 1.8754600000002029,
+        "editedRefreshMs": 19.827668999999332,
+        "htmlExportMs": 24.432738999999856,
+        "printPayloadMs": 5.698766999999862
+      },
+      "info": {
+        "inputSha256": "2bbc1d0eb0b410a0fe3b902335c5115efa01c84816b2141c2a9959ff0d299d87",
+        "inputBytes": 77,
+        "htmlBytes": 224411,
+        "mathCssSha256": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+        "fonts": [
+          "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+          "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+          "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+          "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+          "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+        ],
+        "bodySha256": "988c672f193be5511f1a4dfd3fb00bfbd51f35bc117ca6a8bbf92790531c9343",
+        "printBodySha256": "6490ea8b1ce17dccc7d86467bf35211e3457778b302948383e617fcaf4f74425",
+        "sourceSha256": "3c43f3795ff7613d67e5a1729cbe2406bed662bdd0669e06548a96bc40613229"
+      },
+      "oracle": {
+        "pass": true,
+        "digest": "f24ffb082dce708fd42ee80d5691a78d94eee9e2bf0fd8cd3c74ad965fbeeeda",
+        "projection": {
+          "preview": "0561b88272fa76f0d716f17813e5ed53516a78f90d516e1bcbcb4cbaa45a9a44",
+          "edited": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "html": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "print": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc"
+        }
+      },
+      "heap": {
+        "before": 50681992,
+        "beforeFinalGc": 57365648,
+        "afterGc": 50964784,
+        "rss": 300113920
+      },
+      "timestamp": "2026-11-29T17:45:22.883Z",
+      "load": [
+        6.33,
+        5.78,
+        3.28
+      ]
+    },
+    {
+      "task": "small-edit",
+      "round": 5,
+      "label": "rc6",
+      "times": {
+        "refreshMs": 46.25404600000002,
+        "parseAndRenderMs": 4.229241000000911,
+        "integrityModelMs": 1.085230999999112,
+        "editedRefreshMs": 25.070557000000917,
+        "htmlExportMs": 35.79214499999944,
+        "printPayloadMs": 10.429159999999683
+      },
+      "info": {
+        "inputSha256": "2bbc1d0eb0b410a0fe3b902335c5115efa01c84816b2141c2a9959ff0d299d87",
+        "inputBytes": 77,
+        "htmlBytes": 219862,
+        "mathCssSha256": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+        "fonts": [
+          "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+          "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+          "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+          "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+          "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+        ],
+        "bodySha256": "988c672f193be5511f1a4dfd3fb00bfbd51f35bc117ca6a8bbf92790531c9343",
+        "printBodySha256": "6490ea8b1ce17dccc7d86467bf35211e3457778b302948383e617fcaf4f74425",
+        "sourceSha256": "3c43f3795ff7613d67e5a1729cbe2406bed662bdd0669e06548a96bc40613229"
+      },
+      "oracle": {
+        "pass": true,
+        "digest": "f24ffb082dce708fd42ee80d5691a78d94eee9e2bf0fd8cd3c74ad965fbeeeda",
+        "projection": {
+          "preview": "0561b88272fa76f0d716f17813e5ed53516a78f90d516e1bcbcb4cbaa45a9a44",
+          "edited": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "html": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "print": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc"
+        }
+      },
+      "heap": {
+        "before": 50030424,
+        "beforeFinalGc": 84313656,
+        "afterGc": 50303144,
+        "rss": 303161344
+      },
+      "timestamp": "2026-11-29T17:45:23.138Z",
+      "load": [
+        6.33,
+        5.78,
+        3.28
+      ]
+    },
+    {
+      "task": "small-edit",
+      "round": 6,
+      "label": "rc6",
+      "times": {
+        "refreshMs": 27.353876000001037,
+        "parseAndRenderMs": 3.5593210000006366,
+        "integrityModelMs": 0.9998159999995551,
+        "editedRefreshMs": 18.818026999999347,
+        "htmlExportMs": 35.62954699999864,
+        "printPayloadMs": 9.306997000001502
+      },
+      "info": {
+        "inputSha256": "2bbc1d0eb0b410a0fe3b902335c5115efa01c84816b2141c2a9959ff0d299d87",
+        "inputBytes": 77,
+        "htmlBytes": 219862,
+        "mathCssSha256": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+        "fonts": [
+          "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+          "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+          "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+          "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+          "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+        ],
+        "bodySha256": "988c672f193be5511f1a4dfd3fb00bfbd51f35bc117ca6a8bbf92790531c9343",
+        "printBodySha256": "6490ea8b1ce17dccc7d86467bf35211e3457778b302948383e617fcaf4f74425",
+        "sourceSha256": "3c43f3795ff7613d67e5a1729cbe2406bed662bdd0669e06548a96bc40613229"
+      },
+      "oracle": {
+        "pass": true,
+        "digest": "f24ffb082dce708fd42ee80d5691a78d94eee9e2bf0fd8cd3c74ad965fbeeeda",
+        "projection": {
+          "preview": "0561b88272fa76f0d716f17813e5ed53516a78f90d516e1bcbcb4cbaa45a9a44",
+          "edited": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "html": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "print": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc"
+        }
+      },
+      "heap": {
+        "before": 50060688,
+        "beforeFinalGc": 84694648,
+        "afterGc": 50433056,
+        "rss": 303382528
+      },
+      "timestamp": "2026-11-29T17:45:23.397Z",
+      "load": [
+        6.33,
+        5.78,
+        3.28
+      ]
+    },
+    {
+      "task": "small-edit",
+      "round": 6,
+      "label": "candidate",
+      "times": {
+        "refreshMs": 28.25826000000052,
+        "parseAndRenderMs": 6.249648999999408,
+        "integrityModelMs": 1.2674719999995432,
+        "editedRefreshMs": 23.002560000000813,
+        "htmlExportMs": 32.58872699999847,
+        "printPayloadMs": 8.974600999999893
+      },
+      "info": {
+        "inputSha256": "2bbc1d0eb0b410a0fe3b902335c5115efa01c84816b2141c2a9959ff0d299d87",
+        "inputBytes": 77,
+        "htmlBytes": 224411,
+        "mathCssSha256": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+        "fonts": [
+          "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+          "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+          "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+          "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+          "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+        ],
+        "bodySha256": "988c672f193be5511f1a4dfd3fb00bfbd51f35bc117ca6a8bbf92790531c9343",
+        "printBodySha256": "6490ea8b1ce17dccc7d86467bf35211e3457778b302948383e617fcaf4f74425",
+        "sourceSha256": "3c43f3795ff7613d67e5a1729cbe2406bed662bdd0669e06548a96bc40613229"
+      },
+      "oracle": {
+        "pass": true,
+        "digest": "f24ffb082dce708fd42ee80d5691a78d94eee9e2bf0fd8cd3c74ad965fbeeeda",
+        "projection": {
+          "preview": "0561b88272fa76f0d716f17813e5ed53516a78f90d516e1bcbcb4cbaa45a9a44",
+          "edited": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "html": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "print": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc"
+        }
+      },
+      "heap": {
+        "before": 50746432,
+        "beforeFinalGc": 57633640,
+        "afterGc": 51028272,
+        "rss": 300294144
+      },
+      "timestamp": "2026-11-29T17:45:23.602Z",
+      "load": [
+        6.33,
+        5.78,
+        3.28
+      ]
+    },
+    {
+      "task": "small-edit",
+      "round": 7,
+      "label": "candidate",
+      "times": {
+        "refreshMs": 33.79612400000042,
+        "parseAndRenderMs": 6.159882999998445,
+        "integrityModelMs": 1.3870939999997063,
+        "editedRefreshMs": 19.322606000001542,
+        "htmlExportMs": 28.246970000000147,
+        "printPayloadMs": 7.801031999999395
+      },
+      "info": {
+        "inputSha256": "2bbc1d0eb0b410a0fe3b902335c5115efa01c84816b2141c2a9959ff0d299d87",
+        "inputBytes": 77,
+        "htmlBytes": 224411,
+        "mathCssSha256": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+        "fonts": [
+          "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+          "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+          "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+          "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+          "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+        ],
+        "bodySha256": "988c672f193be5511f1a4dfd3fb00bfbd51f35bc117ca6a8bbf92790531c9343",
+        "printBodySha256": "6490ea8b1ce17dccc7d86467bf35211e3457778b302948383e617fcaf4f74425",
+        "sourceSha256": "3c43f3795ff7613d67e5a1729cbe2406bed662bdd0669e06548a96bc40613229"
+      },
+      "oracle": {
+        "pass": true,
+        "digest": "f24ffb082dce708fd42ee80d5691a78d94eee9e2bf0fd8cd3c74ad965fbeeeda",
+        "projection": {
+          "preview": "0561b88272fa76f0d716f17813e5ed53516a78f90d516e1bcbcb4cbaa45a9a44",
+          "edited": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "html": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "print": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc"
+        }
+      },
+      "heap": {
+        "before": 50762920,
+        "beforeFinalGc": 57549160,
+        "afterGc": 51179208,
+        "rss": 300621824
+      },
+      "timestamp": "2026-11-29T17:45:23.928Z",
+      "load": [
+        6.33,
+        5.78,
+        3.28
+      ]
+    },
+    {
+      "task": "small-edit",
+      "round": 7,
+      "label": "rc6",
+      "times": {
+        "refreshMs": 43.4391940000005,
+        "parseAndRenderMs": 4.144416999999521,
+        "integrityModelMs": 1.2125130000003992,
+        "editedRefreshMs": 29.13781999999992,
+        "htmlExportMs": 44.30615500000022,
+        "printPayloadMs": 8.80011899999954
+      },
+      "info": {
+        "inputSha256": "2bbc1d0eb0b410a0fe3b902335c5115efa01c84816b2141c2a9959ff0d299d87",
+        "inputBytes": 77,
+        "htmlBytes": 219862,
+        "mathCssSha256": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+        "fonts": [
+          "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+          "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+          "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+          "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+          "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+        ],
+        "bodySha256": "988c672f193be5511f1a4dfd3fb00bfbd51f35bc117ca6a8bbf92790531c9343",
+        "printBodySha256": "6490ea8b1ce17dccc7d86467bf35211e3457778b302948383e617fcaf4f74425",
+        "sourceSha256": "3c43f3795ff7613d67e5a1729cbe2406bed662bdd0669e06548a96bc40613229"
+      },
+      "oracle": {
+        "pass": true,
+        "digest": "f24ffb082dce708fd42ee80d5691a78d94eee9e2bf0fd8cd3c74ad965fbeeeda",
+        "projection": {
+          "preview": "0561b88272fa76f0d716f17813e5ed53516a78f90d516e1bcbcb4cbaa45a9a44",
+          "edited": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "html": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "print": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc"
+        }
+      },
+      "heap": {
+        "before": 50106288,
+        "beforeFinalGc": 84529008,
+        "afterGc": 50512080,
+        "rss": 303435776
+      },
+      "timestamp": "2026-11-29T17:45:24.161Z",
+      "load": [
+        6.33,
+        5.78,
+        3.28
+      ]
+    },
+    {
+      "task": "small-edit",
+      "round": 8,
+      "label": "rc6",
+      "times": {
+        "refreshMs": 79.19719400000031,
+        "parseAndRenderMs": 3.726334000000861,
+        "integrityModelMs": 1.56851800000004,
+        "editedRefreshMs": 28.504519000000073,
+        "htmlExportMs": 44.79056800000035,
+        "printPayloadMs": 11.795857999999498
+      },
+      "info": {
+        "inputSha256": "2bbc1d0eb0b410a0fe3b902335c5115efa01c84816b2141c2a9959ff0d299d87",
+        "inputBytes": 77,
+        "htmlBytes": 219862,
+        "mathCssSha256": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+        "fonts": [
+          "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+          "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+          "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+          "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+          "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+        ],
+        "bodySha256": "988c672f193be5511f1a4dfd3fb00bfbd51f35bc117ca6a8bbf92790531c9343",
+        "printBodySha256": "6490ea8b1ce17dccc7d86467bf35211e3457778b302948383e617fcaf4f74425",
+        "sourceSha256": "3c43f3795ff7613d67e5a1729cbe2406bed662bdd0669e06548a96bc40613229"
+      },
+      "oracle": {
+        "pass": true,
+        "digest": "f24ffb082dce708fd42ee80d5691a78d94eee9e2bf0fd8cd3c74ad965fbeeeda",
+        "projection": {
+          "preview": "0561b88272fa76f0d716f17813e5ed53516a78f90d516e1bcbcb4cbaa45a9a44",
+          "edited": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "html": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "print": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc"
+        }
+      },
+      "heap": {
+        "before": 50216976,
+        "beforeFinalGc": 84655248,
+        "afterGc": 50590856,
+        "rss": 303468544
+      },
+      "timestamp": "2026-11-29T17:45:24.432Z",
+      "load": [
+        6.33,
+        5.78,
+        3.28
+      ]
+    },
+    {
+      "task": "small-edit",
+      "round": 8,
+      "label": "candidate",
+      "times": {
+        "refreshMs": 39.23337800000081,
+        "parseAndRenderMs": 6.038092000000688,
+        "integrityModelMs": 1.6789160000007541,
+        "editedRefreshMs": 18.978339999999662,
+        "htmlExportMs": 32.66125099999954,
+        "printPayloadMs": 6.19603300000017
+      },
+      "info": {
+        "inputSha256": "2bbc1d0eb0b410a0fe3b902335c5115efa01c84816b2141c2a9959ff0d299d87",
+        "inputBytes": 77,
+        "htmlBytes": 224411,
+        "mathCssSha256": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+        "fonts": [
+          "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+          "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+          "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+          "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+          "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+        ],
+        "bodySha256": "988c672f193be5511f1a4dfd3fb00bfbd51f35bc117ca6a8bbf92790531c9343",
+        "printBodySha256": "6490ea8b1ce17dccc7d86467bf35211e3457778b302948383e617fcaf4f74425",
+        "sourceSha256": "3c43f3795ff7613d67e5a1729cbe2406bed662bdd0669e06548a96bc40613229"
+      },
+      "oracle": {
+        "pass": true,
+        "digest": "f24ffb082dce708fd42ee80d5691a78d94eee9e2bf0fd8cd3c74ad965fbeeeda",
+        "projection": {
+          "preview": "0561b88272fa76f0d716f17813e5ed53516a78f90d516e1bcbcb4cbaa45a9a44",
+          "edited": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "html": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "print": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc"
+        }
+      },
+      "heap": {
+        "before": 50891904,
+        "beforeFinalGc": 57678528,
+        "afterGc": 51220760,
+        "rss": 300658688
+      },
+      "timestamp": "2026-11-29T17:45:24.739Z",
+      "load": [
+        6.33,
+        5.78,
+        3.28
+      ]
+    },
+    {
+      "task": "small-edit",
+      "round": 9,
+      "label": "candidate",
+      "times": {
+        "refreshMs": 34.130348999999114,
+        "parseAndRenderMs": 8.114069000001109,
+        "integrityModelMs": 1.3141269999996439,
+        "editedRefreshMs": 21.198174000001018,
+        "htmlExportMs": 34.65391400000044,
+        "printPayloadMs": 7.516224000000875
+      },
+      "info": {
+        "inputSha256": "2bbc1d0eb0b410a0fe3b902335c5115efa01c84816b2141c2a9959ff0d299d87",
+        "inputBytes": 77,
+        "htmlBytes": 224411,
+        "mathCssSha256": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+        "fonts": [
+          "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+          "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+          "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+          "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+          "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+        ],
+        "bodySha256": "988c672f193be5511f1a4dfd3fb00bfbd51f35bc117ca6a8bbf92790531c9343",
+        "printBodySha256": "6490ea8b1ce17dccc7d86467bf35211e3457778b302948383e617fcaf4f74425",
+        "sourceSha256": "3c43f3795ff7613d67e5a1729cbe2406bed662bdd0669e06548a96bc40613229"
+      },
+      "oracle": {
+        "pass": true,
+        "digest": "f24ffb082dce708fd42ee80d5691a78d94eee9e2bf0fd8cd3c74ad965fbeeeda",
+        "projection": {
+          "preview": "0561b88272fa76f0d716f17813e5ed53516a78f90d516e1bcbcb4cbaa45a9a44",
+          "edited": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "html": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "print": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc"
+        }
+      },
+      "heap": {
+        "before": 50925928,
+        "beforeFinalGc": 57753232,
+        "afterGc": 51375640,
+        "rss": 300855296
+      },
+      "timestamp": "2026-11-29T17:45:24.992Z",
+      "load": [
+        6.33,
+        5.78,
+        3.28
+      ]
+    },
+    {
+      "task": "small-edit",
+      "round": 9,
+      "label": "rc6",
+      "times": {
+        "refreshMs": 41.37630800000079,
+        "parseAndRenderMs": 4.626495000000432,
+        "integrityModelMs": 1.24827600000026,
+        "editedRefreshMs": 29.681769000000713,
+        "htmlExportMs": 40.84370099999978,
+        "printPayloadMs": 11.103791999999885
+      },
+      "info": {
+        "inputSha256": "2bbc1d0eb0b410a0fe3b902335c5115efa01c84816b2141c2a9959ff0d299d87",
+        "inputBytes": 77,
+        "htmlBytes": 219862,
+        "mathCssSha256": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+        "fonts": [
+          "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+          "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+          "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+          "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+          "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+        ],
+        "bodySha256": "988c672f193be5511f1a4dfd3fb00bfbd51f35bc117ca6a8bbf92790531c9343",
+        "printBodySha256": "6490ea8b1ce17dccc7d86467bf35211e3457778b302948383e617fcaf4f74425",
+        "sourceSha256": "3c43f3795ff7613d67e5a1729cbe2406bed662bdd0669e06548a96bc40613229"
+      },
+      "oracle": {
+        "pass": true,
+        "digest": "f24ffb082dce708fd42ee80d5691a78d94eee9e2bf0fd8cd3c74ad965fbeeeda",
+        "projection": {
+          "preview": "0561b88272fa76f0d716f17813e5ed53516a78f90d516e1bcbcb4cbaa45a9a44",
+          "edited": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "html": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "print": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc"
+        }
+      },
+      "heap": {
+        "before": 50269040,
+        "beforeFinalGc": 84617080,
+        "afterGc": 50622056,
+        "rss": 303693824
+      },
+      "timestamp": "2026-11-29T17:45:25.260Z",
+      "load": [
+        6.7,
+        5.87,
+        3.32
+      ]
+    },
+    {
+      "task": "small-edit",
+      "round": 10,
+      "label": "rc6",
+      "times": {
+        "refreshMs": 43.94619600000078,
+        "parseAndRenderMs": 6.180213999999978,
+        "integrityModelMs": 1.3697229999997944,
+        "editedRefreshMs": 19.603080999999293,
+        "htmlExportMs": 46.8379989999994,
+        "printPayloadMs": 18.257105000000593
+      },
+      "info": {
+        "inputSha256": "2bbc1d0eb0b410a0fe3b902335c5115efa01c84816b2141c2a9959ff0d299d87",
+        "inputBytes": 77,
+        "htmlBytes": 219862,
+        "mathCssSha256": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+        "fonts": [
+          "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+          "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+          "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+          "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+          "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+        ],
+        "bodySha256": "988c672f193be5511f1a4dfd3fb00bfbd51f35bc117ca6a8bbf92790531c9343",
+        "printBodySha256": "6490ea8b1ce17dccc7d86467bf35211e3457778b302948383e617fcaf4f74425",
+        "sourceSha256": "3c43f3795ff7613d67e5a1729cbe2406bed662bdd0669e06548a96bc40613229"
+      },
+      "oracle": {
+        "pass": true,
+        "digest": "f24ffb082dce708fd42ee80d5691a78d94eee9e2bf0fd8cd3c74ad965fbeeeda",
+        "projection": {
+          "preview": "0561b88272fa76f0d716f17813e5ed53516a78f90d516e1bcbcb4cbaa45a9a44",
+          "edited": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "html": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "print": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc"
+        }
+      },
+      "heap": {
+        "before": 50366872,
+        "beforeFinalGc": 84730424,
+        "afterGc": 50715280,
+        "rss": 303874048
+      },
+      "timestamp": "2026-11-29T17:45:25.541Z",
+      "load": [
+        6.7,
+        5.87,
+        3.32
+      ]
+    },
+    {
+      "task": "small-edit",
+      "round": 10,
+      "label": "candidate",
+      "times": {
+        "refreshMs": 38.133044000000154,
+        "parseAndRenderMs": 5.6268289999989065,
+        "integrityModelMs": 1.1504559999993944,
+        "editedRefreshMs": 20.012015000000247,
+        "htmlExportMs": 36.52954999999929,
+        "printPayloadMs": 10.21074899999985
+      },
+      "info": {
+        "inputSha256": "2bbc1d0eb0b410a0fe3b902335c5115efa01c84816b2141c2a9959ff0d299d87",
+        "inputBytes": 77,
+        "htmlBytes": 224411,
+        "mathCssSha256": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+        "fonts": [
+          "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+          "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+          "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+          "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+          "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+        ],
+        "bodySha256": "988c672f193be5511f1a4dfd3fb00bfbd51f35bc117ca6a8bbf92790531c9343",
+        "printBodySha256": "6490ea8b1ce17dccc7d86467bf35211e3457778b302948383e617fcaf4f74425",
+        "sourceSha256": "3c43f3795ff7613d67e5a1729cbe2406bed662bdd0669e06548a96bc40613229"
+      },
+      "oracle": {
+        "pass": true,
+        "digest": "f24ffb082dce708fd42ee80d5691a78d94eee9e2bf0fd8cd3c74ad965fbeeeda",
+        "projection": {
+          "preview": "0561b88272fa76f0d716f17813e5ed53516a78f90d516e1bcbcb4cbaa45a9a44",
+          "edited": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "html": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "print": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc"
+        }
+      },
+      "heap": {
+        "before": 51054920,
+        "beforeFinalGc": 57556280,
+        "afterGc": 51327624,
+        "rss": 300777472
+      },
+      "timestamp": "2026-11-29T17:45:25.814Z",
+      "load": [
+        6.7,
+        5.87,
+        3.32
+      ]
+    },
+    {
+      "task": "small-edit",
+      "round": 11,
+      "label": "candidate",
+      "times": {
+        "refreshMs": 36.675875000000815,
+        "parseAndRenderMs": 6.488890000000538,
+        "integrityModelMs": 1.4310910000003787,
+        "editedRefreshMs": 56.813405999999304,
+        "htmlExportMs": 173.94820199999958,
+        "printPayloadMs": 31.07701199999974
+      },
+      "info": {
+        "inputSha256": "2bbc1d0eb0b410a0fe3b902335c5115efa01c84816b2141c2a9959ff0d299d87",
+        "inputBytes": 77,
+        "htmlBytes": 224411,
+        "mathCssSha256": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+        "fonts": [
+          "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+          "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+          "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+          "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+          "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+        ],
+        "bodySha256": "988c672f193be5511f1a4dfd3fb00bfbd51f35bc117ca6a8bbf92790531c9343",
+        "printBodySha256": "6490ea8b1ce17dccc7d86467bf35211e3457778b302948383e617fcaf4f74425",
+        "sourceSha256": "3c43f3795ff7613d67e5a1729cbe2406bed662bdd0669e06548a96bc40613229"
+      },
+      "oracle": {
+        "pass": true,
+        "digest": "f24ffb082dce708fd42ee80d5691a78d94eee9e2bf0fd8cd3c74ad965fbeeeda",
+        "projection": {
+          "preview": "0561b88272fa76f0d716f17813e5ed53516a78f90d516e1bcbcb4cbaa45a9a44",
+          "edited": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "html": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "print": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc"
+        }
+      },
+      "heap": {
+        "before": 51076696,
+        "beforeFinalGc": 57874176,
+        "afterGc": 51184152,
+        "rss": 300929024
+      },
+      "timestamp": "2026-11-29T17:45:26.169Z",
+      "load": [
+        6.7,
+        5.87,
+        3.32
+      ]
+    },
+    {
+      "task": "small-edit",
+      "round": 11,
+      "label": "rc6",
+      "times": {
+        "refreshMs": 50.697314999999435,
+        "parseAndRenderMs": 6.959265999999843,
+        "integrityModelMs": 2.081303000000844,
+        "editedRefreshMs": 30.864596999999776,
+        "htmlExportMs": 49.14485499999864,
+        "printPayloadMs": 16.506170999999085
+      },
+      "info": {
+        "inputSha256": "2bbc1d0eb0b410a0fe3b902335c5115efa01c84816b2141c2a9959ff0d299d87",
+        "inputBytes": 77,
+        "htmlBytes": 219862,
+        "mathCssSha256": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+        "fonts": [
+          "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+          "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+          "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+          "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+          "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+        ],
+        "bodySha256": "988c672f193be5511f1a4dfd3fb00bfbd51f35bc117ca6a8bbf92790531c9343",
+        "printBodySha256": "6490ea8b1ce17dccc7d86467bf35211e3457778b302948383e617fcaf4f74425",
+        "sourceSha256": "3c43f3795ff7613d67e5a1729cbe2406bed662bdd0669e06548a96bc40613229"
+      },
+      "oracle": {
+        "pass": true,
+        "digest": "f24ffb082dce708fd42ee80d5691a78d94eee9e2bf0fd8cd3c74ad965fbeeeda",
+        "projection": {
+          "preview": "0561b88272fa76f0d716f17813e5ed53516a78f90d516e1bcbcb4cbaa45a9a44",
+          "edited": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "html": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc",
+          "print": "9e6a383b195774ca654b59a5d1eae39c51a0d8a1aba40b0b838147defc1d24bc"
+        }
+      },
+      "heap": {
+        "before": 50441432,
+        "beforeFinalGc": 55568200,
+        "afterGc": 50891976,
+        "rss": 303865856
+      },
+      "timestamp": "2026-11-29T17:45:26.992Z",
+      "load": [
+        6.7,
+        5.87,
+        3.32
+      ]
+    }
+  ],
+  "status": "DIAGNOSTIC_COMPLETE",
+  "after": {
+    "rc6": {
+      "candidateSha256": "4e96aabbce9771cbedd945068a8ad3d8526fbb717200df11a60c96714ddcc497",
+      "distTreeSha256": "60be475033374b68db3cb1a39efab318ad303d642a652a231564ea302a7770d9",
+      "manifestSha256": "6827509a82bf2b903bda374e6782e3df77ec1cccb940739c31911fce49340279",
+      "version": "3.0.0-rc.6"
+    },
+    "candidate": {
+      "candidateSha256": "f0d1918416031d4b8d2a459723033a4eae628c3620a7a15e8abff751a85329a0",
+      "distTreeSha256": "512754e722ec9fe912baf6bf55a8d68c7f667822b33cb61d82260465ae0f2047",
+      "manifestSha256": "82e7ab2e5f2f79a92e9676e3dc66b79032dab1b994e4c47069e3e3d0e9c4eeb7",
+      "version": "3.0.0-rc.14"
+    },
+    "fixture": "1f4b9345ef5a092c40e66290821f110cee2656a093a889c0f51800bdd54bb16f",
+    "oracle": "5fc50ac50f7514df26b99583cf709521e8df67917c6ef1dc7f52336e11783c4d",
+    "acceptedReference": "a82ecec4f37617d9730b1aeaf427c446c1e0f1acaa3ea9ffa37372f0126108ff",
+    "harness": "656dbfd4542fef9d372346320b8d8ad6ff6110901509a2b9b877e5395e48e4ad",
+    "settings": "abbe39f8b456fc9d2b8f95e16f08062e38864bae6e507ac20b1ba78be01b737e",
+    "benchmarkDependencies": {
+      "rc6": "774d75eec73c9088e839e3b252e2f6cc26e3c8fef1beba192b8a95d35204130c",
+      "candidate": "ef77e877abfc9dccc5fa3dba56f968d73ededbc84368ece98d80957ae5857e68"
+    }
+  },
+  "summary": {
+    "trigonometry": {
+      "refreshMs": {
+        "rc6": {
+          "n": 0,
+          "median": null
+        },
+        "candidate": {
+          "n": 0,
+          "median": null
+        },
+        "medianRatio": null,
+        "p95Ratio": null,
+        "ok": false
+      },
+      "htmlExportMs": {
+        "rc6": {
+          "n": 0,
+          "median": null
+        },
+        "candidate": {
+          "n": 0,
+          "median": null
+        },
+        "medianRatio": null,
+        "p95Ratio": null,
+        "ok": false
+      },
+      "printPayloadMs": {
+        "rc6": {
+          "n": 0,
+          "median": null
+        },
+        "candidate": {
+          "n": 0,
+          "median": null
+        },
+        "medianRatio": null,
+        "p95Ratio": null,
+        "ok": false
+      }
+    },
+    "long": {
+      "refreshMs": {
+        "rc6": {
+          "n": 0,
+          "median": null
+        },
+        "candidate": {
+          "n": 0,
+          "median": null
+        },
+        "medianRatio": null,
+        "p95Ratio": null,
+        "ok": false
+      }
+    },
+    "small-edit": {
+      "editedRefreshMs": {
+        "rc6": {
+          "n": 12,
+          "min": 18.818026999999347,
+          "median": 28.64873649999936,
+          "p95": 44.89848200000051,
+          "max": 44.89848200000051
+        },
+        "candidate": {
+          "n": 12,
+          "min": 17.27336000000014,
+          "median": 19.575137500000437,
+          "p95": 56.813405999999304,
+          "max": 56.813405999999304
+        },
+        "medianRatio": 0.6832810061274736,
+        "p95Ratio": 1.2653747625587577,
+        "ok": false
+      },
+      "htmlExportMs": {
+        "rc6": {
+          "n": 12,
+          "min": 35.62954699999864,
+          "median": 46.82926499999985,
+          "p95": 57.53322599999956,
+          "max": 57.53322599999956
+        },
+        "candidate": {
+          "n": 12,
+          "min": 24.432738999999856,
+          "median": 32.88078949999999,
+          "p95": 173.94820199999958,
+          "max": 173.94820199999958
+        },
+        "medianRatio": 0.7021419084839383,
+        "p95Ratio": 3.0234390472038006,
+        "ok": false
+      },
+      "printPayloadMs": {
+        "rc6": {
+          "n": 12,
+          "min": 8.80011899999954,
+          "median": 11.777213499999561,
+          "p95": 18.257105000000593,
+          "max": 18.257105000000593
+        },
+        "candidate": {
+          "n": 12,
+          "min": 5.698766999999862,
+          "median": 7.426255000000765,
+          "p95": 31.07701199999974,
+          "max": 31.07701199999974
+        },
+        "medianRatio": 0.630561295335356,
+        "p95Ratio": 1.7021872854430498,
+        "ok": false
+      }
+    },
+    "empty-core": {
+      "refreshMs": {
+        "rc6": {
+          "n": 0,
+          "median": null
+        },
+        "candidate": {
+          "n": 0,
+          "median": null
+        },
+        "medianRatio": null,
+        "p95Ratio": null,
+        "ok": false
+      }
+    }
+  },
+  "allPairedOutputsEquivalent": true
+}

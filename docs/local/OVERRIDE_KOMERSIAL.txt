@@ -1,0 +1,242 @@
+PAPERFORMA RC13 — REVISI KONTRAK ARSITEKTUR LOKAL DAN KOMERSIAL
+29 November 2026
+
+STATUS DOKUMEN
+Ini audit ulang persyaratan dan rancangan, berdasarkan mandat terbaru pengguna:
+semua mesin render berjalan lokal dan anti penggunaan server. Source RC13,
+canon umum lintas produk, rekening, serta hasil pengujian historis tidak diubah.
+Dokumen ini tidak mengklaim fitur offline, lisensi, pembayaran, atau kebijakan
+jaringan baru sudah diimplementasikan dalam aplikasi.
+
+1. KEPUTUSAN YANG MENGGANTIKAN REKOMENDASI SEBELUMNYA
+
+PaperForma memakai profil LOCAL_STATIC_NO_BACKEND. Seluruh parsing, sanitasi,
+perhitungan rumus, diagram, preview, pagination, komposisi buku, ekspor HTML,
+proyek, serta persiapan dan cetak PDF dilakukan pada perangkat pengguna.
+Pemrosesan dokumen tidak boleh bergantung pada API, Functions, cloud Worker,
+antrean pekerjaan, browser headless jarak jauh, storage cloud atau fallback
+render di server. Web Worker browser diperbolehkan; itu berjalan pada perangkat
+pengguna, berbeda dari Worker sebagai layanan komputasi cloud.
+
+Hosting statis boleh digunakan untuk menyajikan berkas rilis yang sama kepada
+pengguna: HTML, JavaScript, CSS, font dan aset aplikasi. Ini tidak memberikan
+izin kepada aplikasi untuk mengirim isi naskah, aset dokumen, judul proyek,
+payload render, hasil HTML/PDF atau log yang memuat konten ke endpoint jaringan.
+Istilah tanpa backend berarti tidak ada aplikasi server. Hosting situs tetap
+memakai infrastruktur jaringan untuk distribusi, sehingga tidak boleh disebut
+tanpa jaringan atau offline sejak kunjungan pertama tanpa bukti tersendiri.
+
+Seluruh usulan render khusus di server, cloud sync, cloud project storage,
+kolaborasi cloud, antrean PDF server, quota komputasi server, dan middleware
+entitlement cloud dicabut dari rancangan PaperForma ini. Rekomendasi sebelumnya
+yang mewajibkan akun dan server entitlement sebagai blocker peluncuran berbayar
+tidak berlaku untuk profil ini. Kebutuhan tersebut berasal dari asumsi model
+layanan, bukan dari cacat mesin render RC13.
+
+2. HUBUNGAN DENGAN CANON UMUM VERSI 1.1
+
+Canon umum saas_revision/MEKANISME_SAAS_BERBAYAR_CANON_UMUM.md mempunyai cakupan
+lintas website. Mandat terbaru pengguna menetapkan pengecualian khusus untuk
+PaperForma. Canon umum itu tidak perlu diubah diam-diam bagi seluruh produk.
+Dalam handoff PaperForma, berkas arsitektur ini harus didahulukan pada bagian
+yang bertentangan dengan canon umum. Informasi pembayaran yang sudah diberikan
+tetap dipertahankan, sedangkan cara menjalankannya disesuaikan.
+
+Konflik yang telah diperiksa:
+- Prinsip inti canon menetapkan server sebagai penentu identitas/hak akses.
+  PaperForma lokal tidak memakai akun atau sesi backend sebagai prasyarat render.
+- Bagian 5 mewajibkan harga dibaca dari server. Untuk profil lokal, daftar harga
+  dapat menjadi konfigurasi statis berversi; pemilik mengonfirmasi penawaran dan
+  rincian order dalam catatan transaksi yang dikuasainya.
+- Bagian 7 mewajibkan waktu server dan entitlement setiap endpoint premium.
+  Profil tanpa endpoint premium tidak dapat menjanjikan otoritas atau revocation
+  online. Jika lisensi offline dipilih, batas tersebut dinyatakan secara terbuka.
+- Bagian 9 pada baris generator dokumen/PDF mengusulkan render premium lewat API,
+  kuota pekerjaan, artefak privat dan masa unduh. Seluruh komputasi/artefak itu
+  dipindahkan ke perangkat; baris tersebut tidak diadopsi oleh PaperForma.
+- Bagian 10 serta 15 mengharuskan keluarga API, admin online dan storage privat.
+  Semua kewajiban backend itu dikeluarkan dari profil PaperForma lokal.
+- Bagian 5.1, 6.1.1 dan 10.1 berisi nominal, rekening dan kontak dari pengguna.
+  Data itu tetap sah sebagai konfigurasi bisnis yang diberikan, tanpa mengubah
+  durasi akses atau mengklaim rekening sudah diverifikasi melalui bank.
+
+3. KONTRAK BUILD RC13 JUSTRU MENDUKUNG ARAH INI
+
+package.json mendeskripsikan aplikasi statis tanpa akun, harga dan backend.
+scripts/verify-static-release.mjs memeriksa:
+- Baris 14–15: Web Worker analisis dibundel sebagai aset statis same-origin.
+- Baris 17: _worker.js, _routes.json, konfigurasi Wrangler, secrets serta
+  functions/ tidak boleh masuk dist.
+- Baris 33–34: endpoint API akun/auth/kuota/checkout/billing dan jalur PDF server
+  tidak boleh berada pada bundle.
+- Baris 35–37: kosakata komersial dan akun dilarang pada UI/HTML profil sekarang.
+- Baris 44–55: sumber eksternal langsung pada HTML dan aset yang hilang diperiksa.
+
+Larangan backend dan render server harus dipertahankan. Aturan tanpa harga
+merupakan aturan bisnis terpisah. Untuk menjual aplikasi, pilihan perubahan
+minimum ialah menempatkan halaman informasi pembelian statis di luar bundle
+editor, atau membuat profil komersial statis berversi yang mengizinkan teks
+harga/kontak/lisensi tanpa mengizinkan endpoint backend. Jangan mematikan seluruh
+verifier, jangan menghapus regresi dokumen, dan jangan mengubah larangan API PDF
+menjadi pengecualian harga.
+
+Pencarian string pada bundle saja tidak membuktikan semua perilaku jaringan
+aman. Profil baru juga memerlukan observasi request pada alur dokumen nyata dan
+pemeriksaan artefak keluarannya, sesuai audit mesin/jaringan yang terpisah.
+
+4. PENYIMPANAN DAN KEMILIKAN DATA
+
+storage.ts menggunakan IndexedDB paperforma2; projects memakai projectId dan
+list() membaca semua proyek pada database lokal tersebut. Untuk aplikasi lokal
+tanpa akun, hal ini selaras dengan desain. Ketiadaan tenant ID atau isolasi cloud
+tidak lagi menjadi blocker fitur yang memang tidak ditawarkan.
+
+Kontrak lokal yang tetap diperlukan:
+- Proyek disimpan pada profil browser/perangkat yang sedang digunakan.
+- Jelaskan bahwa menghapus data situs, kehilangan perangkat, keterbatasan ruang,
+  atau mode penyimpanan sementara dapat mempengaruhi ketersediaan data.
+- Sediakan ekspor/impor proyek dan uji pemulihan, konflik serta data rusak sesuai
+  fungsi yang dijual. Jangan menjanjikan backup cloud.
+- Pengguna perangkat bersama menggunakan profil browser atau akun OS yang
+  terpisah; pemilih profil di dalam aplikasi tidak otomatis memberi isolasi
+  keamanan dari pengguna lain yang menguasai profil browser yang sama.
+- Bila nanti dipilih enkripsi proyek lokal, itu fitur tambahan dengan pengujian
+  dan kebijakan pemulihannya sendiri; jangan menyatakannya sudah ada.
+
+5. OPERASI KOMERSIAL TANPA BACKEND APLIKASI
+
+Produk lokal dapat dijual sebagai lisensi aplikasi, paket distribusi,
+pembaruan, template yang diunduh, atau dukungan sesuai penawaran yang benar-benar
+dipilih. Tidak perlu menambahkan layanan server hanya agar label SaaS terlihat
+lengkap. Deskripsi produk harus menerangkan operasi lokal dan batas layanan.
+
+Alur manual yang dapat dipakai bila penjualan dilanjutkan:
+1. Pemilik menetapkan penawaran berversi: fitur, nominal, metode, durasi bila ada,
+   biaya, dukungan serta kebijakan pembaruan/refund. Durasi belum ditetapkan oleh
+   pesan nominal pengguna; jangan mengasumsikan tahunan, 370 hari atau seumur hidup.
+2. Pelanggan memilih satu metode dan menghubungi kontak pembelian/support.
+   Transaksi bank dan percakapan berlangsung di layanan bank/WhatsApp, terpisah
+   dari mesin dokumen. Aplikasi tidak mengirim naskah ke kanal tersebut.
+3. Pemilik menerbitkan/mengonfirmasi nomor order serta snapshot penawaran pada
+   catatan lokal milik pemilik. ID yang diketik browser pelanggan bukan bukti
+   transaksi sah. Tidak ada klaim bahwa katalog statis menjadi otoritas bank.
+4. Pemilik memeriksa dana masuk yang nyata: rekening tujuan, nominal, mata uang
+   dan referensi transaksi. Screenshot atau chat tidak otomatis memberikan akses.
+5. Catatan pemilik menghubungkan transaksi ke pemenuhan pesanan. Pengulangan
+   permintaan tidak boleh menyebabkan satu transaksi dicatat sebagai dua
+   pembayaran baru; jika ada beberapa operator, prosedur koordinasi wajib jelas.
+6. Pemilik mengirim artefak yang dibeli atau lisensi opsional. Catatan transaksi
+   dan salinan cadangannya disimpan pada perangkat pemilik dengan prosedur
+   pemulihan. Tidak diperlukan endpoint pembayaran dalam aplikasi dokumen.
+
+Data pembayaran dipertahankan apa adanya:
+- BCA — Malvin Gandi; rekening 8705485387; Rp200.000 (IDR).
+- ANZ Bank — Malvin Gandi; rekening 06-0323-0820265-00; NZD 20.
+- BCA — Mursofi; rekening 553-088-7962; Rp200.000 (IDR).
+- WhatsApp Mursofi: +62 897-8197-222; https://wa.me/628978197222.
+- WhatsApp Malvin: +64 22 307 9076; https://wa.me/64223079076.
+Pelanggan memilih satu metode. Tidak ada konversi kurs otomatis. Nomor rekening
+tetap string. Tautan WhatsApp hanya dibuka atas tindakan pengguna; klik tersebut
+tidak mengaktifkan lisensi dan tidak boleh menyertakan naskah atau aset proyek.
+
+6. LISENSI OFFLINE: OPSIONAL DAN DENGAN BATAS NYATA
+
+Lisensi bertanda tangan dapat dipilih bila pemilik ingin bukti lisensi lokal.
+Ini rancangan tambahan, belum diimplementasikan pada RC13 dan bukan prasyarat
+untuk membuktikan semua render lokal. Bila dipilih, gunakan primitive tanda
+tangan standar dari pustaka/platform yang ditinjau, bukan kriptografi buatan.
+
+Arsitektur konseptual:
+- Alat penerbit berjalan di perangkat pemilik. Private key hanya berada di
+  lingkungan pemilik, tidak di source, dist, localStorage pelanggan atau bundle.
+- Lisensi mempunyai format berversi dengan ID, produk, versi/cakupan fitur dan
+  syarat yang benar-benar disepakati. Identitas pelanggan seminimal mungkin.
+- Aplikasi membawa public key verifikasi. Pengguna mengimpor file lisensi;
+  verifikasi dilakukan lokal, tanpa ping aktivasi atau pemeriksaan cloud.
+- Nilai hasil parsing tidak dipercaya sebelum signature dan skema diperiksa.
+  Format/algoritma harus dikunci agar input tidak dapat memilih mode lemah.
+- Lakukan pengujian lisensi rusak, tanda tangan salah, produk/scope salah dan
+  penggunaan fitur sesuai syarat; jangan hanya menguji toggle premium.
+
+Batas yang harus disampaikan:
+- Tanda tangan membuktikan penerbitan lisensi oleh pemegang private key. Ia tidak
+  menjadikan JavaScript pada perangkat pelanggan kebal perubahan atau anti-salin.
+- Aplikasi offline tidak mengetahui status pembayaran, refund atau revocation
+  terbaru tanpa menerima data baru. Pencabutan segera tidak dapat dijanjikan.
+- Kedaluwarsa yang memakai jam perangkat tidak memiliki jaminan waktu server;
+  pengguna atau lingkungan dapat mengubah jam. Pemeriksaan tanggal lokal tidak
+  setara dengan enforcement online.
+- Tidak ada jaminan pembatasan satu perangkat, jumlah ekspor global, atau kuota
+  yang tidak dapat direset hanya dari state lokal di browser.
+- Server entitlement dan auto-debit tidak diselipkan kembali sebagai fallback.
+  Pilih model komersial yang sesuai dengan batas offline tersebut dan jelaskan
+  kontraknya; audit tidak memilih masa berlaku baru atas nama pengguna.
+
+7. PEMETAAN TEMUAN LAMA
+
+DOC-01, DOC-02, SEC-01: penutupan dalam cakupan verifikasi tetap berlaku.
+R13-P01/G09: tetap FAIL menurut kontrak RC13; render lokal tidak menghilangkan
+  regresi p95 dan kebutuhan kualifikasi ulang.
+R13-P02: kapasitas 999 halaman tetap belum memenuhi seluruh batas yang diuji;
+  penyelesaiannya optimasi lokal, batas kapasitas yang jujur serta recovery.
+R13-R01: G12–G16 dan A07/A08 tetap sesuai bukti historis. Static hosting tetap
+  memerlukan bukti preview/rollback bila dipakai untuk rilis. Label anti-server
+  tidak mengganti bukti OS/aksesibilitas/deployment.
+SAAS-01: ganti rekomendasi mengizinkan backend dengan mempertahankan larangan
+  backend; aturan komersial diubah hanya bila UI komersial dipilih.
+SAAS-02: kewajiban akun/backend/entitlement server DICABUT UNTUK PROFIL LOKAL;
+  operasi penjualan manual/lisensi hanya dinilai bila fitur itu dipilih.
+SAAS-03: kebutuhan isolasi resource cloud DICABUT UNTUK PROFIL LOKAL; fokus pada
+  penyimpanan perangkat, ekspor/pemulihan dan perilaku perangkat bersama.
+SAAS-04: penawaran, kapasitas/browser, masa akses bila ada, biaya dan klaim
+  privasi tetap perlu tepat. Kontrak tidak menjanjikan fitur cloud.
+MAINT-01 dan DOC-M01: tetap pekerjaan pemeliharaan/editorial dengan prioritas lama.
+
+Mencabut persyaratan yang tidak sesuai mandat baru bukan mengubah hasil tes
+lama menjadi lulus. Rekaman qualified_gate_summary.json tetap NO_GO dengan
+18 PASS, 1 FAIL, 5 BLOCKED. Profil penerimaan lokal tambahan harus mempunyai
+versi, matriks status dan bukti sendiri.
+
+8. GERBANG PENERIMAAN TAMBAHAN YANG DIREKOMENDASIKAN
+
+LOC-01 Batas eksekusi: semua mesin dokumen terpetakan ke perangkat, tidak ada
+  jalur API/fallback render. Periksa source, dist dan request alur nyata.
+LOC-02 Kebijakan request: hanya aset aplikasi yang memang diperlukan boleh
+  dimuat; isi/judul/aset proyek tidak menjadi payload request, URL atau telemetry.
+LOC-03 Resource dokumen: jalur remote image/diagram tidak menjadi pengecualian
+  diam-diam. Pada profil ketat, aset harus diimpor lokal atau ditolak dengan jelas.
+LOC-04 Offline: setelah instalasi/cache lengkap yang dinyatakan, putus jaringan
+  dan uji seluruh alur yang dijual termasuk print/frame/font/lazy chunks. Jangan
+  memakai keberhasilan tab yang kebetulan sudah hangat sebagai bukti cold start.
+LOC-05 Keutuhan dan keamanan: pertahankan regresi DOC-01/DOC-02/SEC-01, sanitasi,
+  impor/ZIP, kontrol negatif dan pembatasan resource lokal.
+LOC-06 Penyimpanan/pemulihan: uji save/reopen/export/import, quota/error/recovery,
+  serta peringatan yang jujur untuk data browser yang dapat hilang.
+LOC-07 Kapasitas/respons: perbaiki G09, uji kapasitas sesuai janji, progres,
+  pembatalan dan pemulihan tanpa fallback server.
+LOC-08 Perangkat dan cetak: kumpulkan bukti browser/OS/aksesibilitas yang
+  diwajibkan; browser print bukan bukti semua printer/layanan OS tidak berjaringan.
+LOC-09 Distribusi: paket hanya memuat aset statis, tanpa backend/key private;
+  build, header, deployment dan rollback cocok dengan profil distribusi aktual.
+LOC-10 Komersial bersyarat: jika berbayar, penawaran dan alur manual dapat
+  dijalankan tanpa backend aplikasi; pembayaran tidak bergantung pada toggle UI.
+LOC-11 Lisensi bersyarat: hanya jika dipilih, verifikasi lokal dan key custody
+  diuji; batas revocation/waktu/anti-salin dijelaskan, tidak dipasarkan berlebihan.
+LOC-12 Klaim dan bukti: bedakan arsitektur rancangan, source saat ini, hasil uji
+  baru, bukti historis dan bukti yang belum ada. Tidak ada GO hanya dari revisi teks.
+
+Ini kriteria usulan penerimaan, bukan 12 PASS yang sudah diuji. Status per gerbang
+harus diisi dari bukti audit lokal yang nyata dan siklus implementasi berikutnya.
+
+9. DASAR BUKTI DAN BATAS REVIEW INI
+
+Input dibaca: lampiran teks audit sebelumnya; report_content.py; bagian relevan
+canon umum v1.1; package.json; scripts/verify-static-release.mjs; storage.ts;
+evidence/qualified_gate_summary.json. Memo ini memakai analisis kontrak serta
+source read-only. Tidak ada perubahan aplikasi/canon, penerbitan lisensi,
+transaksi bank, deployment, pengujian browser atau audit rekening bank.
+
+Keputusan: revisi arsitektur lokal dapat disahkan sekarang sebagai mandat kerja.
+RC13 cocok sebagai baseline mesin lokal, sedangkan kesiapan produksi tetap
+ditentukan perbaikan produk dan bukti aktual. Server account, cloud storage dan
+server rendering tidak lagi masuk daftar pekerjaan wajib PaperForma.

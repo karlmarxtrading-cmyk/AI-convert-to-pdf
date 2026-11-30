@@ -1,0 +1,26 @@
+{
+  "app": "paperforma",
+  "version": "3.0.0-rc.15",
+  "profile": "production",
+  "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+  "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+  "node": "v24.22.3",
+  "engines": {
+    "node": "24.22.3",
+    "npm": ">=11.6.0 <12"
+  },
+  "job": "lint",
+  "started": "2026-11-30T07:31:29.771977+00:00",
+  "finished": "2026-11-30T07:31:31.491697+00:00",
+  "command": [
+    "npm",
+    "run",
+    "lint"
+  ],
+  "exitCode": 0,
+  "log": "evidence/local15/commands/lint.log",
+  "logSha256": "d6126885cb523a7111af3858fa6767bcf30011113ef40a052980be32c961a145",
+  "identityUnchanged": true,
+  "environment": "Linux-6.18.57-x86_64-with-glibc2.41 · Node v24.22.3",
+  "runId": "d3714e2d-2ec0-4892-aa95-63ec203b0d08"
+}

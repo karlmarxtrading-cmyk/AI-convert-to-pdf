@@ -1,0 +1,265 @@
+{
+  "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+  "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+  "runId": "d3714e2d-2ec0-4892-aa95-63ec203b0d08",
+  "scope": "qualification",
+  "status": "RUNNING",
+  "origin": "http://127.0.0.1:4612",
+  "started": "2026-11-30T07:39:51.011Z",
+  "releaseId": "1ad38e0de216c3c22ba812977abf55ee60a77f7ae390c05b6101f79f8468c1b3",
+  "checks": {
+    "primaryWorkerFailed": true,
+    "fallbackVisible": true,
+    "progressObserved": true,
+    "eventLoopMeasured": true,
+    "sourceExact": true,
+    "cancelObserved": true,
+    "cancelPreservedSource": true
+  },
+  "errors": [],
+  "tested": {
+    "sections": 590,
+    "characters": 2852762,
+    "bytes": 2852762,
+    "sourceSha256": "6277cf7c9f3f7f9c19d4d1916cf4f3631c7590cd5cecd23798d086c6f3e8b107",
+    "engine": {
+      "path": "/assets/engine.worker-Bg9flJ8E.js",
+      "bytes": 676559,
+      "sha256": "026d467b62656ce0ee623a4c2435c7ca24e5e924a87a4246b22e63aa2ad77d2e"
+    },
+    "maximumEventLoopGapMs": 1000,
+    "maximumCancelMs": 2000,
+    "scope": "Local primary module Worker load failure. Only the measured fixture and binary are covered."
+  },
+  "diagnostic": true,
+  "procedure": "RC15 supplemental 590 primary failure with native replacement v1",
+  "originalProcedure": "evidence/local15/primary-fallback-590/results.json",
+  "milestones": [
+    {
+      "phase": "production studio open",
+      "elapsedMs": 235
+    },
+    {
+      "phase": "fallback preview and supersession",
+      "elapsedMs": 1086
+    },
+    {
+      "phase": "latest source revision preview complete",
+      "elapsedMs": 13211
+    },
+    {
+      "phase": "explicit print cancellation",
+      "elapsedMs": 13620
+    },
+    {
+      "phase": "recovered local exports",
+      "elapsedMs": 16089
+    },
+    {
+      "phase": "physical PDF after real cancellation",
+      "elapsedMs": 22077
+    }
+  ],
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "mode": {
+    "visible": true,
+    "text": "Analysis runs on the main thread (Worker unavailable: worker-load-failed: worker error). Results are the same; large documents feel slower."
+  },
+  "preview": {
+    "gapsMs": [
+      25.300000000745058,
+      24.90000000037253,
+      25,
+      25,
+      25.09999999962747,
+      5595,
+      5.800000000745058,
+      206.39999999850988,
+      17.800000000745058,
+      24.90000000037253,
+      25,
+      25.199999999254942,
+      24.90000000037253,
+      24.90000000037253,
+      25.40000000037253,
+      24.59999999962747,
+      25,
+      25,
+      25,
+      25.09999999962747,
+      24.90000000037253,
+      25,
+      24.90000000037253,
+      25.09999999962747,
+      24.90000000037253,
+      25.199999999254942,
+      24.90000000037253,
+      25.09999999962747,
+      24.90000000037253,
+      25,
+      25.40000000037253,
+      25.399999998509884,
+      24.800000000745058,
+      24.59999999962747,
+      25.09999999962747,
+      25.600000001490116,
+      24.299999998882413,
+      24.800000000745058,
+      25,
+      25,
+      25.09999999962747,
+      24.90000000037253,
+      25,
+      24.90000000037253,
+      25.09999999962747,
+      25,
+      25,
+      25,
+      25,
+      24.90000000037253,
+      25.09999999962747,
+      25,
+      25,
+      25,
+      25,
+      25,
+      4167.9000000003725,
+      7.199999999254942,
+      264.40000000037253,
+      10.599999999627471,
+      150.30000000074506,
+      28,
+      21.5,
+      25,
+      67.39999999850988,
+      98.10000000149012,
+      48.399999998509884,
+      98.5,
+      9.400000000372529
+    ],
+    "longGaps": [
+      {
+        "fromMs": 125.30000000074506,
+        "toMs": 5720.300000000745,
+        "gapMs": 5595,
+        "before": "Revision 1 · 3 words",
+        "after": "Processing revision 2 — step 5/5: sanitizing & previewing…"
+      },
+      {
+        "fromMs": 5726.10000000149,
+        "toMs": 5932.5,
+        "gapMs": 206.39999999850988,
+        "before": "Processing revision 2 — step 5/5: sanitizing & previewing…",
+        "after": "Processing revision 3…"
+      },
+      {
+        "fromMs": 7125.200000001118,
+        "toMs": 11293.10000000149,
+        "gapMs": 4167.9000000003725,
+        "before": "Processing revision 3…",
+        "after": "Processing revision 3 — step 5/5: sanitizing & previewing…"
+      },
+      {
+        "fromMs": 11300.300000000745,
+        "toMs": 11564.700000001118,
+        "gapMs": 264.40000000037253,
+        "before": "Processing revision 3 — step 5/5: sanitizing & previewing…",
+        "after": "Processing revision 3 — step 5/5: sanitizing & previewing…"
+      },
+      {
+        "fromMs": 11575.300000000745,
+        "toMs": 11725.60000000149,
+        "gapMs": 150.30000000074506,
+        "before": "Processing revision 3 — step 5/5: sanitizing & previewing…",
+        "after": "Processing revision 3 — step 5/5: sanitizing & previewing…"
+      }
+    ],
+    "progress": [
+      {
+        "t": 386.80000000074506,
+        "text": "Processing revision 2…"
+      },
+      {
+        "t": 516.7000000011176,
+        "text": "Processing revision 2 — step 1/4: checking characters…"
+      },
+      {
+        "t": 533.6000000014901,
+        "text": "Processing revision 2 — step 2/4: parsing & building…"
+      },
+      {
+        "t": 3549.2000000011176,
+        "text": "Processing revision 2 — step 3/4: building the integrity model…"
+      },
+      {
+        "t": 5285.800000000745,
+        "text": "Processing revision 2 — step 4/4: checking image references…"
+      },
+      {
+        "t": 5717.9000000003725,
+        "text": "Processing revision 2 — step 5/5: sanitizing & previewing…"
+      },
+      {
+        "t": 5928.5,
+        "text": "Processing revision 3…"
+      },
+      {
+        "t": 7163.60000000149,
+        "text": "Processing revision 3 — step 1/4: checking characters…"
+      },
+      {
+        "t": 7205.5,
+        "text": "Processing revision 3 — step 2/4: parsing & building…"
+      },
+      {
+        "t": 9427.900000000373,
+        "text": "Processing revision 3 — step 3/4: building the integrity model…"
+      },
+      {
+        "t": 11044.800000000745,
+        "text": "Processing revision 3 — step 4/4: checking image references…"
+      },
+      {
+        "t": 11290.5,
+        "text": "Processing revision 3 — step 5/5: sanitizing & previewing…"
+      },
+      {
+        "t": 12079.800000000745,
+        "text": "Revision 3 · 344575 words"
+      }
+    ],
+    "revisionEdit": {
+      "requested": 516.7000000011176,
+      "currentTag": "pf-source-text",
+      "nativeSelection": {
+        "start": 2852738,
+        "end": 2852765,
+        "selectedCharacters": 27,
+        "tag": "pf-source-text"
+      },
+      "applied": 5783.60000000149,
+      "trustedInput": true,
+      "replacedMarker": true
+    },
+    "frames": [
+      {
+        "time": 12066.200000001118,
+        "stale": false,
+        "current": true
+      }
+    ],
+    "elapsedMs": 12121.900000000373,
+    "maxGapMs": 5595
+  },
+  "observedWithin1000Ms": false,
+  "cancel": {
+    "actualMs": 42,
+    "kind": "visible publish Cancel during real print job",
+    "sourceUnmodified": true,
+    "within2000Ms": true
+  },
+  "html": {
+    "sha256": "11134933b381fd69e89f4baae2021dd609e716396814cd0de8fe90bb6a8e907c",
+    "bytes": 3618369
+  }
+}

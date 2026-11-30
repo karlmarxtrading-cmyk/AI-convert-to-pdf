@@ -1,0 +1,203 @@
+{
+  "runId": "b3a13466-2653-418e-b241-c6327784616d",
+  "candidateSha256": "7d6a041fb3e7260e7bbee39d3b2c7c3f2194ec99441f9fc8031cb90b484445c5",
+  "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+  "scope": "15 halaman perwakilan dari lima buku sintetis; keluaran privat hanya diperiksa oleh oracle lokal.",
+  "method": "Setiap halaman diraster ulang dari PDF dalam run ini. Keempat lembar identik byte demi byte dengan lembar publik yang sudah diperiksa secara visual. Hash PDF pada setiap sampel berlaku untuk keluaran run ini.",
+  "reviewedPages": 15,
+  "privatePagesRenderedForReview": 0,
+  "referenceRunId": "c667e9c0-8c41-438f-9e8d-dcc85541f2b9",
+  "sheets": [
+    {
+      "name": "book-01.jpg",
+      "currentSha256": "9b15eb4eb03d55e9e76ae9d79d73db32bcf9709388204abaf725e027e99c137a",
+      "reviewedSha256": "9b15eb4eb03d55e9e76ae9d79d73db32bcf9709388204abaf725e027e99c137a",
+      "equal": true
+    },
+    {
+      "name": "book-02.jpg",
+      "currentSha256": "dae974726296bc04a36ee7a0a18c22bf32316f2a8cad1431a5c0829edf59dd9a",
+      "reviewedSha256": "dae974726296bc04a36ee7a0a18c22bf32316f2a8cad1431a5c0829edf59dd9a",
+      "equal": true
+    },
+    {
+      "name": "book-03.jpg",
+      "currentSha256": "cb4be0a00edf01b357992f63b2d93f997cc14a482caf0a22fa632fdb26d3e0da",
+      "reviewedSha256": "cb4be0a00edf01b357992f63b2d93f997cc14a482caf0a22fa632fdb26d3e0da",
+      "equal": true
+    },
+    {
+      "name": "book-04.jpg",
+      "currentSha256": "b1ac862eb53220c66aa4752b6bc699362a07f80c6036cf635d363e865c33dd4c",
+      "reviewedSha256": "b1ac862eb53220c66aa4752b6bc699362a07f80c6036cf635d363e865c33dd4c",
+      "equal": true
+    }
+  ],
+  "cases": [
+    {
+      "case": "headings-on",
+      "samples": [
+        {
+          "group": "book",
+          "pdf": "examples/rc14/book/headings-on/dokumen.pdf",
+          "pdfSha256": "117ee81241e58284601799412db9c1cc5a017a263c13e47889dd20b382287ae5",
+          "page": 1,
+          "pages": 621,
+          "title": "headings-on",
+          "sheet": "book-01.jpg"
+        },
+        {
+          "group": "book",
+          "pdf": "examples/rc14/book/headings-on/dokumen.pdf",
+          "pdfSha256": "117ee81241e58284601799412db9c1cc5a017a263c13e47889dd20b382287ae5",
+          "page": 311,
+          "pages": 621,
+          "title": "headings-on",
+          "sheet": "book-01.jpg"
+        },
+        {
+          "group": "book",
+          "pdf": "examples/rc14/book/headings-on/dokumen.pdf",
+          "pdfSha256": "117ee81241e58284601799412db9c1cc5a017a263c13e47889dd20b382287ae5",
+          "page": 621,
+          "pages": 621,
+          "title": "headings-on",
+          "sheet": "book-01.jpg"
+        }
+      ],
+      "visualObservation": "Daftar isi tampak pada halaman pertama. Pada halaman tengah, judul bagian dan baris awal paragraf berada pada halaman yang sama. Halaman terakhir menyisakan ruang sesudah akhir teks."
+    },
+    {
+      "case": "long-table-off",
+      "samples": [
+        {
+          "group": "book",
+          "pdf": "examples/rc14/book/long-table-off/dokumen.pdf",
+          "pdfSha256": "f5112111cc609434bd707f31570dedb66dda7839403cdbfe7f7b8092be79aaf6",
+          "page": 1,
+          "pages": 590,
+          "title": "long-table-off",
+          "sheet": "book-01.jpg"
+        },
+        {
+          "group": "book",
+          "pdf": "examples/rc14/book/long-table-off/dokumen.pdf",
+          "pdfSha256": "f5112111cc609434bd707f31570dedb66dda7839403cdbfe7f7b8092be79aaf6",
+          "page": 296,
+          "pages": 590,
+          "title": "long-table-off",
+          "sheet": "book-02.jpg"
+        },
+        {
+          "group": "book",
+          "pdf": "examples/rc14/book/long-table-off/dokumen.pdf",
+          "pdfSha256": "f5112111cc609434bd707f31570dedb66dda7839403cdbfe7f7b8092be79aaf6",
+          "page": 590,
+          "pages": 590,
+          "title": "long-table-off",
+          "sheet": "book-02.jpg"
+        }
+      ],
+      "visualObservation": "Header dua kolom tampak pada ketiga halaman yang dipilih. Teks tabel terpisah dari nomor halaman. Kolom dan baris yang dilihat tidak saling menimpa."
+    },
+    {
+      "case": "paragraphs-off",
+      "samples": [
+        {
+          "group": "book",
+          "pdf": "examples/rc14/book/paragraphs-off/dokumen.pdf",
+          "pdfSha256": "41f4e8cd2a6c642a2820be0ae75eb9c92160433e767c4bc70fe090f1483eb83b",
+          "page": 1,
+          "pages": 628,
+          "title": "paragraphs-off",
+          "sheet": "book-02.jpg"
+        },
+        {
+          "group": "book",
+          "pdf": "examples/rc14/book/paragraphs-off/dokumen.pdf",
+          "pdfSha256": "41f4e8cd2a6c642a2820be0ae75eb9c92160433e767c4bc70fe090f1483eb83b",
+          "page": 315,
+          "pages": 628,
+          "title": "paragraphs-off",
+          "sheet": "book-02.jpg"
+        },
+        {
+          "group": "book",
+          "pdf": "examples/rc14/book/paragraphs-off/dokumen.pdf",
+          "pdfSha256": "41f4e8cd2a6c642a2820be0ae75eb9c92160433e767c4bc70fe090f1483eb83b",
+          "page": 628,
+          "pages": 628,
+          "title": "paragraphs-off",
+          "sheet": "book-03.jpg"
+        }
+      ],
+      "visualObservation": "Judul dan tabel kontrol terlihat pada halaman awal. Jarak antarparagraf tampak pada halaman tengah. Nomor halaman berada di bawah isi."
+    },
+    {
+      "case": "paragraphs-on",
+      "samples": [
+        {
+          "group": "book",
+          "pdf": "examples/rc14/book/paragraphs-on/dokumen.pdf",
+          "pdfSha256": "8b3425f9bdbdc0e7b92c523f339e751b70868b527a9cb3df202c6717a89cf607",
+          "page": 1,
+          "pages": 628,
+          "title": "paragraphs-on",
+          "sheet": "book-03.jpg"
+        },
+        {
+          "group": "book",
+          "pdf": "examples/rc14/book/paragraphs-on/dokumen.pdf",
+          "pdfSha256": "8b3425f9bdbdc0e7b92c523f339e751b70868b527a9cb3df202c6717a89cf607",
+          "page": 315,
+          "pages": 628,
+          "title": "paragraphs-on",
+          "sheet": "book-03.jpg"
+        },
+        {
+          "group": "book",
+          "pdf": "examples/rc14/book/paragraphs-on/dokumen.pdf",
+          "pdfSha256": "8b3425f9bdbdc0e7b92c523f339e751b70868b527a9cb3df202c6717a89cf607",
+          "page": 628,
+          "pages": 628,
+          "title": "paragraphs-on",
+          "sheet": "book-03.jpg"
+        }
+      ],
+      "visualObservation": "Bentuk awal, tengah, dan akhir mirip dengan varian TOC mati pada contoh ini. Judul, baris teks, dan kaki halaman dapat dibedakan."
+    },
+    {
+      "case": "single-paragraph-off",
+      "samples": [
+        {
+          "group": "book",
+          "pdf": "examples/rc14/book/single-paragraph-off/dokumen.pdf",
+          "pdfSha256": "27014d5d456f9d3cfc7229d3a435c0219ed7a972cfba9b930a731be1731b3084",
+          "page": 1,
+          "pages": 600,
+          "title": "single-paragraph-off",
+          "sheet": "book-04.jpg"
+        },
+        {
+          "group": "book",
+          "pdf": "examples/rc14/book/single-paragraph-off/dokumen.pdf",
+          "pdfSha256": "27014d5d456f9d3cfc7229d3a435c0219ed7a972cfba9b930a731be1731b3084",
+          "page": 301,
+          "pages": 600,
+          "title": "single-paragraph-off",
+          "sheet": "book-04.jpg"
+        },
+        {
+          "group": "book",
+          "pdf": "examples/rc14/book/single-paragraph-off/dokumen.pdf",
+          "pdfSha256": "27014d5d456f9d3cfc7229d3a435c0219ed7a972cfba9b930a731be1731b3084",
+          "page": 600,
+          "pages": 600,
+          "title": "single-paragraph-off",
+          "sheet": "book-04.jpg"
+        }
+      ],
+      "visualObservation": "Paragraf panjang membungkus di dalam margin. Baris penutup berada di bagian atas halaman terakhir dan nomor halaman tetap berada di bawah."
+    }
+  ]
+}

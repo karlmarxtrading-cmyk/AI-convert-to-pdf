@@ -1,0 +1,1 @@
+{"checks": {"doc01": true, "doc02": true, "sec01": true, "sanitizer": true, "zipImport": true, "budget": true, "negativeControls": true, "nativeOutput": true}, "support": 58, "native": 3, "templates": 8}

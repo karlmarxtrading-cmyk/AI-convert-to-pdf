@@ -1,0 +1,11 @@
+{
+  "runId": "3ed3d63c-76a1-4851-b07c-357408cbab04",
+  "candidateSha256": "03f3fa8c1d633ed9c69aaab6abe33e71ce47cb1687d5f786a7e7a470bf5cd2bd",
+  "fileInventory": 6857,
+  "textLikeFilesChecked": 5875,
+  "sampledOriginalSegments": 13,
+  "sensitiveFilesComparedByDigest": 32,
+  "matches": [],
+  "method": "Compare all deliverable file digests with the original, present private derivatives and known hashed derivatives in release evidence; scan text-like files for thirteen non-overlapping source excerpts. Store only counts, paths of matches and status.",
+  "status": "PASS"
+}

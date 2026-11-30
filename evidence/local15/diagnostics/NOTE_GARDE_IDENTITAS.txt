@@ -1,0 +1,5 @@
+Putaran d3714e2d-2ec0-4892-aa95-63ec203b0d08
+
+Pengujian penyimpanan tambahan atas dua timeout memakai pengamat dialog terpisah. Secara sementara salinan pengamat berada di evidence/local15/storage-dialog-diagnostic/storage-observer.mjs. Pemeriksa identitas menghitung seluruh skrip yang dapat dijalankan dalam direktori tersebut. Permulaan kolektor resmi ditolak karena inventaris bertambah. Kolektor tidak memulai percobaan Chromium, PDF kapasitas maupun pasangan benchmark saat guard menolak.
+
+Isi pengamat diagnostik persis dipertahankan sebagai storage-observer.mjs.txt beserta SHA-256, perintah semula, dua percobaan gagal dan hasil dialog native. Setelah pengamat selesai, inventaris aktif dikembalikan pada daftar beku. Seluruh entri identity() cocok dengan start.json sebelum pengukuran dilanjutkan. Arsip kualifikasi terpisah memungkinkan perbandingan ulang seluruh input aplikasi dan harness terhadap bytes pengiriman.

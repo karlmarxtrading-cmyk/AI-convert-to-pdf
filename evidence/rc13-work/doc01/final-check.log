@@ -1,0 +1,22 @@
+
+ RUN  v5.1.0 /workspace/scratch/a43bde8b2f56/work/candidate
+
+ ✓ evidence/rc13-work/doc01/review/edge.test.ts > annotated source 617ms
+ ✓ evidence/rc13-work/doc01/review/edge.test.ts > dollar + backticks 231ms
+ ✓ evidence/rc13-work/doc01/review/edge.test.ts > CRLF from source 114ms
+ ✓ evidence/rc13-work/doc01/review/edge.test.ts > literal CR reference 14ms
+ ✓ evidence/rc13-work/doc01/review/edge.test.ts > line break 115ms
+ ✓ evidence/rc13-work/doc01/review/edge.test.ts > nested block 182ms
+ ✓ evidence/rc13-work/doc01/review/edge.test.ts > inside list 118ms
+ ✓ evidence/rc13-work/doc01/review/edge.test.ts > decorated raw 346ms
+ ✓ evidence/rc13-work/doc01/review/edge.test.ts > nested table 149ms
+ ✓ evidence/rc13-work/doc01/review/edge.test.ts > code literal html 151ms
+ ✓ evidence/rc13-work/doc01/review/edge.test.ts > nonbreaking and ZWJ 294ms
+ ✓ evidence/rc13-work/doc01/review/edge.test.ts > paragraph mixture 135ms
+ ✓ evidence/rc13-work/doc01/review/edge.test.ts > annotated literal 124ms
+
+ Test Files  1 passed (1)
+      Tests  13 passed (13)
+   Start at  21:42:34
+   Duration  7.47s (tests 37%, environment 32%, import 18%, transform 12%)
+

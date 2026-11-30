@@ -1,0 +1,29 @@
+{
+  "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+  "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+  "version": "3.0.0-rc.15",
+  "runId": "d3714e2d-2ec0-4892-aa95-63ec203b0d08",
+  "recordedUTC": "2026-11-30T07:34:54.747411+00:00",
+  "system": "Linux",
+  "host": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "windowsSessionOperated": false,
+  "windowsNativeClipboardOrProviderCaptured": false,
+  "windowsScreenReaderUsed": false,
+  "windowsSaveCancelRetryObserved": false,
+  "cloudflarePreviewDeployed": false,
+  "cloudflareProductionRollbackPerformed": false,
+  "normalPreviewOrPairOfProductionDeploymentIdsSupplied": false,
+  "displayEnvironment": {
+    "X11": false,
+    "Wayland": false
+  },
+  "furtherNativeEvidence": "evidence/local15/platform/webkit-capability.json",
+  "forms": "evidence/rc15/external-forms",
+  "reasons": {
+    "G12": "Sesi Windows dan clipboard asli dari provider sasaran belum tersedia.",
+    "G13": "Belum tersedia hasil Windows Save A, Cancel, Retry dan Save B melalui dialog sistem sasaran.",
+    "G14": "Sesi Windows dengan keyboard, fokus dan pembaca layar asli serta hasil pemulihan belum tersedia.",
+    "G15": "Belum tersedia proyek preview Cloudflare yang ditentukan, commit, URL dan log penerapan yang diotorisasi.",
+    "G16": "Pasangan deployment produksi, otorisasi rollback dan persetujuan promosi belum tersedia."
+  }
+}

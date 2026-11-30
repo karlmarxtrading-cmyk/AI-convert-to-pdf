@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-29T12:18:52.640Z",
+  "artifact": "frozen RC13 production dist",
+  "dist": {
+    "sha256": "bc066e9c3704b70ac3d8bfe500ab693007e9c3d6c7efa49a787d035ab9890380",
+    "files": 184
+  },
+  "version": "HeadlessChrome/156.0.8078.108",
+  "method": "Headless Chromium, public #editor, real live iframe document",
+  "source": "```text\n\nx\n```",
+  "expected": "\nx",
+  "actual": "\nx"
+}

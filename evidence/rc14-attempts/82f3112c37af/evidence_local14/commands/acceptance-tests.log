@@ -1,0 +1,66 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> paperforma@3.0.0-rc.14 test:acceptance
+> node --test tests/scripts/release-acceptance.test.mjs tests/scripts/large-acceptance.test.mjs tests/scripts/trace-acceptance.test.mjs tests/scripts/local-acceptance.test.mjs
+
+✔ U01 and U04 reject failed one-shot, external assembly, partial and stale production artifacts with coherent hashes (12.62756ms)
+✔ one failed JSON cannot satisfy any of eight claimed PASS rows; aggregate always reports 24 dispositions (20.930552ms)
+✔ U06 positive capacity control, repeated observation and altered heap after coherently rebinding (5.191134ms)
+✔ U07 independent A/B TeX, modes and eighteen same-count mutations (2.801953ms)
+✔ U08 reopens physical ordered markers and both HTML routes; rebound empty PDF label and native paste discrepancy reject (2292.522563ms)
+✔ U05 full offline control and same-digest rebound mutations of source text, requests and link counts (12267.888677ms)
+✔ fails closed for partial local evidence and honors real failures with external blockers (4.383638ms)
+✔ a reserved browser shortcut alone cannot qualify the interaction gate (0.807079ms)
+✔ promotion rejects wrong rehearsal mode, missing proof, stale identity and altered build log (4.030617ms)
+▶ one synthetic release, real files and processes, mutation rejection
+  ✔ all sixteen complete synthetic controls yield exit 0 (2312.32087ms)
+  ✔ three attached input mutations invalidate sealed receipts and recording (1797.699761ms)
+  ✔ U06 positive, fully rebound invalid raw capacity, stale run and aggregate after G FAIL (17764.566337ms)
+  ✔ six capacity contradictions fail after receipt rebinding and at record time (42700.356407ms)
+  ✔ median mutation rejects promotion even with coherent byte hashes (7545.878786ms)
+  ✔ p95 mutation rejects, but one slow sample alone does not (10101.162884ms)
+  ✔ one modified production byte rejects before any receipt (316.134247ms)
+  ✔ operator mutation at constant formula count fails independent HTML oracle (2543.825853ms)
+  ✔ missing receipt rejects promotion (4869.853448ms)
+  ✔ old run ID rejects otherwise identical receipt (5687.52818ms)
+  ✔ short cohort rejects promotion (8676.307648ms)
+  ✔ changed immutable browser driver or procedure rejects before any receipt (529.856353ms)
+  ✔ forged driver identity and dropped failed block reject even after rebinding evidence (19549.197293ms)
+  ✔ native-save BLOCKED blocks production (4970.457867ms)
+  ✔ failed check, altered evidence and missing observations each reject (2947.858231ms)
+✔ one synthetic release, real files and processes, mutation rejection (146002.825653ms)
+✔ wrong AB order, missing warmup, or mismatched same-count formula oracle cannot pass (11.408185ms)
+✔ each flow requires ten consecutive four-pair blocks with paired, equivalent warmups (31.376925ms)
+✖ reconstructs invocation, logical pass, repair and interrupted phase accounting (20.712126ms)
+✔ rejects lifecycle overruns and missing observations even when the caller reports success (11.450446ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 28
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 146552.271926
+
+✖ failing tests:
+
+test at tests/scripts/trace-acceptance.test.mjs:26:1
+✖ reconstructs invocation, logical pass, repair and interrupted phase accounting (20.712126ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  2 !== NaN
+  
+      at successful (file:///workspace/scratch/a43bde8b2f56/local14/candidate/scripts/trace-acceptance.mjs:35:10)
+      at verifyTrace (file:///workspace/scratch/a43bde8b2f56/local14/candidate/scripts/trace-acceptance.mjs:68:3)
+      at TestContext.<anonymous> (file:///workspace/scratch/a43bde8b2f56/local14/candidate/tests/scripts/trace-acceptance.test.mjs:27:16)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 2,
+    expected: NaN,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

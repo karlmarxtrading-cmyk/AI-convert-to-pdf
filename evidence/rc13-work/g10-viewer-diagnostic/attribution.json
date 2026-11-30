@@ -1,0 +1,94 @@
+{
+  "candidate": "e3123530e0ad6dd0112e5585fd444030777cb2cddd38b9662714af03d06aeced",
+  "qaTree": "d22b0b9d61fd4953389fa3547af28027e7afe1ee33f23390ff34ce18e079fab3",
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "official118SectionLayoutGapMs": [
+    897,
+    790,
+    1183,
+    992,
+    947
+  ],
+  "officialRejectRun": 3,
+  "officialLimitMs": 1000,
+  "method": "Independent 118-section current QA layout with main loop timestamps, browser Long Animation Frame attribution, progress/result messages, and separate timing for post-completion QA CDP readback. The first control also recorded Chromium devtools.timeline. All numbers are diagnostic single executions under shared host load; these observations do not replace G10.",
+  "fullTraceOutputSha256": "f86113dc1109b325464c3f17b2881b29d14c56ccd0deba3c8e28e10d363bfe92",
+  "fullTraceCriticalFrame": {
+    "runTaskMs": 2529.397,
+    "updateLayoutTreeMs": 1198.528,
+    "layoutMs": 1005.325,
+    "dirtyObjects": 23720,
+    "phase": "After print result and before mounted pages became responsive. No after-completion CDP read during the blocking interval."
+  },
+  "controlTrace": {
+    "maxGapMs": 2580,
+    "resultToReadyObservedMs": 2566,
+    "readyToCompletedCdpReadMs": 675,
+    "flattenedBytes": 2195536
+  },
+  "controlLight": {
+    "maxGapMs": 3333,
+    "resultToReadyObservedMs": 3326,
+    "readyToCompletedCdpReadMs": 516,
+    "flattenedBytes": 2195536
+  },
+  "pilotLight": {
+    "maxGapMs": 1562,
+    "resultToReadyObservedMs": 427,
+    "readyToCompletedCdpReadMs": 732,
+    "flattenedBytes": 2195536
+  },
+  "comparison": {
+    "201PageFiles": 2,
+    "pdfExtractedWords": 68384,
+    "pdfTextBytes": 678916,
+    "pdfTextSha256": "31a506346d32aaab5425c4e5bb26b7ef86e340fa811c09f5b192ad6ad5ebb852",
+    "allPageSizesWordStringsAndBBoxesSha256": "234d57fd54d4168fd7b540333d934bd16f4b95dbc56e4b220eefde2a61929fea",
+    "pageMarkersAndTextsSha256": "c1accfcce69034cbce9b5890949e3e0d64181c3aa5d890b82726c983cdce8846",
+    "screenGeometry": "100%: exact. At 520/320px width, corresponding sheet dimensions differed by <=0.02px and aggregate scroll height by 2/4px across all 201 sheets. Hash anchors, pointer hit tests and terminal sentinel passed."
+  },
+  "pilotImplementation": "Screen-only viewport geometry and a transform of the entire verified fixed-size stack. Scroll extent is explicitly scaled. A small native production regression exercises the 30% scale floor, actual link destination, terminal content, 100% scale and 3 intermediate sizes. Candidate e3123530 does not include the pilot.",
+  "known": "Synthetic 13-page pilot regression above covered 5 widths. Independent detailed comparator used 3 widths on the entire 201-page source. PDF source, geometry and texts verified on both QA PDFs. Firefox/WebKit production viewer regression was not run in this diagnostic.",
+  "hiddenPanel": {
+    "method": "Hide the mounted pane in a capture listener at the verified print-result message; observe actual clientWidth 0 at fit initialization, reveal the pane, exercise the real link and resize from 100% down to the 30% scale floor.",
+    "result": "production-hidden-result.json",
+    "pass": true,
+    "viewportsPx": [
+      1100,
+      520,
+      320,
+      240,
+      200
+    ]
+  },
+  "scratchFiles": {
+    "control.pdf": {
+      "bytes": 1695067,
+      "sha256": "97725bae516528bdccf6c9511a1e4f7ccafde67e47eab3523dc3748d1e26982c"
+    },
+    "pilot.pdf": {
+      "bytes": 1695067,
+      "sha256": "c32d58c315259e16d8d34e0c2a801ff38963191e83707decd91a67e92ff6b257"
+    },
+    "fit-pages.ts": {
+      "bytes": 1738,
+      "sha256": "69654463b826a6ff7827e95cdf2b109dad55598c051df85af016b337669f7a0d"
+    },
+    "viewer-scale.mjs": {
+      "bytes": 4887,
+      "sha256": "e27de27afd1b425c85e1c45f043773dfd5aa13bc2db67405e3afdec0f06b7cb1"
+    },
+    "trace.mjs": {
+      "bytes": 3502,
+      "sha256": "2e2ccae30ba16844e675746006f1a854f7cb72e74e71d2f99471d7fa62757578"
+    },
+    "geometry.mjs": {
+      "bytes": 3603,
+      "sha256": "db64dd5add2deb3a22241709ab0d3fa7fbd678d8426a82a91058b02b9b91fe48"
+    },
+    "profile.json": {
+      "bytes": 44766374,
+      "sha256": "f86113dc1109b325464c3f17b2881b29d14c56ccd0deba3c8e28e10d363bfe92"
+    }
+  }
+}

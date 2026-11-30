@@ -1,0 +1,6 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> paperforma@3.0.0-rc.13 sbom
+> node scripts/sbom.mjs
+
+{"total":439,"runtime":256,"unknownLicense":0}

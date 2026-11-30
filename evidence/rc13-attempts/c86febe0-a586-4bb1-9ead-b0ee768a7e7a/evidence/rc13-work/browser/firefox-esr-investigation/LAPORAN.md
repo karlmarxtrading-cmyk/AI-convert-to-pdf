@@ -1,0 +1,10 @@
+# Teks PDF Firefox ESR 153.7.0
+
+Pada kontrol trigonometri, glyph tanda sama dengan tampak di posisi yang sesuai pada cetak Chromium, Firefox ESR dan percobaan CSS. Hasil Poppler berbeda. Pada cetak ESR, tanda sama dengan dalam prosa menjadi U+FFFD. PyMuPDF juga gagal memulihkan tanda yang sama. Berkas PDF tabel dari Firefox ESR mempunyai *ToUnicode* yang secara eksplisit memetakan kode glyph ke U+FFFD. Ini memengaruhi pencarian, penyalinan, dan pemrosesan teks PDF.
+
+- **Dokumen HTML minimal.** Kontrol independen tidak menggunakan aplikasi. Dengan font sans-serif sistem (OpenAISans) dan Inter WOFF2 lokal, mode angka tabel menghasilkan U+FFFD. Tanda hubung di antara dua kata huruf kapital juga terpengaruh dalam mode angka biasa.
+- **Paginasi dalam Firefox.** Firefox ESR menjalankan editor dan menyelesaikan paginasi fixture trigonometri, sebanyak tiga halaman. Oracle konten pada PDF yang kemudian dicetak di Firefox gagal pada halaman 2 dan 3.
+- **Percobaan CSS, terpisah dari kandidat.** Menonaktifkan variasi angka/huruf kapital dan ligatur opsional hanya untuk cetak Firefox memperbaiki seluruh perbandingan prosa dan sel pada fixture trigonometri. Pada sampel dokumen campuran, aturan serupa memulihkan angka tabel tetapi PDF untuk grapheme 👩‍💻 masih menghasilkan U+FFFD. Mematikan ligatur wajib menghasilkan dua piktogram terpisah dan meniadakan ZWJ. Percobaan ini tidak diterapkan pada produk.
+- **Batas kesimpulan.** Masalah terukur pada mesin cetak PDF Firefox ESR 153.7.0 di Linux. Hasil pembanding pada Firefox 161 tercatat terpisah. Pemeriksa tetap memperlakukan perubahan karakter sebagai kegagalan.
+
+`native-layout.json` mencatat pembuktian menggunakan layout Firefox dan oracle asli per halaman. `results.json` berisi pengujian kontrol font dan eksperimen lintas fixture terhadap fragmen DOM dari HTML datar. Uji eksperimen memakai mode pengecualian kategori glyph yang sudah ada pada oracle untuk membandingkan pola kegagalan. Hasilnya bukan pengganti gerbang rilis. Dua PDF `native-*.pdf` hanya digunakan untuk mendiagnosis Firefox ESR. Nilai alternatif dalam `run.log` dan `emoji.log` adalah teks aktual hasil ekstraksi.

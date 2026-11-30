@@ -1,0 +1,65 @@
+{
+  "candidateSha256": "ec9b5bb2a41f6001d5bb4d88c2f60c27754b9f1fd5f7195f46c5b8aa8158b34b",
+  "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+  "environment": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "checkedAtUtc": "2026-11-29T20:57:40.566695+00:00",
+  "runtimeWebKitGTK": "2.54.3",
+  "driverHelpExit": 0,
+  "westonVersion": "weston 14.0.2",
+  "inheritedDisplay": null,
+  "inheritedWaylandDisplay": null,
+  "waylandHeadless": {
+    "command": [
+      "/workspace/scratch/a43bde8b2f56/work/wayland-check/distro/usr/bin/weston",
+      "--backend=headless",
+      "--renderer=pixman",
+      "--shell=kiosk",
+      "--socket=pf-local14",
+      "--no-config",
+      "--width=1366",
+      "--height=900"
+    ],
+    "exitCode": 1,
+    "started": "2026-11-29T20:57:39.774982+00:00",
+    "aliveAtTimeout": false,
+    "output": "Date: 2026-11-30 +07\n[03:57:39.839] weston 14.0.2\n               https://wayland.freedesktop.org\n               Bug reports to: https://gitlab.freedesktop.org/wayland/weston/issues/\n               Build: 14.0.2\n[03:57:39.839] Command line: /workspace/scratch/a43bde8b2f56/work/wayland-check/distro/usr/bin/weston --backend=headless --renderer=pixman --shell=kiosk --socket=pf-local14 --no-config --width=1366 --height=900\n[03:57:39.839] OS: Linux, 6.18.57, #1 SMP Tue Oct 20 21:56:04 UTC 2026, x86_64\n[03:57:39.839] Flight recorder: enabled\n[03:57:39.839] Starting with no config file.\n[03:57:39.840] Output repaint window is 7 ms maximum.\n[03:57:39.840] Loading module '/workspace/scratch/a43bde8b2f56/work/wayland-check/distro/usr/lib/x86_64-linux-gnu/libweston-14/headless-backend.so'\n[03:57:39.946] Using Pixman renderer\n[03:57:39.947] Registered plugin API 'weston_windowed_output_api_headless_v2' of size 16\n[03:57:39.947] Color manager: no-op\n                 protocol support: no\n[03:57:39.947] Output 'headless' attempts EOTF mode SDR and colorimetry mode default.\n[03:57:39.947] Output 'headless' using color profile: stock sRGB color profile\n[03:57:39.947] Output 'headless' enabled with head(s) headless\n[03:57:39.947] Compositor capabilities:\n               arbitrary surface rotation: yes\n               screen capture uses y-flip: no\n               cursor planes: no\n               arbitrary resolutions: no\n               view mask clipping: yes\n               explicit sync: no\n               color operations: no\n               presentation clock: CLOCK_MONOTONIC_RAW, id 4\n               presentation clock resolution: 0.000000001 s\n[03:57:39.947] fatal: failed to add socket: No such file or directory"
+  },
+  "xvfb": {
+    "command": [
+      "/workspace/scratch/a43bde8b2f56/work/browser-install/distro/usr/bin/Xvfb",
+      ":219",
+      "-screen",
+      "0",
+      "1366x900x24"
+    ],
+    "exitCode": 1,
+    "started": "2026-11-29T20:57:39.954822+00:00",
+    "aliveAtTimeout": false,
+    "output": "_XSERVTransSocketOpenCOTSServer: Unable to open socket for local\n_XSERVTransOpen: transport open failed for local/a0b5938110f5:219\n_XSERVTransMakeAllCOTSServerListeners: failed to open listener for local\n_XSERVTransSocketOpenCOTSServer: Unable to open socket for unix\n_XSERVTransOpen: transport open failed for unix/a0b5938110f5:219\n_XSERVTransMakeAllCOTSServerListeners: failed to open listener for unix\n(EE) \nFatal server error:\n(EE) Cannot establish any listening sockets - Make sure an X server isn't already running(EE)"
+  },
+  "miniBrowserOnCurrentDisplay": {
+    "command": [
+      "/workspace/scratch/a43bde8b2f56/work/browser-install/distro/usr/lib/x86_64-linux-gnu/webkit2gtk-4.1/MiniBrowser",
+      "--version"
+    ],
+    "exitCode": 1,
+    "started": "2026-11-29T20:57:39.968052+00:00",
+    "aliveAtTimeout": false,
+    "output": "(MiniBrowser:23): Gtk-WARNING **: 03:57:40.552: cannot open display:"
+  },
+  "localTransport": {
+    "created": false,
+    "step": "socket(AF_UNIX, SOCK_STREAM)",
+    "errno": 1,
+    "message": "Operation not permitted"
+  },
+  "browserSessionStarted": false,
+  "productionUIAssertionsExecuted": 0,
+  "targetAvailability": {
+    "Windows native": "NOT_AVAILABLE — current host is Linux; no Windows machine or native UI session connected",
+    "macOS native Safari": "NOT_AVAILABLE — current host is Linux; no macOS machine or native Safari session connected"
+  },
+  "status": "BLOCKED",
+  "rawLog": "evidence/local14/platform/webkit-display.log",
+  "rawSha256": "04aa8243f2104a11d837533c852c29bd9a679c92f1f718b0c9f5a0700febdd45"
+}

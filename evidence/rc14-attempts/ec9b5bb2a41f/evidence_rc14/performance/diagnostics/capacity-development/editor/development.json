@@ -1,0 +1,847 @@
+{
+  "scope": "Private development diagnostic on Linux; official acceptance is reported separately",
+  "browser": "Debian HeadlessChrome/156.0.8078.108",
+  "cpuAffinity": "6-8",
+  "controller": "Puppeteer / CDP",
+  "previousFrozenCandidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+  "scratchBaseTreeSha256": "ac1ffdad44aaeb7bf2635507aec444d9441c740fe01e2c8775865b94935ecf4f",
+  "scratchVariantTreeSha256": "cfe8b062e9aaa7173bcfd35b6b859317544464a28ec6a8c4e23e87a91bd56894",
+  "treeHashFormat": "SHA256 of sorted relative UTF-8 file path + NUL + hexadecimal SHA256(file) + LF for each regular file",
+  "variantDiff": [
+    "assets/main-Btgj3ruv.css",
+    "offline-inventory.json",
+    "sw.js"
+  ],
+  "registeredCss": [
+    {
+      "file": "assets/main-Btgj3ruv.css",
+      "controlSha256": "fbdab9833a64af1706bafe89029ea3a4b9a2a2f78b3f431656a882a18acae2a6",
+      "preparedSha256": "1bc8371151da3fda4a6a4b2bd2ca5952d4271b30eb7b8376492c87e0b539ec7c"
+    }
+  ],
+  "sourceAdmissionOnly": [
+    {
+      "variant": "A",
+      "sourceHash": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+      "htmlHash": "7155ec4e82efd707870c99aaa60e3747c6024b1acf85837d5ac2cfefc47e31c1",
+      "blocks": 5902,
+      "issues": [],
+      "input": 69,
+      "preview": 6527,
+      "peak": 697,
+      "reeditMs": 5968,
+      "reeditPeak": 1109,
+      "traceDominantGap": {
+        "startMs": 81,
+        "durationMs": 697,
+        "events": [
+          [
+            "setter-start",
+            168
+          ],
+          [
+            "setter-end",
+            185
+          ],
+          [
+            "input-start",
+            186
+          ],
+          [
+            "input-end",
+            254
+          ]
+        ]
+      },
+      "reeditDominantGap": {
+        "startMs": 13,
+        "durationMs": 1109,
+        "events": [
+          [
+            "setter-start",
+            143
+          ],
+          [
+            "setter-end",
+            246
+          ],
+          [
+            "input-start",
+            246
+          ],
+          [
+            "input-end",
+            346
+          ]
+        ]
+      }
+    },
+    {
+      "variant": "B",
+      "sourceHash": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+      "htmlHash": "7155ec4e82efd707870c99aaa60e3747c6024b1acf85837d5ac2cfefc47e31c1",
+      "blocks": 5902,
+      "issues": [],
+      "input": 34,
+      "preview": 5930,
+      "peak": 747,
+      "reeditMs": 5772,
+      "reeditPeak": 1059,
+      "traceDominantGap": {
+        "startMs": 66,
+        "durationMs": 747,
+        "events": [
+          [
+            "setter-start",
+            169
+          ],
+          [
+            "setter-end",
+            187
+          ],
+          [
+            "input-start",
+            187
+          ],
+          [
+            "input-end",
+            221
+          ]
+        ]
+      },
+      "reeditDominantGap": {
+        "startMs": 0,
+        "durationMs": 1058,
+        "events": [
+          [
+            "setter-start",
+            6
+          ],
+          [
+            "setter-end",
+            46
+          ],
+          [
+            "input-start",
+            46
+          ],
+          [
+            "input-end",
+            183
+          ]
+        ]
+      }
+    },
+    {
+      "variant": "B",
+      "sourceHash": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+      "htmlHash": "7155ec4e82efd707870c99aaa60e3747c6024b1acf85837d5ac2cfefc47e31c1",
+      "blocks": 5902,
+      "issues": [],
+      "input": 44,
+      "preview": 5946,
+      "peak": 1039,
+      "reeditMs": 6562,
+      "reeditPeak": 895,
+      "traceDominantGap": {
+        "startMs": 68,
+        "durationMs": 1039,
+        "events": [
+          [
+            "setter-start",
+            479
+          ],
+          [
+            "setter-end",
+            558
+          ],
+          [
+            "input-start",
+            561
+          ],
+          [
+            "input-end",
+            605
+          ]
+        ]
+      },
+      "reeditDominantGap": {
+        "startMs": 0,
+        "durationMs": 895,
+        "events": [
+          [
+            "setter-start",
+            4
+          ],
+          [
+            "setter-end",
+            44
+          ],
+          [
+            "input-start",
+            44
+          ],
+          [
+            "input-end",
+            82
+          ]
+        ]
+      }
+    },
+    {
+      "variant": "A",
+      "sourceHash": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+      "htmlHash": "7155ec4e82efd707870c99aaa60e3747c6024b1acf85837d5ac2cfefc47e31c1",
+      "blocks": 5902,
+      "issues": [],
+      "input": 67,
+      "preview": 6009,
+      "peak": 657,
+      "reeditMs": 6758,
+      "reeditPeak": 874,
+      "traceDominantGap": {
+        "startMs": 65,
+        "durationMs": 657,
+        "events": [
+          [
+            "setter-start",
+            143
+          ],
+          [
+            "setter-end",
+            159
+          ],
+          [
+            "input-start",
+            159
+          ],
+          [
+            "input-end",
+            226
+          ]
+        ]
+      },
+      "reeditDominantGap": {
+        "startMs": 0,
+        "durationMs": 874,
+        "events": [
+          [
+            "setter-start",
+            9
+          ],
+          [
+            "setter-end",
+            46
+          ],
+          [
+            "input-start",
+            46
+          ],
+          [
+            "input-end",
+            121
+          ]
+        ]
+      }
+    }
+  ],
+  "emptyFieldComparison": [
+    {
+      "variant": "B",
+      "sourceHash": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+      "htmlHash": "7155ec4e82efd707870c99aaa60e3747c6024b1acf85837d5ac2cfefc47e31c1",
+      "blocks": 5902,
+      "issues": [],
+      "input": 33,
+      "preview": 6088,
+      "peak": 1135,
+      "reeditMs": 5665,
+      "reeditPeak": 942,
+      "traceDominantGap": {
+        "startMs": 162,
+        "durationMs": 1135,
+        "events": [
+          [
+            "focus-start",
+            474
+          ],
+          [
+            "focus-end",
+            476
+          ],
+          [
+            "setter-start",
+            476
+          ],
+          [
+            "setter-end",
+            491
+          ],
+          [
+            "input-start",
+            491
+          ],
+          [
+            "getter-start",
+            491
+          ],
+          [
+            "getter-end",
+            491
+          ],
+          [
+            "input-end",
+            524
+          ]
+        ]
+      },
+      "reeditDominantGap": {
+        "startMs": 0,
+        "durationMs": 942,
+        "events": [
+          [
+            "getter-start",
+            4
+          ],
+          [
+            "getter-end",
+            4
+          ],
+          [
+            "setter-start",
+            4
+          ],
+          [
+            "setter-end",
+            46
+          ],
+          [
+            "input-start",
+            46
+          ],
+          [
+            "getter-start",
+            46
+          ],
+          [
+            "getter-end",
+            47
+          ],
+          [
+            "input-end",
+            82
+          ]
+        ]
+      }
+    },
+    {
+      "variant": "H",
+      "sourceHash": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+      "htmlHash": "7155ec4e82efd707870c99aaa60e3747c6024b1acf85837d5ac2cfefc47e31c1",
+      "blocks": 5902,
+      "issues": [],
+      "input": 51,
+      "preview": 6139,
+      "peak": 671,
+      "reeditMs": 6268,
+      "reeditPeak": 824,
+      "traceDominantGap": {
+        "startMs": 69,
+        "durationMs": 670,
+        "events": [
+          [
+            "focus-start",
+            149
+          ],
+          [
+            "focus-end",
+            150
+          ],
+          [
+            "setter-start",
+            150
+          ],
+          [
+            "setter-end",
+            166
+          ],
+          [
+            "input-start",
+            167
+          ],
+          [
+            "getter-start",
+            167
+          ],
+          [
+            "getter-end",
+            167
+          ],
+          [
+            "input-end",
+            218
+          ]
+        ]
+      },
+      "reeditDominantGap": {
+        "startMs": 0,
+        "durationMs": 824,
+        "events": [
+          [
+            "getter-start",
+            7
+          ],
+          [
+            "getter-end",
+            7
+          ],
+          [
+            "setter-start",
+            7
+          ],
+          [
+            "setter-end",
+            44
+          ],
+          [
+            "input-start",
+            44
+          ],
+          [
+            "getter-start",
+            44
+          ],
+          [
+            "getter-end",
+            44
+          ],
+          [
+            "input-end",
+            78
+          ]
+        ]
+      }
+    },
+    {
+      "variant": "H",
+      "sourceHash": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+      "htmlHash": "7155ec4e82efd707870c99aaa60e3747c6024b1acf85837d5ac2cfefc47e31c1",
+      "blocks": 5902,
+      "issues": [],
+      "input": 34,
+      "preview": 5534,
+      "peak": 812,
+      "reeditMs": 5508,
+      "reeditPeak": 493,
+      "traceDominantGap": {
+        "startMs": 49,
+        "durationMs": 812,
+        "events": [
+          [
+            "focus-start",
+            131
+          ],
+          [
+            "focus-end",
+            133
+          ],
+          [
+            "setter-start",
+            133
+          ],
+          [
+            "setter-end",
+            151
+          ],
+          [
+            "input-start",
+            151
+          ],
+          [
+            "getter-start",
+            152
+          ],
+          [
+            "getter-end",
+            152
+          ],
+          [
+            "input-end",
+            186
+          ]
+        ]
+      },
+      "reeditDominantGap": {
+        "startMs": 1,
+        "durationMs": 493,
+        "events": [
+          [
+            "getter-start",
+            8
+          ],
+          [
+            "getter-end",
+            8
+          ],
+          [
+            "setter-start",
+            8
+          ],
+          [
+            "setter-end",
+            46
+          ],
+          [
+            "input-start",
+            46
+          ],
+          [
+            "getter-start",
+            46
+          ],
+          [
+            "getter-end",
+            46
+          ],
+          [
+            "input-end",
+            78
+          ]
+        ]
+      }
+    },
+    {
+      "variant": "B",
+      "sourceHash": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+      "htmlHash": "7155ec4e82efd707870c99aaa60e3747c6024b1acf85837d5ac2cfefc47e31c1",
+      "blocks": 5902,
+      "issues": [],
+      "input": 44,
+      "preview": 6399,
+      "peak": 1039,
+      "reeditMs": 6561,
+      "reeditPeak": 647,
+      "traceDominantGap": {
+        "startMs": 48,
+        "durationMs": 1039,
+        "events": [
+          [
+            "focus-start",
+            127
+          ],
+          [
+            "focus-end",
+            128
+          ],
+          [
+            "setter-start",
+            128
+          ],
+          [
+            "setter-end",
+            144
+          ],
+          [
+            "input-start",
+            144
+          ],
+          [
+            "getter-start",
+            144
+          ],
+          [
+            "getter-end",
+            145
+          ],
+          [
+            "input-end",
+            188
+          ]
+        ]
+      },
+      "reeditDominantGap": {
+        "startMs": 0,
+        "durationMs": 647,
+        "events": [
+          [
+            "getter-start",
+            6
+          ],
+          [
+            "getter-end",
+            6
+          ],
+          [
+            "setter-start",
+            6
+          ],
+          [
+            "setter-end",
+            47
+          ],
+          [
+            "input-start",
+            47
+          ],
+          [
+            "getter-start",
+            48
+          ],
+          [
+            "getter-end",
+            48
+          ],
+          [
+            "input-end",
+            85
+          ]
+        ]
+      }
+    }
+  ],
+  "originalFullPhysicalRound": {
+    "runId": "d4a5f2e0-056e-4b54-8f94-8801e02d653e",
+    "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+    "scope": "590-section recorded preview and timed CDP main target heap response; exact heartbeat start is not recorded",
+    "rows": [
+      {
+        "rep": 1,
+        "previewMs": 5753,
+        "uiGap": {
+          "preview": 1046,
+          "layout": 897,
+          "pdf": 385,
+          "reedit": 795,
+          "cancel": 1213
+        },
+        "jsLongTask": {
+          "preview": {
+            "count": 5,
+            "maxMs": 666
+          },
+          "layout": {
+            "count": 114,
+            "maxMs": 407
+          }
+        },
+        "mainFinishMs": 584,
+        "largestPreviewCommandPauses": [
+          {
+            "tMs": 1083,
+            "requestedMs": 211,
+            "bytes": 8387852,
+            "blockedMs": 872
+          },
+          {
+            "tMs": 5175,
+            "requestedMs": 4566,
+            "bytes": 52880212,
+            "blockedMs": 609
+          },
+          {
+            "tMs": 5427,
+            "requestedMs": 5375,
+            "bytes": 57919408,
+            "blockedMs": 52
+          }
+        ]
+      },
+      {
+        "rep": 2,
+        "previewMs": 6112,
+        "uiGap": {
+          "preview": 1175,
+          "layout": 786,
+          "pdf": 344,
+          "reedit": 918,
+          "cancel": 1292
+        },
+        "jsLongTask": {
+          "preview": {
+            "count": 5,
+            "maxMs": 512
+          },
+          "layout": {
+            "count": 132,
+            "maxMs": 430
+          }
+        },
+        "mainFinishMs": 239,
+        "largestPreviewCommandPauses": [
+          {
+            "tMs": 1236,
+            "requestedMs": 206,
+            "bytes": 12237612,
+            "blockedMs": 1030
+          },
+          {
+            "tMs": 6020,
+            "requestedMs": 5706,
+            "bytes": 67458380,
+            "blockedMs": 314
+          },
+          {
+            "tMs": 5286,
+            "requestedMs": 4982,
+            "bytes": 47863372,
+            "blockedMs": 304
+          }
+        ]
+      },
+      {
+        "rep": 3,
+        "previewMs": 6144,
+        "uiGap": {
+          "preview": 1279,
+          "layout": 1003,
+          "pdf": 404,
+          "reedit": 865,
+          "cancel": 1627
+        },
+        "jsLongTask": {
+          "preview": {
+            "count": 6,
+            "maxMs": 768
+          },
+          "layout": {
+            "count": 168,
+            "maxMs": 448
+          }
+        },
+        "mainFinishMs": 232,
+        "largestPreviewCommandPauses": [
+          {
+            "tMs": 1364,
+            "requestedMs": 240,
+            "bytes": 12619096,
+            "blockedMs": 1124
+          },
+          {
+            "tMs": 5852,
+            "requestedMs": 5527,
+            "bytes": 78123396,
+            "blockedMs": 325
+          },
+          {
+            "tMs": 5324,
+            "requestedMs": 5114,
+            "bytes": 48173624,
+            "blockedMs": 210
+          }
+        ]
+      },
+      {
+        "rep": 4,
+        "previewMs": 5384,
+        "uiGap": {
+          "preview": 677,
+          "layout": 852,
+          "pdf": 558,
+          "reedit": 1608,
+          "cancel": 1375
+        },
+        "jsLongTask": {
+          "preview": {
+            "count": 6,
+            "maxMs": 578
+          },
+          "layout": {
+            "count": 139,
+            "maxMs": 472
+          }
+        },
+        "mainFinishMs": 245,
+        "largestPreviewCommandPauses": [
+          {
+            "tMs": 730,
+            "requestedMs": 202,
+            "bytes": 12821844,
+            "blockedMs": 528
+          },
+          {
+            "tMs": 4725,
+            "requestedMs": 4327,
+            "bytes": 48378316,
+            "blockedMs": 398
+          },
+          {
+            "tMs": 5187,
+            "requestedMs": 5136,
+            "bytes": 68923612,
+            "blockedMs": 51
+          }
+        ]
+      },
+      {
+        "rep": 5,
+        "previewMs": 6751,
+        "uiGap": {
+          "preview": 647,
+          "layout": 781,
+          "pdf": 377,
+          "reedit": 810,
+          "cancel": 2053
+        },
+        "jsLongTask": {
+          "preview": {
+            "count": 7,
+            "maxMs": 478
+          },
+          "layout": {
+            "count": 182,
+            "maxMs": 579
+          }
+        },
+        "mainFinishMs": 374,
+        "largestPreviewCommandPauses": [
+          {
+            "tMs": 712,
+            "requestedMs": 202,
+            "bytes": 12872576,
+            "blockedMs": 510
+          },
+          {
+            "tMs": 6026,
+            "requestedMs": 5583,
+            "bytes": 47938556,
+            "blockedMs": 443
+          },
+          {
+            "tMs": 4721,
+            "requestedMs": 4602,
+            "bytes": 19009704,
+            "blockedMs": 119
+          }
+        ]
+      }
+    ]
+  },
+  "offlineCssRegistration": {
+    "control": {
+      "releaseId": "a63abd02685fdbe623fa97f04158b5a6466803bec5cc40ce3701ef28586c8388",
+      "entries": 183,
+      "registeredSourceCss": {
+        "path": "/assets/main-Btgj3ruv.css",
+        "bytes": 24387,
+        "sha256": "fbdab9833a64af1706bafe89029ea3a4b9a2a2f78b3f431656a882a18acae2a6"
+      }
+    },
+    "prepared": {
+      "releaseId": "c0e5b93401a376d7c4921448eacbe02dd7d541991ff01df37a585b8e470411b6",
+      "entries": 184,
+      "registeredSourceCss": {
+        "path": "/assets/main-Btgj3ruv.css",
+        "bytes": 24436,
+        "sha256": "1bc8371151da3fda4a6a4b2bd2ca5952d4271b30eb7b8376492c87e0b539ec7c"
+      }
+    }
+  },
+  "finalSelector": {
+    "rule": ":is(#main-ws:has(#empty-state:not([hidden])) #editor),#editor.long-source",
+    "equivalence": "The BHHB timings used the unwrapped relational selector. The final selector preserves the same native matched states, fonts, box geometry, scrolling and editing at both viewports and keeps the original large-field arm when a test pseudo is unavailable.",
+    "sourcePatchSha256": "50f6d93b0760b491d42704bdee6b30a6e8a12fe6cfb7c4db7c6cf23a19682f62",
+    "scratchVariantTreeSha256": "542f3b67375975caef4eccf66976df829ca221dd93e227b362dcc89c22d3ccee",
+    "offlineReleaseId": "e9ef926a817c19c9a7d0af97dfbe8f48d63b8b88422995a9fc26a49224f71c1a",
+    "rawParitySha256": "89b0383898dba9f3f7eb9a780ffc73c63480a39055644d69cf07f2b7e064361d"
+  }
+}

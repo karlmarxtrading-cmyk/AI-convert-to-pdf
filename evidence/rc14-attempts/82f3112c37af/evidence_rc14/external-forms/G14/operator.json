@@ -1,0 +1,23 @@
+{
+  "gate": "G14",
+  "runId": "24344e55-035d-4551-ab0d-cf349242bda8",
+  "candidateSha256": "82f3112c37af51895d143d2906f697b7e2d44a1d696af61edfcfd2813b3bf70a",
+  "distTreeSha256": "a5a1b51743ed74706d0837749be4d81b94629c36d09a5dbb32076eba3064f54f",
+  "operator": "",
+  "observedAt": "",
+  "platform": "",
+  "browser": "",
+  "screenReader": "",
+  "notes": {
+    "projectRoundTrip": "",
+    "rawSource": "",
+    "undoRedo": "",
+    "quotaRecovery": "",
+    "twoTabs": "",
+    "reload": "",
+    "deleteData": "",
+    "keyboardFocus": "",
+    "zoom360": "",
+    "screenReader": ""
+  }
+}

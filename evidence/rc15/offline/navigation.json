@@ -1,0 +1,182 @@
+[
+  {
+    "name": "headings-on",
+    "sha256": "20c1381a43201f0eabce643d77369c10c4834aac6ddb61d9b5d0b7b8952af784",
+    "sourceBlocks": 438,
+    "tables": 1,
+    "anchors": 220,
+    "valid": 220,
+    "firstAnchorNavigates": true,
+    "selectionReadable": true,
+    "noScript": true,
+    "fonts": [
+      [
+        "Inter",
+        "loaded"
+      ],
+      [
+        "Inter",
+        "loaded"
+      ],
+      [
+        "Inter",
+        "loaded"
+      ]
+    ],
+    "lastBlockId": "b-c99db135",
+    "requests": [],
+    "pass": true
+  },
+  {
+    "name": "long-table-off",
+    "sha256": "46793807d23d55ff24fe6db85fea3cdb24369d4e0ecc513cd4cae62fcdc5a40f",
+    "sourceBlocks": 2,
+    "tables": 1,
+    "anchors": 1,
+    "valid": 1,
+    "firstAnchorNavigates": true,
+    "selectionReadable": true,
+    "noScript": true,
+    "fonts": [
+      [
+        "Inter",
+        "loaded"
+      ],
+      [
+        "Inter",
+        "loaded"
+      ],
+      [
+        "Inter",
+        "loaded"
+      ]
+    ],
+    "lastBlockId": "b-1d118db1",
+    "requests": [],
+    "pass": true
+  },
+  {
+    "name": "paragraphs-off",
+    "sha256": "768a76cb7c22a735cc81e45e336d55e996f50cd2e8a1e65c0178912a585dab44",
+    "sourceBlocks": 1092,
+    "tables": 1,
+    "anchors": 1,
+    "valid": 1,
+    "firstAnchorNavigates": true,
+    "selectionReadable": true,
+    "noScript": true,
+    "fonts": [
+      [
+        "Inter",
+        "loaded"
+      ],
+      [
+        "Inter",
+        "loaded"
+      ],
+      [
+        "Inter",
+        "loaded"
+      ]
+    ],
+    "lastBlockId": "b-1a32d2bd",
+    "requests": [],
+    "pass": true
+  },
+  {
+    "name": "paragraphs-on",
+    "sha256": "f9e0805b0052a68fbc9c8cf073d7d4a085a64df01aa80efceed837cd242debc4",
+    "sourceBlocks": 1092,
+    "tables": 1,
+    "anchors": 1,
+    "valid": 1,
+    "firstAnchorNavigates": true,
+    "selectionReadable": true,
+    "noScript": true,
+    "fonts": [
+      [
+        "Inter",
+        "loaded"
+      ],
+      [
+        "Inter",
+        "loaded"
+      ],
+      [
+        "Inter",
+        "loaded"
+      ]
+    ],
+    "lastBlockId": "b-1a32d2bd",
+    "requests": [],
+    "pass": true
+  },
+  {
+    "name": "single-paragraph-off",
+    "sha256": "103ead0d74fbe69e6c428dba6fa1946dbb0e16e17014cce15c14f704f36c5770",
+    "sourceBlocks": 3,
+    "tables": 1,
+    "anchors": 1,
+    "valid": 1,
+    "firstAnchorNavigates": true,
+    "selectionReadable": true,
+    "noScript": true,
+    "fonts": [
+      [
+        "Inter",
+        "loaded"
+      ],
+      [
+        "Inter",
+        "loaded"
+      ],
+      [
+        "Inter",
+        "loaded"
+      ]
+    ],
+    "lastBlockId": "b-f77534cf",
+    "requests": [],
+    "pass": true
+  },
+  {
+    "name": "private-original",
+    "sha256": "36078d7930f02e5ed8084d3405a20d75d131746f4363e871bc618445d2ba5c0a",
+    "sourceBlocks": 31073,
+    "tables": 1,
+    "anchors": 32,
+    "valid": 32,
+    "firstAnchorNavigates": true,
+    "selectionReadable": true,
+    "noScript": true,
+    "fonts": [
+      [
+        "Inter",
+        "loaded"
+      ],
+      [
+        "Inter",
+        "loaded"
+      ],
+      [
+        "Inter",
+        "loaded"
+      ],
+      [
+        "Inter",
+        "loaded"
+      ],
+      [
+        "KaTeX_Main",
+        "loaded"
+      ],
+      [
+        "Noto Emoji",
+        "loaded"
+      ]
+    ],
+    "lastBlockId": "b-3e1ff4df-4",
+    "requests": [],
+    "pass": true
+  }
+]

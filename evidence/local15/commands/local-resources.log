@@ -1,0 +1,10 @@
+PASS local-csp-and-controls
+PASS unresolved-diagram-and-image
+PASS user-supplied-local-copy
+PASS html-standalone
+PASS html-zip
+PASS html-publication
+PASS print
+PASS print-book
+PASS legacy-project
+PASS request-observation

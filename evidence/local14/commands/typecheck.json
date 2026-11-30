@@ -1,0 +1,20 @@
+{
+  "job": "typecheck",
+  "version": "3.0.0-rc.14",
+  "profile": "production",
+  "candidateSha256": "7d6a041fb3e7260e7bbee39d3b2c7c3f2194ec99441f9fc8031cb90b484445c5",
+  "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+  "identityUnchanged": true,
+  "started": "2026-11-29T21:18:23.758422+00:00",
+  "finished": "2026-11-29T21:18:29.100708+00:00",
+  "seconds": 5.342,
+  "command": [
+    "npm",
+    "run",
+    "typecheck"
+  ],
+  "exitCode": 0,
+  "log": "evidence/local14/commands/typecheck.log",
+  "logSha256": "8f6ead7aba081c805ba70b3b2348954208346cd31c897bcda4214aa1a0f3b03e",
+  "environment": "Linux \u00b7 Node v24.22.3"
+}

@@ -1,0 +1,311 @@
+{
+  "candidateSha256": "e3123530e0ad6dd0112e5585fd444030777cb2cddd38b9662714af03d06aeced",
+  "distTreeSha256": "8867a1317bff93a913536c90c12da76afc01aad179a44a5976b5a14eed3b5988",
+  "inputSha256": "d9cc59cb996b5f77ae966e02941324b9d590c69fb3c1a22b90806ef412f212e7",
+  "markdownAppendixSha256": "35333e87440aafcabeed4573c13bf881a88916886ca858327a3c287c53ffddab",
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "method": "Public HTML import and Markdown editing using the production UI, preview, offline HTML and actual Chromium print paths. System Save dialog is qualified separately.",
+  "results": [
+    {
+      "mode": "html-standalone",
+      "output": {
+        "code": [
+          "\n\tCLIP-CODE  \n\n",
+          "\n\nMD-CODE  \n\n\tend\n"
+        ],
+        "lines": [
+          [
+            "First line{br}{equation}{br}Last line",
+            " x ",
+            false
+          ],
+          [
+            "Path C:\\Math{br}{equation}{br}Next\\step",
+            "`y`",
+            false
+          ],
+          [
+            "Third line{br}{equation}{br}Final line",
+            "z",
+            false
+          ]
+        ],
+        "tables": [
+          [
+            "Sales",
+            [
+              [
+                [
+                  "TH",
+                  "Region",
+                  "col",
+                  []
+                ],
+                [
+                  "TH",
+                  "Amount",
+                  "col",
+                  []
+                ]
+              ],
+              [
+                [
+                  "TH",
+                  "North",
+                  "row",
+                  []
+                ],
+                [
+                  "TD",
+                  "42",
+                  null,
+                  [
+                    "North",
+                    "Amount"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            null,
+            [
+              [
+                [
+                  "TD",
+                  "One",
+                  null,
+                  []
+                ],
+                [
+                  "TD",
+                  "Two",
+                  null,
+                  []
+                ]
+              ],
+              [
+                [
+                  "TD",
+                  "Three",
+                  null,
+                  []
+                ],
+                [
+                  "TD",
+                  "Four",
+                  null,
+                  []
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "htmlSha256": "04a70cb52078d9a7207f6a50b78a90f9cb547e0cf47bc189648d904975b9c938",
+      "status": "PASS"
+    },
+    {
+      "mode": "print",
+      "output": {
+        "code": [
+          "\n\tCLIP-CODE  \n\n",
+          "\n\nMD-CODE  \n\n\tend\n"
+        ],
+        "lines": [
+          [
+            "First line{br}{equation}{br}Last line",
+            " x ",
+            false
+          ],
+          [
+            "Path C:\\Math{br}{equation}{br}Next\\step",
+            "`y`",
+            false
+          ],
+          [
+            "Third line{br}{equation}{br}Final line",
+            "z",
+            false
+          ]
+        ],
+        "tables": [
+          [
+            "Sales",
+            [
+              [
+                [
+                  "TH",
+                  "Region",
+                  "col",
+                  []
+                ],
+                [
+                  "TH",
+                  "Amount",
+                  "col",
+                  []
+                ]
+              ],
+              [
+                [
+                  "TH",
+                  "North",
+                  "row",
+                  []
+                ],
+                [
+                  "TD",
+                  "42",
+                  null,
+                  [
+                    "North",
+                    "Amount"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            null,
+            [
+              [
+                [
+                  "TD",
+                  "One",
+                  null,
+                  []
+                ],
+                [
+                  "TD",
+                  "Two",
+                  null,
+                  []
+                ]
+              ],
+              [
+                [
+                  "TD",
+                  "Three",
+                  null,
+                  []
+                ],
+                [
+                  "TD",
+                  "Four",
+                  null,
+                  []
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "htmlSha256": "8b57b457d46b2ea83a0aa890a1d3e761916e31fbb194b269d67259d24b5ebec3",
+      "pdfBytes": 44517,
+      "pdfSha256": "bb6eef41f53064f3d5899fd38af007c43a2f7a72cd4b1fa90876ca1e393af99f",
+      "status": "PASS"
+    },
+    {
+      "mode": "print-book",
+      "output": {
+        "code": [
+          "\n\tCLIP-CODE  \n\n",
+          "\n\nMD-CODE  \n\n\tend\n"
+        ],
+        "lines": [
+          [
+            "First line{br}{equation}{br}Last line",
+            " x ",
+            false
+          ],
+          [
+            "Path C:\\Math{br}{equation}{br}Next\\step",
+            "`y`",
+            false
+          ],
+          [
+            "Third line{br}{equation}{br}Final line",
+            "z",
+            false
+          ]
+        ],
+        "tables": [
+          [
+            "Sales",
+            [
+              [
+                [
+                  "TH",
+                  "Region",
+                  "col",
+                  []
+                ],
+                [
+                  "TH",
+                  "Amount",
+                  "col",
+                  []
+                ]
+              ],
+              [
+                [
+                  "TH",
+                  "North",
+                  "row",
+                  []
+                ],
+                [
+                  "TD",
+                  "42",
+                  null,
+                  [
+                    "North",
+                    "Amount"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            null,
+            [
+              [
+                [
+                  "TD",
+                  "One",
+                  null,
+                  []
+                ],
+                [
+                  "TD",
+                  "Two",
+                  null,
+                  []
+                ]
+              ],
+              [
+                [
+                  "TD",
+                  "Three",
+                  null,
+                  []
+                ],
+                [
+                  "TD",
+                  "Four",
+                  null,
+                  []
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "htmlSha256": "1b9e9598a2f3165f25bb7969d4f85d5d28189dc42cc8f7c595b949b076f28ec2",
+      "pdfBytes": 51898,
+      "pdfSha256": "337d643a7df907be9540c4fda4f085622b2d4cc0eb13bd14b818d177c43e0f0f",
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "started": "2026-11-30T07:32:21.866Z",
+  "candidate": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+  "dist": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "fixture": [
+    {
+      "size": 7,
+      "name": "seven",
+      "attribute": "href",
+      "svgSha256": "bfd6a3a05acc56ad1ea279d6bf1b3feef18c132d525f623a21767f4c368e45c1",
+      "pngSha256": "ff1e553672620e9aec2712e45a30d57c1d743eed1a97abff07fc2ec4345b4935"
+    },
+    {
+      "size": 8,
+      "name": "eight",
+      "attribute": "xlink:href",
+      "svgSha256": "570e5dad76b4b67380ac9c9d124ef9c701e1506143ccfca9c416f7d5a62e7585",
+      "pngSha256": "5691c07b1695b37dd2cb740bac4cf74f6e64f8738f0415a9572931cd6e18427f"
+    }
+  ],
+  "source": "# Small embedded rasters\n\n![Seven](seven.svg)\n\n![Eight](eight.svg)",
+  "results": {
+    "uploadPreview": [
+      {
+        "width": 7,
+        "height": 1,
+        "href": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAABCAIAAACdaSOZAAAADklEQVR4nGM0t69gwAAAEoMA8PCpOH4AAAAASUVORK5CYII=",
+        "rgba": [
+          55,
+          63,
+          120,
+          255
+        ],
+        "alt": "Seven"
+      },
+      {
+        "width": 8,
+        "height": 1,
+        "href": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAABCAIAAABsYngUAAAADklEQVR4nGM096hgwAYAFiIA+fIvqa4AAAAASUVORK5CYII=",
+        "rgba": [
+          55,
+          72,
+          120,
+          255
+        ],
+        "alt": "Eight"
+      }
+    ],
+    "projectReopen": [
+      {
+        "width": 7,
+        "height": 1,
+        "href": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAABCAIAAACdaSOZAAAADklEQVR4nGM0t69gwAAAEoMA8PCpOH4AAAAASUVORK5CYII=",
+        "rgba": [
+          55,
+          63,
+          120,
+          255
+        ],
+        "alt": "Seven"
+      },
+      {
+        "width": 8,
+        "height": 1,
+        "href": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAABCAIAAABsYngUAAAADklEQVR4nGM096hgwAYAFiIA+fIvqa4AAAAASUVORK5CYII=",
+        "rgba": [
+          55,
+          72,
+          120,
+          255
+        ],
+        "alt": "Eight"
+      }
+    ],
+    "offlineStandalone": [
+      {
+        "width": 7,
+        "height": 1,
+        "href": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAABCAIAAACdaSOZAAAADklEQVR4nGM0t69gwAAAEoMA8PCpOH4AAAAASUVORK5CYII=",
+        "rgba": [
+          55,
+          63,
+          120,
+          255
+        ],
+        "alt": "Seven"
+      },
+      {
+        "width": 8,
+        "height": 1,
+        "href": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAABCAIAAABsYngUAAAADklEQVR4nGM096hgwAYAFiIA+fIvqa4AAAAASUVORK5CYII=",
+        "rgba": [
+          55,
+          72,
+          120,
+          255
+        ],
+        "alt": "Eight"
+      }
+    ]
+  },
+  "project": {
+    "bytes": 3146,
+    "sha256": "4428dc3487eac5970ef62bfa2d5d4795192359ff52f52a09bdf730c0f97faed0"
+  },
+  "html": {
+    "bytes": 145864,
+    "sha256": "b8736ffb0948e9db3da9b3bd311673612cfea72197c8d6c6dda0795a635088d0"
+  },
+  "status": "PASS",
+  "finished": "2026-11-30T07:32:25.430Z"
+}

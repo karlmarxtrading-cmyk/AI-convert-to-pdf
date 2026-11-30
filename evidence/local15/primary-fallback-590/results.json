@@ -1,0 +1,556 @@
+{
+  "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+  "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+  "runId": "d3714e2d-2ec0-4892-aa95-63ec203b0d08",
+  "scope": "qualification",
+  "status": "FAIL",
+  "origin": "http://127.0.0.1:4612",
+  "started": "2026-11-30T07:34:10.853Z",
+  "releaseId": "1ad38e0de216c3c22ba812977abf55ee60a77f7ae390c05b6101f79f8468c1b3",
+  "checks": {
+    "primaryWorkerFailed": true,
+    "fallbackVisible": true
+  },
+  "errors": [
+    {
+      "phase": "fallback preview and supersession",
+      "error": "TimeoutError: Waiting failed: 300000ms exceeded\n    at new WaitTask (file:///workspace/scratch/a43bde8b2f56/rc15/candidate/node_modules/puppeteer-core/lib/puppeteer/common/WaitTask.js:46:34)\n    at IsolatedWorld.waitForFunction (file:///workspace/scratch/a43bde8b2f56/rc15/candidate/node_modules/puppeteer-core/lib/puppeteer/api/Realm.js:49:26)\n    at CdpFrame.waitForFunction (file:///workspace/scratch/a43bde8b2f56/rc15/candidate/node_modules/puppeteer-core/lib/puppeteer/api/Frame.js:585:43)\n    at CdpFrame.<anonymous> (file:///workspace/scratch/a43bde8b2f56/rc15/candidate/node_modules/puppeteer-core/lib/puppeteer/util/decorators.js:101:27)\n    at CdpPage.waitForFunction (file:///workspace/scratch/a43bde8b2f56/rc15/candidate/node_modules/puppeteer-core/lib/puppeteer/api/Page.js:1547:37)\n    at file:///workspace/scratch/a43bde8b2f56/rc15/candidate/tests/offline/primary-fallback.mjs:74:31"
+    }
+  ],
+  "tested": {
+    "sections": 590,
+    "characters": 2852762,
+    "bytes": 2852762,
+    "sourceSha256": "6277cf7c9f3f7f9c19d4d1916cf4f3631c7590cd5cecd23798d086c6f3e8b107",
+    "engine": {
+      "path": "/assets/engine.worker-Bg9flJ8E.js",
+      "bytes": 676559,
+      "sha256": "026d467b62656ce0ee623a4c2435c7ca24e5e924a87a4246b22e63aa2ad77d2e"
+    },
+    "maximumEventLoopGapMs": 1000,
+    "maximumCancelMs": 2000,
+    "scope": "Local primary module Worker load failure. Only the measured fixture and binary are covered."
+  },
+  "diagnostic": true,
+  "milestones": [
+    {
+      "phase": "production studio open",
+      "elapsedMs": 338
+    },
+    {
+      "phase": "fallback preview and supersession",
+      "elapsedMs": 1260
+    }
+  ],
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "mode": {
+    "visible": true,
+    "text": "Analysis runs on the main thread (Worker unavailable: worker-load-failed: worker error). Results are the same; large documents feel slower."
+  },
+  "lastBrowserState": {
+    "sourceChars": 2852765,
+    "rawHash": " · raw 8d986b6c73 · rev 2",
+    "render": "Revision 2 · 344575 words",
+    "publish": "",
+    "observedProgress": [
+      {
+        "t": 361.40000000037253,
+        "text": "Processing revision 2…"
+      },
+      {
+        "t": 410.2000000011176,
+        "text": "Processing revision 2 — step 1/4: checking characters…"
+      },
+      {
+        "t": 423.59999999962747,
+        "text": "Processing revision 2 — step 2/4: parsing & building…"
+      },
+      {
+        "t": 2891,
+        "text": "Processing revision 2 — step 3/4: building the integrity model…"
+      },
+      {
+        "t": 4511.200000001118,
+        "text": "Processing revision 2 — step 4/4: checking image references…"
+      },
+      {
+        "t": 4888.700000001118,
+        "text": "Processing revision 2 — step 5/5: sanitizing & previewing…"
+      },
+      {
+        "t": 5775.4000000003725,
+        "text": "Revision 2 · 344575 words"
+      }
+    ],
+    "observedLongGaps": [
+      {
+        "fromMs": 150.30000000074506,
+        "toMs": 4891.5,
+        "gapMs": 4741.199999999255,
+        "before": "Revision 1 · 3 words",
+        "after": "Processing revision 2 — step 5/5: sanitizing & previewing…"
+      },
+      {
+        "fromMs": 4909,
+        "toMs": 5205.700000001118,
+        "gapMs": 296.7000000011176,
+        "before": "Processing revision 2 — step 5/5: sanitizing & previewing…",
+        "after": "Processing revision 2 — step 5/5: sanitizing & previewing…"
+      },
+      {
+        "fromMs": 5205.700000001118,
+        "toMs": 5413.5,
+        "gapMs": 207.7999999988824,
+        "before": "Processing revision 2 — step 5/5: sanitizing & previewing…",
+        "after": "Processing revision 2 — step 5/5: sanitizing & previewing…"
+      },
+      {
+        "fromMs": 14470.599999999627,
+        "toMs": 14785.700000001118,
+        "gapMs": 315.1000000014901,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 14785.700000001118,
+        "toMs": 15065.700000001118,
+        "gapMs": 280,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 17636.200000001118,
+        "toMs": 17741.800000000745,
+        "gapMs": 105.59999999962747,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 17804.099999999627,
+        "toMs": 17908.800000000745,
+        "gapMs": 104.70000000111759,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 18051.300000000745,
+        "toMs": 18237,
+        "gapMs": 185.69999999925494,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 18275.200000001118,
+        "toMs": 18593.400000000373,
+        "gapMs": 318.19999999925494,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 18593.400000000373,
+        "toMs": 18871,
+        "gapMs": 277.59999999962747,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 20976,
+        "toMs": 21104.700000001118,
+        "gapMs": 128.7000000011176,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 21293.099999999627,
+        "toMs": 21415.700000001118,
+        "gapMs": 122.60000000149012,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 21415.700000001118,
+        "toMs": 21517.599999999627,
+        "gapMs": 101.89999999850988,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 21517.599999999627,
+        "toMs": 21721.5,
+        "gapMs": 203.90000000037253,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 23875.900000000373,
+        "toMs": 24034.5,
+        "gapMs": 158.59999999962747,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 24034.5,
+        "toMs": 24159.5,
+        "gapMs": 125,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 29429,
+        "toMs": 29570.400000000373,
+        "gapMs": 141.40000000037253,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 31823.099999999627,
+        "toMs": 31937.200000001118,
+        "gapMs": 114.10000000149012,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 31937.200000001118,
+        "toMs": 32040.900000000373,
+        "gapMs": 103.69999999925494,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 32301.099999999627,
+        "toMs": 32441.099999999627,
+        "gapMs": 140,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 32441.099999999627,
+        "toMs": 32547,
+        "gapMs": 105.90000000037253,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 32725.400000000373,
+        "toMs": 32829.59999999963,
+        "gapMs": 104.19999999925494,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 34930.40000000037,
+        "toMs": 35034.09999999963,
+        "gapMs": 103.69999999925494,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 35575.5,
+        "toMs": 35682,
+        "gapMs": 106.5,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 41751,
+        "toMs": 41888.70000000112,
+        "gapMs": 137.7000000011176,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 44375.300000000745,
+        "toMs": 44475.59999999963,
+        "gapMs": 100.29999999888241,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 44519.5,
+        "toMs": 44638.90000000037,
+        "gapMs": 119.40000000037253,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 49581.90000000037,
+        "toMs": 49686.5,
+        "gapMs": 104.59999999962747,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 50050.300000000745,
+        "toMs": 50186.59999999963,
+        "gapMs": 136.2999999988824,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 50186.59999999963,
+        "toMs": 50338.59999999963,
+        "gapMs": 152,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 53000.300000000745,
+        "toMs": 53106.59999999963,
+        "gapMs": 106.29999999888241,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 53275.20000000112,
+        "toMs": 53380.300000000745,
+        "gapMs": 105.09999999962747,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 55501.59999999963,
+        "toMs": 55625.20000000112,
+        "gapMs": 123.60000000149012,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 56025.300000000745,
+        "toMs": 56132.90000000037,
+        "gapMs": 107.59999999962747,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 71399.80000000075,
+        "toMs": 71506.40000000037,
+        "gapMs": 106.59999999962747,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 73596.5,
+        "toMs": 73713,
+        "gapMs": 116.5,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 80675.90000000037,
+        "toMs": 80815.5,
+        "gapMs": 139.59999999962747,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 80902.40000000037,
+        "toMs": 81016.59999999963,
+        "gapMs": 114.19999999925494,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 87950.30000000075,
+        "toMs": 88069,
+        "gapMs": 118.69999999925494,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 95200.70000000112,
+        "toMs": 95306.59999999963,
+        "gapMs": 105.89999999850988,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 95306.59999999963,
+        "toMs": 95419.80000000075,
+        "gapMs": 113.20000000111759,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 110425.40000000037,
+        "toMs": 110546.30000000075,
+        "gapMs": 120.90000000037253,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 118285.20000000112,
+        "toMs": 118479.20000000112,
+        "gapMs": 194,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 126050.90000000037,
+        "toMs": 126162,
+        "gapMs": 111.09999999962747,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 126375.30000000075,
+        "toMs": 126478.90000000037,
+        "gapMs": 103.59999999962747,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 150134.70000000112,
+        "toMs": 150235.30000000075,
+        "gapMs": 100.59999999962747,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 152574.90000000037,
+        "toMs": 152749.20000000112,
+        "gapMs": 174.30000000074506,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 157830,
+        "toMs": 157998.40000000037,
+        "gapMs": 168.40000000037253,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 160118.59999999963,
+        "toMs": 160221.90000000037,
+        "gapMs": 103.30000000074506,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 160256,
+        "toMs": 160359.09999999963,
+        "gapMs": 103.09999999962747,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 173850.70000000112,
+        "toMs": 173964.09999999963,
+        "gapMs": 113.39999999850988,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 184750.30000000075,
+        "toMs": 184989.20000000112,
+        "gapMs": 238.90000000037253,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 185075.40000000037,
+        "toMs": 185266.40000000037,
+        "gapMs": 191,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 192625.70000000112,
+        "toMs": 192753.09999999963,
+        "gapMs": 127.39999999850988,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 196025.70000000112,
+        "toMs": 196128.90000000037,
+        "gapMs": 103.19999999925494,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 196200.90000000037,
+        "toMs": 196302.80000000075,
+        "gapMs": 101.90000000037253,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 198689.90000000037,
+        "toMs": 198842.90000000037,
+        "gapMs": 153,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 201575.90000000037,
+        "toMs": 201739.09999999963,
+        "gapMs": 163.19999999925494,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 201827.90000000037,
+        "toMs": 201972.90000000037,
+        "gapMs": 145,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 209845.70000000112,
+        "toMs": 209961.80000000075,
+        "gapMs": 116.09999999962747,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 219179.20000000112,
+        "toMs": 219319.40000000037,
+        "gapMs": 140.19999999925494,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 237356.09999999963,
+        "toMs": 237457.90000000037,
+        "gapMs": 101.80000000074506,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 242100.90000000037,
+        "toMs": 242222.40000000037,
+        "gapMs": 121.5,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 251450.30000000075,
+        "toMs": 251585.30000000075,
+        "gapMs": 135,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 284600.7000000011,
+        "toMs": 284720.4000000004,
+        "gapMs": 119.69999999925494,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      },
+      {
+        "fromMs": 286755.30000000075,
+        "toMs": 286918.4000000004,
+        "gapMs": 163.09999999962747,
+        "before": "Revision 2 · 344575 words",
+        "after": "Revision 2 · 344575 words"
+      }
+    ],
+    "sourceChange": {
+      "requested": 410.2000000011176,
+      "applied": 4907.300000000745
+    }
+  },
+  "finished": "2026-11-30T07:39:12.575Z",
+  "networkSha256": "d807e3120b43c4523c8fe4912bfb26757a03ebaac11eaa8d814448bca4ca98e8"
+}

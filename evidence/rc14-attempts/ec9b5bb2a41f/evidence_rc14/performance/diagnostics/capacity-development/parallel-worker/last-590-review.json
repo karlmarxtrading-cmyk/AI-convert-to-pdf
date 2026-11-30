@@ -1,0 +1,35 @@
+{
+  "sections": 590,
+  "rep": 1,
+  "pdfSha256": "0558e04390559d9d1879793908c67637689acec2e8b891b84ea2e6cbe6658845",
+  "pages": 1000,
+  "bytes": 8471391,
+  "fontNames": [
+    "AAAAAA+Inter-Regular",
+    "BAAAAA+Inter-Bold",
+    "CAAAAA+Inter-SemiBold"
+  ],
+  "expectedMarkers": 9440,
+  "observedMarkers": 9440,
+  "expectedCells": 4720,
+  "observedCells": 4720,
+  "expectedParagraphs": 3540,
+  "physicalParagraphs": 3540,
+  "expectedProseSha256": "185d83bb8c650cfb33f52ba1c560eaa623bfb2ee7a9a1d85ebf3e6bf2cb16b06",
+  "physicalProseSha256": "185d83bb8c650cfb33f52ba1c560eaa623bfb2ee7a9a1d85ebf3e6bf2cb16b06",
+  "sentences": 35400,
+  "physicalSentenceStarts": 35400,
+  "physicalSentenceEnds": 35400,
+  "checks": {
+    "pdfDigest": true,
+    "pdfBytes": true,
+    "sourceDigest": true,
+    "physicalPages": true,
+    "orderedMarkers": true,
+    "orderedTableValues": true,
+    "sentenceStartsAndEnds": true,
+    "completeOrderedProse": true,
+    "embeddedFonts": true
+  },
+  "pass": true
+}

@@ -1,0 +1,20 @@
+{
+  "job": "lint",
+  "version": "3.0.0-rc.14",
+  "profile": "production",
+  "candidateSha256": "304aafce6f7ebafaaef2bd1dec18808fb74b096705f09ff8baefefde37d45626",
+  "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+  "identityUnchanged": true,
+  "started": "2026-11-29T20:54:32.677437+00:00",
+  "finished": "2026-11-29T20:54:34.841389+00:00",
+  "seconds": 2.164,
+  "command": [
+    "npm",
+    "run",
+    "lint"
+  ],
+  "exitCode": 1,
+  "log": "evidence/local14/commands/lint.log",
+  "logSha256": "d5debeb0235fe4426cff348fe50c49f9358f85cf3e2fd6a843d7e2094b2cc402",
+  "environment": "Linux \u00b7 Node v24.22.3"
+}

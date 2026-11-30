@@ -1,0 +1,153 @@
+{
+  "runId": "3ed3d63c-76a1-4851-b07c-357408cbab04",
+  "source": "03f3fa8c1d633ed9c69aaab6abe33e71ce47cb1687d5f786a7e7a470bf5cd2bd",
+  "dist": "b56a9c0e40cc3788fb5ff24f7e9289328c409f502f70117ca483703654068df0",
+  "closedAt": "2026-11-29T20:52:50.403727+00:00",
+  "decision": "NO_GO",
+  "legacy": [
+    {
+      "id": "G01",
+      "status": "PASS",
+      "reason": null,
+      "evidence": "evidence/rc14/acceptance/receipts/G01.json"
+    },
+    {
+      "id": "G02",
+      "status": "PASS",
+      "reason": null,
+      "evidence": "evidence/rc14/acceptance/receipts/G02.json"
+    },
+    {
+      "id": "G03",
+      "status": "PASS",
+      "reason": null,
+      "evidence": "evidence/rc14/acceptance/receipts/G03.json"
+    },
+    {
+      "id": "G04",
+      "status": "PASS",
+      "reason": null,
+      "evidence": "evidence/rc14/acceptance/receipts/G04.json"
+    },
+    {
+      "id": "G05",
+      "status": "PASS",
+      "reason": null,
+      "evidence": "evidence/rc14/acceptance/receipts/G05.json"
+    },
+    {
+      "id": "G06",
+      "status": "PASS",
+      "reason": null,
+      "evidence": "evidence/rc14/acceptance/receipts/G06.json"
+    },
+    {
+      "id": "G07",
+      "status": "PASS",
+      "reason": null,
+      "evidence": "evidence/rc14/acceptance/receipts/G07.json"
+    },
+    {
+      "id": "G08",
+      "status": "PASS",
+      "reason": null,
+      "evidence": "evidence/rc14/acceptance/receipts/G08.json"
+    },
+    {
+      "id": "G09",
+      "status": "FAIL",
+      "reason": "The recorded cohorts did not pass every frozen check. See performance/execution.json and cohort-recount.json.",
+      "evidence": "evidence/rc14/acceptance/receipts/G09.json"
+    },
+    {
+      "id": "G10",
+      "status": "NOT_RUN",
+      "reason": "Pengukuran resmi disimpan untuk kandidat yang telah diperbaiki.",
+      "evidence": null
+    },
+    {
+      "id": "G11",
+      "status": "PASS",
+      "reason": null,
+      "evidence": "evidence/rc14/acceptance/receipts/G11.json"
+    },
+    {
+      "id": "G12",
+      "status": "BLOCKED",
+      "reason": "Host pengukuran Linux. Sesi Windows serta ekspor clipboard asli dari provider yang disyaratkan belum tersedia. Pengujian browser lokal memakai fixture terkontrol.",
+      "evidence": "evidence/rc14/acceptance/receipts/G12.json"
+    },
+    {
+      "id": "G13",
+      "status": "BLOCKED",
+      "reason": "Dialog Save A, Cancel, Retry dan Save B pada Windows belum dioperasikan; tidak tersedia dua berkas PDF yang disimpan dari dialog OS target. PDF otomatis lokal diperiksa terpisah.",
+      "evidence": "evidence/rc14/acceptance/receipts/G13.json"
+    },
+    {
+      "id": "G14",
+      "status": "BLOCKED",
+      "reason": "Belum tersedia sesi Windows dengan keyboard dan pembaca layar native serta rekaman ucapan, fokus, recovery dan roundtrip proyek.",
+      "evidence": "evidence/rc14/acceptance/receipts/G14.json"
+    },
+    {
+      "id": "G15",
+      "status": "BLOCKED",
+      "reason": "Receipt deployment preview Cloudflare Pages biasa, URL tetap, commit dan log build belum tersedia; tidak ada push/deploy dalam run ini.",
+      "evidence": "evidence/rc14/acceptance/receipts/G15.json"
+    },
+    {
+      "id": "G16",
+      "status": "BLOCKED",
+      "reason": "Pasangan deployment produksi asal/tujuan, otorisasi rollback, pemeriksaan pascarollback dan promotion independen belum tersedia; rollback belum dijalankan.",
+      "evidence": "evidence/rc14/acceptance/receipts/G16.json"
+    },
+    {
+      "id": "U01",
+      "status": "PASS",
+      "reason": null,
+      "evidence": "evidence/rc14/acceptance/receipts/U01.json"
+    },
+    {
+      "id": "U02",
+      "status": "NOT_RUN",
+      "reason": "Pengukuran resmi disimpan untuk kandidat yang telah diperbaiki.",
+      "evidence": null
+    },
+    {
+      "id": "U03",
+      "status": "PASS",
+      "reason": null,
+      "evidence": "evidence/rc14/acceptance/receipts/U03.json"
+    },
+    {
+      "id": "U04",
+      "status": "PASS",
+      "reason": null,
+      "evidence": "evidence/rc14/acceptance/receipts/U04.json"
+    },
+    {
+      "id": "U05",
+      "status": "PASS",
+      "reason": null,
+      "evidence": "evidence/rc14/acceptance/receipts/U05.json"
+    },
+    {
+      "id": "U06",
+      "status": "PASS",
+      "reason": null,
+      "evidence": "evidence/rc14/acceptance/receipts/U06.json"
+    },
+    {
+      "id": "U07",
+      "status": "PASS",
+      "reason": null,
+      "evidence": "evidence/rc14/acceptance/receipts/U07.json"
+    },
+    {
+      "id": "U08",
+      "status": "PASS",
+      "reason": null,
+      "evidence": "evidence/rc14/acceptance/receipts/U08.json"
+    }
+  ]
+}

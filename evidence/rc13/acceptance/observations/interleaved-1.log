@@ -1,0 +1,9 @@
+
+ RUN  v5.1.0 /workspace/scratch/a43bde8b2f56/work/candidate
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  21:40:35
+   Duration  12.78s (environment 38%, tests 32%, import 16%, transform 14%)
+

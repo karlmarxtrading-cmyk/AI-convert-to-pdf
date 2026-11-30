@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "runId": "24344e55-035d-4551-ab0d-cf349242bda8",
+  "candidateSha256": "82f3112c37af51895d143d2906f697b7e2d44a1d696af61edfcfd2813b3bf70a",
+  "distTreeSha256": "a5a1b51743ed74706d0837749be4d81b94629c36d09a5dbb32076eba3064f54f",
+  "case": "original-default",
+  "sourceSha256": "88901d44a592ead82c757b65f57ce26e5f0003598a7a74064d6921439dbd0454",
+  "sourceBytes": 1659854,
+  "route": "print-book",
+  "toc": "default",
+  "platform": "linux 6.18.57",
+  "startedAt": "2026-11-29T17:54:19.471Z",
+  "status": "PASS",
+  "events": [
+    {
+      "phase": "import",
+      "elapsedMs": 3853
+    },
+    {
+      "phase": "editor-verified",
+      "elapsedMs": 57245
+    },
+    {
+      "phase": "standalone-request",
+      "elapsedMs": 60027
+    },
+    {
+      "phase": "standalone-downloaded",
+      "elapsedMs": 81329
+    },
+    {
+      "phase": "prepare-book",
+      "elapsedMs": 83690
+    },
+    {
+      "phase": "book-downloaded",
+      "elapsedMs": 99993
+    },
+    {
+      "phase": "product-print-requested",
+      "elapsedMs": 100423
+    },
+    {
+      "phase": "product-document-bound",
+      "elapsedMs": 105758
+    },
+    {
+      "phase": "pdf-saved",
+      "elapsedMs": 195058
+    },
+    {
+      "phase": "offline-reopened",
+      "elapsedMs": 205577
+    },
+    {
+      "phase": "physical-reopened",
+      "elapsedMs": 269784
+    }
+  ],
+  "method": "Production import, standalone HTML browser download, book print control, exact official book document rendered by Chromium PrintToPDF (headless). Native OS Save is a separate gate.",
+  "networkMode": "Loopback-only static app server. All other HTTP(S) traffic is routed to a closed local proxy.",
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "sourceEditorSha256": "88901d44a592ead82c757b65f57ce26e5f0003598a7a74064d6921439dbd0454",
+  "settings": {
+    "paper": "A4",
+    "orientation": "portrait",
+    "bodyFont": "inter",
+    "baseSizePt": "10.5",
+    "lineHeight": "1.5",
+    "cover": true,
+    "toc": true,
+    "tocDepth": "2",
+    "chapterBreak": false,
+    "pageNumbers": true,
+    "pageNumberStart": "1",
+    "contentLang": "id"
+  },
+  "settingsTitleSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "settingsTitleLength": 0,
+  "htmlBytes": 4187118,
+  "htmlSha256": "8a80e9c43a60135a6be4b3d4bdd02113023e2426f84bf5aa3e2f8a2047699a4b",
+  "receiptSha256": "13132c003493038e055fb3f3e60dd29df156590169557839bdbd63fd3758ec4e",
+  "bookHtmlBytes": 4170485,
+  "bookHtmlSha256": "13132c003493038e055fb3f3e60dd29df156590169557839bdbd63fd3758ec4e",
+  "printResponseSha256": "13132c003493038e055fb3f3e60dd29df156590169557839bdbd63fd3758ec4e",
+  "profile": {
+    "browserPaginationAndPdfSerializationMs": 86910,
+    "readPdfStreamAndWriteFileMs": 2288,
+    "independentReopenAndComparisonMs": 63276
+  },
+  "pdfSha256": "1a2e9b1bf080725039cec49cda2a3629a6b56efa6f592b84b154dc6524c92563",
+  "pdfBytes": 11079204,
+  "savedPdfSha256": "1a2e9b1bf080725039cec49cda2a3629a6b56efa6f592b84b154dc6524c92563",
+  "offline": {
+    "sourceBlocks": 31073,
+    "anchors": 32,
+    "valid": 32,
+    "firstAnchorNavigates": true,
+    "selectionReadable": true,
+    "scripts": 0,
+    "fonts": 6,
+    "fontsLoaded": 6,
+    "images": 0,
+    "imagesLoaded": 0,
+    "networkRequests": [],
+    "expectedTextSha256": "c850b52edef7a616dfebae0d7ba13c3515ee6acbbbe0f8f978e32293da438781",
+    "actualTextSha256": "c850b52edef7a616dfebae0d7ba13c3515ee6acbbbe0f8f978e32293da438781",
+    "expectedStructureSha256": "0f8db87cca735331784f21a63debffd8f0e9232039220134a0d887bce65cbdfc",
+    "actualStructureSha256": "0f8db87cca735331784f21a63debffd8f0e9232039220134a0d887bce65cbdfc"
+  },
+  "pageErrorHashes": [],
+  "physical": {
+    "pass": true,
+    "sourceWordGaps": 172188,
+    "missingWordGapCount": 0,
+    "firstMissingGapOffsets": [],
+    "normalization": "HTML compares NFC prose with separated words and verbatim code. Physical comparisons check ordered characters and source word gaps after pagination; FE0E removed only if absent from source. Physical extraction also excludes FE0F. Table header repetitions removed only at real page boundaries inside the source table.",
+    "oracle": "Pandoc GFM → independent ordered block, list and table projections; PyMuPDF reopen of the saved document",
+    "pandoc": "pandoc 3.1.11.1",
+    "pymupdf": "1.26.6",
+    "sourceSha256": "88901d44a592ead82c757b65f57ce26e5f0003598a7a74064d6921439dbd0454",
+    "pdfSha256": "1a2e9b1bf080725039cec49cda2a3629a6b56efa6f592b84b154dc6524c92563",
+    "pdfBytes": 11079204,
+    "pages": 1284,
+    "sourceBlocks": 31073,
+    "visitedBlocks": 31073,
+    "sourceTextBlocks": 30039,
+    "confirmedTextBlocks": 30039,
+    "expectedEmptyMarkers": 19,
+    "confirmedEmptyMarkers": 19,
+    "sourceTables": 1,
+    "sourceRows": 39,
+    "sourceCells": 117,
+    "sourceHeadings": 643,
+    "confirmedHeadings": 643,
+    "expectedBodySha256": "306171e16f8460c38006ad0ae25de66cd01e18c6902baef686fabf95f5a0b2fe",
+    "actualBodySha256": "306171e16f8460c38006ad0ae25de66cd01e18c6902baef686fabf95f5a0b2fe",
+    "expectedBodyCharacters": 1376579,
+    "actualBodyCharacters": 1376579,
+    "endMatches": true,
+    "verifiedFooterPages": 1284,
+    "expectedFooterPages": 1284,
+    "visibleEmptyMarkers": 19,
+    "minimumMarkerInkPixels": 80,
+    "titleSettingMatchesSource": true,
+    "pdfDocumentTitleMatchesSource": true,
+    "expectedCoverPages": 0,
+    "actualCoverHeaders": 0,
+    "expectedTocLinks": 31,
+    "resolvedTocLinks": 31,
+    "physicalLinkAnnotations": 31,
+    "targetSequenceMatches": true,
+    "standaloneTocMatchesSource": true,
+    "bookTocMatchesSource": true,
+    "standaloneAssets": {
+      "scripts": 0,
+      "invalidFonts": 0,
+      "fontPayloads": 6,
+      "externalResources": 0,
+      "duplicateIds": 0
+    },
+    "bookAssets": {
+      "scripts": 0,
+      "invalidFonts": 0,
+      "fontPayloads": 6,
+      "externalResources": 0,
+      "duplicateIds": 0
+    },
+    "htmlSourceProjection": {
+      "text": "c850b52edef7a616dfebae0d7ba13c3515ee6acbbbe0f8f978e32293da438781",
+      "shape": "0f8db87cca735331784f21a63debffd8f0e9232039220134a0d887bce65cbdfc",
+      "blocks": 31073
+    },
+    "standaloneProjection": {
+      "text": "c850b52edef7a616dfebae0d7ba13c3515ee6acbbbe0f8f978e32293da438781",
+      "shape": "0f8db87cca735331784f21a63debffd8f0e9232039220134a0d887bce65cbdfc",
+      "blocks": 31073
+    },
+    "bookProjection": {
+      "text": "c850b52edef7a616dfebae0d7ba13c3515ee6acbbbe0f8f978e32293da438781",
+      "shape": "0f8db87cca735331784f21a63debffd8f0e9232039220134a0d887bce65cbdfc",
+      "blocks": 31073
+    },
+    "repeatedTableHeaders": 1,
+    "geometry": {
+      "footerFailures": [],
+      "headerFailures": [],
+      "unexpectedMediaBoxes": [],
+      "nulCharacters": 0,
+      "replacementCharacters": 0,
+      "outsideMediaBoxGlyphs": 0,
+      "invisibleTextLayerGlyphs": 127,
+      "unpaintedTextLayerGlyphs": 0,
+      "rasterCheckedFallback": {
+        "U+2192": 126,
+        "U+2194": 1
+      },
+      "missingGlyphCodepoints": {},
+      "blankPages": [],
+      "longTableFit": {
+        "applies": false,
+        "nonterminalPagesChecked": 0,
+        "minimumFractionOfPrintableHeightReached": null,
+        "threshold": 0.5,
+        "nonterminalPagesEndingInUpperHalf": []
+      },
+      "fontObjects": 10,
+      "embeddedOrType3Fonts": 10
+    },
+    "negativeControls": {
+      "validAccepted": true,
+      "addedTextRejected": true,
+      "missingEndRejected": true,
+      "changedCaseRejected": true,
+      "changedTableCellRejected": true,
+      "reorderedBlocksRejected": true,
+      "missingListMarkerRejected": true,
+      "brokenTocDestinationRejected": true
+    },
+    "differences": []
+  },
+  "finishedAt": "2026-11-29T17:58:49.274Z"
+}

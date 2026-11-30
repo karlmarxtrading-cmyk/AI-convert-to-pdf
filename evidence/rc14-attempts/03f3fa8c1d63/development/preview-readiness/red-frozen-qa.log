@@ -1,0 +1,20 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: {"text":" · raw 1f4b9345ef · rev 1","state":"complete","sourceHead":"# **Kumpulan Rumus Trigonometri Lengkap**\n\nBerikut kumpulan rumus trigon","hash":"b16346112b728527a493ccef99a33a94ccdc0201eb1d01c753538068ca7f0874","mathCount":0,"article":true,"mathSha256":"4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"}
++ actual - expected
+
++ '4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945'
+- '18e95cfc86746f088967c37ad7172a09b448fd0fc367220711d6006294ec87a3'
+
+    at file:///workspace/scratch/a43bde8b2f56/local14/fixes/preview-ready/candidate/tests/local14/preview-ready.mjs:83:10 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: '4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945',
+  expected: '18e95cfc86746f088967c37ad7172a09b448fd0fc367220711d6006294ec87a3',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.22.3

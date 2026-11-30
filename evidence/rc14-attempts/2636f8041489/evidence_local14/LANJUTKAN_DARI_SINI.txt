@@ -1,0 +1,4 @@
+PaperForma lokal 3.0.0-rc.14
+Putaran 2636f804. Seluruh 30 PDF kapasitas lulus pemeriksaan fisik, 24 dari 30 memenuhi seluruh batas pada enam ukuran. Gerbang G09/G10 formal menunggu kualifikasi sumber yang diperbaiki. Hasil asli dipertahankan.
+Lihat STATUS_PEKERJAAN.json dan release.json untuk status terukur. Periksa fixture serta candidateSha256 dan distTreeSha256 sebelum menggunakan bukti.
+Mulai kembali dari docs/ACCEPTANCE.md dan docs/local/OFFLINE.md. Untuk kriteria yang bergantung pada perangkat, baca gerbang G12–G14. Untuk hosting baca docs/DEPLOY_CLOUDFLARE.md.

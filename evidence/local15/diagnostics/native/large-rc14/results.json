@@ -1,0 +1,172 @@
+{
+  "candidateSha256": "b5ec182bce31f8d5da2b6b6f921b0c1555182034fecf6136ebbefae6883eed92",
+  "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+  "runId": null,
+  "sections": 590,
+  "fixtureSha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+  "fixtureBytes": 2852736,
+  "pilot": true,
+  "started": "2026-11-30T06:57:36.741Z",
+  "status": "FAIL",
+  "checks": {
+    "productionGuard": {
+      "status": "PASS",
+      "actual": {
+        "qa": false,
+        "event": {
+          "type": "keydown",
+          "trusted": true,
+          "prevented": true,
+          "cancelable": true,
+          "key": "F12",
+          "target": "editor",
+          "time": 458
+        }
+      }
+    },
+    "importExact": {
+      "status": "PASS",
+      "actual": {
+        "sha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+        "chars": 2852736,
+        "start": 0,
+        "end": 0,
+        "expectedSha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+        "trustedFileChange": true
+      }
+    },
+    "editStart": {
+      "status": "PASS",
+      "actual": {
+        "sha256": "e6a2466b54f49956e21ac0bdb99eca5dcef7f86210dcf0c72505ae3b34c2ea19",
+        "chars": 2852754,
+        "start": 3,
+        "end": 3,
+        "expectedSha256": "e6a2466b54f49956e21ac0bdb99eca5dcef7f86210dcf0c72505ae3b34c2ea19"
+      }
+    },
+    "editMiddle": {
+      "status": "PASS",
+      "actual": {
+        "sha256": "89dc55cff2bba597a2a564b24da5ac497645d390e9abc51a6a4c0d4ac0a5e435",
+        "chars": 2852755,
+        "start": 1426447,
+        "end": 1426447,
+        "offset": 1426446,
+        "expectedSha256": "89dc55cff2bba597a2a564b24da5ac497645d390e9abc51a6a4c0d4ac0a5e435"
+      }
+    },
+    "editEnd": {
+      "status": "PASS",
+      "actual": {
+        "sha256": "8a46b8ff4ec317fea24e23b652b907b2fd38d5f01fed69d19091f1a52ce82296",
+        "chars": 2852756,
+        "start": 2852756,
+        "end": 2852756,
+        "expectedSha256": "8a46b8ff4ec317fea24e23b652b907b2fd38d5f01fed69d19091f1a52ce82296"
+      }
+    },
+    "selectionAndCopy": {
+      "status": "PASS",
+      "actual": {
+        "start": 1426446,
+        "end": 1426447,
+        "clipboard": "M"
+      }
+    },
+    "imeCommit": {
+      "status": "FAIL",
+      "actual": {
+        "sha256": "7e74db4506e5291630b9ce726305a717e35cca787332497cbe742becf41eba30",
+        "chars": 2852758,
+        "start": 2852758,
+        "end": 2852758,
+        "expectedSha256": "7e74db4506e5291630b9ce726305a717e35cca787332497cbe742becf41eba30",
+        "composition": [
+          {
+            "type": "compositionstart",
+            "trusted": true,
+            "prevented": false,
+            "cancelable": true,
+            "target": "editor",
+            "time": 28010
+          },
+          {
+            "type": "compositionupdate",
+            "trusted": true,
+            "prevented": false,
+            "cancelable": true,
+            "target": "editor",
+            "time": 28010
+          },
+          {
+            "type": "compositionupdate",
+            "trusted": true,
+            "prevented": false,
+            "cancelable": true,
+            "target": "editor",
+            "time": 39334
+          },
+          {
+            "type": "compositionupdate",
+            "trusted": true,
+            "prevented": false,
+            "cancelable": true,
+            "target": "editor",
+            "time": 52478
+          },
+          {
+            "type": "compositionend",
+            "trusted": false,
+            "prevented": false,
+            "cancelable": true,
+            "target": "editor",
+            "time": 55004
+          }
+        ]
+      }
+    },
+    "undoRedo": {
+      "status": "PASS",
+      "actual": {
+        "undoSha256": "89dc55cff2bba597a2a564b24da5ac497645d390e9abc51a6a4c0d4ac0a5e435",
+        "redoSha256": "8a46b8ff4ec317fea24e23b652b907b2fd38d5f01fed69d19091f1a52ce82296",
+        "expectedUndo": "89dc55cff2bba597a2a564b24da5ac497645d390e9abc51a6a4c0d4ac0a5e435",
+        "expectedRedo": "8a46b8ff4ec317fea24e23b652b907b2fd38d5f01fed69d19091f1a52ce82296"
+      }
+    },
+    "nativePaste": {
+      "status": "PASS",
+      "actual": {
+        "sha256": "5e8e12edf25e93578891d24958d5bd1ffd2edce0ad353c7c1d9589c38a5302e6",
+        "chars": 2852753,
+        "start": 2852753,
+        "end": 2852753,
+        "originalSelection": {
+          "start": 0,
+          "end": 2852736
+        },
+        "trustedPaste": true,
+        "expectedSha256": "5e8e12edf25e93578891d24958d5bd1ffd2edce0ad353c7c1d9589c38a5302e6"
+      }
+    },
+    "previewComplete": {
+      "status": "NOT_RUN"
+    },
+    "progressAndCancel": {
+      "status": "NOT_RUN"
+    },
+    "bundleExact": {
+      "status": "NOT_RUN"
+    },
+    "freshReopen": {
+      "status": "NOT_RUN"
+    },
+    "noExternalRequests": {
+      "status": "NOT_RUN"
+    }
+  },
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "error": "AssertionError [ERR_ASSERTION]: imeCommit: {\"sha256\":\"7e74db4506e5291630b9ce726305a717e35cca787332497cbe742becf41eba30\",\"chars\":2852758,\"start\":2852758,\"end\":2852758,\"expectedSha256\":\"7e74db4506e5291630b9ce726305a717e35cca787332497cbe742becf41eba30\",\"composition\":[{\"type\":\"compositionstart\",\"trusted\":true,\"prevented\":false,\"cancelable\":true,\"target\":\"editor\",\"time\":28010},{\"type\":\"compositionupdate\",\"trusted\":true,\"prevented\":false,\"cancelable\":true,\"target\":\"editor\",\"time\":28010},{\"type\":\"compositionupdate\",\"trusted\":true,\"prevented\":false,\"cancelable\":true,\"target\":\"editor\",\"time\":39334},{\"type\":\"compositionupdate\",\"trusted\":true,\"prevented\":false,\"cancelable\":true,\"target\":\"editor\",\"time\":52478},{\"type\":\"compositionend\",\"trusted\":false,\"prevented\":false,\"cancelable\":true,\"target\":\"editor\",\"time\":55004}]}\n    at verify (file:///workspace/scratch/a43bde8b2f56/rc15/candidate/tests/local15/native-large-input.mjs:31:10)\n    at file:///workspace/scratch/a43bde8b2f56/rc15/candidate/tests/local15/native-large-input.mjs:196:3",
+  "finished": "2026-11-30T06:58:32.333Z"
+}

@@ -1,0 +1,3 @@
+AssertionError [ERR_ASSERTION]: nativePaste: {"sha256":"5e8e12edf25e93578891d24958d5bd1ffd2edce0ad353c7c1d9589c38a5302e6","chars":2852753,"start":2852753,"end":2852753,"originalSelection":{"start":0,"end":2852735},"trustedPaste":false,"expectedSha256":"5e8e12edf25e93578891d24958d5bd1ffd2edce0ad353c7c1d9589c38a5302e6"}
+    at verify (file:///workspace/scratch/a43bde8b2f56/rc15/candidate/tests/local15/native-large-input.mjs:31:10)
+    at file:///workspace/scratch/a43bde8b2f56/rc15/candidate/tests/local15/native-large-input.mjs:140:3

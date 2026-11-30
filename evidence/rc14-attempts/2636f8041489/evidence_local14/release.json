@@ -1,0 +1,3100 @@
+{
+  "profile": "PF-LOCAL-1.0",
+  "interaction": "PF-INTERAKSI-1.0",
+  "identity": {
+    "version": "3.0.0-rc.14",
+    "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+    "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93"
+  },
+  "runId": "d4a5f2e0-056e-4b54-8f94-8801e02d653e",
+  "legacy": [
+    {
+      "id": "G01",
+      "status": "PASS",
+      "facts": "evidence/rc14/acceptance/facts/G01.json",
+      "observations": [
+        "input-1"
+      ]
+    },
+    {
+      "id": "G02",
+      "status": "PASS",
+      "facts": "evidence/rc14/acceptance/facts/G02.json",
+      "observations": [
+        "clean-build-1"
+      ]
+    },
+    {
+      "id": "G03",
+      "status": "FAIL",
+      "reason": "ENOENT: no such file or directory, open '/workspace/scratch/a43bde8b2f56/local14/candidate/evidence/rc14/acceptance/receipts/G03.json'"
+    },
+    {
+      "id": "G04",
+      "status": "FAIL",
+      "reason": "ENOENT: no such file or directory, open '/workspace/scratch/a43bde8b2f56/local14/candidate/evidence/rc14/acceptance/receipts/G04.json'"
+    },
+    {
+      "id": "G05",
+      "status": "FAIL",
+      "reason": "ENOENT: no such file or directory, open '/workspace/scratch/a43bde8b2f56/local14/candidate/evidence/rc14/acceptance/receipts/G05.json'"
+    },
+    {
+      "id": "G06",
+      "status": "FAIL",
+      "reason": "ENOENT: no such file or directory, open '/workspace/scratch/a43bde8b2f56/local14/candidate/evidence/rc14/acceptance/receipts/G06.json'"
+    },
+    {
+      "id": "G07",
+      "status": "FAIL",
+      "reason": "ENOENT: no such file or directory, open '/workspace/scratch/a43bde8b2f56/local14/candidate/evidence/rc14/acceptance/receipts/G07.json'"
+    },
+    {
+      "id": "G08",
+      "status": "FAIL",
+      "reason": "ENOENT: no such file or directory, open '/workspace/scratch/a43bde8b2f56/local14/candidate/evidence/rc14/acceptance/receipts/G08.json'"
+    },
+    {
+      "id": "G09",
+      "status": "FAIL",
+      "reason": "ENOENT: no such file or directory, open '/workspace/scratch/a43bde8b2f56/local14/candidate/evidence/rc14/acceptance/receipts/G09.json'"
+    },
+    {
+      "id": "G10",
+      "status": "FAIL",
+      "reason": "ENOENT: no such file or directory, open '/workspace/scratch/a43bde8b2f56/local14/candidate/evidence/rc14/acceptance/receipts/G10.json'"
+    },
+    {
+      "id": "G11",
+      "status": "FAIL",
+      "reason": "ENOENT: no such file or directory, open '/workspace/scratch/a43bde8b2f56/local14/candidate/evidence/rc14/acceptance/receipts/G11.json'"
+    },
+    {
+      "id": "G12",
+      "status": "BLOCKED",
+      "reason": "Host pengukuran Linux. Sesi Windows serta ekspor clipboard asli dari provider yang disyaratkan belum tersedia. Pengujian browser lokal memakai fixture terkontrol."
+    },
+    {
+      "id": "G13",
+      "status": "BLOCKED",
+      "reason": "Dialog Save A, Cancel, Retry dan Save B pada Windows belum dioperasikan; tidak tersedia dua berkas PDF yang disimpan dari dialog OS target. PDF otomatis lokal diperiksa terpisah."
+    },
+    {
+      "id": "G14",
+      "status": "BLOCKED",
+      "reason": "Belum tersedia sesi Windows dengan keyboard dan pembaca layar native serta rekaman ucapan, fokus, recovery dan roundtrip proyek."
+    },
+    {
+      "id": "G15",
+      "status": "BLOCKED",
+      "reason": "Receipt deployment preview Cloudflare Pages biasa, URL tetap, commit dan log build belum tersedia; tidak ada push/deploy dalam run ini."
+    },
+    {
+      "id": "G16",
+      "status": "BLOCKED",
+      "reason": "Pasangan deployment produksi asal/tujuan, otorisasi rollback, pemeriksaan pascarollback dan promotion independen belum tersedia; rollback belum dijalankan."
+    },
+    {
+      "id": "U01",
+      "status": "FAIL",
+      "reason": "ENOENT: no such file or directory, open '/workspace/scratch/a43bde8b2f56/local14/candidate/evidence/rc14/acceptance/receipts/U01.json'"
+    },
+    {
+      "id": "U02",
+      "status": "FAIL",
+      "reason": "ENOENT: no such file or directory, open '/workspace/scratch/a43bde8b2f56/local14/candidate/evidence/rc14/acceptance/receipts/U02.json'"
+    },
+    {
+      "id": "U03",
+      "status": "PASS",
+      "facts": "evidence/rc14/u-facts/U03.json",
+      "observations": [
+        "trace-browser-1",
+        "trace-control-1"
+      ]
+    },
+    {
+      "id": "U04",
+      "status": "FAIL",
+      "reason": "ENOENT: no such file or directory, open '/workspace/scratch/a43bde8b2f56/local14/candidate/evidence/rc14/acceptance/receipts/U04.json'"
+    },
+    {
+      "id": "U05",
+      "status": "FAIL",
+      "reason": "ENOENT: no such file or directory, open '/workspace/scratch/a43bde8b2f56/local14/candidate/evidence/rc14/acceptance/receipts/U05.json'"
+    },
+    {
+      "id": "U06",
+      "status": "PASS",
+      "facts": "evidence/rc14/u-facts/U06.json",
+      "observations": [
+        "capacity-control-1"
+      ]
+    },
+    {
+      "id": "U07",
+      "status": "PASS",
+      "facts": "evidence/rc14/u-facts/U07.json",
+      "observations": [
+        "interleaved-1"
+      ]
+    },
+    {
+      "id": "U08",
+      "status": "PASS",
+      "facts": "evidence/rc14/u-facts/U08.json",
+      "observations": [
+        "ordered-lists-1"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "LOC-01",
+      "requirement": "Mesin lokal",
+      "required": true,
+      "version": "3.0.0-rc.14",
+      "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+      "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+      "command": "node tests/offline/run.mjs && node tests/offline/large-worker.mjs",
+      "status": "FAIL",
+      "parts": [
+        {
+          "name": "G03",
+          "status": "FAIL"
+        },
+        {
+          "name": "G05",
+          "status": "FAIL"
+        },
+        {
+          "name": "U01",
+          "status": "FAIL"
+        },
+        {
+          "name": "U05",
+          "status": "FAIL"
+        },
+        {
+          "name": "localImport",
+          "status": "PASS"
+        },
+        {
+          "name": "edit",
+          "status": "PASS"
+        },
+        {
+          "name": "math",
+          "status": "PASS"
+        },
+        {
+          "name": "mermaid",
+          "status": "PASS"
+        },
+        {
+          "name": "pagination",
+          "status": "PASS"
+        },
+        {
+          "name": "htmlExport",
+          "status": "PASS"
+        },
+        {
+          "name": "zipExport",
+          "status": "PASS"
+        },
+        {
+          "name": "projectSaveRestore",
+          "status": "PASS"
+        },
+        {
+          "name": "pdfOutput",
+          "status": "PASS"
+        },
+        {
+          "name": "noProjectEgress",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · productionIdentity",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · installationComplete",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · originStopped",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · freshInstalledProcess",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · parallelHasParallelCapableDevice",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · parallelExactSource",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · parallelDeliveredIndependentContent",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · nestedSourceModelFromRealWorker",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · sourceModelMatchesIndependentFixture",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · offlineStandaloneExport",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · serialHasParallelCapableDevice",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · serialExactSource",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · serialDeliveredIndependentContent",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · realSerialFallback",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · equivalentOutputs",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · nestedNetworkTargetObserved",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · offlineStaticResponse",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · networkAllowlist",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · observedDocumentTargets",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · noProjectEgress",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · unchangedBuild",
+          "status": "PASS"
+        },
+        {
+          "name": "Dokumen besar dalam sesi luring",
+          "status": "PASS"
+        }
+      ],
+      "evidence": [
+        "evidence/local14/offline/results.json",
+        "evidence/rc14/acceptance/receipts/G03.json",
+        "evidence/rc14/acceptance/receipts/G05.json",
+        "evidence/rc14/acceptance/receipts/U01.json",
+        "evidence/rc14/acceptance/receipts/U05.json",
+        "evidence/local14/offline-large/results.json"
+      ],
+      "environment": "HeadlessChrome/156.0.8078.108",
+      "expected": "Semua subkasus wajib memenuhi kontrak pada kandidat yang sama.",
+      "actual": "G03, G05, U01, U05"
+    },
+    {
+      "id": "LOC-02",
+      "requirement": "Request dan kerahasiaan isi",
+      "required": true,
+      "version": "3.0.0-rc.14",
+      "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+      "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+      "command": "node tests/offline/run.mjs && node tests/offline/large-worker.mjs",
+      "status": "PASS",
+      "parts": [
+        {
+          "name": "networkAllowlist",
+          "status": "PASS"
+        },
+        {
+          "name": "noProjectEgress",
+          "status": "PASS"
+        },
+        {
+          "name": "allTargetsObserved",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · productionIdentity",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · installationComplete",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · originStopped",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · freshInstalledProcess",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · parallelHasParallelCapableDevice",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · parallelExactSource",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · parallelDeliveredIndependentContent",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · nestedSourceModelFromRealWorker",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · sourceModelMatchesIndependentFixture",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · offlineStandaloneExport",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · serialHasParallelCapableDevice",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · serialExactSource",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · serialDeliveredIndependentContent",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · realSerialFallback",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · equivalentOutputs",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · nestedNetworkTargetObserved",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · offlineStaticResponse",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · networkAllowlist",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · observedDocumentTargets",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · noProjectEgress",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · unchangedBuild",
+          "status": "PASS"
+        },
+        {
+          "name": "Dokumen besar dalam sesi luring",
+          "status": "PASS"
+        }
+      ],
+      "evidence": [
+        "evidence/local14/offline/results.json",
+        "evidence/local14/offline-large/results.json"
+      ],
+      "environment": "HeadlessChrome/156.0.8078.108",
+      "expected": "Semua subkasus wajib memenuhi kontrak pada kandidat yang sama.",
+      "actual": "PASS"
+    },
+    {
+      "id": "LOC-03",
+      "requirement": "Resource dokumen",
+      "required": true,
+      "version": "3.0.0-rc.14",
+      "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+      "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+      "command": "node tests/e2e/rc11-network-consent.mjs",
+      "status": "PASS",
+      "parts": [
+        {
+          "name": "local-csp-and-controls",
+          "status": "PASS"
+        },
+        {
+          "name": "unresolved-diagram-and-image",
+          "status": "PASS"
+        },
+        {
+          "name": "user-supplied-local-copy",
+          "status": "PASS"
+        },
+        {
+          "name": "html-standalone",
+          "status": "PASS"
+        },
+        {
+          "name": "html-zip",
+          "status": "PASS"
+        },
+        {
+          "name": "html-publication",
+          "status": "PASS"
+        },
+        {
+          "name": "print",
+          "status": "PASS"
+        },
+        {
+          "name": "print-book",
+          "status": "PASS"
+        },
+        {
+          "name": "legacy-project",
+          "status": "PASS"
+        },
+        {
+          "name": "request-observation",
+          "status": "PASS"
+        },
+        {
+          "name": "Observasi jaringan",
+          "status": "PASS"
+        },
+        {
+          "name": "hasil keseluruhan resource",
+          "status": "PASS"
+        }
+      ],
+      "evidence": [
+        "evidence/local14/resources/results.json"
+      ],
+      "environment": "HeadlessChrome/156.0.8078.108",
+      "expected": "Semua subkasus wajib memenuhi kontrak pada kandidat yang sama.",
+      "actual": "PASS"
+    },
+    {
+      "id": "LOC-04",
+      "requirement": "Instalasi dan restart offline",
+      "required": true,
+      "version": "3.0.0-rc.14",
+      "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+      "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+      "command": "node tests/offline/run.mjs && node tests/offline/large-worker.mjs",
+      "status": "PASS",
+      "parts": [
+        {
+          "name": "inventoryHashes",
+          "status": "PASS"
+        },
+        {
+          "name": "installVerified",
+          "status": "PASS"
+        },
+        {
+          "name": "offlineReload",
+          "status": "PASS"
+        },
+        {
+          "name": "coldRestart",
+          "status": "PASS"
+        },
+        {
+          "name": "firstVisitOffline",
+          "status": "PASS"
+        },
+        {
+          "name": "localImport",
+          "status": "PASS"
+        },
+        {
+          "name": "edit",
+          "status": "PASS"
+        },
+        {
+          "name": "templateAndFonts",
+          "status": "PASS"
+        },
+        {
+          "name": "math",
+          "status": "PASS"
+        },
+        {
+          "name": "mermaid",
+          "status": "PASS"
+        },
+        {
+          "name": "pagination",
+          "status": "PASS"
+        },
+        {
+          "name": "htmlExport",
+          "status": "PASS"
+        },
+        {
+          "name": "zipExport",
+          "status": "PASS"
+        },
+        {
+          "name": "publicationExport",
+          "status": "PASS"
+        },
+        {
+          "name": "projectSaveRestore",
+          "status": "PASS"
+        },
+        {
+          "name": "pdfOutput",
+          "status": "PASS"
+        },
+        {
+          "name": "cacheRepair",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · productionIdentity",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · installationComplete",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · originStopped",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · freshInstalledProcess",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · parallelHasParallelCapableDevice",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · parallelExactSource",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · parallelDeliveredIndependentContent",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · nestedSourceModelFromRealWorker",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · sourceModelMatchesIndependentFixture",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · offlineStandaloneExport",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · serialHasParallelCapableDevice",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · serialExactSource",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · serialDeliveredIndependentContent",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · realSerialFallback",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · equivalentOutputs",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · nestedNetworkTargetObserved",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · offlineStaticResponse",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · networkAllowlist",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · observedDocumentTargets",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · noProjectEgress",
+          "status": "PASS"
+        },
+        {
+          "name": "Worker dokumen besar · unchangedBuild",
+          "status": "PASS"
+        },
+        {
+          "name": "Dokumen besar dalam sesi luring",
+          "status": "PASS"
+        }
+      ],
+      "evidence": [
+        "evidence/local14/offline/results.json",
+        "evidence/local14/offline-large/results.json"
+      ],
+      "environment": "HeadlessChrome/156.0.8078.108",
+      "expected": "Semua subkasus wajib memenuhi kontrak pada kandidat yang sama.",
+      "actual": "PASS"
+    },
+    {
+      "id": "LOC-05",
+      "requirement": "Integritas dokumen dan masukan",
+      "required": true,
+      "version": "3.0.0-rc.14",
+      "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+      "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+      "command": "bash evidence/local14/integrity/probes/run.sh",
+      "status": "FAIL",
+      "parts": [
+        {
+          "name": "G04",
+          "status": "FAIL"
+        },
+        {
+          "name": "G05",
+          "status": "FAIL"
+        },
+        {
+          "name": "G06",
+          "status": "FAIL"
+        },
+        {
+          "name": "G07",
+          "status": "FAIL"
+        },
+        {
+          "name": "G08",
+          "status": "FAIL"
+        },
+        {
+          "name": "G11",
+          "status": "FAIL"
+        },
+        {
+          "name": "doc01",
+          "status": "PASS"
+        },
+        {
+          "name": "doc02",
+          "status": "PASS"
+        },
+        {
+          "name": "sec01",
+          "status": "PASS"
+        },
+        {
+          "name": "sanitizer",
+          "status": "PASS"
+        },
+        {
+          "name": "zipImport",
+          "status": "PASS"
+        },
+        {
+          "name": "budget",
+          "status": "PASS"
+        },
+        {
+          "name": "negativeControls",
+          "status": "PASS"
+        },
+        {
+          "name": "nativeOutput",
+          "status": "PASS"
+        }
+      ],
+      "evidence": [
+        "evidence/local14/integrity/results.json",
+        "evidence/rc14/acceptance/receipts/G04.json",
+        "evidence/rc14/acceptance/receipts/G05.json",
+        "evidence/rc14/acceptance/receipts/G06.json",
+        "evidence/rc14/acceptance/receipts/G07.json",
+        "evidence/rc14/acceptance/receipts/G08.json",
+        "evidence/rc14/acceptance/receipts/G11.json"
+      ],
+      "environment": "Linux / x86_64 · HeadlessChrome/156.0.8078.108 · Node v24.22.3 · Vitest/jsdom · pdftotext + PyMuPDF",
+      "expected": "Semua subkasus wajib memenuhi kontrak pada kandidat yang sama.",
+      "actual": "G04, G05, G06, G07, G08, G11"
+    },
+    {
+      "id": "LOC-06",
+      "requirement": "Penyimpanan dan pemulihan",
+      "required": true,
+      "version": "3.0.0-rc.14",
+      "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+      "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+      "command": "node tests/local14/storage.mjs",
+      "status": "PASS",
+      "parts": [
+        {
+          "name": "legacyToken",
+          "status": "PASS"
+        },
+        {
+          "name": "readAndMigrate",
+          "status": "PASS"
+        },
+        {
+          "name": "committedSave",
+          "status": "PASS"
+        },
+        {
+          "name": "twoTabConflict",
+          "status": "PASS"
+        },
+        {
+          "name": "recoveryCopy",
+          "status": "PASS"
+        },
+        {
+          "name": "backup",
+          "status": "PASS"
+        },
+        {
+          "name": "restore",
+          "status": "PASS"
+        },
+        {
+          "name": "quota",
+          "status": "PASS"
+        },
+        {
+          "name": "sourceAfterFailure",
+          "status": "PASS"
+        }
+      ],
+      "evidence": [
+        "evidence/local14/storage/results.json"
+      ],
+      "environment": "HeadlessChrome/156.0.8078.108",
+      "expected": "Semua subkasus wajib memenuhi kontrak pada kandidat yang sama.",
+      "actual": "PASS"
+    },
+    {
+      "id": "LOC-07",
+      "requirement": "Kapasitas dan performa",
+      "required": true,
+      "version": "3.0.0-rc.14",
+      "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+      "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+      "command": "python docs/verification-tools/verify-capacity-and-print.py && python evidence/local14/recount.py capacity",
+      "status": "FAIL",
+      "parts": [
+        {
+          "name": "G09",
+          "status": "FAIL"
+        },
+        {
+          "name": "G10",
+          "status": "FAIL"
+        },
+        {
+          "name": "U02",
+          "status": "FAIL"
+        },
+        {
+          "name": "U03",
+          "status": "PASS"
+        },
+        {
+          "name": "U04",
+          "status": "FAIL"
+        },
+        {
+          "name": "U06",
+          "status": "PASS"
+        },
+        {
+          "name": "evidence/local14/capacity.json",
+          "status": "NOT_RUN"
+        }
+      ],
+      "evidence": [
+        "evidence/local14/capacity.json",
+        "evidence/rc14/acceptance/receipts/G09.json",
+        "evidence/rc14/acceptance/receipts/G10.json",
+        "evidence/rc14/acceptance/receipts/U02.json",
+        "evidence/rc14/acceptance/receipts/U03.json",
+        "evidence/rc14/acceptance/receipts/U04.json",
+        "evidence/rc14/acceptance/receipts/U06.json"
+      ],
+      "environment": "Periksa receipt gerbang terkait",
+      "expected": "Semua subkasus wajib memenuhi kontrak pada kandidat yang sama.",
+      "actual": "G09, G10, U02, U04, evidence/local14/capacity.json"
+    },
+    {
+      "id": "LOC-08",
+      "requirement": "Perangkat dan cetak native",
+      "required": true,
+      "version": "3.0.0-rc.14",
+      "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+      "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+      "command": "python docs/verification-tools/verify-capacity-and-print.py",
+      "status": "FAIL",
+      "parts": [
+        {
+          "name": "G12",
+          "status": "BLOCKED"
+        },
+        {
+          "name": "G13",
+          "status": "BLOCKED"
+        },
+        {
+          "name": "G14",
+          "status": "BLOCKED"
+        },
+        {
+          "name": "G07",
+          "status": "FAIL"
+        },
+        {
+          "name": "G08",
+          "status": "FAIL"
+        },
+        {
+          "name": "U01",
+          "status": "FAIL"
+        },
+        {
+          "name": "evidence/rc14/local-print-capacity/LOC-08.json",
+          "status": "NOT_RUN"
+        }
+      ],
+      "evidence": [
+        "evidence/rc14/local-print-capacity/LOC-08.json",
+        "evidence/rc14/acceptance/receipts/G12.json",
+        "evidence/rc14/acceptance/receipts/G13.json",
+        "evidence/rc14/acceptance/receipts/G14.json",
+        "evidence/rc14/acceptance/receipts/G07.json",
+        "evidence/rc14/acceptance/receipts/G08.json",
+        "evidence/rc14/acceptance/receipts/U01.json"
+      ],
+      "environment": "Periksa receipt gerbang terkait",
+      "expected": "Semua subkasus wajib memenuhi kontrak pada kandidat yang sama.",
+      "actual": "G12, G13, G14, G07, G08, U01, evidence/rc14/local-print-capacity/LOC-08.json"
+    },
+    {
+      "id": "LOC-09",
+      "requirement": "Distribusi statis",
+      "required": true,
+      "version": "3.0.0-rc.14",
+      "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+      "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+      "command": "python evidence/local14/recount.py distribution",
+      "status": "BLOCKED",
+      "parts": [
+        {
+          "name": "G01",
+          "status": "PASS"
+        },
+        {
+          "name": "G02",
+          "status": "PASS"
+        },
+        {
+          "name": "G15",
+          "status": "BLOCKED"
+        },
+        {
+          "name": "G16",
+          "status": "BLOCKED"
+        },
+        {
+          "name": "evidence/local14/distribution.json",
+          "status": "NOT_RUN"
+        }
+      ],
+      "evidence": [
+        "evidence/local14/distribution.json",
+        "evidence/rc14/acceptance/receipts/G01.json",
+        "evidence/rc14/acceptance/receipts/G02.json",
+        "evidence/rc14/acceptance/receipts/G15.json",
+        "evidence/rc14/acceptance/receipts/G16.json"
+      ],
+      "environment": "Periksa receipt gerbang terkait",
+      "expected": "Semua subkasus wajib memenuhi kontrak pada kandidat yang sama.",
+      "actual": "G15, G16, evidence/local14/distribution.json"
+    },
+    {
+      "id": "LOC-10",
+      "requirement": "Penjualan manual",
+      "required": false,
+      "version": "3.0.0-rc.14",
+      "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+      "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+      "command": "npm run verify:release",
+      "status": "NOT_APPLICABLE",
+      "parts": [],
+      "reason": "Operasi penjualan belum dipilih. Data pembayaran tetap di kontrak pemilik di luar editor.",
+      "environment": "Ruang lingkup produk",
+      "expected": "Keputusan ruang lingkup tercatat.",
+      "actual": "Operasi penjualan belum dipilih. Data pembayaran tetap di kontrak pemilik di luar editor."
+    },
+    {
+      "id": "LOC-11",
+      "requirement": "Lisensi offline",
+      "required": false,
+      "version": "3.0.0-rc.14",
+      "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+      "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+      "command": "npm run verify:release",
+      "status": "NOT_APPLICABLE",
+      "parts": [],
+      "reason": "Lisensi dan periode akses belum dipilih. Seluruh mesin dapat dipakai secara lokal.",
+      "environment": "Ruang lingkup produk",
+      "expected": "Keputusan ruang lingkup tercatat.",
+      "actual": "Lisensi dan periode akses belum dipilih. Seluruh mesin dapat dipakai secara lokal."
+    },
+    {
+      "id": "LOC-12",
+      "requirement": "Ketepatan klaim dan bukti",
+      "required": true,
+      "version": "3.0.0-rc.14",
+      "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+      "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+      "command": "python docs/verification-tools/verify-active-docs.py && python evidence/local14/recount.py claims",
+      "status": "NOT_RUN",
+      "parts": [
+        {
+          "name": "evidence/local14/claims.json",
+          "status": "NOT_RUN"
+        }
+      ],
+      "evidence": [
+        "evidence/local14/claims.json"
+      ],
+      "environment": "Periksa receipt gerbang terkait",
+      "expected": "Semua subkasus wajib memenuhi kontrak pada kandidat yang sama.",
+      "actual": "evidence/local14/claims.json"
+    },
+    {
+      "id": "IG-01",
+      "requirement": "F12",
+      "required": true,
+      "version": "3.0.0-rc.14",
+      "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+      "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+      "status": "PASS",
+      "command": "node tests/local14/interaction-firefox.mjs && node tests/local14/interaction-production.mjs",
+      "environment": "HeadlessChrome/156.0.8078.108 · firefox/161.0",
+      "parts": [
+        {
+          "name": "shell F12",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "F12",
+              "code": "F12",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "BUTTON"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "editor F12",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "F12",
+              "code": "F12",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "TEXTAREA"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "title form F12",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "F12",
+              "code": "F12",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "INPUT"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "read-only preview F12",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "F12",
+              "code": "F12",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "ARTICLE"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "paste modal field F12",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "F12",
+              "code": "F12",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "TEXTAREA"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "one capturing handler per protected event across repeated loads",
+          "method": "observe actual listener registrations and AbortSignals on real frame / two duplicate load notices",
+          "actual": {
+            "initialListeners": {
+              "keydown": 1,
+              "contextmenu": 1,
+              "selectstart": 1,
+              "dragstart": 1,
+              "dragover": 1,
+              "drop": 1
+            },
+            "repeatListeners": {
+              "keydown": 1,
+              "contextmenu": 1,
+              "selectstart": 1,
+              "dragstart": 1,
+              "dragover": 1,
+              "drop": 1
+            }
+          },
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "new document owns guards and old frame listeners are gone",
+          "method": "native capture registrations and real aborted vs. active AbortSignals over a frame replacement",
+          "actual": {
+            "nextListeners": {
+              "keydown": 1,
+              "contextmenu": 1,
+              "selectstart": 1,
+              "dragstart": 1,
+              "dragover": 1,
+              "drop": 1
+            },
+            "staleListeners": {
+              "keydown": 0,
+              "contextmenu": 0,
+              "selectstart": 0,
+              "dragstart": 0,
+              "dragover": 0,
+              "drop": 0
+            }
+          },
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "rebuilt read-only preview F12",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "F12",
+              "code": "F12",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "ARTICLE"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "paginated viewer F12",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "F12",
+              "code": "F12",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "ARTICLE"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "noncancelable dispatch",
+          "status": "BROWSER_RESERVED_OR_NOT_CANCELABLE",
+          "method": "DOM event semantics; intentionally noncancelable, no claim about OS hotkeys",
+          "actual": {
+            "cancelable": false,
+            "prevented": false,
+            "allowed": true
+          }
+        },
+        {
+          "name": "firefox/161.0 shell F12",
+          "status": "IMPLEMENTED_AND_VERIFIED",
+          "method": "Firefox WebDriver BiDi trusted keyboard",
+          "actual": {
+            "type": "keydown",
+            "key": "F12",
+            "code": "F12",
+            "shift": false,
+            "trusted": true,
+            "prevented": true,
+            "cancelable": true
+          }
+        },
+        {
+          "name": "firefox/161.0 editor F12",
+          "status": "IMPLEMENTED_AND_VERIFIED",
+          "method": "Firefox WebDriver BiDi trusted keyboard",
+          "actual": {
+            "type": "keydown",
+            "key": "F12",
+            "code": "F12",
+            "shift": false,
+            "trusted": true,
+            "prevented": true,
+            "cancelable": true
+          }
+        },
+        {
+          "name": "firefox/161.0 preview F12",
+          "status": "IMPLEMENTED_AND_VERIFIED",
+          "method": "Firefox WebDriver BiDi trusted keyboard",
+          "actual": {
+            "type": "keydown",
+            "key": "F12",
+            "code": "F12",
+            "shift": false,
+            "trusted": true,
+            "prevented": true,
+            "cancelable": true
+          }
+        }
+      ],
+      "evidence": [
+        "evidence/local14/interaction/results.json"
+      ],
+      "expected": "Semua subkasus wajib memenuhi kontrak pada kandidat yang sama.",
+      "actual": "PASS"
+    },
+    {
+      "id": "IG-02",
+      "requirement": "Inspector",
+      "required": true,
+      "version": "3.0.0-rc.14",
+      "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+      "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+      "status": "PASS",
+      "command": "node tests/local14/interaction-firefox.mjs && node tests/local14/interaction-production.mjs",
+      "environment": "HeadlessChrome/156.0.8078.108 · firefox/161.0",
+      "parts": [
+        {
+          "name": "shell Control+Shift+KeyI",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "I",
+              "code": "KeyI",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "BUTTON"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "editor Control+Shift+KeyI",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "I",
+              "code": "KeyI",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "TEXTAREA"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "title form Control+Shift+KeyI",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "I",
+              "code": "KeyI",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "INPUT"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "read-only preview Control+Shift+KeyI",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "I",
+              "code": "KeyI",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "ARTICLE"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "paste modal field Control+Shift+KeyI",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "I",
+              "code": "KeyI",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "TEXTAREA"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "rebuilt read-only preview Control+Shift+KeyI",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "I",
+              "code": "KeyI",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "ARTICLE"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "paginated viewer Control+Shift+KeyI",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "I",
+              "code": "KeyI",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "ARTICLE"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "Mac modifier mapping in Linux renderer",
+          "method": "emulated navigator.platform + trusted Meta/Option keyboard; not macOS hardware",
+          "actual": [
+            {
+              "code": "KeyI",
+              "trusted": true,
+              "prevented": true
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "firefox/161.0 shell i",
+          "status": "IMPLEMENTED_AND_VERIFIED",
+          "method": "Firefox WebDriver BiDi trusted keyboard",
+          "actual": {
+            "type": "keydown",
+            "key": "I",
+            "code": "KeyI",
+            "shift": true,
+            "trusted": true,
+            "prevented": true,
+            "cancelable": true
+          }
+        },
+        {
+          "name": "firefox/161.0 editor i",
+          "status": "IMPLEMENTED_AND_VERIFIED",
+          "method": "Firefox WebDriver BiDi trusted keyboard",
+          "actual": {
+            "type": "keydown",
+            "key": "I",
+            "code": "KeyI",
+            "shift": true,
+            "trusted": true,
+            "prevented": true,
+            "cancelable": true
+          }
+        },
+        {
+          "name": "firefox/161.0 preview i",
+          "status": "IMPLEMENTED_AND_VERIFIED",
+          "method": "Firefox WebDriver BiDi trusted keyboard",
+          "actual": {
+            "type": "keydown",
+            "key": "I",
+            "code": "KeyI",
+            "shift": true,
+            "trusted": true,
+            "prevented": true,
+            "cancelable": true
+          }
+        }
+      ],
+      "evidence": [
+        "evidence/local14/interaction/results.json"
+      ],
+      "expected": "Semua subkasus wajib memenuhi kontrak pada kandidat yang sama.",
+      "actual": "PASS"
+    },
+    {
+      "id": "IG-03",
+      "requirement": "Console",
+      "required": true,
+      "version": "3.0.0-rc.14",
+      "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+      "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+      "status": "PASS",
+      "command": "node tests/local14/interaction-firefox.mjs && node tests/local14/interaction-production.mjs",
+      "environment": "HeadlessChrome/156.0.8078.108 · firefox/161.0",
+      "parts": [
+        {
+          "name": "shell Control+Shift+KeyJ",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "J",
+              "code": "KeyJ",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "BUTTON"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "editor Control+Shift+KeyJ",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "J",
+              "code": "KeyJ",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "TEXTAREA"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "title form Control+Shift+KeyJ",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "J",
+              "code": "KeyJ",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "INPUT"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "read-only preview Control+Shift+KeyJ",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "J",
+              "code": "KeyJ",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "ARTICLE"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "paste modal field Control+Shift+KeyJ",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "J",
+              "code": "KeyJ",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "TEXTAREA"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "rebuilt read-only preview Control+Shift+KeyJ",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "J",
+              "code": "KeyJ",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "ARTICLE"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "paginated viewer Control+Shift+KeyJ",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "J",
+              "code": "KeyJ",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "ARTICLE"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "Mac modifier mapping in Linux renderer",
+          "method": "emulated navigator.platform + trusted Meta/Option keyboard; not macOS hardware",
+          "actual": [
+            {
+              "code": "KeyJ",
+              "trusted": true,
+              "prevented": true
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "firefox/161.0 shell j",
+          "status": "IMPLEMENTED_AND_VERIFIED",
+          "method": "Firefox WebDriver BiDi trusted keyboard",
+          "actual": {
+            "type": "keydown",
+            "key": "J",
+            "code": "KeyJ",
+            "shift": true,
+            "trusted": true,
+            "prevented": true,
+            "cancelable": true
+          }
+        },
+        {
+          "name": "firefox/161.0 editor j",
+          "status": "IMPLEMENTED_AND_VERIFIED",
+          "method": "Firefox WebDriver BiDi trusted keyboard",
+          "actual": {
+            "type": "keydown",
+            "key": "J",
+            "code": "KeyJ",
+            "shift": true,
+            "trusted": true,
+            "prevented": true,
+            "cancelable": true
+          }
+        },
+        {
+          "name": "firefox/161.0 preview j",
+          "status": "IMPLEMENTED_AND_VERIFIED",
+          "method": "Firefox WebDriver BiDi trusted keyboard",
+          "actual": {
+            "type": "keydown",
+            "key": "J",
+            "code": "KeyJ",
+            "shift": true,
+            "trusted": true,
+            "prevented": true,
+            "cancelable": true
+          }
+        }
+      ],
+      "evidence": [
+        "evidence/local14/interaction/results.json"
+      ],
+      "expected": "Semua subkasus wajib memenuhi kontrak pada kandidat yang sama.",
+      "actual": "PASS"
+    },
+    {
+      "id": "IG-04",
+      "requirement": "Pilih elemen inspector",
+      "required": true,
+      "version": "3.0.0-rc.14",
+      "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+      "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+      "status": "PASS",
+      "command": "node tests/local14/interaction-firefox.mjs && node tests/local14/interaction-production.mjs",
+      "environment": "HeadlessChrome/156.0.8078.108 · firefox/161.0",
+      "parts": [
+        {
+          "name": "shell Control+Shift+KeyC",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "C",
+              "code": "KeyC",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "BUTTON"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "editor Control+Shift+KeyC",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "C",
+              "code": "KeyC",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "TEXTAREA"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "title form Control+Shift+KeyC",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "C",
+              "code": "KeyC",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "INPUT"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "read-only preview Control+Shift+KeyC",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "C",
+              "code": "KeyC",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "ARTICLE"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "plain Ctrl+C copies exact selected source",
+          "method": "native editor selection plus clipboard read",
+          "actual": "b7d57f31b3ba8fbaf3f7ab543f76808f34683c2eafc9bd645309c0a3fa1cc099",
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "paste modal field Control+Shift+KeyC",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "C",
+              "code": "KeyC",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "TEXTAREA"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "rebuilt read-only preview Control+Shift+KeyC",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "C",
+              "code": "KeyC",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "ARTICLE"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "paginated viewer Control+Shift+KeyC",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "C",
+              "code": "KeyC",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "ARTICLE"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "copy recovery text",
+          "method": "trusted copy command and system clipboard",
+          "actual": "b7d57f31b3ba8fbaf3f7ab543f76808f34683c2eafc9bd645309c0a3fa1cc099",
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "official copy-code control in offline publication",
+          "method": "downloaded ZIP enhancement / user click / clipboard or selection fallback",
+          "actual": {
+            "button": "Salin kode",
+            "selected": "let visible = 42;",
+            "code": "let visible = 42;"
+          },
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "Mac modifier mapping in Linux renderer",
+          "method": "emulated navigator.platform + trusted Meta/Option keyboard; not macOS hardware",
+          "actual": [
+            {
+              "code": "KeyC",
+              "trusted": true,
+              "prevented": true
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "firefox/161.0 shell c",
+          "status": "IMPLEMENTED_AND_VERIFIED",
+          "method": "Firefox WebDriver BiDi trusted keyboard",
+          "actual": {
+            "type": "keydown",
+            "key": "C",
+            "code": "KeyC",
+            "shift": true,
+            "trusted": true,
+            "prevented": true,
+            "cancelable": true
+          }
+        },
+        {
+          "name": "firefox/161.0 editor c",
+          "status": "IMPLEMENTED_AND_VERIFIED",
+          "method": "Firefox WebDriver BiDi trusted keyboard",
+          "actual": {
+            "type": "keydown",
+            "key": "C",
+            "code": "KeyC",
+            "shift": true,
+            "trusted": true,
+            "prevented": true,
+            "cancelable": true
+          }
+        },
+        {
+          "name": "firefox/161.0 preview c",
+          "status": "IMPLEMENTED_AND_VERIFIED",
+          "method": "Firefox WebDriver BiDi trusted keyboard",
+          "actual": {
+            "type": "keydown",
+            "key": "C",
+            "code": "KeyC",
+            "shift": true,
+            "trusted": true,
+            "prevented": true,
+            "cancelable": true
+          }
+        }
+      ],
+      "evidence": [
+        "evidence/local14/interaction/results.json"
+      ],
+      "expected": "Semua subkasus wajib memenuhi kontrak pada kandidat yang sama.",
+      "actual": "PASS"
+    },
+    {
+      "id": "IG-05",
+      "requirement": "Lihat sumber",
+      "required": true,
+      "version": "3.0.0-rc.14",
+      "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+      "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+      "status": "PASS",
+      "command": "node tests/local14/interaction-firefox.mjs && node tests/local14/interaction-production.mjs",
+      "environment": "HeadlessChrome/156.0.8078.108 · firefox/161.0",
+      "parts": [
+        {
+          "name": "shell Control+KeyU",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "u",
+              "code": "KeyU",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "BUTTON"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "editor Control+KeyU",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "u",
+              "code": "KeyU",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "TEXTAREA"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "title form Control+KeyU",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "u",
+              "code": "KeyU",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "INPUT"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "read-only preview Control+KeyU",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "u",
+              "code": "KeyU",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "ARTICLE"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "paste modal field Control+KeyU",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "u",
+              "code": "KeyU",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "TEXTAREA"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "rebuilt read-only preview Control+KeyU",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "u",
+              "code": "KeyU",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "ARTICLE"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "paginated viewer Control+KeyU",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "u",
+              "code": "KeyU",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "ARTICLE"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "Mac modifier mapping in Linux renderer",
+          "method": "emulated navigator.platform + trusted Meta/Option keyboard; not macOS hardware",
+          "actual": [
+            {
+              "code": "KeyU",
+              "trusted": true,
+              "prevented": true
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "firefox/161.0 shell u",
+          "status": "IMPLEMENTED_AND_VERIFIED",
+          "method": "Firefox WebDriver BiDi trusted keyboard",
+          "actual": {
+            "type": "keydown",
+            "key": "u",
+            "code": "KeyU",
+            "shift": false,
+            "trusted": true,
+            "prevented": true,
+            "cancelable": true
+          }
+        },
+        {
+          "name": "firefox/161.0 editor u",
+          "status": "IMPLEMENTED_AND_VERIFIED",
+          "method": "Firefox WebDriver BiDi trusted keyboard",
+          "actual": {
+            "type": "keydown",
+            "key": "u",
+            "code": "KeyU",
+            "shift": false,
+            "trusted": true,
+            "prevented": true,
+            "cancelable": true
+          }
+        },
+        {
+          "name": "firefox/161.0 preview u",
+          "status": "IMPLEMENTED_AND_VERIFIED",
+          "method": "Firefox WebDriver BiDi trusted keyboard",
+          "actual": {
+            "type": "keydown",
+            "key": "u",
+            "code": "KeyU",
+            "shift": false,
+            "trusted": true,
+            "prevented": true,
+            "cancelable": true
+          }
+        }
+      ],
+      "evidence": [
+        "evidence/local14/interaction/results.json"
+      ],
+      "expected": "Semua subkasus wajib memenuhi kontrak pada kandidat yang sama.",
+      "actual": "PASS"
+    },
+    {
+      "id": "IG-06",
+      "requirement": "Simpan halaman",
+      "required": true,
+      "version": "3.0.0-rc.14",
+      "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+      "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+      "status": "PASS",
+      "command": "node tests/local14/interaction-firefox.mjs && node tests/local14/interaction-production.mjs",
+      "environment": "HeadlessChrome/156.0.8078.108 · firefox/161.0",
+      "parts": [
+        {
+          "name": "shell Control+KeyS",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "s",
+              "code": "KeyS",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "BUTTON"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "editor Control+KeyS",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "s",
+              "code": "KeyS",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "TEXTAREA"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "title form Control+KeyS",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "s",
+              "code": "KeyS",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "INPUT"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "read-only preview Control+KeyS",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "s",
+              "code": "KeyS",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "ARTICLE"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "paste modal field Control+KeyS",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "s",
+              "code": "KeyS",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "TEXTAREA"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "rebuilt read-only preview Control+KeyS",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "s",
+              "code": "KeyS",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "ARTICLE"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "paginated viewer Control+KeyS",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "s",
+              "code": "KeyS",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "ARTICLE"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "official project bundle save",
+          "method": "real browser download + read ZIP entries",
+          "actual": {
+            "bytes": 3511,
+            "hash": "8455d8b2b686c8333ca46265ad82ab40b02bc9eb932d4bbe8f1d9bd7180273f9",
+            "entries": [
+              "project.json",
+              "source.md",
+              "settings.json",
+              "inputs/input-cba2c9b9-6f6c-4de5-9dc7-2ca9175d17da.txt",
+              "inputs/input-f9d9260c-e6aa-4a48-834c-d1c22ded3dec.txt",
+              "manifest.json"
+            ]
+          },
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "official standalone download contains source and no studio guard",
+          "method": "real downloaded HTML",
+          "actual": "b2653fa7c3c61395242b3f15c6e0595b2dc41912d7a5338716c94e902eb63eaf",
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "Mac modifier mapping in Linux renderer",
+          "method": "emulated navigator.platform + trusted Meta/Option keyboard; not macOS hardware",
+          "actual": [
+            {
+              "code": "KeyS",
+              "trusted": true,
+              "prevented": true
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "firefox/161.0 shell s",
+          "status": "IMPLEMENTED_AND_VERIFIED",
+          "method": "Firefox WebDriver BiDi trusted keyboard",
+          "actual": {
+            "type": "keydown",
+            "key": "s",
+            "code": "KeyS",
+            "shift": false,
+            "trusted": true,
+            "prevented": true,
+            "cancelable": true
+          }
+        },
+        {
+          "name": "firefox/161.0 editor s",
+          "status": "IMPLEMENTED_AND_VERIFIED",
+          "method": "Firefox WebDriver BiDi trusted keyboard",
+          "actual": {
+            "type": "keydown",
+            "key": "s",
+            "code": "KeyS",
+            "shift": false,
+            "trusted": true,
+            "prevented": true,
+            "cancelable": true
+          }
+        },
+        {
+          "name": "firefox/161.0 preview s",
+          "status": "IMPLEMENTED_AND_VERIFIED",
+          "method": "Firefox WebDriver BiDi trusted keyboard",
+          "actual": {
+            "type": "keydown",
+            "key": "s",
+            "code": "KeyS",
+            "shift": false,
+            "trusted": true,
+            "prevented": true,
+            "cancelable": true
+          }
+        }
+      ],
+      "evidence": [
+        "evidence/local14/interaction/results.json"
+      ],
+      "expected": "Semua subkasus wajib memenuhi kontrak pada kandidat yang sama.",
+      "actual": "PASS"
+    },
+    {
+      "id": "IG-07",
+      "requirement": "Menu konteks",
+      "required": true,
+      "version": "3.0.0-rc.14",
+      "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+      "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+      "status": "PASS",
+      "command": "node tests/local14/interaction-firefox.mjs && node tests/local14/interaction-production.mjs",
+      "environment": "HeadlessChrome/156.0.8078.108 · firefox/161.0",
+      "parts": [
+        {
+          "name": "shell",
+          "method": "trusted mouse right button / delivered contextmenu",
+          "actual": [
+            {
+              "type": "contextmenu",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "target": "SPAN"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "editor native menu",
+          "method": "trusted mouse right button / delivered contextmenu",
+          "actual": [
+            {
+              "type": "contextmenu",
+              "prevented": false,
+              "trusted": true,
+              "cancelable": true,
+              "target": "TEXTAREA"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "form native menu",
+          "method": "trusted mouse right button / delivered contextmenu",
+          "actual": [
+            {
+              "type": "contextmenu",
+              "prevented": false,
+              "trusted": true,
+              "cancelable": true,
+              "target": "INPUT"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "read-only preview",
+          "method": "trusted mouse right button / delivered contextmenu",
+          "actual": [
+            {
+              "type": "contextmenu",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "target": "H1"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "cut and paste preserve bytes",
+          "method": "trusted Ctrl+X/V and system clipboard",
+          "actual": "# IG begin\n\nSensitive boundary data stays local.\n\n```js\nlet visible = 42;\n```\n\n[Inside](#end)\n\n## End\n\nIG_END_CONTENT",
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "paste modal native menu",
+          "method": "trusted mouse right button / delivered contextmenu",
+          "actual": [
+            {
+              "type": "contextmenu",
+              "prevented": false,
+              "trusted": true,
+              "cancelable": true,
+              "target": "TEXTAREA"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "old srcdoc listener released",
+          "method": "detached native document + synthetic cancellation diagnostic",
+          "actual": {
+            "replaced": true,
+            "allowed": false,
+            "prevented": false,
+            "ready": "complete",
+            "oldUrl": "about:srcdoc"
+          },
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "paginated viewer",
+          "method": "trusted mouse right button / delivered contextmenu",
+          "actual": [
+            {
+              "type": "contextmenu",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "target": "H1"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "firefox/161.0 right click",
+          "status": "IMPLEMENTED_AND_VERIFIED",
+          "method": "Firefox BiDi mouse, trusted button-2 down and delivered contextmenu log",
+          "actual": [
+            {
+              "type": "mousedown",
+              "button": 2,
+              "shift": false,
+              "trusted": true,
+              "prevented": false,
+              "cancelable": true
+            },
+            {
+              "type": "contextmenu",
+              "button": 2,
+              "shift": false,
+              "trusted": true,
+              "prevented": true,
+              "cancelable": true
+            },
+            {
+              "type": "mouseup",
+              "button": 2,
+              "shift": false,
+              "trusted": true,
+              "prevented": false,
+              "cancelable": true
+            }
+          ]
+        },
+        {
+          "name": "firefox/161.0 Shift + right click",
+          "status": "BROWSER_RESERVED_OR_NOT_CANCELABLE",
+          "method": "Firefox BiDi mouse, trusted button-2 down and delivered contextmenu log",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "Shift",
+              "code": "ShiftLeft",
+              "shift": true,
+              "trusted": true,
+              "prevented": false,
+              "cancelable": true
+            },
+            {
+              "type": "mousedown",
+              "button": 2,
+              "shift": true,
+              "trusted": true,
+              "prevented": false,
+              "cancelable": true
+            },
+            {
+              "type": "mouseup",
+              "button": 2,
+              "shift": true,
+              "trusted": true,
+              "prevented": false,
+              "cancelable": true
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "evidence/local14/interaction/results.json"
+      ],
+      "expected": "Semua subkasus wajib memenuhi kontrak pada kandidat yang sama.",
+      "actual": "PASS"
+    },
+    {
+      "id": "IG-08",
+      "requirement": "Seret dan jatuhkan",
+      "required": true,
+      "version": "3.0.0-rc.14",
+      "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+      "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+      "status": "PASS",
+      "command": "node tests/local14/interaction-firefox.mjs && node tests/local14/interaction-production.mjs",
+      "environment": "HeadlessChrome/156.0.8078.108 · firefox/161.0",
+      "parts": [
+        {
+          "name": "file picker path preserves complete source",
+          "method": "real input file selection + production dispatcher",
+          "actual": "# IG begin\n\nSensitive boundary data stays local.\n\n```js\nlet visible = 42;\n```\n\n[Inside](#end)\n\n## End\n\nIG_END_CONTENT",
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "protected preview link drag",
+          "method": "trusted pointer movement followed by dragstart",
+          "actual": [
+            {
+              "type": "dragstart",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "target": "A"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "protected shell link drag",
+          "method": "trusted pointer movement followed by dragstart",
+          "actual": [
+            {
+              "type": "dragstart",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "target": "A"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "slider remains adjustable with pointer drag",
+          "method": "real studio line-height control / trusted mouse",
+          "actual": {
+            "before": 1.5,
+            "after": 1.95
+          },
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "drop outside official overlay cancels navigation and preserves manuscript",
+          "method": "DOM drop negative control without drag-in overlay",
+          "actual": {
+            "canceled": true,
+            "same": true
+          },
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "cancel native external drag",
+          "method": "Chromium dragCancel before import / workspace state",
+          "actual": "",
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "OS file import over official dropzone",
+          "method": "trusted Chromium dragEnter/dragOver/drop with real local file",
+          "actual": "# Dropped\n\nDROP_END",
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        }
+      ],
+      "evidence": [
+        "evidence/local14/interaction/results.json"
+      ],
+      "expected": "Semua subkasus wajib memenuhi kontrak pada kandidat yang sama.",
+      "actual": "PASS"
+    },
+    {
+      "id": "IG-09",
+      "requirement": "Seleksi teks",
+      "required": true,
+      "version": "3.0.0-rc.14",
+      "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+      "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+      "status": "PASS",
+      "command": "node tests/local14/interaction-firefox.mjs && node tests/local14/interaction-production.mjs",
+      "environment": "HeadlessChrome/156.0.8078.108 · firefox/161.0",
+      "parts": [
+        {
+          "name": "user editing and project undo/redo",
+          "method": "trusted keyboard + editor state",
+          "actual": "d\n\nIG_END_CONTENTQ",
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "IME intermediate and committed source",
+          "method": "native Chromium Input.imeSetComposition and insertText",
+          "actual": {
+            "events": [
+              {
+                "type": "compositionstart",
+                "prevented": false,
+                "trusted": true,
+                "cancelable": true,
+                "target": "TEXTAREA"
+              },
+              {
+                "type": "compositionend",
+                "prevented": false,
+                "trusted": false,
+                "cancelable": true,
+                "target": "TEXTAREA"
+              }
+            ],
+            "sourceTail": "## End\n\nIG_END_CONTENTQ漢字"
+          },
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "read-only double-click selection",
+          "method": "trusted double click and actual browser selection",
+          "actual": {
+            "selected": "",
+            "events": [
+              {
+                "type": "selectstart",
+                "prevented": true,
+                "trusted": true,
+                "cancelable": true,
+                "target": "H1"
+              }
+            ]
+          },
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "protected shell text",
+          "method": "trusted double-click plus screen CSS",
+          "actual": {
+            "selected": "",
+            "events": []
+          },
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "browser Find shortcut remains available to browser",
+          "method": "trusted renderer input / default treatment",
+          "actual": {
+            "type": "keydown",
+            "key": "f",
+            "code": "KeyF",
+            "prevented": false,
+            "trusted": true,
+            "cancelable": true,
+            "composing": false,
+            "target": "INPUT"
+          },
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "paginated text selection",
+          "method": "trusted double click and native selection",
+          "actual": {
+            "selected": "",
+            "events": [
+              {
+                "type": "selectstart",
+                "prevented": true,
+                "trusted": true,
+                "cancelable": true,
+                "target": "H1"
+              }
+            ]
+          },
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "recovery text selects its own contents",
+          "method": "trusted Ctrl+A in raw review",
+          "actual": "b7d57f31b3ba8fbaf3f7ab543f76808f34683c2eafc9bd645309c0a3fa1cc099",
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "keyboard tab navigation remains operable",
+          "method": "trusted ArrowRight between actual studio tab controls",
+          "actual": "t-checks",
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "firefox/161.0 read-only preview native selection",
+          "status": "IMPLEMENTED_AND_VERIFIED",
+          "method": "Firefox BiDi trusted double-click",
+          "actual": {
+            "selection": ""
+          }
+        }
+      ],
+      "evidence": [
+        "evidence/local14/interaction/results.json"
+      ],
+      "expected": "Semua subkasus wajib memenuhi kontrak pada kandidat yang sama.",
+      "actual": "PASS"
+    },
+    {
+      "id": "IG-10",
+      "requirement": "Cetak",
+      "required": true,
+      "version": "3.0.0-rc.14",
+      "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+      "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+      "status": "PASS",
+      "command": "node tests/local14/interaction-firefox.mjs && node tests/local14/interaction-production.mjs",
+      "environment": "HeadlessChrome/156.0.8078.108 · firefox/161.0",
+      "parts": [
+        {
+          "name": "shell Control+KeyP",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "p",
+              "code": "KeyP",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "BUTTON"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "editor Control+KeyP",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "p",
+              "code": "KeyP",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "TEXTAREA"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "title form Control+KeyP",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "p",
+              "code": "KeyP",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "INPUT"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "read-only preview Control+KeyP",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "p",
+              "code": "KeyP",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "ARTICLE"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "paste modal field Control+KeyP",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "p",
+              "code": "KeyP",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "TEXTAREA"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "rebuilt read-only preview Control+KeyP",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "p",
+              "code": "KeyP",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "ARTICLE"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "paginated viewer Control+KeyP",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "p",
+              "code": "KeyP",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "ARTICLE"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "verified PDF has document content",
+          "method": "public prepare-print, hash check, local Chromium PDF renderer, Poppler extraction",
+          "actual": {
+            "pdfSha256": "fa358b4c0878de05ba97cab956308d70aa716815da80c268bbd94316c4432945",
+            "verifiedHtmlSha256": "1281ac539a34be83173009edbc3c7a4207e0ca49b58c7c34514e904effe13a35",
+            "pages": 3,
+            "verification": "pass"
+          },
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "official print button invokes prepared document",
+          "method": "click real print button and observe frame print lifecycle",
+          "actual": {
+            "events": [
+              "beforeprint",
+              "afterprint"
+            ],
+            "state": "The print dialog has closed. The app cannot tell whether a PDF was saved or cancelled — check your file."
+          },
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "browser printing the shell gives only instructions",
+          "method": "print shell via PDF renderer, inspect extracted text",
+          "actual": "To print your document or save a PDF, use the export and print controls in PaperForma.\n\n\f",
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "Mac modifier mapping in Linux renderer",
+          "method": "emulated navigator.platform + trusted Meta/Option keyboard; not macOS hardware",
+          "actual": [
+            {
+              "code": "KeyP",
+              "trusted": true,
+              "prevented": true
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "firefox/161.0 shell p",
+          "status": "IMPLEMENTED_AND_VERIFIED",
+          "method": "Firefox WebDriver BiDi trusted keyboard",
+          "actual": {
+            "type": "keydown",
+            "key": "p",
+            "code": "KeyP",
+            "shift": false,
+            "trusted": true,
+            "prevented": true,
+            "cancelable": true
+          }
+        },
+        {
+          "name": "firefox/161.0 editor p",
+          "status": "IMPLEMENTED_AND_VERIFIED",
+          "method": "Firefox WebDriver BiDi trusted keyboard",
+          "actual": {
+            "type": "keydown",
+            "key": "p",
+            "code": "KeyP",
+            "shift": false,
+            "trusted": true,
+            "prevented": true,
+            "cancelable": true
+          }
+        },
+        {
+          "name": "firefox/161.0 preview p",
+          "status": "IMPLEMENTED_AND_VERIFIED",
+          "method": "Firefox WebDriver BiDi trusted keyboard",
+          "actual": {
+            "type": "keydown",
+            "key": "p",
+            "code": "KeyP",
+            "shift": false,
+            "trusted": true,
+            "prevented": true,
+            "cancelable": true
+          }
+        },
+        {
+          "name": "firefox/161.0 official Save to PDF target",
+          "status": "IMPLEMENTED_AND_VERIFIED",
+          "method": "same prepared Firefox document, official print click, configured local silent PDF destination, extract saved bytes",
+          "actual": {
+            "receipt": "Pages ready to print1 pages · rev 26 · content verification: passSHA-256 of the paginated HTML (not a PDF file): 32cace4f0b9712fb5184e4d3b4444ab99c586a8e8c1002662ec28c84658e2ff0✓ content-inventory — pass✓ page-structure — 0 selisih (nomor halaman, daftar isi, tautan internal)✓ page-count — 1✓ toc-stable — 1 putaran✓ no-overflow✓ no-blank-pages– browser-print-output — berkas PDF dibuat oleh dialog cetak peramban/OS; byte tidak teramati aplikasiPress “Open print dialog”, then choose a PDF destination.Open print dialogSave work bundle",
+            "events": [
+              "beforeprint",
+              "afterprint"
+            ],
+            "file": "firefox-official.pdf",
+            "bytes": 11249,
+            "sha256": "b3f017c2ed8d478101e2da3bf3cec5c4c09c7a46fe04d218abc9b2c684116a2e",
+            "text": "Firefox IG\nFF-GUARD-END\n\n1\n\n\f"
+          }
+        }
+      ],
+      "evidence": [
+        "evidence/local14/interaction/results.json"
+      ],
+      "expected": "Semua subkasus wajib memenuhi kontrak pada kandidat yang sama.",
+      "actual": "PASS"
+    },
+    {
+      "id": "IG-11",
+      "requirement": "Pilih semua",
+      "required": true,
+      "version": "3.0.0-rc.14",
+      "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+      "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+      "status": "PASS",
+      "command": "node tests/local14/interaction-firefox.mjs && node tests/local14/interaction-production.mjs",
+      "environment": "HeadlessChrome/156.0.8078.108 · firefox/161.0",
+      "parts": [
+        {
+          "name": "shell Control+KeyA",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "a",
+              "code": "KeyA",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "BUTTON"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "editor Control+KeyA",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "a",
+              "code": "KeyA",
+              "prevented": false,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "TEXTAREA"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "title form Control+KeyA",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "a",
+              "code": "KeyA",
+              "prevented": false,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "INPUT"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "read-only preview Control+KeyA",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "a",
+              "code": "KeyA",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "ARTICLE"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "Ctrl+A selects only active editor",
+          "method": "native selectionStart/End",
+          "actual": [
+            0,
+            117
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "paste modal field Control+KeyA",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "a",
+              "code": "KeyA",
+              "prevented": false,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "TEXTAREA"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "search/replace active search field",
+          "method": "trusted focus and select-all typing",
+          "actual": "term",
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "rebuilt read-only preview Control+KeyA",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "a",
+              "code": "KeyA",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "ARTICLE"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "paginated viewer Control+KeyA",
+          "method": "trusted renderer keyboard / delivered event",
+          "actual": [
+            {
+              "type": "keydown",
+              "key": "a",
+              "code": "KeyA",
+              "prevented": true,
+              "trusted": true,
+              "cancelable": true,
+              "composing": false,
+              "target": "ARTICLE"
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "nested contenteditable selection and typing",
+          "method": "explicit DOM fixture inside production shell / trusted input",
+          "actual": "replacement",
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "Mac modifier mapping in Linux renderer",
+          "method": "emulated navigator.platform + trusted Meta/Option keyboard; not macOS hardware",
+          "actual": [
+            {
+              "code": "KeyA",
+              "trusted": true,
+              "prevented": true
+            }
+          ],
+          "status": "IMPLEMENTED_AND_VERIFIED"
+        },
+        {
+          "name": "firefox/161.0 shell a",
+          "status": "IMPLEMENTED_AND_VERIFIED",
+          "method": "Firefox WebDriver BiDi trusted keyboard",
+          "actual": {
+            "type": "keydown",
+            "key": "a",
+            "code": "KeyA",
+            "shift": false,
+            "trusted": true,
+            "prevented": true,
+            "cancelable": true
+          }
+        },
+        {
+          "name": "firefox/161.0 editor a",
+          "status": "IMPLEMENTED_AND_VERIFIED",
+          "method": "Firefox WebDriver BiDi trusted keyboard",
+          "actual": {
+            "type": "keydown",
+            "key": "a",
+            "code": "KeyA",
+            "shift": false,
+            "trusted": true,
+            "prevented": false,
+            "cancelable": true
+          }
+        },
+        {
+          "name": "firefox/161.0 preview a",
+          "status": "IMPLEMENTED_AND_VERIFIED",
+          "method": "Firefox WebDriver BiDi trusted keyboard",
+          "actual": {
+            "type": "keydown",
+            "key": "a",
+            "code": "KeyA",
+            "shift": false,
+            "trusted": true,
+            "prevented": true,
+            "cancelable": true
+          }
+        }
+      ],
+      "evidence": [
+        "evidence/local14/interaction/results.json"
+      ],
+      "expected": "Semua subkasus wajib memenuhi kontrak pada kandidat yang sama.",
+      "actual": "PASS"
+    }
+  ],
+  "eligibleForRehearsal": false,
+  "qualification": "NO_GO",
+  "followOn": {
+    "A07": {
+      "status": "BLOCKED",
+      "runId": "d4a5f2e0-056e-4b54-8f94-8801e02d653e",
+      "legacyResult": "evidence/rc14/acceptance/all-gates.json"
+    },
+    "A08": {
+      "status": "NOT_RUN",
+      "reason": "Menunggu seluruh gerbang dan deployment rehearsal Pages."
+    }
+  },
+  "decision": "NO_GO"
+}

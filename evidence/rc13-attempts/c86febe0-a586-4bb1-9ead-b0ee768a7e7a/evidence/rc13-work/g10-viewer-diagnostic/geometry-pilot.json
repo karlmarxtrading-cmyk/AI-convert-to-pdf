@@ -1,0 +1,129 @@
+{
+  "label": "pilot",
+  "htmlBytes": 2195536,
+  "sourceBlocksSha256": "c1accfcce69034cbce9b5890949e3e0d64181c3aa5d890b82726c983cdce8846",
+  "viewports": [
+    {
+      "width": 1100,
+      "height": 743,
+      "sheets": 201,
+      "paperWidth": 794,
+      "expectedFit": 1,
+      "actualFit": 0.9996095717884131,
+      "first": [
+        153.16,
+        24,
+        793.69,
+        1122.52
+      ],
+      "second": [
+        153.16,
+        1168.52,
+        793.69,
+        1122.52
+      ],
+      "last": [
+        153.16,
+        -379.87,
+        793.69,
+        1122.52
+      ],
+      "scrollY": 229307,
+      "scrollHeight": 230098,
+      "overflowX": 0,
+      "hitLast": true,
+      "anchor": {
+        "hits": true,
+        "destination": true,
+        "hash": "#h-dokumen-sintetis-untuk-uji-panjang",
+        "hashNavigated": true,
+        "inView": true
+      },
+      "finalPageText": "118R044S0118R055S0118R06-6S0118R077S0118R088END_SECTION_0118",
+      "viewerStyles": 1
+    },
+    {
+      "width": 520,
+      "height": 743,
+      "sheets": 201,
+      "paperWidth": 794,
+      "expectedFit": 0.6146095717884131,
+      "actualFit": 0.6143702770780857,
+      "first": [
+        16.1,
+        14.75,
+        487.81,
+        689.91
+      ],
+      "second": [
+        16.1,
+        718.18,
+        487.81,
+        689.91
+      ],
+      "last": [
+        16.1,
+        52.81,
+        487.81,
+        689.91
+      ],
+      "scrollY": 140648,
+      "scrollHeight": 141421,
+      "overflowX": 0,
+      "hitLast": true,
+      "anchor": {
+        "hits": true,
+        "destination": true,
+        "hash": "#h-dokumen-sintetis-untuk-uji-panjang",
+        "hashNavigated": true,
+        "inView": true
+      },
+      "finalPageText": "118R044S0118R055S0118R06-6S0118R077S0118R088END_SECTION_0118",
+      "viewerStyles": 1
+    },
+    {
+      "width": 320,
+      "height": 743,
+      "sheets": 201,
+      "paperWidth": 794,
+      "expectedFit": 0.36272040302267,
+      "actualFit": 0.3625818639798489,
+      "first": [
+        16.06,
+        8.71,
+        287.89,
+        407.16
+      ],
+      "second": [
+        16.06,
+        423.84,
+        287.89,
+        407.16
+      ],
+      "last": [
+        16.06,
+        335.54,
+        287.89,
+        407.16
+      ],
+      "scrollY": 82701,
+      "scrollHeight": 83462,
+      "overflowX": 0,
+      "hitLast": true,
+      "anchor": {
+        "hits": true,
+        "destination": true,
+        "hash": "#h-dokumen-sintetis-untuk-uji-panjang",
+        "hashNavigated": true,
+        "inView": true
+      },
+      "finalPageText": "118R044S0118R055S0118R06-6S0118R077S0118R088END_SECTION_0118",
+      "viewerStyles": 1
+    }
+  ],
+  "pdfBytes": 1695067,
+  "physicalPages": 201,
+  "pdfTextSha256": "31a506346d32aaab5425c4e5bb26b7ef86e340fa811c09f5b192ad6ad5ebb852",
+  "pdfTextBytes": 678916,
+  "leak": false
+}

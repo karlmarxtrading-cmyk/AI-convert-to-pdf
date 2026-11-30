@@ -1,0 +1,35 @@
+{
+  "runId": "56b8ddd5-d0e2-4b0e-923c-d404ddee8b02",
+  "at": "2026-11-29T12:22:54.053366+00:00",
+  "method": "Perenderan PyMuPDF dari byte PDF akhir dan inspeksi visual oleh agen atas empat halaman yang disebut. Pemeriksaan ini berupa sampel.",
+  "pages": [
+    {
+      "pdf": "examples/rc13/pdf/mixed-supported-BUS-01-A5-portrait.pdf",
+      "page": 14,
+      "pages": 21,
+      "pdfSha256": "c2e76f407fa95f56a38725996ee80e56ab164c6ffb16554a5e6b63548f5fcc0a",
+      "observation": "Halaman kode memuat judul dan label PYTHON, definisi fungsi serta baris_001 hingga baris_014. Indentasi terlihat. Teks komentar membungkus di dalam kotak."
+    },
+    {
+      "pdf": "examples/rc13/pdf/mixed-supported-BUS-01-A5-portrait.pdf",
+      "page": 15,
+      "pages": 21,
+      "pdfSha256": "c2e76f407fa95f56a38725996ee80e56ab164c6ffb16554a5e6b63548f5fcc0a",
+      "observation": "Label PYTHON · LANJUTAN tampil bersama baris_015. Konten dan nomor halaman terpisah oleh margin."
+    },
+    {
+      "pdf": "examples/rc13/pdf/trigonometry-BUS-01-Letter-landscape.pdf",
+      "page": 4,
+      "pages": 21,
+      "pdfSha256": "44114dcf3fc90132dff595a8ee6601879aaa1292f076051f692f72f2fb036f40",
+      "observation": "Tabel sudut istimewa muat pada halaman lanskap. Kolom radian/sin/cos/tan, pecahan konversi dan tiga identitas berkotak terlihat di area cetak."
+    },
+    {
+      "pdf": "examples/rc13/pdf/conversation-BUS-01-Letter-portrait.pdf",
+      "page": 2,
+      "pages": 2,
+      "pdfSha256": "5dc08e2720052909f1c699794e76edb140f3d3fee7bfb28795064478b90e22f5",
+      "observation": "Dialog, tabel dua kolom, tanda minus, dan blok kode menempati area berbeda. Baris kosong di antara komentar dan return terlihat."
+    }
+  ]
+}

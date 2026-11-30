@@ -1,0 +1,11 @@
+PASS {
+  legacyToken: true,
+  readAndMigrate: true,
+  committedSave: true,
+  twoTabConflict: true,
+  recoveryCopy: true,
+  backup: true,
+  restore: true,
+  quota: true,
+  sourceAfterFailure: true
+}

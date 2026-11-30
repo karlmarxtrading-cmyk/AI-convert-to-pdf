@@ -1,0 +1,245 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "label": "baseline",
+      "width": 390,
+      "empty": {
+        "x": 12,
+        "y": 258.5,
+        "w": 366,
+        "h": 602.75,
+        "innerW": 349,
+        "innerH": 601,
+        "font": "monospace",
+        "direction": "ltr",
+        "bidi": "normal",
+        "overflow": "scroll",
+        "gutter": "stable",
+        "contain": "size layout paint",
+        "hidden": false
+      },
+      "short": {
+        "x": 12,
+        "y": 263.5,
+        "w": 366,
+        "h": 597.75,
+        "innerW": 364,
+        "innerH": 596,
+        "font": "\"JetBrains Mono\", ui-monospace, Consolas, monospace",
+        "direction": "ltr",
+        "bidi": "normal",
+        "overflow": "auto",
+        "gutter": "auto",
+        "contain": "none",
+        "hidden": false
+      },
+      "big": {
+        "x": 12,
+        "y": 263.5,
+        "w": 366,
+        "h": 597.75,
+        "innerW": 349,
+        "innerH": 596,
+        "font": "monospace",
+        "direction": "ltr",
+        "bidi": "normal",
+        "overflow": "scroll",
+        "gutter": "stable",
+        "contain": "size layout paint",
+        "hidden": false
+      },
+      "unicodeAndNativeSelection": {
+        "fullSource": true,
+        "caret": 67835,
+        "expected": 67835,
+        "focus": true
+      },
+      "fallback": {
+        "selectorAccepted": true,
+        "longArmMatches": true
+      },
+      "errors": []
+    },
+    {
+      "label": "baseline",
+      "width": 1366,
+      "empty": {
+        "x": 12,
+        "y": 169.5,
+        "w": 384.796875,
+        "h": 691.75,
+        "innerW": 368,
+        "innerH": 690,
+        "font": "monospace",
+        "direction": "ltr",
+        "bidi": "normal",
+        "overflow": "scroll",
+        "gutter": "stable",
+        "contain": "size layout paint",
+        "hidden": false
+      },
+      "short": {
+        "x": 12,
+        "y": 169.5,
+        "w": 384.796875,
+        "h": 691.75,
+        "innerW": 383,
+        "innerH": 690,
+        "font": "\"JetBrains Mono\", ui-monospace, Consolas, monospace",
+        "direction": "ltr",
+        "bidi": "normal",
+        "overflow": "auto",
+        "gutter": "auto",
+        "contain": "none",
+        "hidden": false
+      },
+      "big": {
+        "x": 12,
+        "y": 169.5,
+        "w": 384.796875,
+        "h": 691.75,
+        "innerW": 368,
+        "innerH": 690,
+        "font": "monospace",
+        "direction": "ltr",
+        "bidi": "normal",
+        "overflow": "scroll",
+        "gutter": "stable",
+        "contain": "size layout paint",
+        "hidden": false
+      },
+      "unicodeAndNativeSelection": {
+        "fullSource": true,
+        "caret": 67835,
+        "expected": 67835,
+        "focus": true
+      },
+      "fallback": {
+        "selectorAccepted": true,
+        "longArmMatches": true
+      },
+      "errors": []
+    },
+    {
+      "label": "prepared-empty",
+      "width": 390,
+      "empty": {
+        "x": 12,
+        "y": 258.5,
+        "w": 366,
+        "h": 602.75,
+        "innerW": 349,
+        "innerH": 601,
+        "font": "monospace",
+        "direction": "ltr",
+        "bidi": "normal",
+        "overflow": "scroll",
+        "gutter": "stable",
+        "contain": "size layout paint",
+        "hidden": false
+      },
+      "short": {
+        "x": 12,
+        "y": 263.5,
+        "w": 366,
+        "h": 597.75,
+        "innerW": 364,
+        "innerH": 596,
+        "font": "\"JetBrains Mono\", ui-monospace, Consolas, monospace",
+        "direction": "ltr",
+        "bidi": "normal",
+        "overflow": "auto",
+        "gutter": "auto",
+        "contain": "none",
+        "hidden": false
+      },
+      "big": {
+        "x": 12,
+        "y": 263.5,
+        "w": 366,
+        "h": 597.75,
+        "innerW": 349,
+        "innerH": 596,
+        "font": "monospace",
+        "direction": "ltr",
+        "bidi": "normal",
+        "overflow": "scroll",
+        "gutter": "stable",
+        "contain": "size layout paint",
+        "hidden": false
+      },
+      "unicodeAndNativeSelection": {
+        "fullSource": true,
+        "caret": 67835,
+        "expected": 67835,
+        "focus": true
+      },
+      "fallback": {
+        "selectorAccepted": true,
+        "longArmMatches": true
+      },
+      "errors": []
+    },
+    {
+      "label": "prepared-empty",
+      "width": 1366,
+      "empty": {
+        "x": 12,
+        "y": 169.5,
+        "w": 384.796875,
+        "h": 691.75,
+        "innerW": 368,
+        "innerH": 690,
+        "font": "monospace",
+        "direction": "ltr",
+        "bidi": "normal",
+        "overflow": "scroll",
+        "gutter": "stable",
+        "contain": "size layout paint",
+        "hidden": false
+      },
+      "short": {
+        "x": 12,
+        "y": 169.5,
+        "w": 384.796875,
+        "h": 691.75,
+        "innerW": 383,
+        "innerH": 690,
+        "font": "\"JetBrains Mono\", ui-monospace, Consolas, monospace",
+        "direction": "ltr",
+        "bidi": "normal",
+        "overflow": "auto",
+        "gutter": "auto",
+        "contain": "none",
+        "hidden": false
+      },
+      "big": {
+        "x": 12,
+        "y": 169.5,
+        "w": 384.796875,
+        "h": 691.75,
+        "innerW": 368,
+        "innerH": 690,
+        "font": "monospace",
+        "direction": "ltr",
+        "bidi": "normal",
+        "overflow": "scroll",
+        "gutter": "stable",
+        "contain": "size layout paint",
+        "hidden": false
+      },
+      "unicodeAndNativeSelection": {
+        "fullSource": true,
+        "caret": 67835,
+        "expected": 67835,
+        "focus": true
+      },
+      "fallback": {
+        "selectorAccepted": true,
+        "longArmMatches": true
+      },
+      "errors": []
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "started": "2026-11-29T12:25:04.393Z",
+  "command": "node evidence/rc13-work/template-languages/run.mjs",
+  "app": "paperforma",
+  "version": "3.0.0-rc.13",
+  "profile": "production",
+  "candidateSha256": "bea3e293336978ad6f8aebe9d6de79e2de50cfed6fd33ef428c8b1e4d664c1b8",
+  "distTreeSha256": "bc066e9c3704b70ac3d8bfe500ab693007e9c3d6c7efa49a787d035ab9890380",
+  "node": "v24.22.3",
+  "engines": {
+    "node": "24.22.3",
+    "npm": ">=11.6.0 <12"
+  },
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "system": "linux",
+  "rows": [
+    {
+      "lang": "id",
+      "template": "EDU-01",
+      "errors": [],
+      "expected": {
+        "lang": "id",
+        "template": "EDU-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "inputSha256": "d68ef449316af5fd6d5a27e43b773fbe87fc697c3246fa801a3dcf724b3af359",
+      "editedSha256": "9c141acd9005da370fb2d44b52f4d031b180d197c6540cfa87b91532e46f3090",
+      "stage": "reopened-preview",
+      "live": {
+        "lang": "id",
+        "template": "EDU-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "bundleSha256": "c39844d655b3ce1d1bde56645cba8446963c749bd31b8b62b0a73b6beaeea3b6",
+      "htmlBytes": 312220,
+      "htmlSha256": "81d2f1c7c4306b3338f062dd6f3e0bae8d10992bcf06d8cac9d1bd95e15bc307",
+      "reopened": {
+        "lang": "id",
+        "template": "EDU-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "offlineNetworkRequests": [],
+      "status": "FAIL",
+      "error": "TimeoutError: Navigation timeout of 30000 ms exceeded\n    at Deferred (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/puppeteer-core/lib/puppeteer/util/Deferred.js:57:34)\n    at Deferred.create (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/puppeteer-core/lib/puppeteer/util/Deferred.js:18:16)\n    at new LifecycleWatcher (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/puppeteer-core/lib/puppeteer/cdp/LifecycleWatcher.js:70:46)\n    at CdpFrame.goto (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/puppeteer-core/lib/puppeteer/cdp/Frame.js:152:29)\n    at CdpFrame.<anonymous> (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/puppeteer-core/lib/puppeteer/util/decorators.js:101:27)\n    at CdpPage.goto (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/puppeteer-core/lib/puppeteer/api/Page.js:587:43)\n    at file:///workspace/scratch/a43bde8b2f56/work/candidate/evidence/rc13-work/template-languages/run.mjs:96:42"
+    },
+    {
+      "lang": "en",
+      "template": "EDU-01",
+      "errors": [],
+      "expected": {
+        "lang": "en",
+        "template": "EDU-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "inputSha256": "ab638f2538b12b956966ec0a73716103367014a76556d002aab3d7509bc28b2e",
+      "editedSha256": "e36605f3160bfcfca29e6df5effa1f5f00b058739378c15d14fa95a6d02b4a7f",
+      "stage": "reopened-preview",
+      "live": {
+        "lang": "en",
+        "template": "EDU-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "bundleSha256": "4783034a442a7ff86af8ed28daced5b93f6fbef2f43a07a912560d8b994915ba",
+      "htmlBytes": 312221,
+      "htmlSha256": "c4a389ee9e88ebf6e4711ef20a60fb2e014f5a6e4fab8d7b0e84ade3c132a75e",
+      "reopened": {
+        "lang": "en",
+        "template": "EDU-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "offlineNetworkRequests": [],
+      "status": "FAIL",
+      "error": "TimeoutError: Navigation timeout of 30000 ms exceeded\n    at new Deferred (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/puppeteer-core/lib/puppeteer/util/Deferred.js:57:34)\n    at Deferred.create (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/puppeteer-core/lib/puppeteer/util/Deferred.js:18:16)\n    at new LifecycleWatcher (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/puppeteer-core/lib/puppeteer/cdp/LifecycleWatcher.js:70:46)\n    at CdpFrame.goto (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/puppeteer-core/lib/puppeteer/cdp/Frame.js:152:29)\n    at CdpFrame.<anonymous> (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/puppeteer-core/lib/puppeteer/util/decorators.js:101:27)\n    at CdpPage.goto (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/puppeteer-core/lib/puppeteer/api/Page.js:587:43)\n    at file:///workspace/scratch/a43bde8b2f56/work/candidate/evidence/rc13-work/template-languages/run.mjs:96:42"
+    }
+  ],
+  "method": "Native production studio on local HTTP. New browser storage context per case. Import .md, select template and UI/content language, edit final character by keyboard, validate live frame, save .pfproj, export standalone HTML, reopen project in a fresh context, then open the actual downloaded HTML in Chromium offline. Expected contents established from public input.",
+  "finished": "2026-11-29T12:26:10.105Z"
+}

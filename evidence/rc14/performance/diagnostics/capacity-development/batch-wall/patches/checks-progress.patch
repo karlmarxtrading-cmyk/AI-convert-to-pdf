@@ -1,0 +1,156 @@
+--- a/src/ui/main.ts
++++ b/src/ui/main.ts
+@@ -129,7 +129,12 @@
+   initTabs($('.panel-left .tabs'));
+   // UI-03: memilih tab Halaman hanya meminta pekerjaan dari pengelola paginasi (dedupe per snapshot)
+   initTabs($('.preview-bar .seg'), (id) => { if (id === 't-pages') void requestLayout('tab'); });
+-  initTabs($('.panel-right .tabs'));
++  initTabs($('.panel-right .tabs'), id => {
++    if (id === 't-checks' && S.layout.status === 'running') {
++      S.layout.showDetails = true;
++      displayLayoutProgress();
++    }
++  });
+   initFlow(); renderCompat(); initOfflineInstallation();
+   initMenu($<HTMLButtonElement>('#src-menu-btn'), $('#src-menu'));
+   buildGoalCards();
+@@ -1124,6 +1129,7 @@
+     if (signal?.aborted || !report) return;
+     const labels = {
+       preflight: pick('Temuan naskah sudah diperiksa', 'Document findings checked'),
++      dispatched: pick('Naskah sudah dikirim ke pemeriksa sumber', 'Document sent for source verification'),
+       source: pick('Sumber sudah diperiksa', 'Source checked'),
+       article: pick('Artikel sudah disiapkan', 'Article prepared'),
+       fonts: pick('Fon sudah dimuat', 'Fonts loaded'),
+--- a/index.html
++++ b/index.html
+@@ -256,7 +256,7 @@
+           <div id="brand-editor"></div>
+         </details>
+       </div>
+-      <div role="tabpanel" id="p-checks" aria-labelledby="t-checks" class="tabpanel" hidden>
++      <div role="tabpanel" id="p-checks" aria-labelledby="t-checks" aria-describedby="render-state" class="tabpanel" hidden>
+         <div id="readiness-box" class="readiness-box" aria-live="polite"></div>
+         <div id="check-summary" class="check-summary"></div>
+         <p class="hint" data-i18n="checks.scope"></p>
+--- a/src/render/print-payload.ts
++++ b/src/render/print-payload.ts
+@@ -21,7 +21,7 @@
+ 
+ export interface PrintPayloadOptions {
+   fontSource?: FontSource; renderMermaid?: boolean; signal?: AbortSignal;
+-  onProgress?: (phase: 'preflight' | 'source' | 'article' | 'fonts' | 'document') => void;
++  onProgress?: (phase: 'preflight' | 'dispatched' | 'source' | 'article' | 'fonts' | 'document') => void;
+   fontTimeoutMs?: number; imageTimeoutMs?: number; maxPasses?: number;
+ }
+ 
+@@ -41,7 +41,7 @@
+     o.signal?.throwIfAborted();
+   };
+   if (large) await yieldLarge();
+-  const model = await sourceCheck(snapshot,body,large && hasDom ? o : undefined);
++  const model = await sourceCheck(snapshot,body,large && hasDom ? {signal:o.signal, onDispatched:() => o.onProgress?.('dispatched')} : undefined);
+   o.onProgress?.('source');
+   if (large) await yieldLarge();
+   const fallbackIssues: Issue[] = model.fallback ? [{id:'print-projection-fallback',code:'PRINT_PROJECTION_FALLBACK',scope:'layout',severity:'info',
+--- a/src/render/final-integrity.ts
++++ b/src/render/final-integrity.ts
+@@ -13,12 +13,12 @@
+   sourceModels.delete(body);
+ }
+ 
+-export async function sourceCheck(snapshot: Snapshot, body: RenderedBody, largePrint?: {signal?:AbortSignal}) {
++export async function sourceCheck(snapshot: Snapshot, body: RenderedBody, largePrint?: {signal?:AbortSignal; onDispatched?:()=>void}) {
+   const conversationKey = JSON.stringify(snapshot.conversation ?? null);
+   let saved = sourceModels.get(body);
+   if (!saved || saved.source !== snapshot.source || saved.conversationKey !== conversationKey) {
+     let projection: {model:IntegrityExpectation; modelKey:string; fallback?:true};
+-    if (largePrint) projection = await loadPrintProjection(snapshot,largePrint.signal);
++    if (largePrint) projection = await loadPrintProjection(snapshot, largePrint.signal, largePrint.onDispatched);
+     else {
+       const model=integrityExpectation(snapshot.source,{conversation:snapshot.conversation});
+       projection={model,modelKey:JSON.stringify(model)};
+--- a/src/render/print-projection.ts
++++ b/src/render/print-projection.ts
+@@ -37,7 +37,7 @@
+ /** A dedicated instance of the same bundled analysis worker. No Node or DOM
+  * service is required. Transfer its canonical JSON once; it is both the
+  * comparison key and a lossless representation of the independent block model. */
+-export async function loadPrintProjection(snapshot: Snapshot, signal?: AbortSignal): Promise<Projection> {
++export async function loadPrintProjection(snapshot: Snapshot, signal?: AbortSignal, onDispatched?: () => void): Promise<Projection> {
+   if(typeof Worker!=='function')return localProjection(snapshot,signal);
+   signal?.throwIfAborted();
+   let worker:Worker;
+@@ -59,7 +59,10 @@
+         if(reply.type==='ready'&&!started){
+           started=true;clearTimeout(timer);
+           timer=setTimeout(()=>reject(new Error('Pemeriksaan sumber cetak tidak selesai dalam 90 detik.')),90_000);
+-          try { worker.postMessage({type:'print-projection',source:snapshot.source,conversation:snapshot.conversation} satisfies ProjectionRequest); }
++          try {
++            worker.postMessage({type:'print-projection',source:snapshot.source,conversation:snapshot.conversation} satisfies ProjectionRequest);
++            if (!signal?.aborted) onDispatched?.();
++          }
+           catch(error){reject(error);}
+         }else if(started&&reply.type==='print-projection-result')resolve(reply.key);
+         else if(started&&reply.type==='print-projection-error')reject(reply.budget ? new BudgetError(reply.budget) : new Error(reply.message));
+--- a/tests/unit/render/print-projection.test.ts
++++ b/tests/unit/render/print-projection.test.ts
+@@ -7,7 +7,7 @@
+ afterEach(()=>{vi.unstubAllGlobals();vi.useRealTimers();});
+ it('reconstructs the exact canonical worker projection and releases the worker',async()=>{
+   const key=JSON.stringify(integrityExpectation(snapshot.source));
+-  const terminate=vi.fn();
++  const terminate=vi.fn(), dispatched=vi.fn();
+   class Worker {
+     onmessage?: (message:{data:unknown})=>void;
+     terminate=terminate;
+@@ -18,7 +18,8 @@
+     }
+   }
+   vi.stubGlobal('Worker',Worker);
+-  expect(await loadPrintProjection(snapshot)).toEqual({model:JSON.parse(key),modelKey:key});
++  expect(await loadPrintProjection(snapshot, undefined, dispatched)).toEqual({model:JSON.parse(key),modelKey:key});
++  expect(dispatched).toHaveBeenCalledOnce();
+   expect(terminate).toHaveBeenCalledOnce();
+ });
+ it('aborts an active projection immediately and releases the worker and deadline',async()=>{
+@@ -31,7 +32,9 @@
+     postMessage(){abort.abort();}
+   }
+   vi.stubGlobal('Worker',Worker);
+-  await expect(loadPrintProjection(snapshot,abort.signal)).rejects.toMatchObject({name:'AbortError'});
++  const dispatched=vi.fn();
++  await expect(loadPrintProjection(snapshot,abort.signal,dispatched)).rejects.toMatchObject({name:'AbortError'});
++  expect(dispatched).not.toHaveBeenCalled();
+   expect(terminate).toHaveBeenCalledOnce();expect(vi.getTimerCount()).toBe(0);
+ });
+ it('rejects an installed worker that stops processing after readiness',async()=>{
+--- a/tests/local14/layout-progress.mjs
++++ b/tests/local14/layout-progress.mjs
+@@ -24,6 +24,7 @@
+       const writes = new MutationObserver(() => {});
+       writes.observe(status, { childList: true, subtree: true, characterData: true });
+       document.querySelector('#t-checks').click();
++      const fromChecks = status.textContent;
+       check.click();
+       const joined = status.textContent;
+       const firstWrites = writes.takeRecords().length;
+@@ -31,7 +32,7 @@
+       const repeatedWrites = writes.takeRecords().length;
+       writes.disconnect();
+       window.observedJoin = { revision: before.revision, id: before.layout.jobId, joinedId: window.__pf.state().layout.jobId,
+-        prior, joined, firstWrites, repeatedWrites, screen: document.querySelector('#main-ws').dataset.mobile,
++        prior, fromChecks, joined, firstWrites, repeatedWrites, screen: document.querySelector('#main-ws').dataset.mobile,
+         description: document.querySelector('#p-pages').getAttribute('aria-describedby') };
+     });
+     observer.observe(status, { childList: true, subtree: true, characterData: true });
+@@ -43,7 +44,8 @@
+   assert.equal(join.screen, 'center');
+   assert.equal(join.description, 'render-state');
+   assert.equal(join.joined, `Page check for revision ${join.revision} (302 blocks) · ${join.prior}`);
+-  assert.ok(join.firstWrites > 0);
++  assert.equal(join.fromChecks, join.joined);
++  assert.equal(join.firstWrites, 1);
+   assert.equal(join.repeatedWrites, 0);
+ 
+   // Replacing an in-flight revision must clear its detailed status and old job.

@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "runId": "d3714e2d-2ec0-4892-aa95-63ec203b0d08",
+  "name": "capacity-1",
+  "before": {
+    "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+    "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+    "version": "3.0.0-rc.15",
+    "browserDriverSha256": "ab5f5a9ea1d8bfb40da6267aaf7bd9d6ef00343f14e544822b0c2fa38a20fa01",
+    "browserProcedureSha256": "8bab7df86397ea5287c8a589603aa51da1c196f78ce1c1cce4a4db30f5161c7f",
+    "fixtureSha256": "c9752e18e0543e3cc18380bf6c08e1b3707974bd2b3649a5c22913cf5230370f",
+    "trigSourceSha256": "1f4b9345ef5a092c40e66290821f110cee2656a093a889c0f51800bdd54bb16f",
+    "attachedHarnessSha256": "e58bfdd5d9b629a2f333952592a78e0ff0337ff5ebb06a127042745006656162",
+    "benchmarkHarnessSha256": "8e88f3aaf76017e3abd8a05a4fc7d96a81cfff7f2e81a249b6b2aaf2fc773e1e",
+    "oracleSha256": "5fc50ac50f7514df26b99583cf709521e8df67917c6ef1dc7f52336e11783c4d",
+    "harnessSha256": "6b369ee3104e1fc4ede3f259ddc4b3bc3b5c2c55bb38093c3a9d6a8a2cfefbea",
+    "settingsSha256": "abbe39f8b456fc9d2b8f95e16f08062e38864bae6e507ac20b1ba78be01b737e",
+    "referenceHtmlSha256": "a82ecec4f37617d9730b1aeaf427c446c1e0f1acaa3ea9ffa37372f0126108ff",
+    "lockfileSha256": "e62446a98c83f1c014d78e47489c754215a9981560d58edcb7814ba58ea7197c"
+  },
+  "after": {
+    "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+    "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+    "version": "3.0.0-rc.15",
+    "browserDriverSha256": "ab5f5a9ea1d8bfb40da6267aaf7bd9d6ef00343f14e544822b0c2fa38a20fa01",
+    "browserProcedureSha256": "8bab7df86397ea5287c8a589603aa51da1c196f78ce1c1cce4a4db30f5161c7f",
+    "fixtureSha256": "c9752e18e0543e3cc18380bf6c08e1b3707974bd2b3649a5c22913cf5230370f",
+    "trigSourceSha256": "1f4b9345ef5a092c40e66290821f110cee2656a093a889c0f51800bdd54bb16f",
+    "attachedHarnessSha256": "e58bfdd5d9b629a2f333952592a78e0ff0337ff5ebb06a127042745006656162",
+    "benchmarkHarnessSha256": "8e88f3aaf76017e3abd8a05a4fc7d96a81cfff7f2e81a249b6b2aaf2fc773e1e",
+    "oracleSha256": "5fc50ac50f7514df26b99583cf709521e8df67917c6ef1dc7f52336e11783c4d",
+    "harnessSha256": "6b369ee3104e1fc4ede3f259ddc4b3bc3b5c2c55bb38093c3a9d6a8a2cfefbea",
+    "settingsSha256": "abbe39f8b456fc9d2b8f95e16f08062e38864bae6e507ac20b1ba78be01b737e",
+    "referenceHtmlSha256": "a82ecec4f37617d9730b1aeaf427c446c1e0f1acaa3ea9ffa37372f0126108ff",
+    "lockfileSha256": "e62446a98c83f1c014d78e47489c754215a9981560d58edcb7814ba58ea7197c"
+  },
+  "started": "2026-11-30T07:49:00.307Z",
+  "ended": "2026-11-30T07:52:16.756Z",
+  "environment": {
+    "platform": "linux",
+    "osRelease": "6.18.57",
+    "arch": "x64",
+    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "logicalCpuCount": 9,
+    "node": "v24.22.3",
+    "nodeExecutableSha256": "acbe4b8d9153b841ed0697cbfc4f93e767386620edb745ab9358306c0a6f31aa"
+  },
+  "command": [
+    "node",
+    "tests/e2e/perf-matrix.mjs",
+    "--acceptance",
+    "--sizes",
+    "6,30,118",
+    "--reps",
+    "5"
+  ],
+  "executable": {
+    "name": "node",
+    "sha256": "acbe4b8d9153b841ed0697cbfc4f93e767386620edb745ab9358306c0a6f31aa"
+  },
+  "commandFiles": {
+    "tests/e2e/perf-matrix.mjs": "1b6ac5764585c8bb73b1dc29d9c753c200065a76741b5461da21f3b2879813bd"
+  },
+  "projectInputs": {
+    "tests/e2e/perf-matrix.mjs": "1b6ac5764585c8bb73b1dc29d9c753c200065a76741b5461da21f3b2879813bd"
+  },
+  "log": "evidence/rc15/acceptance/observations/capacity-1.log",
+  "logSha256": "534070bee526c3f650c13047a0c96aad9cf49279faf499517b089a766e4d3fa1",
+  "exitCode": 0,
+  "signal": null,
+  "failures": [],
+  "artifacts": {
+    "evidence/rc15/performance/capacity.json": "1738670fb0b53189744e4dd0affec318196f04482c6ed47ba78772b9e681bda9",
+    "examples/rc15/capacity/formal/stress-118-rep1.pdf": "1e5b96a5bd9d0883eef3f0b4883ea95fbb71f55d24c5d5285f66062f380cecbf",
+    "examples/rc15/capacity/formal/stress-118-rep2.pdf": "17bb3eb60f7a8445b3a8971ee199660be3e58614c383238943c406e7917a9df6",
+    "examples/rc15/capacity/formal/stress-118-rep3.pdf": "d6eb2ace8131e04637c2931a6969cde90dc9fde05bbd2c100d704ee9295b1d22",
+    "examples/rc15/capacity/formal/stress-118-rep4.pdf": "b3709b36aa34660d5e7022607d56536c5cfe3051945daed6534f42c6505495ea",
+    "examples/rc15/capacity/formal/stress-118-rep5.pdf": "fb1881fa091e5e0658eaf7335a67fb2f6192480cd05908c6b60ba77370759b23",
+    "examples/rc15/capacity/formal/stress-30-rep1.pdf": "5a395c5e4c07a35803c51c1997f4eb14e9b3c18fe2ae7e7ccd577745c607c5e5",
+    "examples/rc15/capacity/formal/stress-30-rep2.pdf": "d7ca04b18877e7943aa0ba6f2206e81e457f2133ca7c83b17a4d88e2371a9ab0",
+    "examples/rc15/capacity/formal/stress-30-rep3.pdf": "f032fb3b1f63b728b7c1d60148e8d4728d69882913f97234d2e4e2e2eb0b6482",
+    "examples/rc15/capacity/formal/stress-30-rep4.pdf": "b284439c26358db80e70e4bcbe8230b687c82f4b25aa5f86d78799d65a087b76",
+    "examples/rc15/capacity/formal/stress-30-rep5.pdf": "43ac58a80ed339ff4a22fe4c26ce861920f1b5bc2852f41865ba547897a69e56",
+    "examples/rc15/capacity/formal/stress-6-rep1.pdf": "33fb0b714eb9ff41d90a89ef8d031573ed62498d4975dd6dcdf4fcbe038f6897",
+    "examples/rc15/capacity/formal/stress-6-rep2.pdf": "87c86e43cd5cb3459d0112c05c31ce422e27a19d0d6bf0050c0c120b9c54d722",
+    "examples/rc15/capacity/formal/stress-6-rep3.pdf": "a93a5f1b0694ca9f025538205c9b582467174af62e579ca781e4173f31501e9b",
+    "examples/rc15/capacity/formal/stress-6-rep4.pdf": "fb94f9bc79b62dcf0fafc93f38ded54c0425f068bdf3e8f8bffcf70f292f32d1",
+    "examples/rc15/capacity/formal/stress-6-rep5.pdf": "4516aa7e0919194c770794c12ba6dbd43fa3380c3f269c29bd71e87b289b429d"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "app": "paperforma",
+  "version": "3.0.0-rc.15",
+  "profile": "production",
+  "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+  "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+  "node": "v24.22.3",
+  "engines": {
+    "node": "24.22.3",
+    "npm": ">=11.6.0 <12"
+  },
+  "started": "2026-11-30T07:31:47.634Z",
+  "checks": {
+    "legacyToken": true,
+    "readAndMigrate": true,
+    "committedSave": true,
+    "twoTabConflict": true,
+    "recoveryCopy": true,
+    "backup": true,
+    "restore": true,
+    "quota": true,
+    "sourceAfterFailure": true
+  },
+  "metrics": {
+    "rc13Revision": 2,
+    "migratedRevision": 3,
+    "storedRecords": 2,
+    "backupSha256": "aef59dd80090c586434be656574b8cbbc851da11878c5790fbf04a59bacad181",
+    "restoredSourceSha256": "4412b51fe4ff446eb185db7f85639b80305845298cf101f77428b007393fbcfe",
+    "quotaRecoverySourceSha256": "61fc9a0beac5cf288ddfd937d2fea9dc9e6eb802ead4b822ac19d3590282fe1a",
+    "quotaBytes": 2048
+  },
+  "procedure": "node tests/local14/storage.mjs",
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "status": "PASS",
+  "finished": "2026-11-30T07:31:59.185Z"
+}

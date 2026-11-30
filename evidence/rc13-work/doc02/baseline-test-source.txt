@@ -1,0 +1,17 @@
+// @vitest-environment jsdom
+import {it,expect} from 'vitest';
+import {htmlToMarkdown} from '../../../src/core/clipboard';
+import {realDoc,nodeFontSource} from './helpers';
+import {exportHtml} from '../../../src/render/exports';
+import {writeFileSync} from 'node:fs';
+const results:any[]=[];
+for(const [name,raw] of [['plain','x'],['one-trailing','x\n'],['two-trailing','x\n\n'],['one-leading','\nx'],['two-leading','\n\nx'],['inside','x\n\n  y']]) it(name,async()=>{
+ const html='<p>Before</p><pre><code>'+raw+'</code></pre><p>After</p>';
+ const expected=new DOMParser().parseFromString(html,'text/html').querySelector('code')!.textContent;
+ const cv=htmlToMarkdown(html);if(!cv.ok)throw Error(cv.message);
+ const doc=await realDoc(cv.markdown,'EDU-01',{cover:false,toc:false});
+ const rendered=new DOMParser().parseFromString(doc.body.html,'text/html').querySelector('code')!.textContent;
+ let exported:any;try{const x=await exportHtml({...doc,profile:'standalone',fontSource:nodeFontSource});exported={status:x.status,codeText:new DOMParser().parseFromString(x.html,'text/html').querySelector('pre code')!.textContent};}catch(e:any){exported={code:e.code,issues:e.issues?.map((x:any)=>x.code)};}
+ results.push({name,html,expected,markdown:cv.markdown,rendered,conversionIssues:cv.issues,exported});writeFileSync('evidence/rc13-work/doc02/before.json',JSON.stringify(results,null,2));
+ expect(rendered).toBe(expected);
+});

@@ -1,0 +1,24 @@
+{
+  "job": "http",
+  "version": "3.0.0-rc.14",
+  "profile": "production",
+  "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+  "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+  "identityUnchanged": true,
+  "started": "2026-11-29T18:19:45.794136+00:00",
+  "finished": "2026-11-29T18:19:48.190032+00:00",
+  "seconds": 2.396,
+  "command": [
+    "npm",
+    "run",
+    "verify:http",
+    "--",
+    "--local",
+    "dist",
+    "evidence/local14/http-assets.json"
+  ],
+  "exitCode": 0,
+  "log": "evidence/local14/commands/http.log",
+  "logSha256": "30edcf7a6a5c0f139fb7886cbd1d4288aff4745d558d79a726e8ad1ea076105a",
+  "environment": "Linux \u00b7 Node v24.22.3"
+}

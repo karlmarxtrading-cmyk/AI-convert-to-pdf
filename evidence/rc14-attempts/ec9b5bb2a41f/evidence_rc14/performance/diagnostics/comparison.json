@@ -1,0 +1,52 @@
+{
+  "purpose": "Matched, instrumented production snapshots during development. Official G09 status comes only from the four frozen, uninstrumented cohorts.",
+  "samplesPerArm": 6,
+  "affinity": "0-2",
+  "statistics": "sample median, in milliseconds from editor input",
+  "experiments": {
+    "pre-rc13": {
+      "candidateSnapshot": {
+        "distTreeSha256": "d8f75198693dbaa0afd7713f3fb0f6f1a9f091306f730bfdaec3282c275b05d3",
+        "files": 184
+      },
+      "arms": {
+        "rc6": {
+          "send": 262.4,
+          "result": 1133.8,
+          "assign": 1184.75,
+          "formulasSeen": 1678.5,
+          "fontsReady": 1747.45
+        },
+        "candidate": {
+          "send": 263.15,
+          "result": 988.45,
+          "assign": 1035.0,
+          "formulasSeen": 1564.65,
+          "fontsReady": 1756.95
+        }
+      }
+    },
+    "post-rc14": {
+      "candidateSnapshot": {
+        "distTreeSha256": "e421fe90e5cc966750cb0f4a04dd62e463bce430ec756c200244c88d873c5380",
+        "files": 186
+      },
+      "arms": {
+        "rc6": {
+          "send": 258.1,
+          "result": 1204.8,
+          "assign": 1244.85,
+          "formulasSeen": 1661.9,
+          "fontsReady": 1701.1
+        },
+        "candidate": {
+          "send": 4.4,
+          "result": 659.75,
+          "assign": 683.5,
+          "formulasSeen": 872.3,
+          "fontsReady": 872.4
+        }
+      }
+    }
+  }
+}

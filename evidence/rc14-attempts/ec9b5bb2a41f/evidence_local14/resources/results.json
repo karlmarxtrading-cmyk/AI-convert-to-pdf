@@ -1,0 +1,135 @@
+{
+  "candidateSha256": "ec9b5bb2a41f6001d5bb4d88c2f60c27754b9f1fd5f7195f46c5b8aa8158b34b",
+  "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+  "manifestChecked": true,
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "pass": true,
+  "subcases": [
+    {
+      "name": "local-csp-and-controls",
+      "pass": true,
+      "observations": {
+        "header": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data: blob:; connect-src 'self'; frame-src 'self' blob:; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'self'",
+        "consentControls": 0
+      }
+    },
+    {
+      "name": "unresolved-diagram-and-image",
+      "pass": true,
+      "observations": {
+        "diagramRaster": null,
+        "diagramFallback": "flowchart LR\nA@{ img: \"https://paperforma-audit.invalid/mermaid.png\", label: \"Permission image\", pos: \"b\", h: 60, constraint: \"on\" }",
+        "cssFallback": "---\nconfig:\n  themeCSS: 'rect { fill: url(https://paperforma-audit.invalid/css-image.svg#paint); }'\n---\nflowchart LR\nA[\"CSS reference\"]",
+        "externalLink": "https://docs.example.invalid/guide",
+        "originalReference": "https://paperforma-audit.invalid/mermaid.png",
+        "screenshareCsp": "default-src 'none'; img-src data: blob:; style-src 'unsafe-inline'; font-src 'self' data: blob:; base-uri 'none'; form-action 'none'"
+      }
+    },
+    {
+      "name": "user-supplied-local-copy",
+      "pass": true,
+      "observations": {
+        "diagramRaster": "data:image/png;base64,iV",
+        "diagramFallback": null,
+        "cssFallback": "---\nconfig:\n  themeCSS: 'rect { fill: url(https://paperforma-audit.invalid/css-image.svg#paint); }'\n---\nflowchart LR\nA[\"CSS reference\"]",
+        "externalLink": "https://docs.example.invalid/guide",
+        "originalReference": "https://paperforma-audit.invalid/mermaid.png",
+        "screenshareCsp": "default-src 'none'; img-src data: blob:; style-src 'unsafe-inline'; font-src 'self' data: blob:; base-uri 'none'; form-action 'none'",
+        "sourcePreserved": true
+      }
+    },
+    {
+      "name": "html-standalone",
+      "pass": true,
+      "observations": {
+        "sha256": "c271f7b6ac638f700f432a43bc49c15544634ba26a6418cb5514fc7cbfa438a7",
+        "bytes": 206572,
+        "validDiagrams": 2,
+        "localImages": 2,
+        "images": 2,
+        "unresolvedCss": true,
+        "link": "https://docs.example.invalid/guide",
+        "end": true,
+        "csp": "default-src 'none'; img-src data:; style-src 'unsafe-inline'; font-src data:; base-uri 'none'; form-action 'none'"
+      }
+    },
+    {
+      "name": "html-zip",
+      "pass": true,
+      "observations": {
+        "sha256": "e2886cef9d8d734f22b0eb18a950295b5300e9c4b9ad881293ca5c226712c74c",
+        "bytes": 109815,
+        "variant": "offline",
+        "validDiagrams": 2,
+        "localImages": 2,
+        "images": 2,
+        "unresolvedCss": true,
+        "link": "https://docs.example.invalid/guide",
+        "end": true,
+        "csp": "default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; base-uri 'none'; form-action 'none'"
+      }
+    },
+    {
+      "name": "html-publication",
+      "pass": true,
+      "observations": {
+        "sha256": "33b825114dd176322faea1f1233c555907d19bcc7326e8ff6f4c8da8d0f8407f",
+        "bytes": 109848,
+        "variant": "offline",
+        "validDiagrams": 2,
+        "localImages": 2,
+        "images": 2,
+        "unresolvedCss": true,
+        "link": "https://docs.example.invalid/guide",
+        "end": true,
+        "csp": "default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; base-uri 'none'; form-action 'none'"
+      }
+    },
+    {
+      "name": "print",
+      "pass": true,
+      "observations": {
+        "validDiagrams": 2,
+        "images": 2,
+        "embedded": true,
+        "end": true,
+        "unresolvedCss": true
+      }
+    },
+    {
+      "name": "print-book",
+      "pass": true,
+      "observations": {
+        "validDiagrams": 2,
+        "images": 2,
+        "embedded": true,
+        "end": true,
+        "unresolvedCss": true
+      }
+    },
+    {
+      "name": "legacy-project",
+      "pass": true,
+      "observations": {
+        "originalReference": "https://paperforma-audit.invalid/bundle.png",
+        "legacyGrantIgnored": true,
+        "localCopyVisible": true,
+        "sourcePreserved": true
+      }
+    },
+    {
+      "name": "request-observation",
+      "pass": true,
+      "observations": {
+        "sameOriginHttpRequests": 37,
+        "releasePaths": 31
+      }
+    }
+  ],
+  "requests": {
+    "external": [],
+    "unexpectedSameOrigin": [],
+    "sameOriginHttpRequests": 37,
+    "releasePaths": 31
+  }
+}

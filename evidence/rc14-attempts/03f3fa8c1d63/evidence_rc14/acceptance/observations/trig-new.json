@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "runId": "3ed3d63c-76a1-4851-b07c-357408cbab04",
+  "name": "trig-new",
+  "before": {
+    "candidateSha256": "03f3fa8c1d633ed9c69aaab6abe33e71ce47cb1687d5f786a7e7a470bf5cd2bd",
+    "distTreeSha256": "b56a9c0e40cc3788fb5ff24f7e9289328c409f502f70117ca483703654068df0",
+    "version": "3.0.0-rc.14",
+    "browserDriverSha256": "ab5f5a9ea1d8bfb40da6267aaf7bd9d6ef00343f14e544822b0c2fa38a20fa01",
+    "browserProcedureSha256": "8bab7df86397ea5287c8a589603aa51da1c196f78ce1c1cce4a4db30f5161c7f",
+    "fixtureSha256": "c9752e18e0543e3cc18380bf6c08e1b3707974bd2b3649a5c22913cf5230370f",
+    "trigSourceSha256": "1f4b9345ef5a092c40e66290821f110cee2656a093a889c0f51800bdd54bb16f",
+    "attachedHarnessSha256": "2ca0685713a9dce5122d9d6a4e4a7aefe931a5ca463842e6f9c5173586aabc1c",
+    "benchmarkHarnessSha256": "9148d2171ab0b47ecd5fa01971a61b2210da1e9de26f8dd92fe4d68561fb70a1",
+    "oracleSha256": "5fc50ac50f7514df26b99583cf709521e8df67917c6ef1dc7f52336e11783c4d",
+    "harnessSha256": "969eef5e50ec5413308529bda75a995d9a03bf359811adef7afcf2c1bc0c7f27",
+    "settingsSha256": "abbe39f8b456fc9d2b8f95e16f08062e38864bae6e507ac20b1ba78be01b737e",
+    "referenceHtmlSha256": "a82ecec4f37617d9730b1aeaf427c446c1e0f1acaa3ea9ffa37372f0126108ff",
+    "lockfileSha256": "a480086af4d3d2b9947baf7e48a8bf2d70d68d6ed5770116d94e60f77975afaf"
+  },
+  "after": {
+    "candidateSha256": "03f3fa8c1d633ed9c69aaab6abe33e71ce47cb1687d5f786a7e7a470bf5cd2bd",
+    "distTreeSha256": "b56a9c0e40cc3788fb5ff24f7e9289328c409f502f70117ca483703654068df0",
+    "version": "3.0.0-rc.14",
+    "browserDriverSha256": "ab5f5a9ea1d8bfb40da6267aaf7bd9d6ef00343f14e544822b0c2fa38a20fa01",
+    "browserProcedureSha256": "8bab7df86397ea5287c8a589603aa51da1c196f78ce1c1cce4a4db30f5161c7f",
+    "fixtureSha256": "c9752e18e0543e3cc18380bf6c08e1b3707974bd2b3649a5c22913cf5230370f",
+    "trigSourceSha256": "1f4b9345ef5a092c40e66290821f110cee2656a093a889c0f51800bdd54bb16f",
+    "attachedHarnessSha256": "2ca0685713a9dce5122d9d6a4e4a7aefe931a5ca463842e6f9c5173586aabc1c",
+    "benchmarkHarnessSha256": "9148d2171ab0b47ecd5fa01971a61b2210da1e9de26f8dd92fe4d68561fb70a1",
+    "oracleSha256": "5fc50ac50f7514df26b99583cf709521e8df67917c6ef1dc7f52336e11783c4d",
+    "harnessSha256": "969eef5e50ec5413308529bda75a995d9a03bf359811adef7afcf2c1bc0c7f27",
+    "settingsSha256": "abbe39f8b456fc9d2b8f95e16f08062e38864bae6e507ac20b1ba78be01b737e",
+    "referenceHtmlSha256": "a82ecec4f37617d9730b1aeaf427c446c1e0f1acaa3ea9ffa37372f0126108ff",
+    "lockfileSha256": "a480086af4d3d2b9947baf7e48a8bf2d70d68d6ed5770116d94e60f77975afaf"
+  },
+  "started": "2026-11-29T19:28:14.190Z",
+  "ended": "2026-11-29T19:28:38.296Z",
+  "environment": {
+    "platform": "linux",
+    "osRelease": "6.18.57",
+    "arch": "x64",
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "logicalCpuCount": 9,
+    "node": "v24.22.3",
+    "nodeExecutableSha256": "acbe4b8d9153b841ed0697cbfc4f93e767386620edb745ab9358306c0a6f31aa"
+  },
+  "command": [
+    "/workspace/scratch/a43bde8b2f56/work/qualification-inputs/locked/env/bin/python",
+    "evidence/rc14/browser/verify-trig.py"
+  ],
+  "executable": {
+    "name": "python3.12",
+    "sha256": "a55cad5ef494c5fdbc6a0a75dcc302d1d58caca57d9c2818b88e2a38dc087494"
+  },
+  "commandFiles": {
+    "evidence/rc14/browser/verify-trig.py": "307a39afb1aa580e4069c3ee5f18276c9ee81c82cce745d04f9fecb03b75cc61"
+  },
+  "projectInputs": {
+    "evidence/rc14/browser/verify-trig.py": "307a39afb1aa580e4069c3ee5f18276c9ee81c82cce745d04f9fecb03b75cc61"
+  },
+  "log": "evidence/rc14/acceptance/observations/trig-new.log",
+  "logSha256": "9bc1986fe1d3e3dc8aebd5508411ae8a6373703663b50092c22cdc803705029c",
+  "exitCode": 0,
+  "signal": null,
+  "failures": [],
+  "artifacts": {
+    "examples/rc14/html/BUS-01.html": "d5fb0e8378a61fb9153910fcbd6940c9ce760a34a9bfac690d72f8f9333fb6d2",
+    "examples/rc14/html/CON-01.html": "1cb6d416fb52038681e40f7f1d28af29291ec5c61afb567dc8931573c3ce4b22",
+    "examples/rc14/html/EDT-01.html": "b5b6bb38240463d713e736a6f383177e33f9c7f0baaf50f3fb72e9416da20b1b",
+    "examples/rc14/html/EDU-01.html": "7bf59e86f51c97ba2565f1a71beb494f41c0b781998f00946133fb44d860e6d0",
+    "evidence/rc14/browser/results/trigonometry-downloads.json": "3f111a4517d26687478cd3fa14a427fb504668fd3fbb627ddc7ee0797b5ea850",
+    "evidence/rc14/browser/results/oracle.json": "633af9697e31c6587b1bd0ba3adbbd607d83f0ea4fa4a4832120b5f95d82cb5b",
+    "evidence/rc14/browser/results/browser-capture.json": "98a255a3f078d9544f993b00e41650a5815baf8edf181267676d0e1a600ab332"
+  }
+}

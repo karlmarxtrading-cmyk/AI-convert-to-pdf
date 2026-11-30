@@ -1,0 +1,26 @@
+{
+  "production": {
+    "app": "paperforma",
+    "version": "3.0.0-rc.14",
+    "profile": "production",
+    "candidateSha256": "82f3112c37af51895d143d2906f697b7e2d44a1d696af61edfcfd2813b3bf70a",
+    "distTreeSha256": "a5a1b51743ed74706d0837749be4d81b94629c36d09a5dbb32076eba3064f54f",
+    "node": "v24.22.3",
+    "engines": {
+      "node": "24.22.3",
+      "npm": ">=11.6.0 <12"
+    }
+  },
+  "qa": {
+    "app": "paperforma",
+    "version": "3.0.0-rc.14",
+    "profile": "qa",
+    "candidateSha256": "82f3112c37af51895d143d2906f697b7e2d44a1d696af61edfcfd2813b3bf70a",
+    "distTreeSha256": "9575331701a3476f34da7d491e1995f970ed21dd22e8c4536357ada0cf20aeb5",
+    "node": "v24.22.3",
+    "engines": {
+      "node": "24.22.3",
+      "npm": ">=11.6.0 <12"
+    }
+  }
+}

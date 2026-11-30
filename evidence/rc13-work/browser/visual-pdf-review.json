@@ -1,0 +1,129 @@
+{
+  "candidateSha256": "60c73f8b68110e4270009fb5007caa4afa7c22abff34c32c8862f79b642fe8b2",
+  "engines": [
+    "Debian Chromium Headless 156.0.8078.108",
+    "Mozilla Firefox 161.0 Linux stock"
+  ],
+  "sampledPages": [
+    {
+      "file": "small-mixed-A4.chrome.pdf",
+      "page": 1,
+      "pages": 10,
+      "fileSha256": "3122b7fdc25127dcc549c17ae9c5bc43e9be569b8f66989654072483517bb139"
+    },
+    {
+      "file": "small-mixed-A4.chrome.pdf",
+      "page": 5,
+      "pages": 10,
+      "fileSha256": "3122b7fdc25127dcc549c17ae9c5bc43e9be569b8f66989654072483517bb139"
+    },
+    {
+      "file": "small-mixed-A4.chrome.pdf",
+      "page": 10,
+      "pages": 10,
+      "fileSha256": "3122b7fdc25127dcc549c17ae9c5bc43e9be569b8f66989654072483517bb139"
+    },
+    {
+      "file": "trigonometry-A4.chrome.pdf",
+      "page": 2,
+      "pages": 3,
+      "fileSha256": "49ea0bb872a3124f2bcab6725f53e6791b529484eb6e512a4c5b6b47b629df8a"
+    },
+    {
+      "file": "einstein-A4.chrome.pdf",
+      "page": 1,
+      "pages": 1,
+      "fileSha256": "6f35356db4511762a1df7be72c45bb671e5d55eee4ee6b7483edc3f4de92907c"
+    },
+    {
+      "file": "small-mixed-Letter-landscape.chrome.pdf",
+      "page": 7,
+      "pages": 13,
+      "fileSha256": "0cbc1a000b87e52b7f3ea37a035a7bd575951ecf5db247d29671109d331dd242"
+    },
+    {
+      "file": "large-115.chrome.pdf",
+      "page": 1,
+      "pages": 195,
+      "fileSha256": "15568e9109b4b8b3c2e81989efea740f6e74b8d95c94d5f9719d2a2a729b8c71"
+    },
+    {
+      "file": "large-115.chrome.pdf",
+      "page": 98,
+      "pages": 195,
+      "fileSha256": "15568e9109b4b8b3c2e81989efea740f6e74b8d95c94d5f9719d2a2a729b8c71"
+    },
+    {
+      "file": "large-115.chrome.pdf",
+      "page": 195,
+      "pages": 195,
+      "fileSha256": "15568e9109b4b8b3c2e81989efea740f6e74b8d95c94d5f9719d2a2a729b8c71"
+    },
+    {
+      "file": "trigonometry-A4.firefox.pdf",
+      "page": 2,
+      "pages": 3,
+      "fileSha256": "d6555ce5a2b3a4cc17954e739df6ec2bcbcc024cdd692d24e4b824e06afbb56a"
+    },
+    {
+      "file": "small-mixed-A4.firefox.pdf",
+      "page": 5,
+      "pages": 10,
+      "fileSha256": "a3f019cd83861377a250b5f6105342cf65e944f3d67eb9fc9757c0cc30a519f6"
+    },
+    {
+      "file": "large-115.firefox.pdf",
+      "page": 195,
+      "pages": 195,
+      "fileSha256": "77b6a15562712504751f377fa27cabbe9be5c5805f9556641ff23c88510da4f9"
+    }
+  ],
+  "automatedPages": 608,
+  "visualObservations": [
+    "TOC page numbers, wide table and code continuation on mixed A4; document ending and two footnotes legible.",
+    "Trigonometry and Einstein pages preserve visible fractions, powers, and table rows. Einstein page includes a matrix, an integral, and its final marker.",
+    "Landscape table continuation is within page. The long document shows its TOC, a table at the central break, then the complete last section including END_SECTION_0115.",
+    "The three Mozilla PDF samples have the same observable content structure at the corresponding sample pages. Searchable text checks passed on the 304 Firefox pages."
+  ],
+  "reviewLimit": "12 visually sampled pages across 14 generated PDFs, distinct from automated checks on all 608 pages. OS print was not exercised.",
+  "distTreeSha256": "d8f75198693dbaa0afd7713f3fb0f6f1a9f091306f730bfdaec3282c275b05d3",
+  "rasterCrossCheck": [
+    {
+      "sheet": 1,
+      "sizePx": [
+        2022,
+        888
+      ],
+      "pixelsEqualToPreviouslyReviewedSheet": true,
+      "sha256": "f22ddd0293206ba8fa067b0e16b2c9b6bad9745b3e3643f0c4a5ab99d2cbfdf4"
+    },
+    {
+      "sheet": 2,
+      "sizePx": [
+        2022,
+        888
+      ],
+      "pixelsEqualToPreviouslyReviewedSheet": true,
+      "sha256": "3bb294ab49fabc2dd863a38c6c97b237f4498999a21d45a97c25d6f4c0a1134b"
+    },
+    {
+      "sheet": 3,
+      "sizePx": [
+        2022,
+        888
+      ],
+      "pixelsEqualToPreviouslyReviewedSheet": true,
+      "sha256": "2f356a984f2a2cd0c6fe94403a6695cd42d25beae882bd5acf266e95d8aa1ff1"
+    },
+    {
+      "sheet": 4,
+      "sizePx": [
+        2022,
+        888
+      ],
+      "pixelsEqualToPreviouslyReviewedSheet": true,
+      "sha256": "6f574a33fc76af9a04bbee5d39f167fb6d5b3baaa1e5a26507aaccd54215efdf"
+    }
+  ],
+  "reviewMethod": "Current PDF files rasterized again. For the twelve sampled pages, every pixel was compared with its previously inspected corresponding raster; during this pass, the trigonometry, Einstein, landscape and 195-page document samples were also visually rechecked."
+}

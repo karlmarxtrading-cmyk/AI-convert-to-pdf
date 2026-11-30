@@ -1,0 +1,828 @@
+{
+  "started": "2026-11-29T12:51:21.083Z",
+  "command": "node evidence/rc13-work/template-languages/run.mjs",
+  "app": "paperforma",
+  "version": "3.0.0-rc.13",
+  "profile": "production",
+  "candidateSha256": "e3123530e0ad6dd0112e5585fd444030777cb2cddd38b9662714af03d06aeced",
+  "distTreeSha256": "8867a1317bff93a913536c90c12da76afc01aad179a44a5976b5a14eed3b5988",
+  "node": "v24.22.3",
+  "engines": {
+    "node": "24.22.3",
+    "npm": ">=11.6.0 <12"
+  },
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "system": "linux",
+  "rows": [
+    {
+      "lang": "id",
+      "template": "EDU-01",
+      "errors": [],
+      "expected": {
+        "lang": "id",
+        "template": "EDU-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "inputSha256": "d68ef449316af5fd6d5a27e43b773fbe87fc697c3246fa801a3dcf724b3af359",
+      "editedSha256": "9c141acd9005da370fb2d44b52f4d031b180d197c6540cfa87b91532e46f3090",
+      "stage": "offline-file",
+      "live": {
+        "lang": "id",
+        "template": "EDU-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "bundleSha256": "8becaaaf3d7cd8f45209a580d1dcb5184ef75fca5f41bbb5c20ab39524c53c74",
+      "htmlBytes": 312220,
+      "htmlSha256": "81d2f1c7c4306b3338f062dd6f3e0bae8d10992bcf06d8cac9d1bd95e15bc307",
+      "reopened": {
+        "lang": "id",
+        "template": "EDU-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "offlineNetworkRequests": [],
+      "offline": {
+        "lang": "id",
+        "template": "EDU-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lang": "id",
+      "template": "BUS-01",
+      "errors": [],
+      "expected": {
+        "lang": "id",
+        "template": "BUS-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "inputSha256": "6075e2f892312fe7cabd11bdc1c7728801ed97812f4e2f874e58506dd2b11424",
+      "editedSha256": "e2fc50ea52c53da522ae028e374dbf0bbcb103220a90d1a2e0ff6000280b2e1b",
+      "stage": "offline-file",
+      "live": {
+        "lang": "id",
+        "template": "BUS-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "bundleSha256": "d0198c5e1d3295f864aa2a9ccfef1d7ee2be7c81ff32fade9625ee28a56b0a56",
+      "htmlBytes": 257041,
+      "htmlSha256": "41f6f2519335b05a6867d7270f0603c8d2881c7f34bbf857a24324690a78ff9c",
+      "reopened": {
+        "lang": "id",
+        "template": "BUS-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "offlineNetworkRequests": [],
+      "offline": {
+        "lang": "id",
+        "template": "BUS-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lang": "id",
+      "template": "EDT-01",
+      "errors": [],
+      "expected": {
+        "lang": "id",
+        "template": "EDT-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "inputSha256": "bb467989391ee632213f47e0201fb85343b7f349b544b50739d17509f2673287",
+      "editedSha256": "dcc870f7bcc8c7a9c72c1ec182f3b0d34cbd38318f07d8d6815fc0d43bc6559b",
+      "stage": "offline-file",
+      "live": {
+        "lang": "id",
+        "template": "EDT-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "bundleSha256": "fc2597bfee8a777229682383d407003fc48d28db3a16f15928a45d4ab6e85de2",
+      "htmlBytes": 365942,
+      "htmlSha256": "0891ff5bafd1234416c6b018a1c60196aa8b514ed41c0a5d60c93c0f971bfe68",
+      "reopened": {
+        "lang": "id",
+        "template": "EDT-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "offlineNetworkRequests": [],
+      "offline": {
+        "lang": "id",
+        "template": "EDT-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lang": "id",
+      "template": "CON-01",
+      "errors": [],
+      "expected": {
+        "lang": "id",
+        "template": "CON-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "inputSha256": "5529115573782ee82ad829943c1fc8a5163eee3bbcbd760b9367bfe3277b18d9",
+      "editedSha256": "038b6aa19af8d9a93c15ce33ceb8cf6eae17210960c9c27b75db6350ea6367c4",
+      "stage": "offline-file",
+      "live": {
+        "lang": "id",
+        "template": "CON-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "bundleSha256": "5992b3e3d41b4d6c7e30b7db04ac155a58ed3c347e28240009dd59bf8f91dbf7",
+      "htmlBytes": 223469,
+      "htmlSha256": "2fa30d03f1455bc1d3357d7c76306a39c7b8b1d9863005590f69ff22605432d9",
+      "reopened": {
+        "lang": "id",
+        "template": "CON-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "offlineNetworkRequests": [],
+      "offline": {
+        "lang": "id",
+        "template": "CON-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "template": "EDU-01",
+      "errors": [],
+      "expected": {
+        "lang": "en",
+        "template": "EDU-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "inputSha256": "ab638f2538b12b956966ec0a73716103367014a76556d002aab3d7509bc28b2e",
+      "editedSha256": "e36605f3160bfcfca29e6df5effa1f5f00b058739378c15d14fa95a6d02b4a7f",
+      "stage": "offline-file",
+      "live": {
+        "lang": "en",
+        "template": "EDU-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "bundleSha256": "750c1804bac6f8235a22fc62e028dba0534ccc1afd7076aedc90c90159e08638",
+      "htmlBytes": 312221,
+      "htmlSha256": "c4a389ee9e88ebf6e4711ef20a60fb2e014f5a6e4fab8d7b0e84ade3c132a75e",
+      "reopened": {
+        "lang": "en",
+        "template": "EDU-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "offlineNetworkRequests": [],
+      "offline": {
+        "lang": "en",
+        "template": "EDU-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "template": "BUS-01",
+      "errors": [],
+      "expected": {
+        "lang": "en",
+        "template": "BUS-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "inputSha256": "c166487435958a7b2e907cc9ed16f054b902fcece5d4975dbd294f1595b6cb7c",
+      "editedSha256": "c8dad54e46848ba2a79375bb727b908f06deff029c85cefdfb584a8c5cb807f0",
+      "stage": "offline-file",
+      "live": {
+        "lang": "en",
+        "template": "BUS-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "bundleSha256": "f6d109dd5e0808a3a6b5bdbf8fad858d63c89ca328e061759b163f34f5669856",
+      "htmlBytes": 257041,
+      "htmlSha256": "e0d7aca7a58610102aa86ad34c3296d2fed59706a0a46a6e9dd94b1acaa69877",
+      "reopened": {
+        "lang": "en",
+        "template": "BUS-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "offlineNetworkRequests": [],
+      "offline": {
+        "lang": "en",
+        "template": "BUS-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "template": "EDT-01",
+      "errors": [],
+      "expected": {
+        "lang": "en",
+        "template": "EDT-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "inputSha256": "9356f9cf3221233574b88e8a6b5441c1bfe220022f16b00bd5c6355d2635ac3f",
+      "editedSha256": "41a0c03608a6498cbe216d8a94b6bf0785b14d99be63d8a62a2e18319c6dd596",
+      "stage": "offline-file",
+      "live": {
+        "lang": "en",
+        "template": "EDT-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "bundleSha256": "3a08f76396cc756b1731374771f03f7ab0dc3fe5ceeca10fd713272196284f04",
+      "htmlBytes": 365943,
+      "htmlSha256": "d4f9be104f647b64488422f49790ef1d8194ef40aee7d9f70ce0b6ef0eb8033e",
+      "reopened": {
+        "lang": "en",
+        "template": "EDT-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "offlineNetworkRequests": [],
+      "offline": {
+        "lang": "en",
+        "template": "EDT-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "template": "CON-01",
+      "errors": [],
+      "expected": {
+        "lang": "en",
+        "template": "CON-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "inputSha256": "f15d6aadc8159812bb1ad089450c1b7939063f6cbfc0ec6c739c33b5b8b3baa5",
+      "editedSha256": "75bb456f50c1014f2af4d3afd4bff8c281e607266a027d255b16a91c977e8b30",
+      "stage": "offline-file",
+      "live": {
+        "lang": "en",
+        "template": "CON-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "bundleSha256": "01e581ec9c8103d9cea597d734892b4eb6f8fd4df2738895fbc35979310ee250",
+      "htmlBytes": 223470,
+      "htmlSha256": "03f4f68af2dec4fe62b54ee05c03c7d080702d9b31c22a8d7d24b7fe7b987433",
+      "reopened": {
+        "lang": "en",
+        "template": "CON-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "offlineNetworkRequests": [],
+      "offline": {
+        "lang": "en",
+        "template": "CON-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "status": "PASS"
+    }
+  ],
+  "method": "Native production studio on local HTTP. New browser storage context per case. Import .md, select template and UI/content language, edit final character by keyboard, validate live frame, save .pfproj, export standalone HTML, reopen project in a fresh context, then open the actual downloaded HTML in Chromium offline. Expected contents established from public input.",
+  "finished": "2026-11-29T12:51:57.711Z"
+}

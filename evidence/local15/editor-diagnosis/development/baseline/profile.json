@@ -1,0 +1,45 @@
+{
+  "fixture": {
+    "bytes": 2852736,
+    "sha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+    "sections": 590
+  },
+  "root": "immutable RC14",
+  "dist": "dist",
+  "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+  "sourceSha256": "7d6a041fb3e7260e7bbee39d3b2c7c3f2194ec99441f9fc8031cb90b484445c5",
+  "browser": "156.0.8078.108",
+  "browserSha256": "cda5016f3e446906cb5d109602e63659aa8ab0e8f3fc48723cb134e0986d340e",
+  "node": "v24.22.3",
+  "affinity": "Cpus_allowed_list:\t4-6",
+  "arms": [
+    {
+      "name": "fresh",
+      "wallMs": 5138.142446,
+      "maxEventLoopGapMs": 780.5,
+      "trace": {
+        "path": "fresh.trace.json.gz",
+        "sha256": "79c5ec7557409e10ec3fab67781491f9d721eaf5298fa18cfffcb749949d8f14",
+        "bytes": 3263363
+      },
+      "raw": "fresh.json",
+      "rawSha256": "260355ed49799a8cdef6a1328c3916ee14afc1317ba0db347566906e6bb8a414"
+    },
+    {
+      "name": "history",
+      "wallMs": 4928.8943869999985,
+      "maxEventLoopGapMs": 683.5,
+      "trace": null,
+      "raw": "history.json",
+      "rawSha256": "fa0c890df75416e377aac6707944a46b9314577be354ba33fbe5675af7387df2"
+    },
+    {
+      "name": "plain",
+      "wallMs": 4820.242026,
+      "maxEventLoopGapMs": 667.2000000001863,
+      "trace": null,
+      "raw": "plain.json",
+      "rawSha256": "b046ebd6b4fa3f3cdd495d12af314fed776267d8d3ce26ce18eb070e97906ffc"
+    }
+  ]
+}

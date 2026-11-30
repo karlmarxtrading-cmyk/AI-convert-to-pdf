@@ -1,0 +1,645 @@
+{
+  "provenance": {
+    "original": "PAPERFORMA_RC13_ARSITEKTUR_LOKAL_20261129/03_BUKTI_SEBELUMNYA/document_integrity/independent-api-results.json",
+    "sha256": "4294f5ce24df3aeef2f19cee7418512e91976a2fb96a09553d85a8264138b869"
+  },
+  "cases": [
+    {
+      "id": "fence-0-",
+      "source": "```\n\n```",
+      "expected": [
+        ""
+      ]
+    },
+    {
+      "id": "fence-0-text",
+      "source": "```text\n\n```",
+      "expected": [
+        ""
+      ]
+    },
+    {
+      "id": "fence-0-javascript",
+      "source": "```javascript\n\n```",
+      "expected": [
+        ""
+      ]
+    },
+    {
+      "id": "fence-0-unknown-x",
+      "source": "```unknown-x\n\n```",
+      "expected": [
+        ""
+      ]
+    },
+    {
+      "id": "raw-0-0",
+      "source": "<pre></pre>",
+      "expected": [
+        ""
+      ]
+    },
+    {
+      "id": "raw-0-1",
+      "source": "<pre><code></code></pre>",
+      "expected": [
+        ""
+      ]
+    },
+    {
+      "id": "raw-0-2",
+      "source": "<pre><span></span></pre>",
+      "expected": [
+        ""
+      ]
+    },
+    {
+      "id": "raw-0-3",
+      "source": "<pre><!-- comment --></pre>",
+      "expected": [
+        ""
+      ]
+    },
+    {
+      "id": "raw-0-4",
+      "source": "<pre><b></b></pre>",
+      "expected": [
+        ""
+      ]
+    },
+    {
+      "id": "fence-1-",
+      "source": "```\nx\n```",
+      "expected": [
+        "x"
+      ]
+    },
+    {
+      "id": "fence-1-text",
+      "source": "```text\nx\n```",
+      "expected": [
+        "x"
+      ]
+    },
+    {
+      "id": "fence-1-javascript",
+      "source": "```javascript\nx\n```",
+      "expected": [
+        "x"
+      ]
+    },
+    {
+      "id": "fence-1-unknown-x",
+      "source": "```unknown-x\nx\n```",
+      "expected": [
+        "x"
+      ]
+    },
+    {
+      "id": "raw-1-0",
+      "source": "<pre>x</pre>",
+      "expected": [
+        "x"
+      ]
+    },
+    {
+      "id": "raw-1-1",
+      "source": "<pre><code>x</code></pre>",
+      "expected": [
+        "x"
+      ]
+    },
+    {
+      "id": "raw-1-2",
+      "source": "<pre><span></span>x</pre>",
+      "expected": [
+        "x"
+      ]
+    },
+    {
+      "id": "raw-1-3",
+      "source": "<pre><!-- comment -->x</pre>",
+      "expected": [
+        "x"
+      ]
+    },
+    {
+      "id": "raw-1-4",
+      "source": "<pre><b>x</b></pre>",
+      "expected": [
+        "x"
+      ]
+    },
+    {
+      "id": "fence-2-",
+      "source": "```\n\nx\n```",
+      "expected": [
+        "\nx"
+      ]
+    },
+    {
+      "id": "fence-2-text",
+      "source": "```text\n\nx\n```",
+      "expected": [
+        "\nx"
+      ]
+    },
+    {
+      "id": "fence-2-javascript",
+      "source": "```javascript\n\nx\n```",
+      "expected": [
+        "\nx"
+      ]
+    },
+    {
+      "id": "fence-2-unknown-x",
+      "source": "```unknown-x\n\nx\n```",
+      "expected": [
+        "\nx"
+      ]
+    },
+    {
+      "id": "raw-2-0",
+      "source": "<pre>\nx</pre>",
+      "expected": [
+        "x"
+      ]
+    },
+    {
+      "id": "raw-2-1",
+      "source": "<pre><code>\nx</code></pre>",
+      "expected": [
+        "\nx"
+      ]
+    },
+    {
+      "id": "raw-2-2",
+      "source": "<pre><span></span>\nx</pre>",
+      "expected": [
+        "\nx"
+      ]
+    },
+    {
+      "id": "raw-2-3",
+      "source": "<pre><!-- comment -->\nx</pre>",
+      "expected": [
+        "\nx"
+      ]
+    },
+    {
+      "id": "raw-2-4",
+      "source": "<pre><b>\nx</b></pre>",
+      "expected": [
+        "\nx"
+      ]
+    },
+    {
+      "id": "fence-3-",
+      "source": "```\n\n\nx\n```",
+      "expected": [
+        "\n\nx"
+      ]
+    },
+    {
+      "id": "fence-3-text",
+      "source": "```text\n\n\nx\n```",
+      "expected": [
+        "\n\nx"
+      ]
+    },
+    {
+      "id": "fence-3-javascript",
+      "source": "```javascript\n\n\nx\n```",
+      "expected": [
+        "\n\nx"
+      ]
+    },
+    {
+      "id": "fence-3-unknown-x",
+      "source": "```unknown-x\n\n\nx\n```",
+      "expected": [
+        "\n\nx"
+      ]
+    },
+    {
+      "id": "raw-3-0",
+      "source": "<pre>\n\nx</pre>",
+      "expected": [
+        "\nx"
+      ]
+    },
+    {
+      "id": "raw-3-1",
+      "source": "<pre><code>\n\nx</code></pre>",
+      "expected": [
+        "\n\nx"
+      ]
+    },
+    {
+      "id": "raw-3-2",
+      "source": "<pre><span></span>\n\nx</pre>",
+      "expected": [
+        "\n\nx"
+      ]
+    },
+    {
+      "id": "raw-3-3",
+      "source": "<pre><!-- comment -->\n\nx</pre>",
+      "expected": [
+        "\n\nx"
+      ]
+    },
+    {
+      "id": "raw-3-4",
+      "source": "<pre><b>\n\nx</b></pre>",
+      "expected": [
+        "\n\nx"
+      ]
+    },
+    {
+      "id": "fence-4-",
+      "source": "```\nx\n\n```",
+      "expected": [
+        "x\n"
+      ]
+    },
+    {
+      "id": "fence-4-text",
+      "source": "```text\nx\n\n```",
+      "expected": [
+        "x\n"
+      ]
+    },
+    {
+      "id": "fence-4-javascript",
+      "source": "```javascript\nx\n\n```",
+      "expected": [
+        "x\n"
+      ]
+    },
+    {
+      "id": "fence-4-unknown-x",
+      "source": "```unknown-x\nx\n\n```",
+      "expected": [
+        "x\n"
+      ]
+    },
+    {
+      "id": "raw-4-0",
+      "source": "<pre>x\n</pre>",
+      "expected": [
+        "x\n"
+      ]
+    },
+    {
+      "id": "raw-4-1",
+      "source": "<pre><code>x\n</code></pre>",
+      "expected": [
+        "x\n"
+      ]
+    },
+    {
+      "id": "raw-4-2",
+      "source": "<pre><span></span>x\n</pre>",
+      "expected": [
+        "x\n"
+      ]
+    },
+    {
+      "id": "raw-4-3",
+      "source": "<pre><!-- comment -->x\n</pre>",
+      "expected": [
+        "x\n"
+      ]
+    },
+    {
+      "id": "raw-4-4",
+      "source": "<pre><b>x\n</b></pre>",
+      "expected": [
+        "x\n"
+      ]
+    },
+    {
+      "id": "fence-5-",
+      "source": "```\nx\n\n\n```",
+      "expected": [
+        "x\n\n"
+      ]
+    },
+    {
+      "id": "fence-5-text",
+      "source": "```text\nx\n\n\n```",
+      "expected": [
+        "x\n\n"
+      ]
+    },
+    {
+      "id": "fence-5-javascript",
+      "source": "```javascript\nx\n\n\n```",
+      "expected": [
+        "x\n\n"
+      ]
+    },
+    {
+      "id": "fence-5-unknown-x",
+      "source": "```unknown-x\nx\n\n\n```",
+      "expected": [
+        "x\n\n"
+      ]
+    },
+    {
+      "id": "raw-5-0",
+      "source": "<pre>x\n\n</pre>",
+      "expected": [
+        "x\n\n"
+      ]
+    },
+    {
+      "id": "raw-5-1",
+      "source": "<pre><code>x\n\n</code></pre>",
+      "expected": [
+        "x\n\n"
+      ]
+    },
+    {
+      "id": "raw-5-2",
+      "source": "<pre><span></span>x\n\n</pre>",
+      "expected": [
+        "x\n\n"
+      ]
+    },
+    {
+      "id": "raw-5-3",
+      "source": "<pre><!-- comment -->x\n\n</pre>",
+      "expected": [
+        "x\n\n"
+      ]
+    },
+    {
+      "id": "raw-5-4",
+      "source": "<pre><b>x\n\n</b></pre>",
+      "expected": [
+        "x\n\n"
+      ]
+    },
+    {
+      "id": "fence-6-",
+      "source": "```\n\t x  \n\n\ty\t\n```",
+      "expected": [
+        "\t x  \n\n\ty\t"
+      ]
+    },
+    {
+      "id": "fence-6-text",
+      "source": "```text\n\t x  \n\n\ty\t\n```",
+      "expected": [
+        "\t x  \n\n\ty\t"
+      ]
+    },
+    {
+      "id": "fence-6-javascript",
+      "source": "```javascript\n\t x  \n\n\ty\t\n```",
+      "expected": [
+        "\t x  \n\n\ty\t"
+      ]
+    },
+    {
+      "id": "fence-6-unknown-x",
+      "source": "```unknown-x\n\t x  \n\n\ty\t\n```",
+      "expected": [
+        "\t x  \n\n\ty\t"
+      ]
+    },
+    {
+      "id": "raw-6-0",
+      "source": "<pre>\t x  \n\n\ty\t</pre>",
+      "expected": [
+        "\t x  \n\n\ty\t"
+      ]
+    },
+    {
+      "id": "raw-6-1",
+      "source": "<pre><code>\t x  \n\n\ty\t</code></pre>",
+      "expected": [
+        "\t x  \n\n\ty\t"
+      ]
+    },
+    {
+      "id": "raw-6-2",
+      "source": "<pre><span></span>\t x  \n\n\ty\t</pre>",
+      "expected": [
+        "\t x  \n\n\ty\t"
+      ]
+    },
+    {
+      "id": "raw-6-3",
+      "source": "<pre><!-- comment -->\t x  \n\n\ty\t</pre>",
+      "expected": [
+        "\t x  \n\n\ty\t"
+      ]
+    },
+    {
+      "id": "raw-6-4",
+      "source": "<pre><b>\t x  \n\n\ty\t</b></pre>",
+      "expected": [
+        "\t x  \n\n\ty\t"
+      ]
+    },
+    {
+      "id": "fence-7-",
+      "source": "```\n\n\t$5 & <tag>  \n\n\n```",
+      "expected": [
+        "\n\t$5 & <tag>  \n\n"
+      ]
+    },
+    {
+      "id": "fence-7-text",
+      "source": "```text\n\n\t$5 & <tag>  \n\n\n```",
+      "expected": [
+        "\n\t$5 & <tag>  \n\n"
+      ]
+    },
+    {
+      "id": "fence-7-javascript",
+      "source": "```javascript\n\n\t$5 & <tag>  \n\n\n```",
+      "expected": [
+        "\n\t$5 & <tag>  \n\n"
+      ]
+    },
+    {
+      "id": "fence-7-unknown-x",
+      "source": "```unknown-x\n\n\t$5 & <tag>  \n\n\n```",
+      "expected": [
+        "\n\t$5 & <tag>  \n\n"
+      ]
+    },
+    {
+      "id": "raw-7-0",
+      "source": "<pre>\n\t$5 &amp; &lt;tag>  \n\n</pre>",
+      "expected": [
+        "\t$5 & <tag>  \n\n"
+      ]
+    },
+    {
+      "id": "raw-7-1",
+      "source": "<pre><code>\n\t$5 &amp; &lt;tag>  \n\n</code></pre>",
+      "expected": [
+        "\n\t$5 & <tag>  \n\n"
+      ]
+    },
+    {
+      "id": "raw-7-2",
+      "source": "<pre><span></span>\n\t$5 &amp; &lt;tag>  \n\n</pre>",
+      "expected": [
+        "\n\t$5 & <tag>  \n\n"
+      ]
+    },
+    {
+      "id": "raw-7-3",
+      "source": "<pre><!-- comment -->\n\t$5 &amp; &lt;tag>  \n\n</pre>",
+      "expected": [
+        "\n\t$5 & <tag>  \n\n"
+      ]
+    },
+    {
+      "id": "raw-7-4",
+      "source": "<pre><b>\n\t$5 &amp; &lt;tag>  \n\n</b></pre>",
+      "expected": [
+        "\n\t$5 & <tag>  \n\n"
+      ]
+    },
+    {
+      "id": "fence-8-",
+      "source": "```\n x \n```",
+      "expected": [
+        " x "
+      ]
+    },
+    {
+      "id": "fence-8-text",
+      "source": "```text\n x \n```",
+      "expected": [
+        " x "
+      ]
+    },
+    {
+      "id": "fence-8-javascript",
+      "source": "```javascript\n x \n```",
+      "expected": [
+        " x "
+      ]
+    },
+    {
+      "id": "fence-8-unknown-x",
+      "source": "```unknown-x\n x \n```",
+      "expected": [
+        " x "
+      ]
+    },
+    {
+      "id": "raw-8-0",
+      "source": "<pre> x </pre>",
+      "expected": [
+        " x "
+      ]
+    },
+    {
+      "id": "raw-8-1",
+      "source": "<pre><code> x </code></pre>",
+      "expected": [
+        " x "
+      ]
+    },
+    {
+      "id": "raw-8-2",
+      "source": "<pre><span></span> x </pre>",
+      "expected": [
+        " x "
+      ]
+    },
+    {
+      "id": "raw-8-3",
+      "source": "<pre><!-- comment --> x </pre>",
+      "expected": [
+        " x "
+      ]
+    },
+    {
+      "id": "raw-8-4",
+      "source": "<pre><b> x </b></pre>",
+      "expected": [
+        " x "
+      ]
+    },
+    {
+      "id": "clipboard-0",
+      "input": "<pre><code>\nx\n\n</code></pre>",
+      "expected": [
+        "\nx\n\n"
+      ]
+    },
+    {
+      "id": "clipboard-1",
+      "input": "<pre><code><span>\n</span>\tA &amp; B  \n\n</code></pre>",
+      "expected": [
+        "\n\tA & B  \n\n"
+      ]
+    },
+    {
+      "id": "clipboard-2",
+      "input": "<pre>\n\nraw\n\n</pre>",
+      "expected": [
+        "\nraw\n\n"
+      ]
+    },
+    {
+      "id": "clipboard-3",
+      "input": "<pre><span></span>\nraw\n\n</pre>",
+      "expected": [
+        "\nraw\n\n"
+      ]
+    },
+    {
+      "id": "clipboard-4",
+      "input": "<pre><!-- before -->\nraw\n\n</pre>",
+      "expected": [
+        "\nraw\n\n"
+      ]
+    },
+    {
+      "id": "clipboard-5",
+      "input": "<pre><code>x<br>y<br></code></pre>",
+      "expected": [
+        "xy"
+      ]
+    },
+    {
+      "id": "clipboard-6",
+      "input": "<ul><li>Item<pre><code>\n  alpha\n\n</code></pre></li></ul>",
+      "expected": [
+        "\n  alpha\n\n"
+      ]
+    },
+    {
+      "id": "clipboard-7",
+      "input": "<blockquote><pre><code>\n\tbeta\t\n\n</code></pre></blockquote>",
+      "expected": [
+        "\n\tbeta\t\n\n"
+      ]
+    },
+    {
+      "id": "clipboard-8",
+      "input": "<pre><code>&nbsp;alpha&nbsp;\n\n</code></pre>",
+      "expected": [
+        " alpha \n\n"
+      ]
+    },
+    {
+      "id": "clipboard-9",
+      "input": "<pre><code>&#10;&#10;x&#10;&#10;</code></pre>",
+      "expected": [
+        "\n\nx\n\n"
+      ]
+    }
+  ]
+}

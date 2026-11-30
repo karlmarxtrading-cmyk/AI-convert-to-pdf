@@ -1,0 +1,41 @@
+{
+  "platform": "Debian GNU/Linux 13 (trixie), Linux amd64",
+  "systemChromium": {
+    "status": "unusable",
+    "reason": "Original wrapper pointed to a missing /usr/lib/chromium/chromium."
+  },
+  "playwright": {
+    "status": "installer failed",
+    "distribution": "Microsoft Playwright chromium-headless-shell v1234",
+    "httpStatus": 403,
+    "log": "install-chromium.log"
+  },
+  "alternativeChromium": {
+    "distribution": "@sparticuz/chromium 158.0.0 via public npm registry",
+    "version": "HeadlessChrome/158.0.8127.0",
+    "result": "Native DOM smoke in dedicated new local process; not used for qualification."
+  },
+  "chromium": {
+    "distribution": "Debian chromium-headless-shell, system configured Debian snapshot repositories",
+    "version": "156.0.8078.108",
+    "result": "Native loopback HTTP application loaded through Puppeteer at preflight."
+  },
+  "firefox": {
+    "distribution": "Debian Firefox ESR",
+    "version": "153.7.0",
+    "result": "Native loopback HTTP application loaded through Puppeteer WebDriver BiDi at preflight."
+  },
+  "webkit": {
+    "distribution": "Debian WebKitGTK 2.54.3 (MiniBrowser) + WebKitWebDriver",
+    "status": "display unavailable",
+    "reason": "Bundled Xvfb could not bind the Unix/local display sockets on this host. See xvfb.txt."
+  },
+  "external": {
+    "windows": false,
+    "cloudflareProductionAction": false,
+    "providerClipboardWindows": false,
+    "osNativePrint": false,
+    "screenReaderWindows": false
+  },
+  "scope": "Binaries, package archives and developer tool caches were installed only in private scratch, outside application source and lockfile."
+}

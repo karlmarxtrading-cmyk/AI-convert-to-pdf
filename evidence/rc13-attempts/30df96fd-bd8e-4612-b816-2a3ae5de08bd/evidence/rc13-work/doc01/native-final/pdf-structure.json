@@ -1,0 +1,68 @@
+[
+  {
+    "mode": "print",
+    "page": 1,
+    "width": 594.96,
+    "height": 841.92,
+    "words": 2,
+    "first": "Clipboard semantics",
+    "last": "Clipboard semantics",
+    "outsidePage": 0,
+    "text": "Clipboard semantics\n"
+  },
+  {
+    "mode": "print",
+    "page": 2,
+    "width": 594.96,
+    "height": 841.92,
+    "words": 8,
+    "first": "1 Daftar Isi Clipboard semantics 2",
+    "last": "Isi Clipboard semantics 2 Code 2",
+    "outsidePage": 0,
+    "text": "1\nDaftar Isi\nClipboard semantics\n2\nCode\n2\n"
+  },
+  {
+    "mode": "print",
+    "page": 3,
+    "width": 594.96,
+    "height": 841.92,
+    "words": 34,
+    "first": "Clipboard semantics 2 Clipboard semantics First",
+    "last": "TEXT MD-CODE end x ‘y‘ z",
+    "outsidePage": 0,
+    "text": "Clipboard semantics\n2\nClipboard semantics\nFirst line\nLast line\nPath C:\\Math\nNext\\step\nThird line\nFinal line\nSales\nRegion\nAmount\nNorth\n42\nOne\nTwo\nThree\nFour\nCLIP-CODE  \nEND-SEMANTICS\nCode\nTEXT\nMD-CODE  \nend\nx\n‘y‘\nz\n"
+  },
+  {
+    "mode": "print-book",
+    "page": 1,
+    "width": 594.96,
+    "height": 841.92,
+    "words": 2,
+    "first": "Clipboard semantics",
+    "last": "Clipboard semantics",
+    "outsidePage": 0,
+    "text": "Clipboard semantics\n"
+  },
+  {
+    "mode": "print-book",
+    "page": 2,
+    "width": 594.96,
+    "height": 841.92,
+    "words": 8,
+    "first": "Clipboard semantics 1 Daftar Isi Clipboard",
+    "last": "1 Daftar Isi Clipboard semantics Code",
+    "outsidePage": 0,
+    "text": "Clipboard semantics\n1\nDaftar Isi\nClipboard semantics\nCode\n"
+  },
+  {
+    "mode": "print-book",
+    "page": 3,
+    "width": 594.96,
+    "height": 841.92,
+    "words": 34,
+    "first": "Clipboard semantics 2 Clipboard semantics First",
+    "last": "TEXT MD-CODE end x ‘y‘ z",
+    "outsidePage": 0,
+    "text": "Clipboard semantics\n2\nClipboard semantics\nFirst line\nLast line\nPath C:\\Math\nNext\\step\nThird line\nFinal line\nSales\nRegion\nAmount\nNorth\n42\nOne\nTwo\nThree\nFour\nCLIP-CODE  \nEND-SEMANTICS\nCode\nTEXT\nMD-CODE  \nend\nx\n‘y‘\nz\n"
+  }
+]

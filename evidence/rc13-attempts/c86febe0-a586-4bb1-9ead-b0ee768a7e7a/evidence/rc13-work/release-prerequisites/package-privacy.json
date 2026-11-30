@@ -1,0 +1,9 @@
+{
+  "fileInventory": 3152,
+  "textLikeFilesChecked": 2775,
+  "sampledOriginalSegments": 13,
+  "sensitiveFilesComparedByDigest": 3,
+  "matches": [],
+  "method": "Compare all deliverable file digests with the original and private derivatives present; scan text-like files for thirteen non-overlapping source excerpts. Store only counts, paths of matches and status.",
+  "status": "PASS"
+}

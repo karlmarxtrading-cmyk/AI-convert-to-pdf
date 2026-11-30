@@ -1,0 +1,27 @@
+{
+  "job": "firefox",
+  "version": "3.0.0-rc.15",
+  "profile": "production",
+  "testedProfile": "production",
+  "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+  "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+  "distQaTreeSha256": "deddf51e06534024f58456e7b4efc07471a7bd6e04df95cc9fbd0f6facfe9dd2",
+  "runId": "d3714e2d-2ec0-4892-aa95-63ec203b0d08",
+  "identityUnchanged": true,
+  "started": "2026-11-30T07:31:29.443034+00:00",
+  "finished": "2026-11-30T07:31:48.567799+00:00",
+  "seconds": 19.12,
+  "command": [
+    "node",
+    "tests/local14/interaction-firefox.mjs"
+  ],
+  "exitCode": 0,
+  "log": "evidence/local15/commands/firefox.log",
+  "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "environment": "Linux \u00b7 v24.22.3",
+  "localOnlyEvidence": "evidence/local15/platform/firefox-local-only.json",
+  "localOnlySha256": "e6a343cc7ba6e05aee0291fd48f133c1cad9ff5d5e3e2c982ff1002e558f4db7",
+  "rawSuiteResult": "evidence/local15/interaction/firefox-results.json",
+  "rawBoundToCandidate": true,
+  "rawSha256": "bfec37b6255eca149ae6aa80e6975e702a960cab3533c28643b28a4474f84a4c"
+}

@@ -1,0 +1,504 @@
+{
+  "schema": 1,
+  "sourceSha256": "1f4b9345ef5a092c40e66290821f110cee2656a093a889c0f51800bdd54bb16f",
+  "candidate": {
+    "entryHtmlSha256": "a5636ca567bd33834ea4f0a4f23b4e4e45b01d556f7cf065097de5c4ab3ae83e"
+  },
+  "baseline": {
+    "app": "paperforma",
+    "version": "3.0.0-rc.6",
+    "profile": "production",
+    "candidateSha256": "4e96aabbce9771cbedd945068a8ad3d8526fbb717200df11a60c96714ddcc497",
+    "distTreeSha256": "60be475033374b68db3cb1a39efab318ad303d642a652a231564ea302a7770d9",
+    "node": "v24.22.3",
+    "engines": {
+      "node": "24.22.3",
+      "npm": ">=11.6.0 <12"
+    }
+  },
+  "diagnostic": "Browser instrumented worker message and srcdoc assignment boundaries on original production files, 6 fresh iframe loads, independent from G09 lifecycle, no official samples altered.",
+  "browser": "/workspace/scratch/a43bde8b2f56/work/browser-install/distro/usr/lib/chromium/chromium-headless-shell",
+  "affinity": "0-2",
+  "results": [
+    {
+      "index": 0,
+      "label": "rc6",
+      "sourceLength": 15223,
+      "formulaCount": 231,
+      "events": {
+        "dispatch": 10.7,
+        "send": 266.2,
+        "result": 1196.4,
+        "workerPhases": {
+          "chars": 1,
+          "render": 468.0999999977648,
+          "integrityModel": 53.400000002235174,
+          "references": 0.6000000014901161
+        },
+        "workerTotal": 524,
+        "assign": 1234.5,
+        "hashSeen": 1246.5,
+        "formulasSeen": 2511.5,
+        "fontsReady": 2512.3
+      },
+      "progress": [
+        [
+          "chars",
+          270.4
+        ],
+        [
+          "render",
+          270.5
+        ],
+        [
+          "integrity-model",
+          737
+        ],
+        [
+          "references",
+          790.5
+        ]
+      ]
+    },
+    {
+      "index": 1,
+      "label": "candidate",
+      "sourceLength": 15223,
+      "formulaCount": 231,
+      "events": {
+        "dispatch": 5.1,
+        "send": 7.7,
+        "result": 942.3,
+        "workerPhases": {
+          "chars": 2,
+          "render": 311.1000000014901,
+          "integrityModel": 40.599999997764826,
+          "references": 0.5999999977648258
+        },
+        "workerTotal": 355,
+        "assign": 984.1,
+        "hashSeen": 990.7,
+        "formulasSeen": 1157.9,
+        "fontsReady": 1158
+      },
+      "progress": [
+        [
+          "chars",
+          8.6
+        ],
+        [
+          "render",
+          10.4
+        ],
+        [
+          "integrity-model",
+          321.9
+        ],
+        [
+          "references",
+          370.6
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "label": "candidate",
+      "sourceLength": 15223,
+      "formulaCount": 231,
+      "events": {
+        "dispatch": 2.1,
+        "send": 4,
+        "result": 613.4,
+        "workerPhases": {
+          "chars": 1,
+          "render": 310.80000000074506,
+          "integrityModel": 53.100000001490116,
+          "references": 0.5
+        },
+        "workerTotal": 366,
+        "assign": 636.4,
+        "hashSeen": 655.6,
+        "formulasSeen": 797.4,
+        "fontsReady": 817.3
+      },
+      "progress": [
+        [
+          "chars",
+          4.3
+        ],
+        [
+          "render",
+          5.4
+        ],
+        [
+          "integrity-model",
+          316.4
+        ],
+        [
+          "references",
+          369.8
+        ]
+      ]
+    },
+    {
+      "index": 3,
+      "label": "rc6",
+      "sourceLength": 15223,
+      "formulaCount": 231,
+      "events": {
+        "dispatch": 2.4,
+        "send": 259.6,
+        "result": 1243.8,
+        "workerPhases": {
+          "chars": 1.0999999977648258,
+          "render": 512.1000000014901,
+          "integrityModel": 57.5,
+          "references": 0.6999999992549419
+        },
+        "workerTotal": 572,
+        "assign": 1300.5,
+        "hashSeen": 1311.6,
+        "formulasSeen": 1641.1,
+        "fontsReady": 1681.7
+      },
+      "progress": [
+        [
+          "chars",
+          267.2
+        ],
+        [
+          "render",
+          267.3
+        ],
+        [
+          "integrity-model",
+          774.1
+        ],
+        [
+          "references",
+          831.7
+        ]
+      ]
+    },
+    {
+      "index": 4,
+      "label": "rc6",
+      "sourceLength": 15223,
+      "formulaCount": 231,
+      "events": {
+        "dispatch": 2.2,
+        "send": 260.2,
+        "result": 1064.5,
+        "workerPhases": {
+          "chars": 2.2000000029802322,
+          "render": 248.39999999850988,
+          "integrityModel": 50.80000000074506,
+          "references": 0.5
+        },
+        "workerTotal": 305,
+        "assign": 1132,
+        "hashSeen": 1199.7,
+        "formulasSeen": 1682.7,
+        "fontsReady": 1694.3
+      },
+      "progress": [
+        [
+          "chars",
+          263.7
+        ],
+        [
+          "render",
+          263.7
+        ],
+        [
+          "integrity-model",
+          511.8
+        ],
+        [
+          "references",
+          566.8
+        ]
+      ]
+    },
+    {
+      "index": 5,
+      "label": "candidate",
+      "sourceLength": 15223,
+      "formulaCount": 231,
+      "events": {
+        "dispatch": 3.3,
+        "send": 6,
+        "result": 659.9,
+        "workerPhases": {
+          "chars": 1.699999999254942,
+          "render": 327.6000000014901,
+          "integrityModel": 61.5,
+          "references": 0.6000000014901161
+        },
+        "workerTotal": 392,
+        "assign": 683.4,
+        "hashSeen": 689.5,
+        "formulasSeen": 820.8,
+        "fontsReady": 820.9
+      },
+      "progress": [
+        [
+          "chars",
+          17.9
+        ],
+        [
+          "render",
+          18
+        ],
+        [
+          "integrity-model",
+          336.3
+        ],
+        [
+          "references",
+          398.1
+        ]
+      ]
+    },
+    {
+      "index": 6,
+      "label": "candidate",
+      "sourceLength": 15223,
+      "formulaCount": 231,
+      "events": {
+        "dispatch": 2.5,
+        "send": 4.4,
+        "result": 659.6,
+        "workerPhases": {
+          "chars": 0.8000000007450581,
+          "render": 326.30000000074506,
+          "integrityModel": 59.100000001490116,
+          "references": 0.6000000014901161
+        },
+        "workerTotal": 388,
+        "assign": 683.6,
+        "hashSeen": 692.8,
+        "formulasSeen": 923.8,
+        "fontsReady": 923.9
+      },
+      "progress": [
+        [
+          "chars",
+          22.1
+        ],
+        [
+          "render",
+          22.1
+        ],
+        [
+          "integrity-model",
+          332.6
+        ],
+        [
+          "references",
+          392.1
+        ]
+      ]
+    },
+    {
+      "index": 7,
+      "label": "rc6",
+      "sourceLength": 15223,
+      "formulaCount": 231,
+      "events": {
+        "dispatch": 1.9,
+        "send": 255.5,
+        "result": 1168.6,
+        "workerPhases": {
+          "chars": 1.6000000014901161,
+          "render": 288.1000000014901,
+          "integrityModel": 225.80000000074506,
+          "references": 0.8999999985098839
+        },
+        "workerTotal": 517,
+        "assign": 1194.2,
+        "hashSeen": 1204.6,
+        "formulasSeen": 1594.7,
+        "fontsReady": 1707.9
+      },
+      "progress": [
+        [
+          "chars",
+          256.2
+        ],
+        [
+          "render",
+          260.3
+        ],
+        [
+          "integrity-model",
+          550.5
+        ],
+        [
+          "references",
+          774.7
+        ]
+      ]
+    },
+    {
+      "index": 8,
+      "label": "rc6",
+      "sourceLength": 15223,
+      "formulaCount": 231,
+      "events": {
+        "dispatch": 2.6,
+        "send": 256.6,
+        "result": 1371.8,
+        "workerPhases": {
+          "chars": 1.1000000014901161,
+          "render": 571.1999999992549,
+          "integrityModel": 71.30000000074506,
+          "references": 1.199999999254942
+        },
+        "workerTotal": 645,
+        "assign": 1404.6,
+        "hashSeen": 1416.1,
+        "formulasSeen": 1952.8,
+        "fontsReady": 2003
+      },
+      "progress": [
+        [
+          "chars",
+          276.6
+        ],
+        [
+          "render",
+          276.6
+        ],
+        [
+          "integrity-model",
+          838
+        ],
+        [
+          "references",
+          909.2
+        ]
+      ]
+    },
+    {
+      "index": 9,
+      "label": "candidate",
+      "sourceLength": 15223,
+      "formulaCount": 231,
+      "events": {
+        "dispatch": 2,
+        "send": 4.4,
+        "result": 1018.4,
+        "workerPhases": {
+          "chars": 1.2000000029802322,
+          "render": 317.6000000014901,
+          "integrityModel": 92.69999999925494,
+          "references": 0.7000000029802322
+        },
+        "workerTotal": 414,
+        "assign": 1047.5,
+        "hashSeen": 1053.5,
+        "formulasSeen": 1189.7,
+        "fontsReady": 1189.8
+      },
+      "progress": [
+        [
+          "chars",
+          4.8
+        ],
+        [
+          "render",
+          6.1
+        ],
+        [
+          "integrity-model",
+          324.5
+        ],
+        [
+          "references",
+          417.8
+        ]
+      ]
+    },
+    {
+      "index": 10,
+      "label": "candidate",
+      "sourceLength": 15223,
+      "formulaCount": 231,
+      "events": {
+        "dispatch": 1.9,
+        "send": 3.7,
+        "result": 577,
+        "workerPhases": {
+          "chars": 1,
+          "render": 268.3999999985099,
+          "integrityModel": 57.599999997764826,
+          "references": 3.2000000029802322
+        },
+        "workerTotal": 331,
+        "assign": 595,
+        "hashSeen": 608.1,
+        "formulasSeen": 719.8,
+        "fontsReady": 719.8
+      },
+      "progress": [
+        [
+          "chars",
+          7.4
+        ],
+        [
+          "render",
+          7.4
+        ],
+        [
+          "integrity-model",
+          274
+        ],
+        [
+          "references",
+          331.3
+        ]
+      ]
+    },
+    {
+      "index": 11,
+      "label": "rc6",
+      "sourceLength": 15223,
+      "formulaCount": 231,
+      "events": {
+        "dispatch": 2.9,
+        "send": 254.7,
+        "result": 1213.2,
+        "workerPhases": {
+          "chars": 0.7999999970197678,
+          "render": 571.6000000014901,
+          "integrityModel": 35.600000001490116,
+          "references": 0.4000000022351742
+        },
+        "workerTotal": 611,
+        "assign": 1255.2,
+        "hashSeen": 1268.9,
+        "formulasSeen": 1581.4,
+        "fontsReady": 1597.8
+      },
+      "progress": [
+        [
+          "chars",
+          257.6
+        ],
+        [
+          "render",
+          258.5
+        ],
+        [
+          "integrity-model",
+          835.7
+        ],
+        [
+          "references",
+          866.6
+        ]
+      ]
+    }
+  ]
+}

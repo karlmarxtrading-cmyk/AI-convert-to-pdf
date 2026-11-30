@@ -1,0 +1,17 @@
+{
+  "command": [
+    "node",
+    "evidence/rc13-work/browser/template-language.mjs"
+  ],
+  "started": "2026-11-29T13:16:13.756294+00:00",
+  "ended": "2026-11-29T13:16:23.400113+00:00",
+  "seconds": 9.644,
+  "exit": 0,
+  "node": "v24.22.3",
+  "browser": {
+    "chromium": "Chromium 156.0.8078.108",
+    "firefox": "Mozilla Firefox 161.0"
+  },
+  "candidateSha256": "f53de3a16f0444e73d991940bc1f9d9bea118c8e3a34e79b348ff1b2b51d7d88",
+  "distTreeSha256": "9d85b9964b6277df4d34c8a670a13297c7b3ece939ac4f07924af4708ea9c8c1"
+}

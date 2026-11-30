@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-29T20:52:51.534907+00:00",
+  "phase": "Koreksi pratinjau sudah diterapkan. G09 dan seluruh uji akhir, termasuk kapasitas, akan menggunakan hash dan run baru.",
+  "version": "3.0.0-rc.14",
+  "runId": null,
+  "qualifiedIdentity": null,
+  "lastBuildIdentity": {
+    "version": null,
+    "candidateSha256": null,
+    "distTreeSha256": null
+  },
+  "legacyReceipts": {},
+  "checksWithReports": {
+    "offline": false,
+    "storage": false,
+    "interaction": false,
+    "resources": false,
+    "integrity": false
+  },
+  "commands": {},
+  "deployment": "Belum dipublikasikan; tidak ada otorisasi yang digunakan untuk promosi."
+}

@@ -1,0 +1,54 @@
+{
+  "workerEvents": [
+    {
+      "what": "created",
+      "job": 1,
+      "t": 2145,
+      "revision": 2,
+      "modal": true,
+      "n": 1
+    },
+    {
+      "what": "created",
+      "job": 2,
+      "t": 2185,
+      "revision": 2,
+      "modal": true,
+      "n": 2
+    },
+    {
+      "what": "received-source",
+      "job": 1,
+      "t": 2362,
+      "revision": 2,
+      "modal": true,
+      "n": 2
+    },
+    {
+      "what": "received-source",
+      "job": 2,
+      "t": 2428,
+      "revision": 2,
+      "modal": true,
+      "n": 2
+    },
+    {
+      "what": "terminated",
+      "job": 2,
+      "t": 3132,
+      "revision": 2,
+      "modal": true,
+      "n": 1
+    },
+    {
+      "what": "terminated",
+      "job": 1,
+      "t": 3224,
+      "revision": 2,
+      "modal": true,
+      "n": 0
+    }
+  ],
+  "peak": 2,
+  "errors": []
+}

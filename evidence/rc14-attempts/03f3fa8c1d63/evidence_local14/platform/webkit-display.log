@@ -1,0 +1,74 @@
+2026-11-29T19:25:35.427322+00:00  $ python -c import ctypes as c; w=c.CDLL('libwebkit2gtk-4.1.so.0');print('.'.join(str(getattr(w,'webkit_get_'+k+'_version')()) for k in ('major','minor','micro')))
+2.54.3
+exit=0, still_running_at_4s=False
+
+2026-11-29T19:25:35.658394+00:00  $ /workspace/scratch/a43bde8b2f56/work/browser-install/distro/usr/bin/WebKitWebDriver --help
+Usage: /workspace/scratch/a43bde8b2f56/work/browser-install/distro/usr/bin/WebKitWebDriver options
+  -h,          --help             Prints this help message
+  -p <port>,   --port=<port>      Port number the driver will use
+               --host=<host>      Host IP the driver will use, or either 'local' or 'all' (default: 'local')
+               --allow-hosts=<host>[,<host>...]       Additional hostnames, without port, to accept in the Host header (localhost and IP addresses are always accepted)
+               --allow-origins=<origin>[,<origin>...] Origins, as <scheme>://<host>[:<port>], to accept in the Origin header (requests with any other Origin are rejected)
+  -t <ip:port> --target=<ip:port> Target IP and port
+               --replace-on-new-session  Replace the existing session on new session request
+
+Environment variables:
+  WEBKIT_DEBUG=<channel>[,<channel>...]    Enable verbose logging for the given channels.
+                                           Useful channels include: SessionHost, WebDriverClassic, and WebDriverBiDi (when enabled).
+exit=0, still_running_at_4s=False
+
+2026-11-29T19:25:35.679808+00:00  $ /workspace/scratch/a43bde8b2f56/work/wayland-check/distro/usr/bin/weston --version
+weston 14.0.2
+exit=0, still_running_at_4s=False
+
+Runtime /tmp/pf-local14-wl-tnwvpzr0 mode 0o700; WESTON_MODULE_MAP=headless-backend.so=/workspace/scratch/a43bde8b2f56/work/wayland-check/distro/usr/lib/x86_64-linux-gnu/libweston-14/headless-backend.so;kiosk-shell.so=/workspace/scratch/a43bde8b2f56/work/wayland-check/distro/usr/lib/x86_64-linux-gnu/weston/kiosk-shell.so
+2026-11-29T19:25:35.689658+00:00  $ /workspace/scratch/a43bde8b2f56/work/wayland-check/distro/usr/bin/weston --backend=headless --renderer=pixman --shell=kiosk --socket=pf-local14 --no-config --width=1366 --height=900
+Date: 2026-11-30 +07
+[02:25:35.698] weston 14.0.2
+               https://wayland.freedesktop.org
+               Bug reports to: https://gitlab.freedesktop.org/wayland/weston/issues/
+               Build: 14.0.2
+[02:25:35.698] Command line: /workspace/scratch/a43bde8b2f56/work/wayland-check/distro/usr/bin/weston --backend=headless --renderer=pixman --shell=kiosk --socket=pf-local14 --no-config --width=1366 --height=900
+[02:25:35.698] OS: Linux, 6.18.57, #1 SMP Tue Oct 20 21:56:04 UTC 2026, x86_64
+[02:25:35.698] Flight recorder: enabled
+[02:25:35.698] Starting with no config file.
+[02:25:35.699] Output repaint window is 7 ms maximum.
+[02:25:35.699] Loading module '/workspace/scratch/a43bde8b2f56/work/wayland-check/distro/usr/lib/x86_64-linux-gnu/libweston-14/headless-backend.so'
+[02:25:35.710] Using Pixman renderer
+[02:25:35.710] Registered plugin API 'weston_windowed_output_api_headless_v2' of size 16
+[02:25:35.710] Color manager: no-op
+                 protocol support: no
+[02:25:35.710] Output 'headless' attempts EOTF mode SDR and colorimetry mode default.
+[02:25:35.710] Output 'headless' using color profile: stock sRGB color profile
+[02:25:35.710] Output 'headless' enabled with head(s) headless
+[02:25:35.710] Compositor capabilities:
+               arbitrary surface rotation: yes
+               screen capture uses y-flip: no
+               cursor planes: no
+               arbitrary resolutions: no
+               view mask clipping: yes
+               explicit sync: no
+               color operations: no
+               presentation clock: CLOCK_MONOTONIC_RAW, id 4
+               presentation clock resolution: 0.000000001 s
+[02:25:35.710] fatal: failed to add socket: No such file or directory
+exit=1, still_running_at_4s=False
+
+2026-11-29T19:25:35.711439+00:00  $ /workspace/scratch/a43bde8b2f56/work/browser-install/distro/usr/bin/Xvfb :219 -screen 0 1366x900x24
+_XSERVTransSocketOpenCOTSServer: Unable to open socket for local
+_XSERVTransOpen: transport open failed for local/a0b5938110f5:219
+_XSERVTransMakeAllCOTSServerListeners: failed to open listener for local
+_XSERVTransSocketOpenCOTSServer: Unable to open socket for unix
+_XSERVTransOpen: transport open failed for unix/a0b5938110f5:219
+_XSERVTransMakeAllCOTSServerListeners: failed to open listener for unix
+(EE) 
+Fatal server error:
+(EE) Cannot establish any listening sockets - Make sure an X server isn't already running(EE)
+exit=1, still_running_at_4s=False
+
+2026-11-29T19:25:35.722244+00:00  $ /workspace/scratch/a43bde8b2f56/work/browser-install/distro/usr/lib/x86_64-linux-gnu/webkit2gtk-4.1/MiniBrowser --version
+
+(MiniBrowser:13): Gtk-WARNING **: 02:25:35.782: cannot open display:
+exit=1, still_running_at_4s=False
+
+Local transport diagnostic: {"created": false, "step": "socket(AF_UNIX, SOCK_STREAM)", "errno": 1, "message": "Operation not permitted"}

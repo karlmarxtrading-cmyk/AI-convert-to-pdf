@@ -1,0 +1,348 @@
+{
+  "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+  "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+  "runId": "d3714e2d-2ec0-4892-aa95-63ec203b0d08",
+  "sections": 590,
+  "fixtureSha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+  "fixtureBytes": 2852736,
+  "pilot": false,
+  "started": "2026-11-30T07:32:07.551Z",
+  "status": "PASS",
+  "checks": {
+    "productionGuard": {
+      "status": "PASS",
+      "actual": {
+        "qa": false,
+        "event": {
+          "type": "keydown",
+          "trusted": true,
+          "prevented": true,
+          "cancelable": true,
+          "key": "F12",
+          "target": "editor",
+          "inEditor": true,
+          "time": 545
+        },
+        "largeHost": {
+          "tag": "PF-SOURCE-TEXT",
+          "role": "textbox",
+          "editable": true,
+          "event": {
+            "type": "keydown",
+            "trusted": true,
+            "prevented": true,
+            "cancelable": true,
+            "key": "F12",
+            "target": "editor",
+            "inEditor": true,
+            "time": 8854
+          }
+        }
+      }
+    },
+    "importExact": {
+      "status": "PASS",
+      "actual": {
+        "sha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+        "chars": 2852736,
+        "start": 0,
+        "end": 0,
+        "expectedSha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+        "trustedFileChange": true
+      }
+    },
+    "editStart": {
+      "status": "PASS",
+      "actual": {
+        "sha256": "e6a2466b54f49956e21ac0bdb99eca5dcef7f86210dcf0c72505ae3b34c2ea19",
+        "chars": 2852754,
+        "start": 3,
+        "end": 3,
+        "navigation": {
+          "atEnd": {
+            "start": 2852753,
+            "end": 2852753,
+            "anchor": "#text",
+            "owner": "SPAN",
+            "anchorOffset": 8112,
+            "direction": "none"
+          },
+          "atHome": {
+            "start": 0,
+            "end": 0,
+            "anchor": "#text",
+            "owner": "SPAN",
+            "anchorOffset": 0,
+            "direction": "none"
+          },
+          "right": {
+            "start": 1,
+            "end": 1,
+            "anchor": "#text",
+            "owner": "SPAN",
+            "anchorOffset": 1,
+            "direction": "none"
+          },
+          "twice": {
+            "start": 2,
+            "end": 2,
+            "anchor": "#text",
+            "owner": "SPAN",
+            "anchorOffset": 2,
+            "direction": "none"
+          }
+        },
+        "expectedSha256": "e6a2466b54f49956e21ac0bdb99eca5dcef7f86210dcf0c72505ae3b34c2ea19"
+      }
+    },
+    "editMiddle": {
+      "status": "PASS",
+      "actual": {
+        "sha256": "c34afbe9153c73346ca37fe63711a6bba0057208f5147913891f8a9adec7eed6",
+        "chars": 2852755,
+        "start": 1423177,
+        "end": 1423177,
+        "offset": 1423176,
+        "middleHit": {
+          "halfHeight": {
+            "x": 154.45,
+            "y": 545.375,
+            "scrollTop": 191024,
+            "scrollHeight": 382799,
+            "offset": 1416744
+          },
+          "targeted": {
+            "x": 205.28125,
+            "y": 552.953125,
+            "width": 8.125,
+            "height": 15,
+            "contained": true,
+            "scrollTop": 190587,
+            "scrollHeight": 382799,
+            "hit": true,
+            "offset": 1423176
+          }
+        },
+        "expectedSha256": "c34afbe9153c73346ca37fe63711a6bba0057208f5147913891f8a9adec7eed6"
+      }
+    },
+    "editEnd": {
+      "status": "PASS",
+      "actual": {
+        "sha256": "f4ec526cf12ad9c64043c3da145b458df6bd73e2938b24d5a48c6dc300966135",
+        "chars": 2852756,
+        "start": 2852756,
+        "end": 2852756,
+        "expectedSha256": "f4ec526cf12ad9c64043c3da145b458df6bd73e2938b24d5a48c6dc300966135"
+      }
+    },
+    "selectionAndCopy": {
+      "status": "PASS",
+      "actual": {
+        "start": 1423176,
+        "end": 1423177,
+        "clipboard": "M"
+      }
+    },
+    "imeCommit": {
+      "status": "PASS",
+      "actual": {
+        "sha256": "9f46d02eaca633bfa33ebc3b8b638a7bdc712a89b6c56a5e9b6c9d936c84223c",
+        "chars": 2852758,
+        "start": 2852758,
+        "end": 2852758,
+        "expectedSha256": "9f46d02eaca633bfa33ebc3b8b638a7bdc712a89b6c56a5e9b6c9d936c84223c",
+        "composition": [
+          {
+            "type": "compositionstart",
+            "trusted": true,
+            "prevented": false,
+            "cancelable": true,
+            "target": "editor",
+            "inEditor": true,
+            "time": 20622
+          },
+          {
+            "type": "compositionupdate",
+            "trusted": true,
+            "prevented": false,
+            "cancelable": true,
+            "target": "editor",
+            "inEditor": true,
+            "time": 20623
+          },
+          {
+            "type": "compositionupdate",
+            "trusted": true,
+            "prevented": false,
+            "cancelable": true,
+            "target": "editor",
+            "inEditor": true,
+            "time": 21194
+          },
+          {
+            "type": "compositionupdate",
+            "trusted": true,
+            "prevented": false,
+            "cancelable": true,
+            "target": "editor",
+            "inEditor": true,
+            "time": 21695
+          },
+          {
+            "type": "compositionend",
+            "trusted": false,
+            "prevented": false,
+            "cancelable": true,
+            "target": "editor",
+            "inEditor": true,
+            "time": 22021
+          }
+        ],
+        "input": [
+          {
+            "type": "input",
+            "trusted": true,
+            "prevented": false,
+            "cancelable": false,
+            "inputType": "insertCompositionText",
+            "target": "editor",
+            "inEditor": true,
+            "time": 21166
+          },
+          {
+            "type": "input",
+            "trusted": true,
+            "prevented": false,
+            "cancelable": false,
+            "inputType": "insertCompositionText",
+            "target": "editor",
+            "inEditor": true,
+            "time": 21670
+          },
+          {
+            "type": "input",
+            "trusted": true,
+            "prevented": false,
+            "cancelable": false,
+            "inputType": "insertCompositionText",
+            "target": "editor",
+            "inEditor": true,
+            "time": 22020
+          }
+        ],
+        "driver": "Chromium native renderer Input.imeSetComposition + Input.insertText"
+      }
+    },
+    "undoRedo": {
+      "status": "PASS",
+      "actual": {
+        "undoSha256": "c34afbe9153c73346ca37fe63711a6bba0057208f5147913891f8a9adec7eed6",
+        "redoSha256": "f4ec526cf12ad9c64043c3da145b458df6bd73e2938b24d5a48c6dc300966135",
+        "expectedUndo": "c34afbe9153c73346ca37fe63711a6bba0057208f5147913891f8a9adec7eed6",
+        "expectedRedo": "f4ec526cf12ad9c64043c3da145b458df6bd73e2938b24d5a48c6dc300966135"
+      }
+    },
+    "nativePaste": {
+      "status": "PASS",
+      "actual": {
+        "sha256": "5e8e12edf25e93578891d24958d5bd1ffd2edce0ad353c7c1d9589c38a5302e6",
+        "chars": 2852753,
+        "start": 2852753,
+        "end": 2852753,
+        "originalSelection": {
+          "start": 0,
+          "end": 2852736
+        },
+        "trustedPaste": true,
+        "pasteEvents": [
+          {
+            "type": "paste",
+            "trusted": true,
+            "prevented": false,
+            "cancelable": true,
+            "target": "",
+            "inEditor": true,
+            "time": 9567
+          }
+        ],
+        "expectedSha256": "5e8e12edf25e93578891d24958d5bd1ffd2edce0ad353c7c1d9589c38a5302e6",
+        "rich": {
+          "sha256": "998ce53e3d1bce7e269bd351a10bc5063d67b36bdc2c731507e34b3a6211e2da",
+          "expectedSha256": "998ce53e3d1bce7e269bd351a10bc5063d67b36bdc2c731507e34b3a6211e2da",
+          "offered": true,
+          "afterUndo": "5e8e12edf25e93578891d24958d5bd1ffd2edce0ad353c7c1d9589c38a5302e6"
+        }
+      }
+    },
+    "previewComplete": {
+      "status": "PASS",
+      "actual": {
+        "sections": 590,
+        "ordered": true,
+        "tables": 590,
+        "endMarker": true
+      }
+    },
+    "progressAndCancel": {
+      "status": "PASS",
+      "actual": {
+        "progress": "Paginating and verifying page content…",
+        "cancel": "Process cancelled. Source and settings are intact.Retry",
+        "sourceSha256": "9f46d02eaca633bfa33ebc3b8b638a7bdc712a89b6c56a5e9b6c9d936c84223c",
+        "expectedSha256": "9f46d02eaca633bfa33ebc3b8b638a7bdc712a89b6c56a5e9b6c9d936c84223c"
+      }
+    },
+    "bundleExact": {
+      "status": "PASS",
+      "actual": {
+        "path": "native-590.pfproj",
+        "sha256": "31942c0a9be2b617f02de3327f188b25c3f2b94f4915b915c52bba78a789d920",
+        "bytes": 237584,
+        "sourceSha256": "9f46d02eaca633bfa33ebc3b8b638a7bdc712a89b6c56a5e9b6c9d936c84223c",
+        "expectedSha256": "9f46d02eaca633bfa33ebc3b8b638a7bdc712a89b6c56a5e9b6c9d936c84223c",
+        "inputs": [
+          {
+            "kind": "markdown-file",
+            "path": "inputs/input-21819ef3-ba58-4a4d-a9bc-20bbb121507e.txt",
+            "sha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+            "declaredSha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde"
+          },
+          {
+            "kind": "paste-plain",
+            "path": "inputs/input-0fc53686-653b-4962-8f8d-90631812425b.txt",
+            "sha256": "5e8e12edf25e93578891d24958d5bd1ffd2edce0ad353c7c1d9589c38a5302e6",
+            "declaredSha256": "5e8e12edf25e93578891d24958d5bd1ffd2edce0ad353c7c1d9589c38a5302e6"
+          },
+          {
+            "kind": "paste-html",
+            "path": "inputs/input-b120af73-4504-4a13-afa4-9e737cd75131.txt",
+            "sha256": "b63a3d02990f6668d92b51132ab5e2498b574d55d1f322f5d83998c3ad153297",
+            "declaredSha256": "9ae72b0b4cbb0387c07a3638aef2f6799ae7eeae1c51838edda0c4bcd24ac9ae"
+          }
+        ]
+      }
+    },
+    "freshReopen": {
+      "status": "PASS",
+      "actual": {
+        "sha256": "9f46d02eaca633bfa33ebc3b8b638a7bdc712a89b6c56a5e9b6c9d936c84223c",
+        "expectedSha256": "9f46d02eaca633bfa33ebc3b8b638a7bdc712a89b6c56a5e9b6c9d936c84223c",
+        "sections": 590,
+        "ordered": true,
+        "tables": 590,
+        "endMarker": true
+      }
+    },
+    "noExternalRequests": {
+      "status": "PASS",
+      "actual": {
+        "requests": 37,
+        "external": [],
+        "pageErrors": []
+      }
+    }
+  },
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "finished": "2026-11-30T07:33:30.541Z"
+}

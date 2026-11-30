@@ -1,0 +1,25 @@
+{
+  "observations": [
+    "trig-new"
+  ],
+  "checks": {
+    "productionUiDownload": {
+      "pass": true,
+      "evidence": "evidence/rc15/browser/results/trigonometry-downloads.json"
+    },
+    "offlineLayout": {
+      "pass": true,
+      "evidence": "evidence/rc15/browser/results/trigonometry-downloads.json"
+    },
+    "fourTemplates": {
+      "pass": true,
+      "evidence": "evidence/rc15/browser/results/trigonometry-downloads.json"
+    }
+  },
+  "html": [
+    "examples/rc15/html/BUS-01.html",
+    "examples/rc15/html/EDU-01.html",
+    "examples/rc15/html/EDT-01.html",
+    "examples/rc15/html/CON-01.html"
+  ]
+}

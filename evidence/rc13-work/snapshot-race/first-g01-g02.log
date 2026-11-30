@@ -1,0 +1,9 @@
++ ["node", "scripts/acceptance.mjs", "observe", "input-1", "--out", "evidence/rc13/input/identity.json", "--", "/workspace/scratch/a43bde8b2f56/work/candidate/../qualification-inputs/locked/env/bin/python", "docs/verification-tools/verify-rc13-input.py", "../../inputs/PAPERFORMA_STATIC_3.0.0-rc.12_SOURCE_DIST_EVIDENCE.zip", "../../inputs/PAPERFORMA_RC12_AUDIT_DAN_BUKTI_20261129.zip", "../RC13-60c73f8b-detached-qualification.zip"]
+Measuring input-1; command log: evidence/rc13/acceptance/observations/input-1.log
++ ["node", "scripts/acceptance.mjs", "record", "G01", "FAIL", "--reason", "Inspect current observation input-1 for exit code, transcript and fresh outputs."]
+{"id":"G01","status":"FAIL","reason":"Inspect current observation input-1 for exit code, transcript and fresh outputs."}
++ ["node", "scripts/acceptance.mjs", "observe", "clean-build-1", "--out", "evidence/rc13/build-tests", "--", "/workspace/scratch/a43bde8b2f56/work/candidate/../qualification-inputs/locked/env/bin/python", "scripts/verify-local-bundle.py", "../RC13-60c73f8b-detached-qualification.zip"]
+Measuring clean-build-1; command log: evidence/rc13/acceptance/observations/clean-build-1.log
++ ["node", "scripts/acceptance.mjs", "record", "G02", "PASS", "evidence/rc13/acceptance/facts/G02.json"]
+{"id":"G02","status":"PASS","facts":"evidence/rc13/acceptance/facts/G02.json","observations":["clean-build-1"]}
+{"section": "base", "unsuccessfulCommands": ["input-1"]}

@@ -1,0 +1,29 @@
+{
+  "runId": "3ed3d63c-76a1-4851-b07c-357408cbab04",
+  "candidateSha256": "03f3fa8c1d633ed9c69aaab6abe33e71ce47cb1687d5f786a7e7a470bf5cd2bd",
+  "distTreeSha256": "b56a9c0e40cc3788fb5ff24f7e9289328c409f502f70117ca483703654068df0",
+  "privateFilesOutsideApplication": true,
+  "exports": [
+    {
+      "format": "dokumen.html",
+      "bytes": 4187118,
+      "sha256": "8a80e9c43a60135a6be4b3d4bdd02113023e2426f84bf5aa3e2f8a2047699a4b",
+      "hashMatchesReceipt": true,
+      "writtenDuringCase": true
+    },
+    {
+      "format": "buku.html",
+      "bytes": 4170485,
+      "sha256": "586a97faa0e66e43b8262b1fcfeb8857af37256109e663529e2fa1609f24e247",
+      "hashMatchesReceipt": true,
+      "writtenDuringCase": true
+    },
+    {
+      "format": "dokumen.pdf",
+      "bytes": 11079204,
+      "sha256": "6176a356defdfa2dd0cfc228b43db9f76dc42139b0f2ceabb2aeaa2ee4c19fd7",
+      "hashMatchesReceipt": true,
+      "writtenDuringCase": true
+    }
+  ]
+}

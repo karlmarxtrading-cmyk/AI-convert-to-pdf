@@ -1,0 +1,274 @@
+{
+  "schema": 1,
+  "sourceSha256": "1f4b9345ef5a092c40e66290821f110cee2656a093a889c0f51800bdd54bb16f",
+  "candidate": {
+    "app": "paperforma",
+    "version": "3.0.0-rc.13",
+    "profile": "production",
+    "candidateSha256": "60c73f8b68110e4270009fb5007caa4afa7c22abff34c32c8862f79b642fe8b2",
+    "distTreeSha256": "d8f75198693dbaa0afd7713f3fb0f6f1a9f091306f730bfdaec3282c275b05d3",
+    "node": "v24.22.3",
+    "engines": {
+      "node": "24.22.3",
+      "npm": ">=11.6.0 <12"
+    }
+  },
+  "baseline": {
+    "app": "paperforma",
+    "version": "3.0.0-rc.6",
+    "profile": "production",
+    "candidateSha256": "4e96aabbce9771cbedd945068a8ad3d8526fbb717200df11a60c96714ddcc497",
+    "distTreeSha256": "60be475033374b68db3cb1a39efab318ad303d642a652a231564ea302a7770d9",
+    "node": "v24.22.3",
+    "engines": {
+      "node": "24.22.3",
+      "npm": ">=11.6.0 <12"
+    }
+  },
+  "diagnostic": "Browser instrumented worker message and srcdoc assignment boundaries on original production files, 6 fresh iframe loads, independent from G09 lifecycle, no official samples altered.",
+  "affinity": "7-8",
+  "results": [
+    {
+      "index": 0,
+      "label": "rc6",
+      "sourceLength": 15223,
+      "formulaCount": 231,
+      "events": {
+        "dispatch": 11.5,
+        "send": 266.5,
+        "result": 2469.2,
+        "workerPhases": {
+          "chars": 4.5,
+          "render": 1101.2000000011176,
+          "integrityModel": 206.2999999988824,
+          "references": 3.699999999254942
+        },
+        "workerTotal": 1317,
+        "assign": 2557.3,
+        "hashSeen": 2630.8,
+        "formulasSeen": 5082.5,
+        "fontsReady": 5084.7
+      },
+      "progress": [
+        [
+          "chars",
+          288
+        ],
+        [
+          "render",
+          288.1
+        ],
+        [
+          "integrity-model",
+          1378.1
+        ],
+        [
+          "references",
+          1587.7
+        ]
+      ]
+    },
+    {
+      "index": 1,
+      "label": "candidate",
+      "sourceLength": 15223,
+      "formulaCount": 231,
+      "events": {
+        "dispatch": 12.6,
+        "send": 268.1,
+        "result": 2528.5,
+        "workerPhases": {
+          "chars": 9.699999999254942,
+          "render": 1025.2999999988824,
+          "integrityModel": 181.40000000037253,
+          "references": 0.3999999985098839
+        },
+        "workerTotal": 1217,
+        "assign": 2875.7,
+        "hashSeen": 2964.7,
+        "formulasSeen": 4825.1,
+        "fontsReady": 4825.8
+      },
+      "progress": [
+        [
+          "chars",
+          311.5
+        ],
+        [
+          "render",
+          311.8
+        ],
+        [
+          "integrity-model",
+          1314.6
+        ],
+        [
+          "references",
+          1496.4
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "label": "candidate",
+      "sourceLength": 15223,
+      "formulaCount": 231,
+      "events": {
+        "dispatch": 3.1,
+        "send": 259.6,
+        "result": 1632.4,
+        "workerPhases": {
+          "chars": 3.399999998509884,
+          "render": 656.1999999992549,
+          "integrityModel": 169.90000000037253,
+          "references": 2
+        },
+        "workerTotal": 850,
+        "assign": 1688.1,
+        "hashSeen": 1776.2,
+        "formulasSeen": 2614.4,
+        "fontsReady": 2615.2
+      },
+      "progress": [
+        [
+          "chars",
+          268.3
+        ],
+        [
+          "render",
+          268.4
+        ],
+        [
+          "integrity-model",
+          921
+        ],
+        [
+          "references",
+          1108.9
+        ]
+      ]
+    },
+    {
+      "index": 3,
+      "label": "rc6",
+      "sourceLength": 15223,
+      "formulaCount": 231,
+      "events": {
+        "dispatch": 3.1,
+        "send": 265.6,
+        "result": 1218.8,
+        "workerPhases": {
+          "chars": 2.700000001117587,
+          "render": 503,
+          "integrityModel": 71.5,
+          "references": 1.900000000372529
+        },
+        "workerTotal": 581,
+        "assign": 1242.5,
+        "hashSeen": 1253.3,
+        "formulasSeen": 1544,
+        "fontsReady": 1587.9
+      },
+      "progress": [
+        [
+          "chars",
+          289.5
+        ],
+        [
+          "render",
+          289.8
+        ],
+        [
+          "integrity-model",
+          773.6
+        ],
+        [
+          "references",
+          846.4
+        ]
+      ]
+    },
+    {
+      "index": 4,
+      "label": "candidate",
+      "sourceLength": 15223,
+      "formulaCount": 231,
+      "events": {
+        "dispatch": 2.4,
+        "send": 261.8,
+        "result": 995.2,
+        "workerPhases": {
+          "chars": 1.099999999627471,
+          "render": 269.3999999985099,
+          "integrityModel": 100.09999999962747,
+          "references": 6.099999999627471
+        },
+        "workerTotal": 377,
+        "assign": 1026.3,
+        "hashSeen": 1034.2,
+        "formulasSeen": 1294.8,
+        "fontsReady": 1403.4
+      },
+      "progress": [
+        [
+          "chars",
+          269.1
+        ],
+        [
+          "render",
+          269.2
+        ],
+        [
+          "integrity-model",
+          534.5
+        ],
+        [
+          "references",
+          633.8
+        ]
+      ]
+    },
+    {
+      "index": 5,
+      "label": "rc6",
+      "sourceLength": 15223,
+      "formulaCount": 231,
+      "events": {
+        "dispatch": 2.5,
+        "send": 258.8,
+        "result": 950.8,
+        "workerPhases": {
+          "chars": 1.5,
+          "render": 302.30000000074506,
+          "integrityModel": 46.600000001490116,
+          "references": 0.5
+        },
+        "workerTotal": 357,
+        "assign": 979,
+        "hashSeen": 985.5,
+        "formulasSeen": 1385,
+        "fontsReady": 1411.8
+      },
+      "progress": [
+        [
+          "chars",
+          271.9
+        ],
+        [
+          "render",
+          272
+        ],
+        [
+          "integrity-model",
+          563.8
+        ],
+        [
+          "references",
+          611.2
+        ]
+      ]
+    }
+  ],
+  "browserExecutableSha256": "cda5016f3e446906cb5d109602e63659aa8ab0e8f3fc48723cb134e0986d340e",
+  "browserVersion": "Chromium headless 156.0.8078.108"
+}

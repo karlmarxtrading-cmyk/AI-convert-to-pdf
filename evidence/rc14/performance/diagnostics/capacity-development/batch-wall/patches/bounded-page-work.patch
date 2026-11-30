@@ -1,0 +1,158 @@
+--- a/src/render/paginate.ts
++++ b/src/render/paginate.ts
+@@ -18,6 +18,29 @@
+ interface PagedModule {
+   Previewer: new (opts?: object) => { preview(content: string, styles: object[], renderTo: HTMLElement): Promise<{ total: number }>; hooks: Record<string, Hookable>; chunker: { q?: { tick: (next: () => void) => unknown }; stop?(): void; pages?: { removeListeners(): void }[]; on(event: 'renderedPage', cb: () => void): void } };
+   Handler: PagedHandlerCtor; registerHandlers(...h: PagedHandlerCtor[]): void;
++}
++
++// Each Paged.js queue item computes one physical page. After four pages or
++// 32 ms, schedule a fresh browser task for input, paint and cancellation.
++export function bookPageTick(): (next: () => void) => void {
++  const scheduler = (window as Window & {
++    scheduler?: { postTask(task: () => void): Promise<unknown> };
++  }).scheduler;
++  let sliceStart = 0, pagesInSlice = 0;
++  return next => {
++    if (pagesInSlice > 0 && pagesInSlice < 4 && performance.now() - sliceStart < 32) {
++      pagesInSlice++;
++      queueMicrotask(next);
++      return;
++    }
++    const resume = () => {
++      sliceStart = performance.now();
++      pagesInSlice = 1;
++      next();
++    };
++    if (scheduler?.postTask) void scheduler.postTask(resume);
++    else window.setTimeout(resume, 0);
++  };
+ }
+ 
+ let pagedPromise: Promise<PagedModule> | null = null;
+@@ -1200,13 +1223,7 @@
+           continue;
+         }
+         const previewer = new Previewer();
+-        // Each Paged.js queue item computes a single physical page. In the
+-        // offscreen print engine, waiting for a display refresh per page adds
+-        // seconds to large books. Queue a separate browser task per page so
+-        // input/cancel still run between measured layouts.
+-        if (batches.length > 1 && previewer.chunker.q) {
+-          previewer.chunker.q.tick = next => window.setTimeout(next, 0);
+-        }
++        if (batches.length > 1 && previewer.chunker.q) previewer.chunker.q.tick = bookPageTick();
+         const stop = () => previewer.chunker.stop?.();
+         o.signal?.addEventListener('abort',stop,{once:true});
+         previewer.chunker.on('renderedPage', () => {
+--- a/src/ui/main.ts
++++ b/src/ui/main.ts
+@@ -982,10 +982,13 @@
+ }
+ 
+ /* =============================== pengelola paginasi (UI-03, EN-010) =============================== */
++let pageFitObserver: ResizeObserver | undefined;
+ function abortLayout(): void {
++  pageFitObserver?.disconnect();
++  pageFitObserver = undefined;
+   if (S.layout.abort) S.layout.abort.abort();
+   S.layout.abort = null; S.layout.promise = null; S.layout.phaseText = ''; S.layout.showDetails = false;
+-  if (S.layout.status === 'running') S.layout.status = 'none';
++  Object.assign(S.layout, { status: 'none', hash: '', result: null, issues: [] });
+   const stage = $('#p-pages');
+   stage.querySelectorAll('iframe').forEach((f) => f.remove());
+   $('#pages-empty').hidden = false;
+@@ -1106,7 +1109,8 @@
+     pages.transform = 'scale(' + scale + ')';
+   };
+   apply();
+-  new ResizeObserver(apply).observe(fr);
++  pageFitObserver = new ResizeObserver(apply);
++  pageFitObserver.observe(fr);
+ }
+ 
+ async function getPayload(snapshot: Snapshot, rendered: RenderedBody, signal?: AbortSignal, report?: (text: string) => void): Promise<R.PrintPayload> {
+--- /dev/null
++++ b/tests/local14/layout-lifecycle.mjs
+@@ -0,0 +1,45 @@
++import assert from 'node:assert/strict';
++import { launch, openStudio, page, setSource, waitReady } from '../e2e/lib.mjs';
++
++const env = await launch({port: Number(process.env.PF_LAYOUT_LIFECYCLE_PORT || 4397)});
++try {
++  const p = await page(env);
++  await p.evaluateOnNewDocument(() => {
++    const Base = window.ResizeObserver;
++    const watched = new WeakSet();
++    window.viewerObservers = { installed: 0, released: 0 };
++    window.ResizeObserver = class extends Base {
++      observe(element, options) {
++        if (element.matches?.('#p-pages iframe') && !watched.has(this)) { watched.add(this); window.viewerObservers.installed++; }
++        return super.observe(element, options);
++      }
++      disconnect() {
++        if (watched.delete(this)) window.viewerObservers.released++;
++        return super.disconnect();
++      }
++    };
++  });
++  await openStudio(p,env.base);
++  await setSource(p, '# First\n\nBefore the edit.');
++  await waitReady(p);
++  await p.click('#t-pages');
++  await p.waitForFunction(() => window.__pf.state().layout.status === 'done');
++  const old = await p.evaluate(() => ({ id:window.__pf.state().layout.jobId, proof:window.__pf.flattened().verification.status, ...window.viewerObservers }));
++  assert.equal(old.proof, 'pass');
++  assert.ok(old.installed > old.released);
++  await p.click('#t-live');
++  await setSource(p, '# Second\n\nAfter the edit.');
++  const afterEdit = await p.evaluate(() => ({ proof:window.__pf.flattened(), frames:document.querySelectorAll('#p-pages iframe').length, ...window.viewerObservers }));
++  assert.equal(afterEdit.proof, null);
++  assert.equal(afterEdit.frames, 0);
++  assert.equal(afterEdit.installed, afterEdit.released);
++  await waitReady(p);
++  await p.click('#t-pages');
++  await p.waitForFunction(() => window.__pf.state().layout.status === 'done');
++  const next = await p.evaluate(() => ({ id:window.__pf.state().layout.jobId, html:window.__pf.flattened().html, proof:window.__pf.flattened().verification.status }));
++  assert.ok(next.id > old.id);
++  assert.equal(next.proof, 'pass');
++  assert.ok(next.html.includes('After the edit'));
++  assert.ok(!next.html.includes('Before the edit'));
++  console.log(JSON.stringify({pass:true,oldId:old.id,newId:next.id,afterEdit}));
++} finally {await env.close();}
+--- /dev/null
++++ b/tests/unit/render/book-page-tick.test.ts
+@@ -0,0 +1,33 @@
++import { afterEach, expect, it, vi } from 'vitest';
++import { bookPageTick } from '../../../src/render/paginate';
++
++afterEach(() => {
++  vi.restoreAllMocks();
++  vi.unstubAllGlobals();
++});
++
++it.each([true, false])('yields between ordered groups and after a slow page (scheduler %s)', native => {
++  const ticks: string[] = [], completed: number[] = [];
++  const browserTasks: (() => void)[] = [];
++  let now = 0;
++  vi.spyOn(performance, 'now').mockImplementation(() => now);
++  const post = (next: () => void) => { ticks.push('task'); browserTasks.push(next); };
++  vi.stubGlobal('window', native ? { scheduler: { postTask: post } } : { setTimeout: post });
++  vi.stubGlobal('queueMicrotask', (next: () => void) => { ticks.push('microtask'); next(); });
++  const tick = bookPageTick();
++  const nextPage = (page: number) => tick(() => {
++    completed.push(page);
++    now += page === 5 ? 32 : 1;
++    if (page < 6) nextPage(page + 1);
++  });
++  nextPage(1);
++  expect(completed).toEqual([]);
++  browserTasks.shift()!();
++  expect(completed).toEqual([1, 2, 3, 4]);
++  browserTasks.shift()!();
++  expect(completed).toEqual([1, 2, 3, 4, 5]);
++  browserTasks.shift()!();
++  expect(completed).toEqual([1, 2, 3, 4, 5, 6]);
++  expect(ticks).toEqual(['task', 'microtask', 'microtask', 'microtask', 'task', 'task']);
++  expect(browserTasks).toHaveLength(0);
++});

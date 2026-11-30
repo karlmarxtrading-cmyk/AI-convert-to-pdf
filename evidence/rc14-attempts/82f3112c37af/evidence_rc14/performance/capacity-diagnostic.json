@@ -1,0 +1,7196 @@
+{
+  "schema": 2,
+  "runId": "24344e55-035d-4551-ab0d-cf349242bda8",
+  "mode": "diagnostic",
+  "protocol": {
+    "sections": [
+      6,
+      30,
+      118
+    ],
+    "reps": 5,
+    "heapIntervalMs": 200,
+    "previewMs": 10000,
+    "reeditPreviewMs": 10000,
+    "cancelToIdleMs": 2000,
+    "maxEventLoopGapMs": 1000,
+    "printReadyMs": 60000,
+    "afterCloseRetainedDriftBytes": 8388608,
+    "firstProgressMs": 2000,
+    "maxProgressGapMs": 5000,
+    "peakDefinition": "Maximum observed Runtime.getHeapUsage.usedSize bytes on the same page target as post-GC. Native/process/worker memory excluded. Unknown remains null. Five runs support completion checks only; estimate latency tail per size on a separate 40+40 sample per-size study before advertising a percentile SLA.",
+    "capacityClaim": "Measure the historical 6,30,118-section fixtures. Their page counts depend on actual pagination. No 500/1,000-page claim."
+  },
+  "before": {
+    "candidate": {
+      "candidateSha256": "82f3112c37af51895d143d2906f697b7e2d44a1d696af61edfcfd2813b3bf70a",
+      "distTreeSha256": "a5a1b51743ed74706d0837749be4d81b94629c36d09a5dbb32076eba3064f54f",
+      "manifestSha256": "0ee42abf8ebc3f8582196263f6091cb2506a967e5c3819167893eb77c6295e93",
+      "version": "3.0.0-rc.14"
+    },
+    "qa": {
+      "candidateSha256": "82f3112c37af51895d143d2906f697b7e2d44a1d696af61edfcfd2813b3bf70a",
+      "distTreeSha256": "9575331701a3476f34da7d491e1995f970ed21dd22e8c4536357ada0cf20aeb5",
+      "manifestSha256": "f2af80d7602aac52cdb0c3650664647792e60491be1e622fb7e664af149b4f90",
+      "version": "3.0.0-rc.14"
+    },
+    "protocol": "abbe39f8b456fc9d2b8f95e16f08062e38864bae6e507ac20b1ba78be01b737e"
+  },
+  "environment": {
+    "node": "v24.22.3",
+    "nodeExecutableSha256": "acbe4b8d9153b841ed0697cbfc4f93e767386620edb745ab9358306c0a6f31aa",
+    "browserExecutableSha256": "cda5016f3e446906cb5d109602e63659aa8ab0e8f3fc48723cb134e0986d340e",
+    "os": [
+      "linux",
+      "6.18.57",
+      "x64"
+    ],
+    "cpus": 9,
+    "model": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "memoryBytes": 10451423232,
+    "initialLoad": {
+      "loadavg": [
+        3.09,
+        7.9,
+        7.52
+      ],
+      "at": "2026-11-29T18:04:32.593Z"
+    },
+    "affinity": "0-8",
+    "browser": "HeadlessChrome/156.0.8078.108"
+  },
+  "rows": [
+    {
+      "sections": 590,
+      "runs": [
+        {
+          "sections": 590,
+          "rep": 1,
+          "timestamp": "2026-11-29T18:04:33.237Z",
+          "sourceBytes": 2852736,
+          "sourceSha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+          "previewMs": 8072,
+          "workerParseRenderMs": 2931,
+          "workerCharsMs": 18,
+          "workerIntegrityModelMs": 2185,
+          "workerReferencesMs": 6,
+          "analyzeWallMs": 5290,
+          "mainFinishMs": 409,
+          "mainIntegrityMs": 390,
+          "composeMs": 498,
+          "layoutWallMs": 47588,
+          "printReadyMs": 55660,
+          "layoutStatus": "done",
+          "pages": 1000,
+          "verification": "pass",
+          "blocking": [],
+          "paginatePassesMs": 26628,
+          "contentVerifyMs": 9798,
+          "flattenMs": 516,
+          "layoutTotalMs": 44123,
+          "forcedBreaks": 0,
+          "pdfExportMs": 40726,
+          "pdfBytes": 8471391,
+          "pdfSha256": "16ae58382195601d8e1c31a25524771873deaa7e91a3aec1711292577acbe18d",
+          "reeditPreviewMs": 8789,
+          "cancelToIdleMs": 1715,
+          "cancelOutcome": "Proses dibatalkan. Sumber dan pengaturan tetap utuh.Coba lagi",
+          "printSessionAfterCancel": null,
+          "heapAfterGcBytes": 29034160,
+          "progressEvents": [
+            {
+              "text": "Menyiapkan halaman…",
+              "ms": 618
+            },
+            {
+              "text": "Sumber sudah diperiksa",
+              "ms": 2716
+            },
+            {
+              "text": "Artikel sudah disiapkan",
+              "ms": 2934
+            },
+            {
+              "text": "Fon sudah dimuat",
+              "ms": 3033
+            },
+            {
+              "text": "Dokumen cetak sudah disusun",
+              "ms": 3035
+            },
+            {
+              "text": "Halaman: fonts",
+              "ms": 3312
+            },
+            {
+              "text": "Halaman: images",
+              "ms": 3394
+            },
+            {
+              "text": "Halaman: fragment-work · 4096",
+              "ms": 3394
+            },
+            {
+              "text": "Halaman: fragment-work · 8192",
+              "ms": 3786
+            },
+            {
+              "text": "Halaman: fragment-work · 12288",
+              "ms": 3786
+            },
+            {
+              "text": "Halaman: fragment-work · 16384",
+              "ms": 3786
+            },
+            {
+              "text": "Halaman: fragment-work · 20480",
+              "ms": 3786
+            },
+            {
+              "text": "Halaman: paginate",
+              "ms": 4026
+            },
+            {
+              "text": "Halaman: paginate · 14",
+              "ms": 4296
+            },
+            {
+              "text": "Halaman: paginate · 28",
+              "ms": 4779
+            },
+            {
+              "text": "Halaman: paginate · 30",
+              "ms": 5020
+            },
+            {
+              "text": "Halaman: batch-pages · 36",
+              "ms": 5192
+            },
+            {
+              "text": "Halaman: paginate · 43",
+              "ms": 5383
+            },
+            {
+              "text": "Halaman: batch-pages · 56",
+              "ms": 5627
+            },
+            {
+              "text": "Halaman: paginate · 59",
+              "ms": 5741
+            },
+            {
+              "text": "Halaman: batch-pages · 76",
+              "ms": 6095
+            },
+            {
+              "text": "Halaman: paginate · 77",
+              "ms": 6151
+            },
+            {
+              "text": "Halaman: batch-pages · 96",
+              "ms": 6510
+            },
+            {
+              "text": "Halaman: paginate · 97",
+              "ms": 6567
+            },
+            {
+              "text": "Halaman: paginate · 114",
+              "ms": 7140
+            },
+            {
+              "text": "Halaman: batch-pages · 116",
+              "ms": 7238
+            },
+            {
+              "text": "Halaman: paginate · 119",
+              "ms": 7330
+            },
+            {
+              "text": "Halaman: paginate · 134",
+              "ms": 7696
+            },
+            {
+              "text": "Halaman: batch-pages · 136",
+              "ms": 7751
+            },
+            {
+              "text": "Halaman: paginate · 148",
+              "ms": 8066
+            },
+            {
+              "text": "Halaman: batch-pages · 156",
+              "ms": 8276
+            },
+            {
+              "text": "Halaman: paginate · 163",
+              "ms": 8425
+            },
+            {
+              "text": "Halaman: batch-pages · 176",
+              "ms": 8673
+            },
+            {
+              "text": "Halaman: paginate · 180",
+              "ms": 8777
+            },
+            {
+              "text": "Halaman: batch-pages · 196",
+              "ms": 9138
+            },
+            {
+              "text": "Halaman: paginate · 197",
+              "ms": 9428
+            },
+            {
+              "text": "Halaman: paginate · 210",
+              "ms": 9775
+            },
+            {
+              "text": "Halaman: batch-pages · 216",
+              "ms": 9893
+            },
+            {
+              "text": "Halaman: paginate · 228",
+              "ms": 10130
+            },
+            {
+              "text": "Halaman: batch-pages · 236",
+              "ms": 10292
+            },
+            {
+              "text": "Halaman: paginate · 243",
+              "ms": 10496
+            },
+            {
+              "text": "Halaman: batch-pages · 256",
+              "ms": 10727
+            },
+            {
+              "text": "Halaman: paginate · 261",
+              "ms": 10846
+            },
+            {
+              "text": "Halaman: batch-pages · 276",
+              "ms": 11113
+            },
+            {
+              "text": "Halaman: paginate · 280",
+              "ms": 11211
+            },
+            {
+              "text": "Halaman: paginate · 294",
+              "ms": 11729
+            },
+            {
+              "text": "Halaman: batch-pages · 296",
+              "ms": 11814
+            },
+            {
+              "text": "Halaman: paginate · 309",
+              "ms": 12062
+            },
+            {
+              "text": "Halaman: batch-pages · 316",
+              "ms": 12193
+            },
+            {
+              "text": "Halaman: paginate · 328",
+              "ms": 12412
+            },
+            {
+              "text": "Halaman: batch-pages · 336",
+              "ms": 12578
+            },
+            {
+              "text": "Halaman: paginate · 344",
+              "ms": 12774
+            },
+            {
+              "text": "Halaman: batch-pages · 356",
+              "ms": 12995
+            },
+            {
+              "text": "Halaman: paginate · 361",
+              "ms": 13124
+            },
+            {
+              "text": "Halaman: batch-pages · 376",
+              "ms": 13379
+            },
+            {
+              "text": "Halaman: paginate · 380",
+              "ms": 13490
+            },
+            {
+              "text": "Halaman: paginate · 395",
+              "ms": 13999
+            },
+            {
+              "text": "Halaman: batch-pages · 396",
+              "ms": 14039
+            },
+            {
+              "text": "Halaman: paginate · 413",
+              "ms": 14358
+            },
+            {
+              "text": "Halaman: batch-pages · 416",
+              "ms": 14430
+            },
+            {
+              "text": "Halaman: paginate · 428",
+              "ms": 14719
+            },
+            {
+              "text": "Halaman: batch-pages · 436",
+              "ms": 15008
+            },
+            {
+              "text": "Halaman: paginate · 438",
+              "ms": 15073
+            },
+            {
+              "text": "Halaman: paginate · 456",
+              "ms": 15433
+            },
+            {
+              "text": "Halaman: batch-pages · 456",
+              "ms": 15462
+            },
+            {
+              "text": "Halaman: paginate · 473",
+              "ms": 15780
+            },
+            {
+              "text": "Halaman: batch-pages · 476",
+              "ms": 15847
+            },
+            {
+              "text": "Halaman: paginate · 482",
+              "ms": 16246
+            },
+            {
+              "text": "Halaman: batch-pages · 496",
+              "ms": 16530
+            },
+            {
+              "text": "Halaman: paginate · 498",
+              "ms": 16622
+            },
+            {
+              "text": "Halaman: paginate · 513",
+              "ms": 16973
+            },
+            {
+              "text": "Halaman: batch-pages · 516",
+              "ms": 17047
+            },
+            {
+              "text": "Halaman: paginate · 530",
+              "ms": 17346
+            },
+            {
+              "text": "Halaman: batch-pages · 536",
+              "ms": 17478
+            },
+            {
+              "text": "Halaman: paginate · 545",
+              "ms": 17695
+            },
+            {
+              "text": "Halaman: batch-pages · 556",
+              "ms": 17949
+            },
+            {
+              "text": "Halaman: paginate · 560",
+              "ms": 18064
+            },
+            {
+              "text": "Halaman: paginate · 570",
+              "ms": 18545
+            },
+            {
+              "text": "Halaman: batch-pages · 576",
+              "ms": 18678
+            },
+            {
+              "text": "Halaman: paginate · 584",
+              "ms": 18898
+            },
+            {
+              "text": "Halaman: batch-pages · 596",
+              "ms": 19161
+            },
+            {
+              "text": "Halaman: paginate · 600",
+              "ms": 19261
+            },
+            {
+              "text": "Halaman: batch-pages · 616",
+              "ms": 19589
+            },
+            {
+              "text": "Halaman: paginate · 617",
+              "ms": 19638
+            },
+            {
+              "text": "Halaman: paginate · 635",
+              "ms": 20001
+            },
+            {
+              "text": "Halaman: batch-pages · 636",
+              "ms": 20046
+            },
+            {
+              "text": "Halaman: paginate · 650",
+              "ms": 20367
+            },
+            {
+              "text": "Halaman: batch-pages · 656",
+              "ms": 20610
+            },
+            {
+              "text": "Halaman: paginate · 660",
+              "ms": 20727
+            },
+            {
+              "text": "Halaman: paginate · 675",
+              "ms": 21082
+            },
+            {
+              "text": "Halaman: batch-pages · 676",
+              "ms": 21129
+            },
+            {
+              "text": "Halaman: paginate · 691",
+              "ms": 21446
+            },
+            {
+              "text": "Halaman: batch-pages · 696",
+              "ms": 21578
+            },
+            {
+              "text": "Halaman: paginate · 705",
+              "ms": 21803
+            },
+            {
+              "text": "Halaman: batch-pages · 716",
+              "ms": 22120
+            },
+            {
+              "text": "Halaman: paginate · 717",
+              "ms": 22163
+            },
+            {
+              "text": "Halaman: batch-pages · 736",
+              "ms": 22494
+            },
+            {
+              "text": "Halaman: paginate · 737",
+              "ms": 22556
+            },
+            {
+              "text": "Halaman: paginate · 744",
+              "ms": 22934
+            },
+            {
+              "text": "Halaman: batch-pages · 756",
+              "ms": 23234
+            },
+            {
+              "text": "Halaman: paginate · 757",
+              "ms": 23287
+            },
+            {
+              "text": "Halaman: batch-pages · 776",
+              "ms": 23594
+            },
+            {
+              "text": "Halaman: paginate · 777",
+              "ms": 23650
+            },
+            {
+              "text": "Halaman: paginate · 794",
+              "ms": 24022
+            },
+            {
+              "text": "Halaman: batch-pages · 796",
+              "ms": 24080
+            },
+            {
+              "text": "Halaman: paginate · 812",
+              "ms": 24359
+            },
+            {
+              "text": "Halaman: batch-pages · 816",
+              "ms": 24443
+            },
+            {
+              "text": "Halaman: paginate · 832",
+              "ms": 24711
+            },
+            {
+              "text": "Halaman: batch-pages · 836",
+              "ms": 24796
+            },
+            {
+              "text": "Halaman: paginate · 842",
+              "ms": 25189
+            },
+            {
+              "text": "Halaman: batch-pages · 856",
+              "ms": 25446
+            },
+            {
+              "text": "Halaman: paginate · 858",
+              "ms": 25518
+            },
+            {
+              "text": "Halaman: batch-pages · 876",
+              "ms": 25845
+            },
+            {
+              "text": "Halaman: paginate · 877",
+              "ms": 25896
+            },
+            {
+              "text": "Halaman: paginate · 896",
+              "ms": 26243
+            },
+            {
+              "text": "Halaman: batch-pages · 896",
+              "ms": 26279
+            },
+            {
+              "text": "Halaman: paginate · 914",
+              "ms": 26614
+            },
+            {
+              "text": "Halaman: batch-pages · 916",
+              "ms": 26672
+            },
+            {
+              "text": "Halaman: paginate · 932",
+              "ms": 26975
+            },
+            {
+              "text": "Halaman: batch-pages · 936",
+              "ms": 27062
+            },
+            {
+              "text": "Halaman: paginate · 942",
+              "ms": 27399
+            },
+            {
+              "text": "Halaman: batch-pages · 956",
+              "ms": 27673
+            },
+            {
+              "text": "Halaman: paginate · 959",
+              "ms": 27758
+            },
+            {
+              "text": "Halaman: batch-pages · 976",
+              "ms": 28073
+            },
+            {
+              "text": "Halaman: paginate · 977",
+              "ms": 28116
+            },
+            {
+              "text": "Halaman: batch-pages · 996",
+              "ms": 28471
+            },
+            {
+              "text": "Halaman: paginate · 997",
+              "ms": 28507
+            },
+            {
+              "text": "Halaman: batch-pages · 1000",
+              "ms": 28573
+            },
+            {
+              "text": "Halaman: assemble · 1",
+              "ms": 28622
+            },
+            {
+              "text": "Halaman: assemble · 2",
+              "ms": 28622
+            },
+            {
+              "text": "Halaman: assemble · 3",
+              "ms": 28622
+            },
+            {
+              "text": "Halaman: assemble · 4",
+              "ms": 28622
+            },
+            {
+              "text": "Halaman: assemble · 5",
+              "ms": 28622
+            },
+            {
+              "text": "Halaman: assemble · 6",
+              "ms": 28673
+            },
+            {
+              "text": "Halaman: assemble · 7",
+              "ms": 28673
+            },
+            {
+              "text": "Halaman: assemble · 8",
+              "ms": 28673
+            },
+            {
+              "text": "Halaman: assemble · 9",
+              "ms": 28673
+            },
+            {
+              "text": "Halaman: assemble · 10",
+              "ms": 28673
+            },
+            {
+              "text": "Halaman: assemble · 11",
+              "ms": 28673
+            },
+            {
+              "text": "Halaman: assemble · 12",
+              "ms": 28673
+            },
+            {
+              "text": "Halaman: assemble · 13",
+              "ms": 28673
+            },
+            {
+              "text": "Halaman: assemble · 14",
+              "ms": 28721
+            },
+            {
+              "text": "Halaman: assemble · 15",
+              "ms": 28721
+            },
+            {
+              "text": "Halaman: assemble · 16",
+              "ms": 28722
+            },
+            {
+              "text": "Halaman: assemble · 17",
+              "ms": 28722
+            },
+            {
+              "text": "Halaman: assemble · 18",
+              "ms": 28722
+            },
+            {
+              "text": "Halaman: assemble · 19",
+              "ms": 28722
+            },
+            {
+              "text": "Halaman: assemble · 20",
+              "ms": 28722
+            },
+            {
+              "text": "Halaman: assemble · 21",
+              "ms": 28722
+            },
+            {
+              "text": "Halaman: assemble · 22",
+              "ms": 28771
+            },
+            {
+              "text": "Halaman: assemble · 23",
+              "ms": 28771
+            },
+            {
+              "text": "Halaman: assemble · 24",
+              "ms": 28771
+            },
+            {
+              "text": "Halaman: assemble · 25",
+              "ms": 28771
+            },
+            {
+              "text": "Halaman: assemble · 26",
+              "ms": 28771
+            },
+            {
+              "text": "Halaman: assemble · 27",
+              "ms": 28771
+            },
+            {
+              "text": "Halaman: assemble · 28",
+              "ms": 28771
+            },
+            {
+              "text": "Halaman: assemble · 29",
+              "ms": 28771
+            },
+            {
+              "text": "Halaman: assemble · 30",
+              "ms": 28821
+            },
+            {
+              "text": "Halaman: assemble · 31",
+              "ms": 28821
+            },
+            {
+              "text": "Halaman: assemble · 32",
+              "ms": 28821
+            },
+            {
+              "text": "Halaman: assemble · 33",
+              "ms": 28821
+            },
+            {
+              "text": "Halaman: assemble · 34",
+              "ms": 28821
+            },
+            {
+              "text": "Halaman: assemble · 35",
+              "ms": 28821
+            },
+            {
+              "text": "Halaman: assemble · 36",
+              "ms": 28821
+            },
+            {
+              "text": "Halaman: assemble · 37",
+              "ms": 28821
+            },
+            {
+              "text": "Halaman: assemble · 38",
+              "ms": 28869
+            },
+            {
+              "text": "Halaman: assemble · 39",
+              "ms": 28869
+            },
+            {
+              "text": "Halaman: assemble · 40",
+              "ms": 28869
+            },
+            {
+              "text": "Halaman: assemble · 41",
+              "ms": 28869
+            },
+            {
+              "text": "Halaman: assemble · 42",
+              "ms": 28869
+            },
+            {
+              "text": "Halaman: assemble · 43",
+              "ms": 28869
+            },
+            {
+              "text": "Halaman: assemble · 44",
+              "ms": 28869
+            },
+            {
+              "text": "Halaman: assemble · 45",
+              "ms": 28869
+            },
+            {
+              "text": "Halaman: assemble · 46",
+              "ms": 29187
+            },
+            {
+              "text": "Halaman: assemble · 47",
+              "ms": 29187
+            },
+            {
+              "text": "Halaman: assemble · 48",
+              "ms": 29188
+            },
+            {
+              "text": "Halaman: assemble · 49",
+              "ms": 29188
+            },
+            {
+              "text": "Halaman: assemble · 50",
+              "ms": 29188
+            },
+            {
+              "text": "Halaman: paginate · 1000",
+              "ms": 29188
+            },
+            {
+              "text": "Halaman: paginate",
+              "ms": 29188
+            },
+            {
+              "text": "Halaman: paginate · 9",
+              "ms": 29595
+            },
+            {
+              "text": "Halaman: paginate · 25",
+              "ms": 29947
+            },
+            {
+              "text": "Halaman: batch-pages · 36",
+              "ms": 30191
+            },
+            {
+              "text": "Halaman: batch-pages · 56",
+              "ms": 30240
+            },
+            {
+              "text": "Halaman: batch-pages · 76",
+              "ms": 30240
+            },
+            {
+              "text": "Halaman: batch-pages · 96",
+              "ms": 30240
+            },
+            {
+              "text": "Halaman: batch-pages · 116",
+              "ms": 30240
+            },
+            {
+              "text": "Halaman: batch-pages · 136",
+              "ms": 30240
+            },
+            {
+              "text": "Halaman: batch-pages · 156",
+              "ms": 30240
+            },
+            {
+              "text": "Halaman: batch-pages · 176",
+              "ms": 30240
+            },
+            {
+              "text": "Halaman: batch-pages · 196",
+              "ms": 30240
+            },
+            {
+              "text": "Halaman: batch-pages · 216",
+              "ms": 30240
+            },
+            {
+              "text": "Halaman: batch-pages · 236",
+              "ms": 30240
+            },
+            {
+              "text": "Halaman: batch-pages · 256",
+              "ms": 30240
+            },
+            {
+              "text": "Halaman: batch-pages · 276",
+              "ms": 30240
+            },
+            {
+              "text": "Halaman: batch-pages · 296",
+              "ms": 30240
+            },
+            {
+              "text": "Halaman: batch-pages · 316",
+              "ms": 30240
+            },
+            {
+              "text": "Halaman: batch-pages · 336",
+              "ms": 30240
+            },
+            {
+              "text": "Halaman: batch-pages · 356",
+              "ms": 30240
+            },
+            {
+              "text": "Halaman: batch-pages · 376",
+              "ms": 30240
+            },
+            {
+              "text": "Halaman: batch-pages · 396",
+              "ms": 30240
+            },
+            {
+              "text": "Halaman: batch-pages · 416",
+              "ms": 30240
+            },
+            {
+              "text": "Halaman: batch-pages · 436",
+              "ms": 30240
+            },
+            {
+              "text": "Halaman: batch-pages · 456",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: batch-pages · 476",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: batch-pages · 496",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: batch-pages · 516",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: batch-pages · 536",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: batch-pages · 556",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: batch-pages · 576",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: batch-pages · 596",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: batch-pages · 616",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: batch-pages · 636",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: batch-pages · 656",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: batch-pages · 676",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: batch-pages · 696",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: batch-pages · 716",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: batch-pages · 736",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: batch-pages · 756",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: batch-pages · 776",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: batch-pages · 796",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: batch-pages · 816",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: batch-pages · 836",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: batch-pages · 856",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: batch-pages · 876",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: batch-pages · 896",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: batch-pages · 916",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: batch-pages · 936",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: batch-pages · 956",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: batch-pages · 976",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: batch-pages · 996",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: batch-pages · 1000",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: assemble · 1",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: assemble · 2",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: assemble · 3",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: assemble · 4",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: assemble · 5",
+              "ms": 30241
+            },
+            {
+              "text": "Halaman: assemble · 6",
+              "ms": 30287
+            },
+            {
+              "text": "Halaman: assemble · 7",
+              "ms": 30287
+            },
+            {
+              "text": "Halaman: assemble · 8",
+              "ms": 30287
+            },
+            {
+              "text": "Halaman: assemble · 9",
+              "ms": 30287
+            },
+            {
+              "text": "Halaman: assemble · 10",
+              "ms": 30287
+            },
+            {
+              "text": "Halaman: assemble · 11",
+              "ms": 30287
+            },
+            {
+              "text": "Halaman: assemble · 12",
+              "ms": 30287
+            },
+            {
+              "text": "Halaman: assemble · 13",
+              "ms": 30338
+            },
+            {
+              "text": "Halaman: assemble · 14",
+              "ms": 30338
+            },
+            {
+              "text": "Halaman: assemble · 15",
+              "ms": 30338
+            },
+            {
+              "text": "Halaman: assemble · 16",
+              "ms": 30338
+            },
+            {
+              "text": "Halaman: assemble · 17",
+              "ms": 30338
+            },
+            {
+              "text": "Halaman: assemble · 18",
+              "ms": 30338
+            },
+            {
+              "text": "Halaman: assemble · 19",
+              "ms": 30338
+            },
+            {
+              "text": "Halaman: assemble · 20",
+              "ms": 30387
+            },
+            {
+              "text": "Halaman: assemble · 21",
+              "ms": 30387
+            },
+            {
+              "text": "Halaman: assemble · 22",
+              "ms": 30387
+            },
+            {
+              "text": "Halaman: assemble · 23",
+              "ms": 30387
+            },
+            {
+              "text": "Halaman: assemble · 24",
+              "ms": 30387
+            },
+            {
+              "text": "Halaman: assemble · 25",
+              "ms": 30387
+            },
+            {
+              "text": "Halaman: assemble · 26",
+              "ms": 30387
+            },
+            {
+              "text": "Halaman: assemble · 27",
+              "ms": 30387
+            },
+            {
+              "text": "Halaman: assemble · 28",
+              "ms": 30435
+            },
+            {
+              "text": "Halaman: assemble · 29",
+              "ms": 30435
+            },
+            {
+              "text": "Halaman: assemble · 30",
+              "ms": 30435
+            },
+            {
+              "text": "Halaman: assemble · 31",
+              "ms": 30435
+            },
+            {
+              "text": "Halaman: assemble · 32",
+              "ms": 30435
+            },
+            {
+              "text": "Halaman: assemble · 33",
+              "ms": 30435
+            },
+            {
+              "text": "Halaman: assemble · 34",
+              "ms": 30435
+            },
+            {
+              "text": "Halaman: assemble · 35",
+              "ms": 30481
+            },
+            {
+              "text": "Halaman: assemble · 36",
+              "ms": 30481
+            },
+            {
+              "text": "Halaman: assemble · 37",
+              "ms": 30481
+            },
+            {
+              "text": "Halaman: assemble · 38",
+              "ms": 30481
+            },
+            {
+              "text": "Halaman: assemble · 39",
+              "ms": 30481
+            },
+            {
+              "text": "Halaman: assemble · 40",
+              "ms": 30481
+            },
+            {
+              "text": "Halaman: assemble · 41",
+              "ms": 30481
+            },
+            {
+              "text": "Halaman: assemble · 42",
+              "ms": 30528
+            },
+            {
+              "text": "Halaman: assemble · 43",
+              "ms": 30528
+            },
+            {
+              "text": "Halaman: assemble · 44",
+              "ms": 30528
+            },
+            {
+              "text": "Halaman: assemble · 45",
+              "ms": 30528
+            },
+            {
+              "text": "Halaman: assemble · 46",
+              "ms": 30528
+            },
+            {
+              "text": "Halaman: assemble · 47",
+              "ms": 30528
+            },
+            {
+              "text": "Halaman: assemble · 48",
+              "ms": 30528
+            },
+            {
+              "text": "Halaman: assemble · 49",
+              "ms": 30575
+            },
+            {
+              "text": "Halaman: assemble · 50",
+              "ms": 30575
+            },
+            {
+              "text": "Halaman: paginate · 1000",
+              "ms": 30575
+            },
+            {
+              "text": "Halaman: number-pages · 32",
+              "ms": 30575
+            },
+            {
+              "text": "Halaman: number-pages · 64",
+              "ms": 30622
+            },
+            {
+              "text": "Halaman: number-pages · 96",
+              "ms": 30622
+            },
+            {
+              "text": "Halaman: number-pages · 128",
+              "ms": 30622
+            },
+            {
+              "text": "Halaman: number-pages · 160",
+              "ms": 30622
+            },
+            {
+              "text": "Halaman: number-pages · 192",
+              "ms": 30622
+            },
+            {
+              "text": "Halaman: number-pages · 224",
+              "ms": 30622
+            },
+            {
+              "text": "Halaman: number-pages · 256",
+              "ms": 30622
+            },
+            {
+              "text": "Halaman: number-pages · 288",
+              "ms": 30622
+            },
+            {
+              "text": "Halaman: number-pages · 320",
+              "ms": 30622
+            },
+            {
+              "text": "Halaman: number-pages · 352",
+              "ms": 30622
+            },
+            {
+              "text": "Halaman: number-pages · 384",
+              "ms": 30622
+            },
+            {
+              "text": "Halaman: number-pages · 416",
+              "ms": 30623
+            },
+            {
+              "text": "Halaman: number-pages · 448",
+              "ms": 30623
+            },
+            {
+              "text": "Halaman: number-pages · 480",
+              "ms": 30623
+            },
+            {
+              "text": "Halaman: number-pages · 512",
+              "ms": 30623
+            },
+            {
+              "text": "Halaman: number-pages · 544",
+              "ms": 30623
+            },
+            {
+              "text": "Halaman: number-pages · 576",
+              "ms": 30623
+            },
+            {
+              "text": "Halaman: number-pages · 608",
+              "ms": 30623
+            },
+            {
+              "text": "Halaman: number-pages · 640",
+              "ms": 30623
+            },
+            {
+              "text": "Halaman: number-pages · 672",
+              "ms": 30623
+            },
+            {
+              "text": "Halaman: number-pages · 704",
+              "ms": 30623
+            },
+            {
+              "text": "Halaman: number-pages · 736",
+              "ms": 30623
+            },
+            {
+              "text": "Halaman: number-pages · 768",
+              "ms": 30753
+            },
+            {
+              "text": "Halaman: number-pages · 800",
+              "ms": 30753
+            },
+            {
+              "text": "Halaman: number-pages · 832",
+              "ms": 30753
+            },
+            {
+              "text": "Halaman: number-pages · 864",
+              "ms": 30753
+            },
+            {
+              "text": "Halaman: number-pages · 896",
+              "ms": 30753
+            },
+            {
+              "text": "Halaman: number-pages · 928",
+              "ms": 30753
+            },
+            {
+              "text": "Halaman: number-pages · 960",
+              "ms": 30753
+            },
+            {
+              "text": "Halaman: number-pages · 992",
+              "ms": 30753
+            },
+            {
+              "text": "Halaman: mounted-pages · 16",
+              "ms": 30753
+            },
+            {
+              "text": "Halaman: mounted-pages · 32",
+              "ms": 30837
+            },
+            {
+              "text": "Halaman: mounted-pages · 48",
+              "ms": 30919
+            },
+            {
+              "text": "Halaman: mounted-pages · 64",
+              "ms": 31008
+            },
+            {
+              "text": "Halaman: mounted-pages · 80",
+              "ms": 31103
+            },
+            {
+              "text": "Halaman: mounted-pages · 96",
+              "ms": 31196
+            },
+            {
+              "text": "Halaman: mounted-pages · 112",
+              "ms": 31293
+            },
+            {
+              "text": "Halaman: mounted-pages · 128",
+              "ms": 31400
+            },
+            {
+              "text": "Halaman: mounted-pages · 144",
+              "ms": 31498
+            },
+            {
+              "text": "Halaman: mounted-pages · 160",
+              "ms": 31747
+            },
+            {
+              "text": "Halaman: mounted-pages · 176",
+              "ms": 31810
+            },
+            {
+              "text": "Halaman: mounted-pages · 192",
+              "ms": 31872
+            },
+            {
+              "text": "Halaman: mounted-pages · 208",
+              "ms": 31938
+            },
+            {
+              "text": "Halaman: mounted-pages · 224",
+              "ms": 31998
+            },
+            {
+              "text": "Halaman: mounted-pages · 240",
+              "ms": 32064
+            },
+            {
+              "text": "Halaman: mounted-pages · 256",
+              "ms": 32131
+            },
+            {
+              "text": "Halaman: mounted-pages · 272",
+              "ms": 32198
+            },
+            {
+              "text": "Halaman: mounted-pages · 288",
+              "ms": 32268
+            },
+            {
+              "text": "Halaman: mounted-pages · 304",
+              "ms": 32341
+            },
+            {
+              "text": "Halaman: mounted-pages · 320",
+              "ms": 32409
+            },
+            {
+              "text": "Halaman: mounted-pages · 336",
+              "ms": 32480
+            },
+            {
+              "text": "Halaman: mounted-pages · 352",
+              "ms": 32552
+            },
+            {
+              "text": "Halaman: mounted-pages · 368",
+              "ms": 32625
+            },
+            {
+              "text": "Halaman: mounted-pages · 384",
+              "ms": 32731
+            },
+            {
+              "text": "Halaman: mounted-pages · 400",
+              "ms": 32800
+            },
+            {
+              "text": "Halaman: mounted-pages · 416",
+              "ms": 32877
+            },
+            {
+              "text": "Halaman: mounted-pages · 432",
+              "ms": 32953
+            },
+            {
+              "text": "Halaman: mounted-pages · 448",
+              "ms": 33023
+            },
+            {
+              "text": "Halaman: mounted-pages · 464",
+              "ms": 33098
+            },
+            {
+              "text": "Halaman: mounted-pages · 480",
+              "ms": 33172
+            },
+            {
+              "text": "Halaman: mounted-pages · 496",
+              "ms": 33248
+            },
+            {
+              "text": "Halaman: mounted-pages · 512",
+              "ms": 33325
+            },
+            {
+              "text": "Halaman: mounted-pages · 528",
+              "ms": 33400
+            },
+            {
+              "text": "Halaman: mounted-pages · 544",
+              "ms": 33471
+            },
+            {
+              "text": "Halaman: mounted-pages · 560",
+              "ms": 33545
+            },
+            {
+              "text": "Halaman: mounted-pages · 576",
+              "ms": 33621
+            },
+            {
+              "text": "Halaman: mounted-pages · 592",
+              "ms": 33694
+            },
+            {
+              "text": "Halaman: mounted-pages · 608",
+              "ms": 33885
+            },
+            {
+              "text": "Halaman: mounted-pages · 624",
+              "ms": 33981
+            },
+            {
+              "text": "Halaman: mounted-pages · 640",
+              "ms": 34059
+            },
+            {
+              "text": "Halaman: mounted-pages · 656",
+              "ms": 34140
+            },
+            {
+              "text": "Halaman: mounted-pages · 672",
+              "ms": 34221
+            },
+            {
+              "text": "Halaman: mounted-pages · 688",
+              "ms": 34303
+            },
+            {
+              "text": "Halaman: mounted-pages · 704",
+              "ms": 34386
+            },
+            {
+              "text": "Halaman: mounted-pages · 720",
+              "ms": 34466
+            },
+            {
+              "text": "Halaman: mounted-pages · 736",
+              "ms": 34553
+            },
+            {
+              "text": "Halaman: mounted-pages · 752",
+              "ms": 34641
+            },
+            {
+              "text": "Halaman: mounted-pages · 768",
+              "ms": 34733
+            },
+            {
+              "text": "Halaman: mounted-pages · 784",
+              "ms": 34841
+            },
+            {
+              "text": "Halaman: mounted-pages · 800",
+              "ms": 34949
+            },
+            {
+              "text": "Halaman: mounted-pages · 816",
+              "ms": 35055
+            },
+            {
+              "text": "Halaman: mounted-pages · 832",
+              "ms": 35153
+            },
+            {
+              "text": "Halaman: mounted-pages · 848",
+              "ms": 35248
+            },
+            {
+              "text": "Halaman: mounted-pages · 864",
+              "ms": 35363
+            },
+            {
+              "text": "Halaman: mounted-pages · 880",
+              "ms": 35467
+            },
+            {
+              "text": "Halaman: mounted-pages · 896",
+              "ms": 35578
+            },
+            {
+              "text": "Halaman: mounted-pages · 912",
+              "ms": 35684
+            },
+            {
+              "text": "Halaman: mounted-pages · 928",
+              "ms": 35790
+            },
+            {
+              "text": "Halaman: mounted-pages · 944",
+              "ms": 35887
+            },
+            {
+              "text": "Halaman: mounted-pages · 960",
+              "ms": 35996
+            },
+            {
+              "text": "Halaman: mounted-pages · 976",
+              "ms": 36110
+            },
+            {
+              "text": "Halaman: mounted-pages · 992",
+              "ms": 36222
+            },
+            {
+              "text": "Halaman: mounted-pages · 1000",
+              "ms": 36299
+            },
+            {
+              "text": "Halaman: heading-check · 1000",
+              "ms": 36361
+            },
+            {
+              "text": "Halaman: diagnostics · 1000",
+              "ms": 36362
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 8",
+              "ms": 36424
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 16",
+              "ms": 36424
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 24",
+              "ms": 36424
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 32",
+              "ms": 36424
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 40",
+              "ms": 36424
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 48",
+              "ms": 36424
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 56",
+              "ms": 36424
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 64",
+              "ms": 36425
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 72",
+              "ms": 36425
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 80",
+              "ms": 36425
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 88",
+              "ms": 36425
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 96",
+              "ms": 36425
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 104",
+              "ms": 36425
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 112",
+              "ms": 36425
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 120",
+              "ms": 36425
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 128",
+              "ms": 36425
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 136",
+              "ms": 36425
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 144",
+              "ms": 36425
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 152",
+              "ms": 36425
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 160",
+              "ms": 36425
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 168",
+              "ms": 36425
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 176",
+              "ms": 36425
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 184",
+              "ms": 36425
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 192",
+              "ms": 36425
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 200",
+              "ms": 36425
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 208",
+              "ms": 36425
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 216",
+              "ms": 36425
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 224",
+              "ms": 36425
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 232",
+              "ms": 36425
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 240",
+              "ms": 36425
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 248",
+              "ms": 36425
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 256",
+              "ms": 36425
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 264",
+              "ms": 36425
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 272",
+              "ms": 36425
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 280",
+              "ms": 36472
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 288",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 296",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 304",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 312",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 320",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 328",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 336",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 344",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 352",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 360",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 368",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 376",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 384",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 392",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 400",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 408",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 416",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 424",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 432",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 440",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 448",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 456",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 464",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 472",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 480",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 488",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 496",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 504",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 512",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 520",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 528",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 536",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 544",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 552",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 560",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 568",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 576",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 584",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 592",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 600",
+              "ms": 36473
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 608",
+              "ms": 36521
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 616",
+              "ms": 36521
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 624",
+              "ms": 36521
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 632",
+              "ms": 36521
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 640",
+              "ms": 36521
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 648",
+              "ms": 36521
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 656",
+              "ms": 36521
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 664",
+              "ms": 36521
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 672",
+              "ms": 36521
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 680",
+              "ms": 36521
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 688",
+              "ms": 36521
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 696",
+              "ms": 36521
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 704",
+              "ms": 36522
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 712",
+              "ms": 36522
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 720",
+              "ms": 36522
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 728",
+              "ms": 36522
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 736",
+              "ms": 36522
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 744",
+              "ms": 36522
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 752",
+              "ms": 36522
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 760",
+              "ms": 36522
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 768",
+              "ms": 36522
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 776",
+              "ms": 36522
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 784",
+              "ms": 36522
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 792",
+              "ms": 36522
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 800",
+              "ms": 36522
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 808",
+              "ms": 36522
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 816",
+              "ms": 36522
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 824",
+              "ms": 36522
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 832",
+              "ms": 36522
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 840",
+              "ms": 36522
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 848",
+              "ms": 36522
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 856",
+              "ms": 36522
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 864",
+              "ms": 36522
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 872",
+              "ms": 36522
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 880",
+              "ms": 36522
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 888",
+              "ms": 36522
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 896",
+              "ms": 36522
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 904",
+              "ms": 36522
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 912",
+              "ms": 36522
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 920",
+              "ms": 36522
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 928",
+              "ms": 36522
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 936",
+              "ms": 36522
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 944",
+              "ms": 36569
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 952",
+              "ms": 36569
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 960",
+              "ms": 36569
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 968",
+              "ms": 36569
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 976",
+              "ms": 36569
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 984",
+              "ms": 36569
+            },
+            {
+              "text": "Halaman: diagnostic-pages · 992",
+              "ms": 36569
+            },
+            {
+              "text": "Halaman: widow-pages · 8",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 16",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 24",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 32",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 40",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 48",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 56",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 64",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 72",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 80",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 88",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 96",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 104",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 112",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 120",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 128",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 136",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 144",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 152",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 160",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 168",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 176",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 184",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 192",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 200",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 208",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 216",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 224",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 232",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 240",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 248",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 256",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 264",
+              "ms": 36570
+            },
+            {
+              "text": "Halaman: widow-pages · 272",
+              "ms": 36571
+            },
+            {
+              "text": "Halaman: widow-pages · 280",
+              "ms": 36571
+            },
+            {
+              "text": "Halaman: widow-pages · 288",
+              "ms": 36571
+            },
+            {
+              "text": "Halaman: widow-pages · 296",
+              "ms": 36571
+            },
+            {
+              "text": "Halaman: widow-pages · 304",
+              "ms": 36571
+            },
+            {
+              "text": "Halaman: widow-pages · 312",
+              "ms": 36571
+            },
+            {
+              "text": "Halaman: widow-pages · 320",
+              "ms": 36571
+            },
+            {
+              "text": "Halaman: widow-pages · 328",
+              "ms": 36571
+            },
+            {
+              "text": "Halaman: widow-pages · 336",
+              "ms": 36571
+            },
+            {
+              "text": "Halaman: widow-pages · 344",
+              "ms": 36571
+            },
+            {
+              "text": "Halaman: widow-pages · 352",
+              "ms": 36571
+            },
+            {
+              "text": "Halaman: widow-pages · 360",
+              "ms": 36571
+            },
+            {
+              "text": "Halaman: widow-pages · 368",
+              "ms": 36571
+            },
+            {
+              "text": "Halaman: widow-pages · 376",
+              "ms": 36571
+            },
+            {
+              "text": "Halaman: widow-pages · 384",
+              "ms": 36571
+            },
+            {
+              "text": "Halaman: widow-pages · 392",
+              "ms": 36571
+            },
+            {
+              "text": "Halaman: widow-pages · 400",
+              "ms": 36571
+            },
+            {
+              "text": "Halaman: widow-pages · 408",
+              "ms": 36571
+            },
+            {
+              "text": "Halaman: widow-pages · 416",
+              "ms": 36571
+            },
+            {
+              "text": "Halaman: widow-pages · 424",
+              "ms": 36571
+            },
+            {
+              "text": "Halaman: widow-pages · 432",
+              "ms": 36571
+            },
+            {
+              "text": "Halaman: widow-pages · 440",
+              "ms": 36571
+            },
+            {
+              "text": "Halaman: widow-pages · 448",
+              "ms": 36571
+            },
+            {
+              "text": "Halaman: widow-pages · 456",
+              "ms": 36571
+            },
+            {
+              "text": "Halaman: widow-pages · 464",
+              "ms": 36571
+            },
+            {
+              "text": "Halaman: widow-pages · 472",
+              "ms": 36571
+            },
+            {
+              "text": "Halaman: widow-pages · 480",
+              "ms": 36571
+            },
+            {
+              "text": "Halaman: widow-pages · 488",
+              "ms": 36571
+            },
+            {
+              "text": "Halaman: widow-pages · 496",
+              "ms": 36571
+            },
+            {
+              "text": "Halaman: widow-pages · 504",
+              "ms": 36571
+            },
+            {
+              "text": "Halaman: widow-pages · 512",
+              "ms": 36572
+            },
+            {
+              "text": "Halaman: widow-pages · 520",
+              "ms": 36572
+            },
+            {
+              "text": "Halaman: widow-pages · 528",
+              "ms": 36572
+            },
+            {
+              "text": "Halaman: widow-pages · 536",
+              "ms": 36572
+            },
+            {
+              "text": "Halaman: widow-pages · 544",
+              "ms": 36572
+            },
+            {
+              "text": "Halaman: widow-pages · 552",
+              "ms": 36572
+            },
+            {
+              "text": "Halaman: widow-pages · 560",
+              "ms": 36572
+            },
+            {
+              "text": "Halaman: widow-pages · 568",
+              "ms": 36572
+            },
+            {
+              "text": "Halaman: widow-pages · 576",
+              "ms": 36572
+            },
+            {
+              "text": "Halaman: widow-pages · 584",
+              "ms": 36572
+            },
+            {
+              "text": "Halaman: widow-pages · 592",
+              "ms": 36572
+            },
+            {
+              "text": "Halaman: widow-pages · 600",
+              "ms": 36572
+            },
+            {
+              "text": "Halaman: widow-pages · 608",
+              "ms": 36572
+            },
+            {
+              "text": "Halaman: widow-pages · 616",
+              "ms": 36572
+            },
+            {
+              "text": "Halaman: widow-pages · 624",
+              "ms": 36572
+            },
+            {
+              "text": "Halaman: widow-pages · 632",
+              "ms": 36572
+            },
+            {
+              "text": "Halaman: widow-pages · 640",
+              "ms": 36572
+            },
+            {
+              "text": "Halaman: widow-pages · 648",
+              "ms": 36572
+            },
+            {
+              "text": "Halaman: widow-pages · 656",
+              "ms": 36572
+            },
+            {
+              "text": "Halaman: widow-pages · 664",
+              "ms": 36572
+            },
+            {
+              "text": "Halaman: widow-pages · 672",
+              "ms": 36572
+            },
+            {
+              "text": "Halaman: widow-pages · 680",
+              "ms": 36572
+            },
+            {
+              "text": "Halaman: widow-pages · 688",
+              "ms": 36572
+            },
+            {
+              "text": "Halaman: widow-pages · 696",
+              "ms": 36572
+            },
+            {
+              "text": "Halaman: widow-pages · 704",
+              "ms": 36572
+            },
+            {
+              "text": "Halaman: widow-pages · 712",
+              "ms": 36572
+            },
+            {
+              "text": "Halaman: widow-pages · 720",
+              "ms": 36572
+            },
+            {
+              "text": "Halaman: widow-pages · 728",
+              "ms": 36572
+            },
+            {
+              "text": "Halaman: widow-pages · 736",
+              "ms": 36572
+            },
+            {
+              "text": "Halaman: widow-pages · 744",
+              "ms": 36572
+            },
+            {
+              "text": "Halaman: widow-pages · 752",
+              "ms": 36572
+            },
+            {
+              "text": "Halaman: widow-pages · 760",
+              "ms": 36572
+            },
+            {
+              "text": "Halaman: widow-pages · 768",
+              "ms": 36619
+            },
+            {
+              "text": "Halaman: widow-pages · 776",
+              "ms": 36620
+            },
+            {
+              "text": "Halaman: widow-pages · 784",
+              "ms": 36620
+            },
+            {
+              "text": "Halaman: widow-pages · 792",
+              "ms": 36620
+            },
+            {
+              "text": "Halaman: widow-pages · 800",
+              "ms": 36620
+            },
+            {
+              "text": "Halaman: widow-pages · 808",
+              "ms": 36620
+            },
+            {
+              "text": "Halaman: widow-pages · 816",
+              "ms": 36620
+            },
+            {
+              "text": "Halaman: widow-pages · 824",
+              "ms": 36621
+            },
+            {
+              "text": "Halaman: widow-pages · 832",
+              "ms": 36621
+            },
+            {
+              "text": "Halaman: widow-pages · 840",
+              "ms": 36621
+            },
+            {
+              "text": "Halaman: widow-pages · 848",
+              "ms": 36621
+            },
+            {
+              "text": "Halaman: widow-pages · 856",
+              "ms": 36621
+            },
+            {
+              "text": "Halaman: widow-pages · 864",
+              "ms": 36621
+            },
+            {
+              "text": "Halaman: widow-pages · 872",
+              "ms": 36621
+            },
+            {
+              "text": "Halaman: widow-pages · 880",
+              "ms": 36621
+            },
+            {
+              "text": "Halaman: widow-pages · 888",
+              "ms": 36621
+            },
+            {
+              "text": "Halaman: widow-pages · 896",
+              "ms": 36621
+            },
+            {
+              "text": "Halaman: widow-pages · 904",
+              "ms": 36621
+            },
+            {
+              "text": "Halaman: widow-pages · 912",
+              "ms": 36621
+            },
+            {
+              "text": "Halaman: widow-pages · 920",
+              "ms": 36621
+            },
+            {
+              "text": "Halaman: widow-pages · 928",
+              "ms": 36621
+            },
+            {
+              "text": "Halaman: widow-pages · 936",
+              "ms": 36621
+            },
+            {
+              "text": "Halaman: widow-pages · 944",
+              "ms": 36621
+            },
+            {
+              "text": "Halaman: widow-pages · 952",
+              "ms": 36621
+            },
+            {
+              "text": "Halaman: widow-pages · 960",
+              "ms": 36621
+            },
+            {
+              "text": "Halaman: widow-pages · 968",
+              "ms": 36621
+            },
+            {
+              "text": "Halaman: widow-pages · 976",
+              "ms": 36621
+            },
+            {
+              "text": "Halaman: widow-pages · 984",
+              "ms": 36621
+            },
+            {
+              "text": "Halaman: widow-pages · 992",
+              "ms": 36621
+            },
+            {
+              "text": "Halaman: font-pages · 8",
+              "ms": 36621
+            },
+            {
+              "text": "Halaman: font-pages · 16",
+              "ms": 36621
+            },
+            {
+              "text": "Halaman: font-pages · 24",
+              "ms": 36621
+            },
+            {
+              "text": "Halaman: font-pages · 32",
+              "ms": 36621
+            },
+            {
+              "text": "Halaman: font-pages · 40",
+              "ms": 36621
+            },
+            {
+              "text": "Halaman: font-pages · 48",
+              "ms": 36621
+            },
+            {
+              "text": "Halaman: font-pages · 56",
+              "ms": 36621
+            },
+            {
+              "text": "Halaman: font-pages · 64",
+              "ms": 36621
+            },
+            {
+              "text": "Halaman: font-pages · 72",
+              "ms": 36621
+            },
+            {
+              "text": "Halaman: font-pages · 80",
+              "ms": 36668
+            },
+            {
+              "text": "Halaman: font-pages · 88",
+              "ms": 36668
+            },
+            {
+              "text": "Halaman: font-pages · 96",
+              "ms": 36668
+            },
+            {
+              "text": "Halaman: font-pages · 104",
+              "ms": 36668
+            },
+            {
+              "text": "Halaman: font-pages · 112",
+              "ms": 36668
+            },
+            {
+              "text": "Halaman: font-pages · 120",
+              "ms": 36668
+            },
+            {
+              "text": "Halaman: font-pages · 128",
+              "ms": 36668
+            },
+            {
+              "text": "Halaman: font-pages · 136",
+              "ms": 36668
+            },
+            {
+              "text": "Halaman: font-pages · 144",
+              "ms": 36668
+            },
+            {
+              "text": "Halaman: font-pages · 152",
+              "ms": 36668
+            },
+            {
+              "text": "Halaman: font-pages · 160",
+              "ms": 36668
+            },
+            {
+              "text": "Halaman: font-pages · 168",
+              "ms": 36668
+            },
+            {
+              "text": "Halaman: font-pages · 176",
+              "ms": 36668
+            },
+            {
+              "text": "Halaman: font-pages · 184",
+              "ms": 36668
+            },
+            {
+              "text": "Halaman: font-pages · 192",
+              "ms": 36668
+            },
+            {
+              "text": "Halaman: font-pages · 200",
+              "ms": 36668
+            },
+            {
+              "text": "Halaman: font-pages · 208",
+              "ms": 36668
+            },
+            {
+              "text": "Halaman: font-pages · 216",
+              "ms": 36668
+            },
+            {
+              "text": "Halaman: font-pages · 224",
+              "ms": 36668
+            },
+            {
+              "text": "Halaman: font-pages · 232",
+              "ms": 36668
+            },
+            {
+              "text": "Halaman: font-pages · 240",
+              "ms": 36668
+            },
+            {
+              "text": "Halaman: font-pages · 248",
+              "ms": 36668
+            },
+            {
+              "text": "Halaman: font-pages · 256",
+              "ms": 36668
+            },
+            {
+              "text": "Halaman: font-pages · 264",
+              "ms": 36668
+            },
+            {
+              "text": "Halaman: font-pages · 272",
+              "ms": 36701
+            },
+            {
+              "text": "Halaman: font-pages · 280",
+              "ms": 36701
+            },
+            {
+              "text": "Halaman: font-pages · 288",
+              "ms": 36701
+            },
+            {
+              "text": "Halaman: font-pages · 296",
+              "ms": 36701
+            },
+            {
+              "text": "Halaman: font-pages · 304",
+              "ms": 36701
+            },
+            {
+              "text": "Halaman: font-pages · 312",
+              "ms": 36701
+            },
+            {
+              "text": "Halaman: font-pages · 320",
+              "ms": 36714
+            },
+            {
+              "text": "Halaman: font-pages · 328",
+              "ms": 36714
+            },
+            {
+              "text": "Halaman: font-pages · 336",
+              "ms": 36714
+            },
+            {
+              "text": "Halaman: font-pages · 344",
+              "ms": 36714
+            },
+            {
+              "text": "Halaman: font-pages · 352",
+              "ms": 36714
+            },
+            {
+              "text": "Halaman: font-pages · 360",
+              "ms": 36714
+            },
+            {
+              "text": "Halaman: font-pages · 368",
+              "ms": 36714
+            },
+            {
+              "text": "Halaman: font-pages · 376",
+              "ms": 36714
+            },
+            {
+              "text": "Halaman: font-pages · 384",
+              "ms": 36714
+            },
+            {
+              "text": "Halaman: font-pages · 392",
+              "ms": 36714
+            },
+            {
+              "text": "Halaman: font-pages · 400",
+              "ms": 36714
+            },
+            {
+              "text": "Halaman: font-pages · 408",
+              "ms": 36714
+            },
+            {
+              "text": "Halaman: font-pages · 416",
+              "ms": 36714
+            },
+            {
+              "text": "Halaman: font-pages · 424",
+              "ms": 36714
+            },
+            {
+              "text": "Halaman: font-pages · 432",
+              "ms": 36714
+            },
+            {
+              "text": "Halaman: font-pages · 440",
+              "ms": 36714
+            },
+            {
+              "text": "Halaman: font-pages · 448",
+              "ms": 36714
+            },
+            {
+              "text": "Halaman: font-pages · 456",
+              "ms": 36714
+            },
+            {
+              "text": "Halaman: font-pages · 464",
+              "ms": 36776
+            },
+            {
+              "text": "Halaman: font-pages · 472",
+              "ms": 36776
+            },
+            {
+              "text": "Halaman: font-pages · 480",
+              "ms": 36776
+            },
+            {
+              "text": "Halaman: font-pages · 488",
+              "ms": 36776
+            },
+            {
+              "text": "Halaman: font-pages · 496",
+              "ms": 36776
+            },
+            {
+              "text": "Halaman: font-pages · 504",
+              "ms": 36776
+            },
+            {
+              "text": "Halaman: font-pages · 512",
+              "ms": 36776
+            },
+            {
+              "text": "Halaman: font-pages · 520",
+              "ms": 36776
+            },
+            {
+              "text": "Halaman: font-pages · 528",
+              "ms": 36776
+            },
+            {
+              "text": "Halaman: font-pages · 536",
+              "ms": 36776
+            },
+            {
+              "text": "Halaman: font-pages · 544",
+              "ms": 36776
+            },
+            {
+              "text": "Halaman: font-pages · 552",
+              "ms": 36776
+            },
+            {
+              "text": "Halaman: font-pages · 560",
+              "ms": 36776
+            },
+            {
+              "text": "Halaman: font-pages · 568",
+              "ms": 36776
+            },
+            {
+              "text": "Halaman: font-pages · 576",
+              "ms": 36776
+            },
+            {
+              "text": "Halaman: font-pages · 584",
+              "ms": 36776
+            },
+            {
+              "text": "Halaman: font-pages · 592",
+              "ms": 36776
+            },
+            {
+              "text": "Halaman: font-pages · 600",
+              "ms": 36776
+            },
+            {
+              "text": "Halaman: font-pages · 608",
+              "ms": 36776
+            },
+            {
+              "text": "Halaman: font-pages · 616",
+              "ms": 36776
+            },
+            {
+              "text": "Halaman: font-pages · 624",
+              "ms": 36776
+            },
+            {
+              "text": "Halaman: font-pages · 632",
+              "ms": 36776
+            },
+            {
+              "text": "Halaman: font-pages · 640",
+              "ms": 36776
+            },
+            {
+              "text": "Halaman: font-pages · 648",
+              "ms": 36776
+            },
+            {
+              "text": "Halaman: font-pages · 656",
+              "ms": 36776
+            },
+            {
+              "text": "Halaman: font-pages · 664",
+              "ms": 36823
+            },
+            {
+              "text": "Halaman: font-pages · 672",
+              "ms": 36823
+            },
+            {
+              "text": "Halaman: font-pages · 680",
+              "ms": 36823
+            },
+            {
+              "text": "Halaman: font-pages · 688",
+              "ms": 36823
+            },
+            {
+              "text": "Halaman: font-pages · 696",
+              "ms": 36823
+            },
+            {
+              "text": "Halaman: font-pages · 704",
+              "ms": 36823
+            },
+            {
+              "text": "Halaman: font-pages · 712",
+              "ms": 36823
+            },
+            {
+              "text": "Halaman: font-pages · 720",
+              "ms": 36823
+            },
+            {
+              "text": "Halaman: font-pages · 728",
+              "ms": 36823
+            },
+            {
+              "text": "Halaman: font-pages · 736",
+              "ms": 36823
+            },
+            {
+              "text": "Halaman: font-pages · 744",
+              "ms": 36823
+            },
+            {
+              "text": "Halaman: font-pages · 752",
+              "ms": 36823
+            },
+            {
+              "text": "Halaman: font-pages · 760",
+              "ms": 36823
+            },
+            {
+              "text": "Halaman: font-pages · 768",
+              "ms": 36823
+            },
+            {
+              "text": "Halaman: font-pages · 776",
+              "ms": 36823
+            },
+            {
+              "text": "Halaman: font-pages · 784",
+              "ms": 36823
+            },
+            {
+              "text": "Halaman: font-pages · 792",
+              "ms": 36823
+            },
+            {
+              "text": "Halaman: font-pages · 800",
+              "ms": 36823
+            },
+            {
+              "text": "Halaman: font-pages · 808",
+              "ms": 36823
+            },
+            {
+              "text": "Halaman: font-pages · 816",
+              "ms": 36823
+            },
+            {
+              "text": "Halaman: font-pages · 824",
+              "ms": 36823
+            },
+            {
+              "text": "Halaman: font-pages · 832",
+              "ms": 36880
+            },
+            {
+              "text": "Halaman: font-pages · 840",
+              "ms": 36880
+            },
+            {
+              "text": "Halaman: font-pages · 848",
+              "ms": 36880
+            },
+            {
+              "text": "Halaman: font-pages · 856",
+              "ms": 36880
+            },
+            {
+              "text": "Halaman: font-pages · 864",
+              "ms": 36880
+            },
+            {
+              "text": "Halaman: font-pages · 872",
+              "ms": 36880
+            },
+            {
+              "text": "Halaman: font-pages · 880",
+              "ms": 36880
+            },
+            {
+              "text": "Halaman: font-pages · 888",
+              "ms": 36880
+            },
+            {
+              "text": "Halaman: font-pages · 896",
+              "ms": 36880
+            },
+            {
+              "text": "Halaman: font-pages · 904",
+              "ms": 36880
+            },
+            {
+              "text": "Halaman: font-pages · 912",
+              "ms": 36880
+            },
+            {
+              "text": "Halaman: font-pages · 920",
+              "ms": 36880
+            },
+            {
+              "text": "Halaman: font-pages · 928",
+              "ms": 36880
+            },
+            {
+              "text": "Halaman: font-pages · 936",
+              "ms": 36880
+            },
+            {
+              "text": "Halaman: font-pages · 944",
+              "ms": 36880
+            },
+            {
+              "text": "Halaman: font-pages · 952",
+              "ms": 36880
+            },
+            {
+              "text": "Halaman: font-pages · 960",
+              "ms": 36880
+            },
+            {
+              "text": "Halaman: font-pages · 968",
+              "ms": 36880
+            },
+            {
+              "text": "Halaman: font-pages · 976",
+              "ms": 36931
+            },
+            {
+              "text": "Halaman: font-pages · 984",
+              "ms": 36932
+            },
+            {
+              "text": "Halaman: font-pages · 992",
+              "ms": 36932
+            },
+            {
+              "text": "Halaman: flatten",
+              "ms": 36932
+            },
+            {
+              "text": "Halaman: serialize-pages · 8",
+              "ms": 36978
+            },
+            {
+              "text": "Halaman: serialize-pages · 16",
+              "ms": 36978
+            },
+            {
+              "text": "Halaman: serialize-pages · 24",
+              "ms": 36978
+            },
+            {
+              "text": "Halaman: serialize-pages · 32",
+              "ms": 36978
+            },
+            {
+              "text": "Halaman: serialize-pages · 40",
+              "ms": 36978
+            },
+            {
+              "text": "Halaman: serialize-pages · 48",
+              "ms": 36978
+            },
+            {
+              "text": "Halaman: serialize-pages · 56",
+              "ms": 36978
+            },
+            {
+              "text": "Halaman: serialize-pages · 64",
+              "ms": 36978
+            },
+            {
+              "text": "Halaman: serialize-pages · 72",
+              "ms": 36978
+            },
+            {
+              "text": "Halaman: serialize-pages · 80",
+              "ms": 36978
+            },
+            {
+              "text": "Halaman: serialize-pages · 88",
+              "ms": 36978
+            },
+            {
+              "text": "Halaman: serialize-pages · 96",
+              "ms": 36978
+            },
+            {
+              "text": "Halaman: serialize-pages · 104",
+              "ms": 36978
+            },
+            {
+              "text": "Halaman: serialize-pages · 112",
+              "ms": 36978
+            },
+            {
+              "text": "Halaman: serialize-pages · 120",
+              "ms": 36978
+            },
+            {
+              "text": "Halaman: serialize-pages · 128",
+              "ms": 36978
+            },
+            {
+              "text": "Halaman: serialize-pages · 136",
+              "ms": 36978
+            },
+            {
+              "text": "Halaman: serialize-pages · 144",
+              "ms": 36978
+            },
+            {
+              "text": "Halaman: serialize-pages · 152",
+              "ms": 37104
+            },
+            {
+              "text": "Halaman: serialize-pages · 160",
+              "ms": 37104
+            },
+            {
+              "text": "Halaman: serialize-pages · 168",
+              "ms": 37104
+            },
+            {
+              "text": "Halaman: serialize-pages · 176",
+              "ms": 37104
+            },
+            {
+              "text": "Halaman: serialize-pages · 184",
+              "ms": 37104
+            },
+            {
+              "text": "Halaman: serialize-pages · 192",
+              "ms": 37104
+            },
+            {
+              "text": "Halaman: serialize-pages · 200",
+              "ms": 37104
+            },
+            {
+              "text": "Halaman: serialize-pages · 208",
+              "ms": 37104
+            },
+            {
+              "text": "Halaman: serialize-pages · 216",
+              "ms": 37104
+            },
+            {
+              "text": "Halaman: serialize-pages · 224",
+              "ms": 37105
+            },
+            {
+              "text": "Halaman: serialize-pages · 232",
+              "ms": 37105
+            },
+            {
+              "text": "Halaman: serialize-pages · 240",
+              "ms": 37105
+            },
+            {
+              "text": "Halaman: serialize-pages · 248",
+              "ms": 37105
+            },
+            {
+              "text": "Halaman: serialize-pages · 256",
+              "ms": 37105
+            },
+            {
+              "text": "Halaman: serialize-pages · 264",
+              "ms": 37139
+            },
+            {
+              "text": "Halaman: serialize-pages · 272",
+              "ms": 37158
+            },
+            {
+              "text": "Halaman: serialize-pages · 280",
+              "ms": 37158
+            },
+            {
+              "text": "Halaman: serialize-pages · 288",
+              "ms": 37158
+            },
+            {
+              "text": "Halaman: serialize-pages · 296",
+              "ms": 37158
+            },
+            {
+              "text": "Halaman: serialize-pages · 304",
+              "ms": 37158
+            },
+            {
+              "text": "Halaman: serialize-pages · 312",
+              "ms": 37158
+            },
+            {
+              "text": "Halaman: serialize-pages · 320",
+              "ms": 37158
+            },
+            {
+              "text": "Halaman: serialize-pages · 328",
+              "ms": 37158
+            },
+            {
+              "text": "Halaman: serialize-pages · 336",
+              "ms": 37158
+            },
+            {
+              "text": "Halaman: serialize-pages · 344",
+              "ms": 37158
+            },
+            {
+              "text": "Halaman: serialize-pages · 352",
+              "ms": 37159
+            },
+            {
+              "text": "Halaman: serialize-pages · 360",
+              "ms": 37159
+            },
+            {
+              "text": "Halaman: serialize-pages · 368",
+              "ms": 37159
+            },
+            {
+              "text": "Halaman: serialize-pages · 376",
+              "ms": 37159
+            },
+            {
+              "text": "Halaman: serialize-pages · 384",
+              "ms": 37159
+            },
+            {
+              "text": "Halaman: serialize-pages · 392",
+              "ms": 37159
+            },
+            {
+              "text": "Halaman: serialize-pages · 400",
+              "ms": 37208
+            },
+            {
+              "text": "Halaman: serialize-pages · 408",
+              "ms": 37208
+            },
+            {
+              "text": "Halaman: serialize-pages · 416",
+              "ms": 37208
+            },
+            {
+              "text": "Halaman: serialize-pages · 424",
+              "ms": 37208
+            },
+            {
+              "text": "Halaman: serialize-pages · 432",
+              "ms": 37209
+            },
+            {
+              "text": "Halaman: serialize-pages · 440",
+              "ms": 37209
+            },
+            {
+              "text": "Halaman: serialize-pages · 448",
+              "ms": 37209
+            },
+            {
+              "text": "Halaman: serialize-pages · 456",
+              "ms": 37209
+            },
+            {
+              "text": "Halaman: serialize-pages · 464",
+              "ms": 37209
+            },
+            {
+              "text": "Halaman: serialize-pages · 472",
+              "ms": 37209
+            },
+            {
+              "text": "Halaman: serialize-pages · 480",
+              "ms": 37209
+            },
+            {
+              "text": "Halaman: serialize-pages · 488",
+              "ms": 37209
+            },
+            {
+              "text": "Halaman: serialize-pages · 496",
+              "ms": 37209
+            },
+            {
+              "text": "Halaman: serialize-pages · 504",
+              "ms": 37209
+            },
+            {
+              "text": "Halaman: serialize-pages · 512",
+              "ms": 37209
+            },
+            {
+              "text": "Halaman: serialize-pages · 520",
+              "ms": 37209
+            },
+            {
+              "text": "Halaman: serialize-pages · 528",
+              "ms": 37209
+            },
+            {
+              "text": "Halaman: serialize-pages · 536",
+              "ms": 37209
+            },
+            {
+              "text": "Halaman: serialize-pages · 544",
+              "ms": 37209
+            },
+            {
+              "text": "Halaman: serialize-pages · 552",
+              "ms": 37258
+            },
+            {
+              "text": "Halaman: serialize-pages · 560",
+              "ms": 37259
+            },
+            {
+              "text": "Halaman: serialize-pages · 568",
+              "ms": 37259
+            },
+            {
+              "text": "Halaman: serialize-pages · 576",
+              "ms": 37259
+            },
+            {
+              "text": "Halaman: serialize-pages · 584",
+              "ms": 37259
+            },
+            {
+              "text": "Halaman: serialize-pages · 592",
+              "ms": 37259
+            },
+            {
+              "text": "Halaman: serialize-pages · 600",
+              "ms": 37259
+            },
+            {
+              "text": "Halaman: serialize-pages · 608",
+              "ms": 37259
+            },
+            {
+              "text": "Halaman: serialize-pages · 616",
+              "ms": 37259
+            },
+            {
+              "text": "Halaman: serialize-pages · 624",
+              "ms": 37259
+            },
+            {
+              "text": "Halaman: serialize-pages · 632",
+              "ms": 37259
+            },
+            {
+              "text": "Halaman: serialize-pages · 640",
+              "ms": 37259
+            },
+            {
+              "text": "Halaman: serialize-pages · 648",
+              "ms": 37259
+            },
+            {
+              "text": "Halaman: serialize-pages · 656",
+              "ms": 37259
+            },
+            {
+              "text": "Halaman: serialize-pages · 664",
+              "ms": 37259
+            },
+            {
+              "text": "Halaman: serialize-pages · 672",
+              "ms": 37259
+            },
+            {
+              "text": "Halaman: serialize-pages · 680",
+              "ms": 37259
+            },
+            {
+              "text": "Halaman: serialize-pages · 688",
+              "ms": 37259
+            },
+            {
+              "text": "Halaman: serialize-pages · 696",
+              "ms": 37310
+            },
+            {
+              "text": "Halaman: serialize-pages · 704",
+              "ms": 37310
+            },
+            {
+              "text": "Halaman: serialize-pages · 712",
+              "ms": 37310
+            },
+            {
+              "text": "Halaman: serialize-pages · 720",
+              "ms": 37310
+            },
+            {
+              "text": "Halaman: serialize-pages · 728",
+              "ms": 37310
+            },
+            {
+              "text": "Halaman: serialize-pages · 736",
+              "ms": 37310
+            },
+            {
+              "text": "Halaman: serialize-pages · 744",
+              "ms": 37310
+            },
+            {
+              "text": "Halaman: serialize-pages · 752",
+              "ms": 37310
+            },
+            {
+              "text": "Halaman: serialize-pages · 760",
+              "ms": 37310
+            },
+            {
+              "text": "Halaman: serialize-pages · 768",
+              "ms": 37310
+            },
+            {
+              "text": "Halaman: serialize-pages · 776",
+              "ms": 37310
+            },
+            {
+              "text": "Halaman: serialize-pages · 784",
+              "ms": 37311
+            },
+            {
+              "text": "Halaman: serialize-pages · 792",
+              "ms": 37311
+            },
+            {
+              "text": "Halaman: serialize-pages · 800",
+              "ms": 37311
+            },
+            {
+              "text": "Halaman: serialize-pages · 808",
+              "ms": 37311
+            },
+            {
+              "text": "Halaman: serialize-pages · 816",
+              "ms": 37311
+            },
+            {
+              "text": "Halaman: serialize-pages · 824",
+              "ms": 37311
+            },
+            {
+              "text": "Halaman: serialize-pages · 832",
+              "ms": 37311
+            },
+            {
+              "text": "Halaman: serialize-pages · 840",
+              "ms": 37359
+            },
+            {
+              "text": "Halaman: serialize-pages · 848",
+              "ms": 37359
+            },
+            {
+              "text": "Halaman: serialize-pages · 856",
+              "ms": 37359
+            },
+            {
+              "text": "Halaman: serialize-pages · 864",
+              "ms": 37359
+            },
+            {
+              "text": "Halaman: serialize-pages · 872",
+              "ms": 37359
+            },
+            {
+              "text": "Halaman: serialize-pages · 880",
+              "ms": 37359
+            },
+            {
+              "text": "Halaman: serialize-pages · 888",
+              "ms": 37359
+            },
+            {
+              "text": "Halaman: serialize-pages · 896",
+              "ms": 37360
+            },
+            {
+              "text": "Halaman: serialize-pages · 904",
+              "ms": 37360
+            },
+            {
+              "text": "Halaman: serialize-pages · 912",
+              "ms": 37360
+            },
+            {
+              "text": "Halaman: serialize-pages · 920",
+              "ms": 37360
+            },
+            {
+              "text": "Halaman: serialize-pages · 928",
+              "ms": 37360
+            },
+            {
+              "text": "Halaman: serialize-pages · 936",
+              "ms": 37360
+            },
+            {
+              "text": "Halaman: serialize-pages · 944",
+              "ms": 37360
+            },
+            {
+              "text": "Halaman: serialize-pages · 952",
+              "ms": 37360
+            },
+            {
+              "text": "Halaman: serialize-pages · 960",
+              "ms": 37452
+            },
+            {
+              "text": "Halaman: serialize-pages · 968",
+              "ms": 37452
+            },
+            {
+              "text": "Halaman: serialize-pages · 976",
+              "ms": 37452
+            },
+            {
+              "text": "Halaman: serialize-pages · 984",
+              "ms": 37452
+            },
+            {
+              "text": "Halaman: serialize-pages · 992",
+              "ms": 37452
+            },
+            {
+              "text": "Halaman: serialize-pages · 1000",
+              "ms": 37452
+            },
+            {
+              "text": "Halaman: inventory",
+              "ms": 37452
+            },
+            {
+              "text": "Halaman: inventory-source-ready · 5902",
+              "ms": 37693
+            },
+            {
+              "text": "Halaman: reopen-pages · 16",
+              "ms": 39267
+            },
+            {
+              "text": "Halaman: reopen-pages · 32",
+              "ms": 39354
+            },
+            {
+              "text": "Halaman: reopen-pages · 48",
+              "ms": 39426
+            },
+            {
+              "text": "Halaman: reopen-pages · 64",
+              "ms": 39523
+            },
+            {
+              "text": "Halaman: reopen-pages · 80",
+              "ms": 39605
+            },
+            {
+              "text": "Halaman: reopen-pages · 96",
+              "ms": 39677
+            },
+            {
+              "text": "Halaman: reopen-pages · 112",
+              "ms": 39759
+            },
+            {
+              "text": "Halaman: reopen-pages · 128",
+              "ms": 39845
+            },
+            {
+              "text": "Halaman: reopen-pages · 144",
+              "ms": 39926
+            },
+            {
+              "text": "Halaman: reopen-pages · 160",
+              "ms": 40004
+            },
+            {
+              "text": "Halaman: reopen-pages · 176",
+              "ms": 40084
+            },
+            {
+              "text": "Halaman: reopen-pages · 192",
+              "ms": 40167
+            },
+            {
+              "text": "Halaman: reopen-pages · 208",
+              "ms": 40255
+            },
+            {
+              "text": "Halaman: reopen-pages · 224",
+              "ms": 40353
+            },
+            {
+              "text": "Halaman: reopen-pages · 240",
+              "ms": 40437
+            },
+            {
+              "text": "Halaman: reopen-pages · 256",
+              "ms": 40526
+            },
+            {
+              "text": "Halaman: reopen-pages · 272",
+              "ms": 40611
+            },
+            {
+              "text": "Halaman: reopen-pages · 288",
+              "ms": 40720
+            },
+            {
+              "text": "Halaman: reopen-pages · 304",
+              "ms": 40806
+            },
+            {
+              "text": "Halaman: reopen-pages · 320",
+              "ms": 40910
+            },
+            {
+              "text": "Halaman: reopen-pages · 336",
+              "ms": 41131
+            },
+            {
+              "text": "Halaman: reopen-pages · 352",
+              "ms": 41257
+            },
+            {
+              "text": "Halaman: reopen-pages · 368",
+              "ms": 41375
+            },
+            {
+              "text": "Halaman: reopen-pages · 384",
+              "ms": 41503
+            },
+            {
+              "text": "Halaman: reopen-pages · 400",
+              "ms": 41639
+            },
+            {
+              "text": "Halaman: reopen-pages · 416",
+              "ms": 41758
+            },
+            {
+              "text": "Halaman: reopen-pages · 432",
+              "ms": 41899
+            },
+            {
+              "text": "Halaman: reopen-pages · 448",
+              "ms": 42024
+            },
+            {
+              "text": "Halaman: reopen-pages · 464",
+              "ms": 42138
+            },
+            {
+              "text": "Halaman: reopen-pages · 480",
+              "ms": 42244
+            },
+            {
+              "text": "Halaman: reopen-pages · 496",
+              "ms": 42358
+            },
+            {
+              "text": "Halaman: reopen-pages · 512",
+              "ms": 42474
+            },
+            {
+              "text": "Halaman: reopen-pages · 528",
+              "ms": 42585
+            },
+            {
+              "text": "Halaman: reopen-pages · 544",
+              "ms": 42700
+            },
+            {
+              "text": "Halaman: reopen-pages · 560",
+              "ms": 42790
+            },
+            {
+              "text": "Halaman: reopen-pages · 576",
+              "ms": 42884
+            },
+            {
+              "text": "Halaman: reopen-pages · 592",
+              "ms": 42993
+            },
+            {
+              "text": "Halaman: reopen-pages · 608",
+              "ms": 43127
+            },
+            {
+              "text": "Halaman: reopen-pages · 624",
+              "ms": 43357
+            },
+            {
+              "text": "Halaman: reopen-pages · 640",
+              "ms": 43471
+            },
+            {
+              "text": "Halaman: reopen-pages · 656",
+              "ms": 43561
+            },
+            {
+              "text": "Halaman: reopen-pages · 672",
+              "ms": 43649
+            },
+            {
+              "text": "Halaman: reopen-pages · 688",
+              "ms": 43735
+            },
+            {
+              "text": "Halaman: reopen-pages · 704",
+              "ms": 43818
+            },
+            {
+              "text": "Halaman: reopen-pages · 720",
+              "ms": 43915
+            },
+            {
+              "text": "Halaman: reopen-pages · 736",
+              "ms": 44015
+            },
+            {
+              "text": "Halaman: reopen-pages · 752",
+              "ms": 44157
+            },
+            {
+              "text": "Halaman: reopen-pages · 768",
+              "ms": 44282
+            },
+            {
+              "text": "Halaman: reopen-pages · 784",
+              "ms": 44413
+            },
+            {
+              "text": "Halaman: reopen-pages · 800",
+              "ms": 44539
+            },
+            {
+              "text": "Halaman: reopen-pages · 816",
+              "ms": 44935
+            },
+            {
+              "text": "Halaman: reopen-pages · 832",
+              "ms": 45067
+            },
+            {
+              "text": "Halaman: reopen-pages · 848",
+              "ms": 45247
+            },
+            {
+              "text": "Halaman: reopen-pages · 864",
+              "ms": 45395
+            },
+            {
+              "text": "Halaman: reopen-pages · 880",
+              "ms": 45538
+            },
+            {
+              "text": "Halaman: reopen-pages · 896",
+              "ms": 45673
+            },
+            {
+              "text": "Halaman: reopen-pages · 912",
+              "ms": 45775
+            },
+            {
+              "text": "Halaman: reopen-pages · 928",
+              "ms": 45884
+            },
+            {
+              "text": "Halaman: reopen-pages · 944",
+              "ms": 46026
+            },
+            {
+              "text": "Halaman: reopen-pages · 960",
+              "ms": 46174
+            },
+            {
+              "text": "Halaman: reopen-pages · 976",
+              "ms": 46304
+            },
+            {
+              "text": "Halaman: reopen-pages · 992",
+              "ms": 46449
+            },
+            {
+              "text": "Halaman: reopen-pages · 1000",
+              "ms": 46524
+            },
+            {
+              "text": "Halaman: inventory-reopen · 1000",
+              "ms": 46599
+            },
+            {
+              "text": "Halaman: inventory-pages · 8",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 16",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 24",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 32",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 40",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 48",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 56",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 64",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 72",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 80",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 88",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 96",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 104",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 112",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 120",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 128",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 136",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 144",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 152",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 160",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 168",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 176",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 184",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 192",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 200",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 208",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 216",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 224",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 232",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 240",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 248",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 256",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 264",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 272",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 280",
+              "ms": 46645
+            },
+            {
+              "text": "Halaman: inventory-pages · 288",
+              "ms": 46691
+            },
+            {
+              "text": "Halaman: inventory-pages · 296",
+              "ms": 46691
+            },
+            {
+              "text": "Halaman: inventory-pages · 304",
+              "ms": 46691
+            },
+            {
+              "text": "Halaman: inventory-pages · 312",
+              "ms": 46691
+            },
+            {
+              "text": "Halaman: inventory-pages · 320",
+              "ms": 46691
+            },
+            {
+              "text": "Halaman: inventory-pages · 328",
+              "ms": 46691
+            },
+            {
+              "text": "Halaman: inventory-pages · 336",
+              "ms": 46691
+            },
+            {
+              "text": "Halaman: inventory-pages · 344",
+              "ms": 46691
+            },
+            {
+              "text": "Halaman: inventory-pages · 352",
+              "ms": 46691
+            },
+            {
+              "text": "Halaman: inventory-pages · 360",
+              "ms": 46691
+            },
+            {
+              "text": "Halaman: inventory-pages · 368",
+              "ms": 46691
+            },
+            {
+              "text": "Halaman: inventory-pages · 376",
+              "ms": 46691
+            },
+            {
+              "text": "Halaman: inventory-pages · 384",
+              "ms": 46691
+            },
+            {
+              "text": "Halaman: inventory-pages · 392",
+              "ms": 46691
+            },
+            {
+              "text": "Halaman: inventory-pages · 400",
+              "ms": 46691
+            },
+            {
+              "text": "Halaman: inventory-pages · 408",
+              "ms": 46691
+            },
+            {
+              "text": "Halaman: inventory-pages · 416",
+              "ms": 46691
+            },
+            {
+              "text": "Halaman: inventory-pages · 424",
+              "ms": 46691
+            },
+            {
+              "text": "Halaman: inventory-pages · 432",
+              "ms": 46691
+            },
+            {
+              "text": "Halaman: inventory-pages · 440",
+              "ms": 46691
+            },
+            {
+              "text": "Halaman: inventory-pages · 448",
+              "ms": 46691
+            },
+            {
+              "text": "Halaman: inventory-pages · 456",
+              "ms": 46691
+            },
+            {
+              "text": "Halaman: inventory-pages · 464",
+              "ms": 46691
+            },
+            {
+              "text": "Halaman: inventory-pages · 472",
+              "ms": 46691
+            },
+            {
+              "text": "Halaman: inventory-pages · 480",
+              "ms": 46691
+            },
+            {
+              "text": "Halaman: inventory-pages · 488",
+              "ms": 46691
+            },
+            {
+              "text": "Halaman: inventory-pages · 496",
+              "ms": 46691
+            },
+            {
+              "text": "Halaman: inventory-pages · 504",
+              "ms": 46691
+            },
+            {
+              "text": "Halaman: inventory-pages · 512",
+              "ms": 46691
+            },
+            {
+              "text": "Halaman: inventory-pages · 520",
+              "ms": 46691
+            },
+            {
+              "text": "Halaman: inventory-pages · 528",
+              "ms": 46691
+            },
+            {
+              "text": "Halaman: inventory-pages · 536",
+              "ms": 46691
+            },
+            {
+              "text": "Halaman: inventory-pages · 544",
+              "ms": 46692
+            },
+            {
+              "text": "Halaman: inventory-pages · 552",
+              "ms": 46692
+            },
+            {
+              "text": "Halaman: inventory-pages · 560",
+              "ms": 46742
+            },
+            {
+              "text": "Halaman: inventory-pages · 568",
+              "ms": 46742
+            },
+            {
+              "text": "Halaman: inventory-pages · 576",
+              "ms": 46742
+            },
+            {
+              "text": "Halaman: inventory-pages · 584",
+              "ms": 46742
+            },
+            {
+              "text": "Halaman: inventory-pages · 592",
+              "ms": 46742
+            },
+            {
+              "text": "Halaman: inventory-pages · 600",
+              "ms": 46742
+            },
+            {
+              "text": "Halaman: inventory-pages · 608",
+              "ms": 46743
+            },
+            {
+              "text": "Halaman: inventory-pages · 616",
+              "ms": 46743
+            },
+            {
+              "text": "Halaman: inventory-pages · 624",
+              "ms": 46743
+            },
+            {
+              "text": "Halaman: inventory-pages · 632",
+              "ms": 46743
+            },
+            {
+              "text": "Halaman: inventory-pages · 640",
+              "ms": 46743
+            },
+            {
+              "text": "Halaman: inventory-pages · 648",
+              "ms": 46743
+            },
+            {
+              "text": "Halaman: inventory-pages · 656",
+              "ms": 46743
+            },
+            {
+              "text": "Halaman: inventory-pages · 664",
+              "ms": 46743
+            },
+            {
+              "text": "Halaman: inventory-pages · 672",
+              "ms": 46743
+            },
+            {
+              "text": "Halaman: inventory-pages · 680",
+              "ms": 46743
+            },
+            {
+              "text": "Halaman: inventory-pages · 688",
+              "ms": 46743
+            },
+            {
+              "text": "Halaman: inventory-pages · 696",
+              "ms": 46743
+            },
+            {
+              "text": "Halaman: inventory-pages · 704",
+              "ms": 46743
+            },
+            {
+              "text": "Halaman: inventory-pages · 712",
+              "ms": 46743
+            },
+            {
+              "text": "Halaman: inventory-pages · 720",
+              "ms": 46744
+            },
+            {
+              "text": "Halaman: inventory-pages · 728",
+              "ms": 46744
+            },
+            {
+              "text": "Halaman: inventory-pages · 736",
+              "ms": 46744
+            },
+            {
+              "text": "Halaman: inventory-pages · 744",
+              "ms": 46744
+            },
+            {
+              "text": "Halaman: inventory-pages · 752",
+              "ms": 46744
+            },
+            {
+              "text": "Halaman: inventory-pages · 760",
+              "ms": 46744
+            },
+            {
+              "text": "Halaman: inventory-pages · 768",
+              "ms": 46744
+            },
+            {
+              "text": "Halaman: inventory-pages · 776",
+              "ms": 46744
+            },
+            {
+              "text": "Halaman: inventory-pages · 784",
+              "ms": 46744
+            },
+            {
+              "text": "Halaman: inventory-pages · 792",
+              "ms": 46744
+            },
+            {
+              "text": "Halaman: inventory-pages · 800",
+              "ms": 46744
+            },
+            {
+              "text": "Halaman: inventory-pages · 808",
+              "ms": 46744
+            },
+            {
+              "text": "Halaman: inventory-pages · 816",
+              "ms": 46744
+            },
+            {
+              "text": "Halaman: inventory-pages · 824",
+              "ms": 46744
+            },
+            {
+              "text": "Halaman: inventory-pages · 832",
+              "ms": 46744
+            },
+            {
+              "text": "Halaman: inventory-pages · 840",
+              "ms": 46744
+            },
+            {
+              "text": "Halaman: inventory-pages · 848",
+              "ms": 46744
+            },
+            {
+              "text": "Halaman: inventory-pages · 856",
+              "ms": 46744
+            },
+            {
+              "text": "Halaman: inventory-pages · 864",
+              "ms": 46744
+            },
+            {
+              "text": "Halaman: inventory-pages · 872",
+              "ms": 46744
+            },
+            {
+              "text": "Halaman: inventory-pages · 880",
+              "ms": 46828
+            },
+            {
+              "text": "Halaman: inventory-pages · 888",
+              "ms": 46828
+            },
+            {
+              "text": "Halaman: inventory-pages · 896",
+              "ms": 46828
+            },
+            {
+              "text": "Halaman: inventory-pages · 904",
+              "ms": 46828
+            },
+            {
+              "text": "Halaman: inventory-pages · 912",
+              "ms": 46828
+            },
+            {
+              "text": "Halaman: inventory-pages · 920",
+              "ms": 46828
+            },
+            {
+              "text": "Halaman: inventory-pages · 928",
+              "ms": 46828
+            },
+            {
+              "text": "Halaman: inventory-pages · 936",
+              "ms": 46828
+            },
+            {
+              "text": "Halaman: inventory-pages · 944",
+              "ms": 46828
+            },
+            {
+              "text": "Halaman: inventory-pages · 952",
+              "ms": 46828
+            },
+            {
+              "text": "Halaman: inventory-pages · 960",
+              "ms": 46828
+            },
+            {
+              "text": "Halaman: inventory-pages · 968",
+              "ms": 46828
+            },
+            {
+              "text": "Halaman: inventory-pages · 976",
+              "ms": 46828
+            },
+            {
+              "text": "Halaman: inventory-pages · 984",
+              "ms": 46828
+            },
+            {
+              "text": "Halaman: inventory-pages · 992",
+              "ms": 46828
+            },
+            {
+              "text": "Halaman: inventory-pages · 1000",
+              "ms": 46828
+            },
+            {
+              "text": "Halaman: geometry",
+              "ms": 46828
+            },
+            {
+              "text": "Halaman: geometry · 32",
+              "ms": 46880
+            },
+            {
+              "text": "Halaman: geometry · 64",
+              "ms": 46880
+            },
+            {
+              "text": "Halaman: geometry · 96",
+              "ms": 46880
+            },
+            {
+              "text": "Halaman: geometry · 128",
+              "ms": 46880
+            },
+            {
+              "text": "Halaman: geometry · 160",
+              "ms": 46880
+            },
+            {
+              "text": "Halaman: geometry · 192",
+              "ms": 46880
+            },
+            {
+              "text": "Halaman: geometry · 224",
+              "ms": 46880
+            },
+            {
+              "text": "Halaman: geometry · 256",
+              "ms": 46944
+            },
+            {
+              "text": "Halaman: geometry · 288",
+              "ms": 46944
+            },
+            {
+              "text": "Halaman: geometry · 320",
+              "ms": 46944
+            },
+            {
+              "text": "Halaman: geometry · 352",
+              "ms": 46944
+            },
+            {
+              "text": "Halaman: geometry · 384",
+              "ms": 46944
+            },
+            {
+              "text": "Halaman: geometry · 416",
+              "ms": 46993
+            },
+            {
+              "text": "Halaman: geometry · 448",
+              "ms": 46993
+            },
+            {
+              "text": "Halaman: geometry · 480",
+              "ms": 46993
+            },
+            {
+              "text": "Halaman: geometry · 512",
+              "ms": 46993
+            },
+            {
+              "text": "Halaman: geometry · 544",
+              "ms": 46993
+            },
+            {
+              "text": "Halaman: geometry · 576",
+              "ms": 46993
+            },
+            {
+              "text": "Halaman: geometry · 608",
+              "ms": 47042
+            },
+            {
+              "text": "Halaman: geometry · 640",
+              "ms": 47042
+            },
+            {
+              "text": "Halaman: geometry · 672",
+              "ms": 47042
+            },
+            {
+              "text": "Halaman: geometry · 704",
+              "ms": 47042
+            },
+            {
+              "text": "Halaman: geometry · 736",
+              "ms": 47042
+            },
+            {
+              "text": "Halaman: geometry · 768",
+              "ms": 47043
+            },
+            {
+              "text": "Halaman: geometry · 800",
+              "ms": 47043
+            },
+            {
+              "text": "Halaman: geometry · 832",
+              "ms": 47089
+            },
+            {
+              "text": "Halaman: geometry · 864",
+              "ms": 47089
+            },
+            {
+              "text": "Halaman: geometry · 896",
+              "ms": 47089
+            },
+            {
+              "text": "Halaman: geometry · 928",
+              "ms": 47089
+            },
+            {
+              "text": "Halaman: geometry · 960",
+              "ms": 47089
+            },
+            {
+              "text": "Halaman: geometry · 992",
+              "ms": 47089
+            },
+            {
+              "text": "Halaman: verified-pages · 1000",
+              "ms": 47089
+            },
+            {
+              "text": "Revisi 1 · 1000 halaman · 2 lintasan",
+              "ms": 47586
+            }
+          ],
+          "firstProgressMs": 618,
+          "maxProgressGapMs": 2098,
+          "maxEventLoopGapMs": {
+            "preview": 1248,
+            "layout": 1009,
+            "pdf": 444,
+            "reedit": 922,
+            "cancel": 1282
+          },
+          "longTasks": {
+            "preview": {
+              "count": 6,
+              "maxMs": 492
+            },
+            "layout": {
+              "count": 123,
+              "maxMs": 370
+            }
+          },
+          "engineMode": "worker",
+          "errors": [],
+          "editedSourceAfterCancelSha256": "dec4310b29604866a0a61ca691e5c690fcc91eac4907666567ac04a3d8c704ff",
+          "cancelPreservedSource": true,
+          "closedProjectHeapAfterGcBytes": 7033216,
+          "heapSamples": [
+            {
+              "tMs": 5,
+              "requestedMs": 0,
+              "bytes": 6508436
+            },
+            {
+              "tMs": 1282,
+              "requestedMs": 206,
+              "bytes": 8388524
+            },
+            {
+              "tMs": 1485,
+              "requestedMs": 1483,
+              "bytes": 14748960
+            },
+            {
+              "tMs": 1688,
+              "requestedMs": 1686,
+              "bytes": 14751848
+            },
+            {
+              "tMs": 1891,
+              "requestedMs": 1889,
+              "bytes": 14754428
+            },
+            {
+              "tMs": 2093,
+              "requestedMs": 2091,
+              "bytes": 14764340
+            },
+            {
+              "tMs": 2295,
+              "requestedMs": 2293,
+              "bytes": 14774716
+            },
+            {
+              "tMs": 2497,
+              "requestedMs": 2495,
+              "bytes": 14777688
+            },
+            {
+              "tMs": 2705,
+              "requestedMs": 2698,
+              "bytes": 14780276
+            },
+            {
+              "tMs": 2971,
+              "requestedMs": 2919,
+              "bytes": 14783636
+            },
+            {
+              "tMs": 3189,
+              "requestedMs": 3176,
+              "bytes": 14785732
+            },
+            {
+              "tMs": 3392,
+              "requestedMs": 3390,
+              "bytes": 14788260
+            },
+            {
+              "tMs": 3601,
+              "requestedMs": 3595,
+              "bytes": 14790824
+            },
+            {
+              "tMs": 3810,
+              "requestedMs": 3804,
+              "bytes": 14793412
+            },
+            {
+              "tMs": 4017,
+              "requestedMs": 4012,
+              "bytes": 14796844
+            },
+            {
+              "tMs": 4226,
+              "requestedMs": 4218,
+              "bytes": 14799372
+            },
+            {
+              "tMs": 4430,
+              "requestedMs": 4426,
+              "bytes": 14810284
+            },
+            {
+              "tMs": 4632,
+              "requestedMs": 4630,
+              "bytes": 14812872
+            },
+            {
+              "tMs": 4837,
+              "requestedMs": 4833,
+              "bytes": 14815376
+            },
+            {
+              "tMs": 5046,
+              "requestedMs": 5038,
+              "bytes": 14817952
+            },
+            {
+              "tMs": 5250,
+              "requestedMs": 5247,
+              "bytes": 14820540
+            },
+            {
+              "tMs": 5472,
+              "requestedMs": 5456,
+              "bytes": 14822852
+            },
+            {
+              "tMs": 5679,
+              "requestedMs": 5676,
+              "bytes": 14825428
+            },
+            {
+              "tMs": 5882,
+              "requestedMs": 5880,
+              "bytes": 14828016
+            },
+            {
+              "tMs": 6084,
+              "requestedMs": 6083,
+              "bytes": 14830532
+            },
+            {
+              "tMs": 6287,
+              "requestedMs": 6284,
+              "bytes": 14833036
+            },
+            {
+              "tMs": 6490,
+              "requestedMs": 6488,
+              "bytes": 14835600
+            },
+            {
+              "tMs": 7082,
+              "requestedMs": 6690,
+              "bytes": 54020672
+            },
+            {
+              "tMs": 7490,
+              "requestedMs": 7283,
+              "bytes": 58925300
+            },
+            {
+              "tMs": 7974,
+              "requestedMs": 7695,
+              "bytes": 66447212
+            },
+            {
+              "tMs": 8194,
+              "requestedMs": 8175,
+              "bytes": 40815916
+            },
+            {
+              "tMs": 8435,
+              "requestedMs": 8395,
+              "bytes": 40851864
+            },
+            {
+              "tMs": 8637,
+              "requestedMs": 8635,
+              "bytes": 40975388
+            },
+            {
+              "tMs": 8861,
+              "requestedMs": 8838,
+              "bytes": 41080316
+            },
+            {
+              "tMs": 9062,
+              "requestedMs": 9061,
+              "bytes": 41088936
+            },
+            {
+              "tMs": 9264,
+              "requestedMs": 9263,
+              "bytes": 41089776
+            },
+            {
+              "tMs": 9466,
+              "requestedMs": 9465,
+              "bytes": 41091836
+            },
+            {
+              "tMs": 9669,
+              "requestedMs": 9667,
+              "bytes": 41092688
+            },
+            {
+              "tMs": 9875,
+              "requestedMs": 9871,
+              "bytes": 41094664
+            },
+            {
+              "tMs": 10077,
+              "requestedMs": 10075,
+              "bytes": 41095504
+            },
+            {
+              "tMs": 10279,
+              "requestedMs": 10277,
+              "bytes": 41096428
+            },
+            {
+              "tMs": 10481,
+              "requestedMs": 10479,
+              "bytes": 41098416
+            },
+            {
+              "tMs": 10683,
+              "requestedMs": 10681,
+              "bytes": 41099340
+            },
+            {
+              "tMs": 10885,
+              "requestedMs": 10883,
+              "bytes": 41101316
+            },
+            {
+              "tMs": 11151,
+              "requestedMs": 11087,
+              "bytes": 63115428
+            },
+            {
+              "tMs": 11436,
+              "requestedMs": 11351,
+              "bytes": 77014892
+            },
+            {
+              "tMs": 11982,
+              "requestedMs": 11636,
+              "bytes": 86436128
+            },
+            {
+              "tMs": 12222,
+              "requestedMs": 12183,
+              "bytes": 96865432
+            },
+            {
+              "tMs": 12431,
+              "requestedMs": 12423,
+              "bytes": 98137772
+            },
+            {
+              "tMs": 12643,
+              "requestedMs": 12632,
+              "bytes": 98923424
+            },
+            {
+              "tMs": 13030,
+              "requestedMs": 12845,
+              "bytes": 99458772
+            },
+            {
+              "tMs": 13246,
+              "requestedMs": 13242,
+              "bytes": 99689872
+            },
+            {
+              "tMs": 13466,
+              "requestedMs": 13447,
+              "bytes": 104246764
+            },
+            {
+              "tMs": 13677,
+              "requestedMs": 13666,
+              "bytes": 73727436
+            },
+            {
+              "tMs": 13890,
+              "requestedMs": 13877,
+              "bytes": 78459588
+            },
+            {
+              "tMs": 14093,
+              "requestedMs": 14090,
+              "bytes": 79148824
+            },
+            {
+              "tMs": 14308,
+              "requestedMs": 14294,
+              "bytes": 79744096
+            },
+            {
+              "tMs": 14522,
+              "requestedMs": 14508,
+              "bytes": 83995116
+            },
+            {
+              "tMs": 14740,
+              "requestedMs": 14722,
+              "bytes": 88287924
+            },
+            {
+              "tMs": 14945,
+              "requestedMs": 14940,
+              "bytes": 88904132
+            },
+            {
+              "tMs": 15351,
+              "requestedMs": 15149,
+              "bytes": 89385112
+            },
+            {
+              "tMs": 15563,
+              "requestedMs": 15552,
+              "bytes": 93507080
+            },
+            {
+              "tMs": 15768,
+              "requestedMs": 15764,
+              "bytes": 93852904
+            },
+            {
+              "tMs": 15997,
+              "requestedMs": 15969,
+              "bytes": 98121308
+            },
+            {
+              "tMs": 16211,
+              "requestedMs": 16197,
+              "bytes": 98793628
+            },
+            {
+              "tMs": 16420,
+              "requestedMs": 16412,
+              "bytes": 99261676
+            },
+            {
+              "tMs": 16627,
+              "requestedMs": 16620,
+              "bytes": 76128424
+            },
+            {
+              "tMs": 16841,
+              "requestedMs": 16828,
+              "bytes": 76813708
+            },
+            {
+              "tMs": 17057,
+              "requestedMs": 17042,
+              "bytes": 81143004
+            },
+            {
+              "tMs": 17260,
+              "requestedMs": 17258,
+              "bytes": 47712460
+            },
+            {
+              "tMs": 17589,
+              "requestedMs": 17466,
+              "bytes": 51707192
+            },
+            {
+              "tMs": 17810,
+              "requestedMs": 17790,
+              "bytes": 52131932
+            },
+            {
+              "tMs": 18018,
+              "requestedMs": 18011,
+              "bytes": 52668220
+            },
+            {
+              "tMs": 18222,
+              "requestedMs": 18219,
+              "bytes": 56968232
+            },
+            {
+              "tMs": 18426,
+              "requestedMs": 18422,
+              "bytes": 57747064
+            },
+            {
+              "tMs": 18636,
+              "requestedMs": 18627,
+              "bytes": 61802808
+            },
+            {
+              "tMs": 18843,
+              "requestedMs": 18836,
+              "bytes": 62514692
+            },
+            {
+              "tMs": 19062,
+              "requestedMs": 19043,
+              "bytes": 66813492
+            },
+            {
+              "tMs": 19267,
+              "requestedMs": 19263,
+              "bytes": 67555900
+            },
+            {
+              "tMs": 19471,
+              "requestedMs": 19467,
+              "bytes": 71855836
+            },
+            {
+              "tMs": 19883,
+              "requestedMs": 19672,
+              "bytes": 72423756
+            },
+            {
+              "tMs": 20089,
+              "requestedMs": 20084,
+              "bytes": 76400236
+            },
+            {
+              "tMs": 20294,
+              "requestedMs": 20290,
+              "bytes": 50341948
+            },
+            {
+              "tMs": 20500,
+              "requestedMs": 20494,
+              "bytes": 54630020
+            },
+            {
+              "tMs": 20704,
+              "requestedMs": 20700,
+              "bytes": 55281792
+            },
+            {
+              "tMs": 20914,
+              "requestedMs": 20905,
+              "bytes": 59586980
+            },
+            {
+              "tMs": 21117,
+              "requestedMs": 21115,
+              "bytes": 60234584
+            },
+            {
+              "tMs": 21326,
+              "requestedMs": 21318,
+              "bytes": 64545000
+            },
+            {
+              "tMs": 21534,
+              "requestedMs": 21526,
+              "bytes": 65272100
+            },
+            {
+              "tMs": 21741,
+              "requestedMs": 21735,
+              "bytes": 69495284
+            },
+            {
+              "tMs": 22167,
+              "requestedMs": 21943,
+              "bytes": 70151140
+            },
+            {
+              "tMs": 22379,
+              "requestedMs": 22368,
+              "bytes": 74403784
+            },
+            {
+              "tMs": 22589,
+              "requestedMs": 22580,
+              "bytes": 75136156
+            },
+            {
+              "tMs": 22817,
+              "requestedMs": 22790,
+              "bytes": 52429608
+            },
+            {
+              "tMs": 23029,
+              "requestedMs": 23018,
+              "bytes": 52785692
+            },
+            {
+              "tMs": 23234,
+              "requestedMs": 23230,
+              "bytes": 56894576
+            },
+            {
+              "tMs": 23439,
+              "requestedMs": 23434,
+              "bytes": 57548880
+            },
+            {
+              "tMs": 23650,
+              "requestedMs": 23640,
+              "bytes": 58214812
+            },
+            {
+              "tMs": 23858,
+              "requestedMs": 23851,
+              "bytes": 62438376
+            },
+            {
+              "tMs": 24082,
+              "requestedMs": 24058,
+              "bytes": 66756960
+            },
+            {
+              "tMs": 24417,
+              "requestedMs": 24293,
+              "bytes": 67064100
+            },
+            {
+              "tMs": 24626,
+              "requestedMs": 24618,
+              "bytes": 67672108
+            },
+            {
+              "tMs": 24851,
+              "requestedMs": 24827,
+              "bytes": 71822988
+            },
+            {
+              "tMs": 25060,
+              "requestedMs": 25052,
+              "bytes": 72384200
+            },
+            {
+              "tMs": 25280,
+              "requestedMs": 25261,
+              "bytes": 76584756
+            },
+            {
+              "tMs": 25484,
+              "requestedMs": 25481,
+              "bytes": 77248056
+            },
+            {
+              "tMs": 25704,
+              "requestedMs": 25685,
+              "bytes": 81507740
+            },
+            {
+              "tMs": 25923,
+              "requestedMs": 25904,
+              "bytes": 55167848
+            },
+            {
+              "tMs": 26134,
+              "requestedMs": 26124,
+              "bytes": 55884352
+            },
+            {
+              "tMs": 26345,
+              "requestedMs": 26335,
+              "bytes": 59954216
+            },
+            {
+              "tMs": 26717,
+              "requestedMs": 26553,
+              "bytes": 60262140
+            },
+            {
+              "tMs": 26931,
+              "requestedMs": 26918,
+              "bytes": 64486372
+            },
+            {
+              "tMs": 27139,
+              "requestedMs": 27131,
+              "bytes": 64973784
+            },
+            {
+              "tMs": 27353,
+              "requestedMs": 27339,
+              "bytes": 65657592
+            },
+            {
+              "tMs": 27570,
+              "requestedMs": 27554,
+              "bytes": 69828784
+            },
+            {
+              "tMs": 27779,
+              "requestedMs": 27770,
+              "bytes": 70548104
+            },
+            {
+              "tMs": 27991,
+              "requestedMs": 27980,
+              "bytes": 74662884
+            },
+            {
+              "tMs": 28197,
+              "requestedMs": 28192,
+              "bytes": 75255216
+            },
+            {
+              "tMs": 28407,
+              "requestedMs": 28397,
+              "bytes": 79391680
+            },
+            {
+              "tMs": 28624,
+              "requestedMs": 28608,
+              "bytes": 79914276
+            },
+            {
+              "tMs": 28837,
+              "requestedMs": 28824,
+              "bytes": 83839380
+            },
+            {
+              "tMs": 29043,
+              "requestedMs": 29037,
+              "bytes": 57734832
+            },
+            {
+              "tMs": 29253,
+              "requestedMs": 29245,
+              "bytes": 58192400
+            },
+            {
+              "tMs": 29456,
+              "requestedMs": 29453,
+              "bytes": 62317372
+            },
+            {
+              "tMs": 29666,
+              "requestedMs": 29656,
+              "bytes": 62950644
+            },
+            {
+              "tMs": 29882,
+              "requestedMs": 29867,
+              "bytes": 67150792
+            },
+            {
+              "tMs": 30091,
+              "requestedMs": 30082,
+              "bytes": 67619928
+            },
+            {
+              "tMs": 30318,
+              "requestedMs": 30292,
+              "bytes": 48014224
+            },
+            {
+              "tMs": 30523,
+              "requestedMs": 30518,
+              "bytes": 52281424
+            },
+            {
+              "tMs": 30737,
+              "requestedMs": 30724,
+              "bytes": 56561720
+            },
+            {
+              "tMs": 31076,
+              "requestedMs": 30938,
+              "bytes": 56943540
+            },
+            {
+              "tMs": 31298,
+              "requestedMs": 31276,
+              "bytes": 57433944
+            },
+            {
+              "tMs": 31511,
+              "requestedMs": 31499,
+              "bytes": 61581772
+            },
+            {
+              "tMs": 31716,
+              "requestedMs": 31711,
+              "bytes": 62399128
+            },
+            {
+              "tMs": 31922,
+              "requestedMs": 31917,
+              "bytes": 66662312
+            },
+            {
+              "tMs": 32129,
+              "requestedMs": 32124,
+              "bytes": 67211764
+            },
+            {
+              "tMs": 32337,
+              "requestedMs": 32330,
+              "bytes": 71288332
+            },
+            {
+              "tMs": 32541,
+              "requestedMs": 32538,
+              "bytes": 72065040
+            },
+            {
+              "tMs": 32749,
+              "requestedMs": 32741,
+              "bytes": 76321124
+            },
+            {
+              "tMs": 32952,
+              "requestedMs": 32950,
+              "bytes": 51054792
+            },
+            {
+              "tMs": 33386,
+              "requestedMs": 33153,
+              "bytes": 55236628
+            },
+            {
+              "tMs": 33599,
+              "requestedMs": 33586,
+              "bytes": 55947420
+            },
+            {
+              "tMs": 33809,
+              "requestedMs": 33800,
+              "bytes": 60170736
+            },
+            {
+              "tMs": 34017,
+              "requestedMs": 34009,
+              "bytes": 60893960
+            },
+            {
+              "tMs": 34218,
+              "requestedMs": 34217,
+              "bytes": 64956228
+            },
+            {
+              "tMs": 34426,
+              "requestedMs": 34419,
+              "bytes": 65741416
+            },
+            {
+              "tMs": 34635,
+              "requestedMs": 34627,
+              "bytes": 69926652
+            },
+            {
+              "tMs": 34837,
+              "requestedMs": 34835,
+              "bytes": 70593180
+            },
+            {
+              "tMs": 35041,
+              "requestedMs": 35038,
+              "bytes": 74867460
+            },
+            {
+              "tMs": 35257,
+              "requestedMs": 35242,
+              "bytes": 75618084
+            },
+            {
+              "tMs": 35577,
+              "requestedMs": 35463,
+              "bytes": 53033604
+            },
+            {
+              "tMs": 35801,
+              "requestedMs": 35777,
+              "bytes": 53741624
+            },
+            {
+              "tMs": 36008,
+              "requestedMs": 36001,
+              "bytes": 57888264
+            },
+            {
+              "tMs": 36221,
+              "requestedMs": 36208,
+              "bytes": 58638984
+            },
+            {
+              "tMs": 36425,
+              "requestedMs": 36421,
+              "bytes": 62892372
+            },
+            {
+              "tMs": 36638,
+              "requestedMs": 36625,
+              "bytes": 63606832
+            },
+            {
+              "tMs": 36870,
+              "requestedMs": 36839,
+              "bytes": 67208876
+            },
+            {
+              "tMs": 37383,
+              "requestedMs": 37071,
+              "bytes": 76100080
+            },
+            {
+              "tMs": 37641,
+              "requestedMs": 37583,
+              "bytes": 76998912
+            },
+            {
+              "tMs": 37855,
+              "requestedMs": 37841,
+              "bytes": 77316568
+            },
+            {
+              "tMs": 38072,
+              "requestedMs": 38055,
+              "bytes": 78205652
+            },
+            {
+              "tMs": 38282,
+              "requestedMs": 38273,
+              "bytes": 78918056
+            },
+            {
+              "tMs": 38533,
+              "requestedMs": 38482,
+              "bytes": 79324188
+            },
+            {
+              "tMs": 38770,
+              "requestedMs": 38734,
+              "bytes": 80362648
+            },
+            {
+              "tMs": 39033,
+              "requestedMs": 38971,
+              "bytes": 81261744
+            },
+            {
+              "tMs": 39298,
+              "requestedMs": 39233,
+              "bytes": 81266808
+            },
+            {
+              "tMs": 39594,
+              "requestedMs": 39498,
+              "bytes": 81273016
+            },
+            {
+              "tMs": 39943,
+              "requestedMs": 39795,
+              "bytes": 47653636
+            },
+            {
+              "tMs": 40193,
+              "requestedMs": 40144,
+              "bytes": 47661708
+            },
+            {
+              "tMs": 40463,
+              "requestedMs": 40394,
+              "bytes": 47669428
+            },
+            {
+              "tMs": 40680,
+              "requestedMs": 40664,
+              "bytes": 47674740
+            },
+            {
+              "tMs": 40926,
+              "requestedMs": 40881,
+              "bytes": 47678548
+            },
+            {
+              "tMs": 41153,
+              "requestedMs": 41127,
+              "bytes": 47685172
+            },
+            {
+              "tMs": 41373,
+              "requestedMs": 41354,
+              "bytes": 47689732
+            },
+            {
+              "tMs": 41595,
+              "requestedMs": 41573,
+              "bytes": 47695424
+            },
+            {
+              "tMs": 41816,
+              "requestedMs": 41795,
+              "bytes": 47700832
+            },
+            {
+              "tMs": 42081,
+              "requestedMs": 42021,
+              "bytes": 47705204
+            },
+            {
+              "tMs": 42335,
+              "requestedMs": 42281,
+              "bytes": 47709708
+            },
+            {
+              "tMs": 42581,
+              "requestedMs": 42536,
+              "bytes": 47715940
+            },
+            {
+              "tMs": 42836,
+              "requestedMs": 42781,
+              "bytes": 47723252
+            },
+            {
+              "tMs": 43144,
+              "requestedMs": 43036,
+              "bytes": 47729508
+            },
+            {
+              "tMs": 43444,
+              "requestedMs": 43345,
+              "bytes": 47734620
+            },
+            {
+              "tMs": 43666,
+              "requestedMs": 43644,
+              "bytes": 47740080
+            },
+            {
+              "tMs": 43879,
+              "requestedMs": 43867,
+              "bytes": 47743440
+            },
+            {
+              "tMs": 44082,
+              "requestedMs": 44080,
+              "bytes": 47747956
+            },
+            {
+              "tMs": 44305,
+              "requestedMs": 44282,
+              "bytes": 47751352
+            },
+            {
+              "tMs": 44557,
+              "requestedMs": 44506,
+              "bytes": 48162464
+            },
+            {
+              "tMs": 44767,
+              "requestedMs": 44756,
+              "bytes": 62843340
+            },
+            {
+              "tMs": 44972,
+              "requestedMs": 44968,
+              "bytes": 70398964
+            },
+            {
+              "tMs": 45299,
+              "requestedMs": 45172,
+              "bytes": 74422592
+            },
+            {
+              "tMs": 45506,
+              "requestedMs": 45499,
+              "bytes": 74641528
+            },
+            {
+              "tMs": 45888,
+              "requestedMs": 45707,
+              "bytes": 90209672
+            },
+            {
+              "tMs": 46686,
+              "requestedMs": 46088,
+              "bytes": 110243388
+            },
+            {
+              "tMs": 47173,
+              "requestedMs": 46887,
+              "bytes": 84748880
+            },
+            {
+              "tMs": 47458,
+              "requestedMs": 47372,
+              "bytes": 84835180
+            },
+            {
+              "tMs": 47718,
+              "requestedMs": 47658,
+              "bytes": 84842396
+            },
+            {
+              "tMs": 47955,
+              "requestedMs": 47920,
+              "bytes": 84874472
+            },
+            {
+              "tMs": 48198,
+              "requestedMs": 48156,
+              "bytes": 84879180
+            },
+            {
+              "tMs": 48450,
+              "requestedMs": 48399,
+              "bytes": 84884748
+            },
+            {
+              "tMs": 48721,
+              "requestedMs": 48650,
+              "bytes": 84891616
+            },
+            {
+              "tMs": 49001,
+              "requestedMs": 48921,
+              "bytes": 84898664
+            },
+            {
+              "tMs": 49330,
+              "requestedMs": 49202,
+              "bytes": 84904044
+            },
+            {
+              "tMs": 49570,
+              "requestedMs": 49530,
+              "bytes": 84909128
+            },
+            {
+              "tMs": 49835,
+              "requestedMs": 49772,
+              "bytes": 84912196
+            },
+            {
+              "tMs": 50095,
+              "requestedMs": 50035,
+              "bytes": 84918152
+            },
+            {
+              "tMs": 50344,
+              "requestedMs": 50295,
+              "bytes": 84922080
+            },
+            {
+              "tMs": 50554,
+              "requestedMs": 50544,
+              "bytes": 84927164
+            },
+            {
+              "tMs": 50781,
+              "requestedMs": 50755,
+              "bytes": 84931104
+            },
+            {
+              "tMs": 50985,
+              "requestedMs": 50981,
+              "bytes": 84936200
+            },
+            {
+              "tMs": 51188,
+              "requestedMs": 51185,
+              "bytes": 84940140
+            },
+            {
+              "tMs": 51553,
+              "requestedMs": 51389,
+              "bytes": 84943220
+            },
+            {
+              "tMs": 51844,
+              "requestedMs": 51756,
+              "bytes": 84950232
+            },
+            {
+              "tMs": 52111,
+              "requestedMs": 52045,
+              "bytes": 84957292
+            },
+            {
+              "tMs": 52353,
+              "requestedMs": 52312,
+              "bytes": 84962140
+            },
+            {
+              "tMs": 52608,
+              "requestedMs": 52554,
+              "bytes": 84966340
+            },
+            {
+              "tMs": 53132,
+              "requestedMs": 52817,
+              "bytes": 84970292
+            },
+            {
+              "tMs": 53442,
+              "requestedMs": 53332,
+              "bytes": 84975364
+            },
+            {
+              "tMs": 53733,
+              "requestedMs": 53643,
+              "bytes": 84980460
+            },
+            {
+              "tMs": 53970,
+              "requestedMs": 53934,
+              "bytes": 84986452
+            },
+            {
+              "tMs": 54227,
+              "requestedMs": 54171,
+              "bytes": 84989508
+            },
+            {
+              "tMs": 54503,
+              "requestedMs": 54427,
+              "bytes": 84994580
+            },
+            {
+              "tMs": 54719,
+              "requestedMs": 54705,
+              "bytes": 84999056
+            },
+            {
+              "tMs": 54939,
+              "requestedMs": 54919,
+              "bytes": 110376640
+            },
+            {
+              "tMs": 55188,
+              "requestedMs": 55140,
+              "bytes": 95610248
+            },
+            {
+              "tMs": 55689,
+              "requestedMs": 55388,
+              "bytes": 96899468
+            },
+            {
+              "tMs": 57276,
+              "requestedMs": 55889,
+              "bytes": 117767296
+            },
+            {
+              "tMs": 58459,
+              "requestedMs": 57586,
+              "bytes": 117776640
+            },
+            {
+              "tMs": 58662,
+              "requestedMs": 58659,
+              "bytes": 117777096
+            },
+            {
+              "tMs": 58865,
+              "requestedMs": 58863,
+              "bytes": 117777504
+            },
+            {
+              "tMs": 59066,
+              "requestedMs": 59065,
+              "bytes": 117777972
+            },
+            {
+              "tMs": 59272,
+              "requestedMs": 59267,
+              "bytes": 117778380
+            },
+            {
+              "tMs": 59475,
+              "requestedMs": 59473,
+              "bytes": 117778848
+            },
+            {
+              "tMs": 59678,
+              "requestedMs": 59676,
+              "bytes": 117779256
+            },
+            {
+              "tMs": 59882,
+              "requestedMs": 59879,
+              "bytes": 117779700
+            },
+            {
+              "tMs": 60087,
+              "requestedMs": 60082,
+              "bytes": 117780120
+            },
+            {
+              "tMs": 60291,
+              "requestedMs": 60288,
+              "bytes": 117780564
+            },
+            {
+              "tMs": 60494,
+              "requestedMs": 60491,
+              "bytes": 117780996
+            },
+            {
+              "tMs": 60731,
+              "requestedMs": 60704,
+              "bytes": 117781488
+            },
+            {
+              "tMs": 60933,
+              "requestedMs": 60931,
+              "bytes": 117781944
+            },
+            {
+              "tMs": 61171,
+              "requestedMs": 61145,
+              "bytes": 117782364
+            },
+            {
+              "tMs": 61375,
+              "requestedMs": 61372,
+              "bytes": 117782796
+            },
+            {
+              "tMs": 61578,
+              "requestedMs": 61575,
+              "bytes": 117783192
+            },
+            {
+              "tMs": 61785,
+              "requestedMs": 61778,
+              "bytes": 117783648
+            },
+            {
+              "tMs": 61990,
+              "requestedMs": 61986,
+              "bytes": 117784092
+            },
+            {
+              "tMs": 62193,
+              "requestedMs": 62191,
+              "bytes": 117784512
+            },
+            {
+              "tMs": 62401,
+              "requestedMs": 62393,
+              "bytes": 117784968
+            },
+            {
+              "tMs": 62603,
+              "requestedMs": 62601,
+              "bytes": 117785388
+            },
+            {
+              "tMs": 62957,
+              "requestedMs": 62808,
+              "bytes": 117785880
+            },
+            {
+              "tMs": 63165,
+              "requestedMs": 63158,
+              "bytes": 117786468
+            },
+            {
+              "tMs": 63367,
+              "requestedMs": 63365,
+              "bytes": 117786888
+            },
+            {
+              "tMs": 63570,
+              "requestedMs": 63567,
+              "bytes": 117787344
+            },
+            {
+              "tMs": 63772,
+              "requestedMs": 63769,
+              "bytes": 117787764
+            },
+            {
+              "tMs": 63976,
+              "requestedMs": 63974,
+              "bytes": 117788220
+            },
+            {
+              "tMs": 64178,
+              "requestedMs": 64177,
+              "bytes": 117788628
+            },
+            {
+              "tMs": 64381,
+              "requestedMs": 64379,
+              "bytes": 117789096
+            },
+            {
+              "tMs": 64583,
+              "requestedMs": 64581,
+              "bytes": 117789504
+            },
+            {
+              "tMs": 64786,
+              "requestedMs": 64784,
+              "bytes": 117789948
+            },
+            {
+              "tMs": 65022,
+              "requestedMs": 64991,
+              "bytes": 117790332
+            },
+            {
+              "tMs": 65513,
+              "requestedMs": 65222,
+              "bytes": 66311628
+            },
+            {
+              "tMs": 65717,
+              "requestedMs": 65714,
+              "bytes": 66312024
+            },
+            {
+              "tMs": 66016,
+              "requestedMs": 65918,
+              "bytes": 66312432
+            },
+            {
+              "tMs": 66218,
+              "requestedMs": 66216,
+              "bytes": 66312876
+            },
+            {
+              "tMs": 66425,
+              "requestedMs": 66421,
+              "bytes": 66313332
+            },
+            {
+              "tMs": 66630,
+              "requestedMs": 66625,
+              "bytes": 66313740
+            },
+            {
+              "tMs": 66832,
+              "requestedMs": 66830,
+              "bytes": 66314172
+            },
+            {
+              "tMs": 67036,
+              "requestedMs": 67032,
+              "bytes": 66314628
+            },
+            {
+              "tMs": 67270,
+              "requestedMs": 67244,
+              "bytes": 66315012
+            },
+            {
+              "tMs": 67477,
+              "requestedMs": 67472,
+              "bytes": 66315468
+            },
+            {
+              "tMs": 67681,
+              "requestedMs": 67679,
+              "bytes": 66315912
+            },
+            {
+              "tMs": 67885,
+              "requestedMs": 67881,
+              "bytes": 66316320
+            },
+            {
+              "tMs": 68091,
+              "requestedMs": 68086,
+              "bytes": 66316764
+            },
+            {
+              "tMs": 68293,
+              "requestedMs": 68292,
+              "bytes": 66317220
+            },
+            {
+              "tMs": 68497,
+              "requestedMs": 68494,
+              "bytes": 66317628
+            },
+            {
+              "tMs": 68701,
+              "requestedMs": 68698,
+              "bytes": 66318084
+            },
+            {
+              "tMs": 68905,
+              "requestedMs": 68902,
+              "bytes": 66318504
+            },
+            {
+              "tMs": 69109,
+              "requestedMs": 69106,
+              "bytes": 66318948
+            },
+            {
+              "tMs": 69311,
+              "requestedMs": 69309,
+              "bytes": 66319356
+            },
+            {
+              "tMs": 69534,
+              "requestedMs": 69518,
+              "bytes": 66319752
+            },
+            {
+              "tMs": 69736,
+              "requestedMs": 69734,
+              "bytes": 66320040
+            },
+            {
+              "tMs": 69939,
+              "requestedMs": 69937,
+              "bytes": 66320484
+            },
+            {
+              "tMs": 70141,
+              "requestedMs": 70140,
+              "bytes": 66320892
+            },
+            {
+              "tMs": 70344,
+              "requestedMs": 70342,
+              "bytes": 66321336
+            },
+            {
+              "tMs": 70546,
+              "requestedMs": 70545,
+              "bytes": 66321792
+            },
+            {
+              "tMs": 70749,
+              "requestedMs": 70747,
+              "bytes": 66322200
+            },
+            {
+              "tMs": 70952,
+              "requestedMs": 70949,
+              "bytes": 66322644
+            },
+            {
+              "tMs": 71159,
+              "requestedMs": 71153,
+              "bytes": 66323052
+            },
+            {
+              "tMs": 71362,
+              "requestedMs": 71360,
+              "bytes": 66323508
+            },
+            {
+              "tMs": 71568,
+              "requestedMs": 71563,
+              "bytes": 66323928
+            },
+            {
+              "tMs": 71770,
+              "requestedMs": 71768,
+              "bytes": 66324384
+            },
+            {
+              "tMs": 71972,
+              "requestedMs": 71970,
+              "bytes": 66324804
+            },
+            {
+              "tMs": 72174,
+              "requestedMs": 72173,
+              "bytes": 66325272
+            },
+            {
+              "tMs": 72378,
+              "requestedMs": 72375,
+              "bytes": 66325680
+            },
+            {
+              "tMs": 72580,
+              "requestedMs": 72578,
+              "bytes": 66326136
+            },
+            {
+              "tMs": 72783,
+              "requestedMs": 72780,
+              "bytes": 66326580
+            },
+            {
+              "tMs": 72986,
+              "requestedMs": 72984,
+              "bytes": 66327000
+            },
+            {
+              "tMs": 73188,
+              "requestedMs": 73186,
+              "bytes": 66327444
+            },
+            {
+              "tMs": 73390,
+              "requestedMs": 73388,
+              "bytes": 66327852
+            },
+            {
+              "tMs": 73613,
+              "requestedMs": 73595,
+              "bytes": 66328308
+            },
+            {
+              "tMs": 73816,
+              "requestedMs": 73814,
+              "bytes": 66328728
+            },
+            {
+              "tMs": 74018,
+              "requestedMs": 74016,
+              "bytes": 66329160
+            },
+            {
+              "tMs": 74229,
+              "requestedMs": 74219,
+              "bytes": 66329512
+            },
+            {
+              "tMs": 74616,
+              "requestedMs": 74429,
+              "bytes": 65711964
+            },
+            {
+              "tMs": 74817,
+              "requestedMs": 74816,
+              "bytes": 65712384
+            },
+            {
+              "tMs": 75020,
+              "requestedMs": 75018,
+              "bytes": 65712840
+            },
+            {
+              "tMs": 75240,
+              "requestedMs": 75226,
+              "bytes": 65713260
+            },
+            {
+              "tMs": 75443,
+              "requestedMs": 75441,
+              "bytes": 65713716
+            },
+            {
+              "tMs": 75645,
+              "requestedMs": 75643,
+              "bytes": 65714184
+            },
+            {
+              "tMs": 75872,
+              "requestedMs": 75852,
+              "bytes": 65714604
+            },
+            {
+              "tMs": 76075,
+              "requestedMs": 76073,
+              "bytes": 65715048
+            },
+            {
+              "tMs": 76279,
+              "requestedMs": 76276,
+              "bytes": 65715492
+            },
+            {
+              "tMs": 76481,
+              "requestedMs": 76479,
+              "bytes": 65715912
+            },
+            {
+              "tMs": 76685,
+              "requestedMs": 76682,
+              "bytes": 65716368
+            },
+            {
+              "tMs": 76887,
+              "requestedMs": 76885,
+              "bytes": 65716776
+            },
+            {
+              "tMs": 77090,
+              "requestedMs": 77088,
+              "bytes": 65717232
+            },
+            {
+              "tMs": 77292,
+              "requestedMs": 77290,
+              "bytes": 65717640
+            },
+            {
+              "tMs": 77495,
+              "requestedMs": 77493,
+              "bytes": 65718084
+            },
+            {
+              "tMs": 77698,
+              "requestedMs": 77695,
+              "bytes": 65718504
+            },
+            {
+              "tMs": 77906,
+              "requestedMs": 77900,
+              "bytes": 65718960
+            },
+            {
+              "tMs": 78108,
+              "requestedMs": 78106,
+              "bytes": 65719416
+            },
+            {
+              "tMs": 78312,
+              "requestedMs": 78308,
+              "bytes": 65719836
+            },
+            {
+              "tMs": 78514,
+              "requestedMs": 78512,
+              "bytes": 65720280
+            },
+            {
+              "tMs": 78717,
+              "requestedMs": 78715,
+              "bytes": 65720700
+            },
+            {
+              "tMs": 78919,
+              "requestedMs": 78918,
+              "bytes": 65721168
+            },
+            {
+              "tMs": 79122,
+              "requestedMs": 79120,
+              "bytes": 65721636
+            },
+            {
+              "tMs": 79324,
+              "requestedMs": 79323,
+              "bytes": 65722068
+            },
+            {
+              "tMs": 79527,
+              "requestedMs": 79525,
+              "bytes": 65722512
+            },
+            {
+              "tMs": 79729,
+              "requestedMs": 79728,
+              "bytes": 65722932
+            },
+            {
+              "tMs": 79932,
+              "requestedMs": 79930,
+              "bytes": 65723376
+            },
+            {
+              "tMs": 80134,
+              "requestedMs": 80132,
+              "bytes": 65723784
+            },
+            {
+              "tMs": 80336,
+              "requestedMs": 80334,
+              "bytes": 65724228
+            },
+            {
+              "tMs": 80539,
+              "requestedMs": 80537,
+              "bytes": 65724648
+            },
+            {
+              "tMs": 80741,
+              "requestedMs": 80739,
+              "bytes": 65725092
+            },
+            {
+              "tMs": 80943,
+              "requestedMs": 80942,
+              "bytes": 65725500
+            },
+            {
+              "tMs": 81146,
+              "requestedMs": 81144,
+              "bytes": 65725968
+            },
+            {
+              "tMs": 81348,
+              "requestedMs": 81346,
+              "bytes": 65726388
+            },
+            {
+              "tMs": 81550,
+              "requestedMs": 81548,
+              "bytes": 65726820
+            },
+            {
+              "tMs": 81754,
+              "requestedMs": 81750,
+              "bytes": 65727228
+            },
+            {
+              "tMs": 81956,
+              "requestedMs": 81954,
+              "bytes": 65727672
+            },
+            {
+              "tMs": 82158,
+              "requestedMs": 82156,
+              "bytes": 65728080
+            },
+            {
+              "tMs": 82360,
+              "requestedMs": 82358,
+              "bytes": 65728524
+            },
+            {
+              "tMs": 82562,
+              "requestedMs": 82561,
+              "bytes": 65728956
+            },
+            {
+              "tMs": 82764,
+              "requestedMs": 82763,
+              "bytes": 65729412
+            },
+            {
+              "tMs": 82966,
+              "requestedMs": 82965,
+              "bytes": 65729844
+            },
+            {
+              "tMs": 83169,
+              "requestedMs": 83167,
+              "bytes": 65730276
+            },
+            {
+              "tMs": 83372,
+              "requestedMs": 83369,
+              "bytes": 65730732
+            },
+            {
+              "tMs": 83574,
+              "requestedMs": 83572,
+              "bytes": 65731152
+            },
+            {
+              "tMs": 83776,
+              "requestedMs": 83774,
+              "bytes": 65731620
+            },
+            {
+              "tMs": 83980,
+              "requestedMs": 83976,
+              "bytes": 65732040
+            },
+            {
+              "tMs": 84182,
+              "requestedMs": 84180,
+              "bytes": 65732484
+            },
+            {
+              "tMs": 84384,
+              "requestedMs": 84382,
+              "bytes": 65732892
+            },
+            {
+              "tMs": 84588,
+              "requestedMs": 84584,
+              "bytes": 65733336
+            },
+            {
+              "tMs": 84790,
+              "requestedMs": 84788,
+              "bytes": 65733780
+            },
+            {
+              "tMs": 85001,
+              "requestedMs": 84991,
+              "bytes": 65734200
+            },
+            {
+              "tMs": 85203,
+              "requestedMs": 85201,
+              "bytes": 65734656
+            },
+            {
+              "tMs": 85406,
+              "requestedMs": 85403,
+              "bytes": 65735064
+            },
+            {
+              "tMs": 85610,
+              "requestedMs": 85608,
+              "bytes": 65735508
+            },
+            {
+              "tMs": 85813,
+              "requestedMs": 85811,
+              "bytes": 65735952
+            },
+            {
+              "tMs": 86015,
+              "requestedMs": 86013,
+              "bytes": 65736384
+            },
+            {
+              "tMs": 86218,
+              "requestedMs": 86216,
+              "bytes": 65736816
+            },
+            {
+              "tMs": 86421,
+              "requestedMs": 86419,
+              "bytes": 65737224
+            },
+            {
+              "tMs": 86626,
+              "requestedMs": 86621,
+              "bytes": 65737680
+            },
+            {
+              "tMs": 86828,
+              "requestedMs": 86826,
+              "bytes": 65738112
+            },
+            {
+              "tMs": 87034,
+              "requestedMs": 87028,
+              "bytes": 65738544
+            },
+            {
+              "tMs": 87237,
+              "requestedMs": 87235,
+              "bytes": 65739000
+            },
+            {
+              "tMs": 87440,
+              "requestedMs": 87438,
+              "bytes": 65739408
+            },
+            {
+              "tMs": 87703,
+              "requestedMs": 87650,
+              "bytes": 65739900
+            },
+            {
+              "tMs": 87907,
+              "requestedMs": 87903,
+              "bytes": 65740368
+            },
+            {
+              "tMs": 88110,
+              "requestedMs": 88108,
+              "bytes": 65740776
+            },
+            {
+              "tMs": 88314,
+              "requestedMs": 88310,
+              "bytes": 65741220
+            },
+            {
+              "tMs": 88517,
+              "requestedMs": 88515,
+              "bytes": 65741676
+            },
+            {
+              "tMs": 88720,
+              "requestedMs": 88717,
+              "bytes": 65742096
+            },
+            {
+              "tMs": 88923,
+              "requestedMs": 88921,
+              "bytes": 65742552
+            },
+            {
+              "tMs": 89125,
+              "requestedMs": 89123,
+              "bytes": 65742984
+            },
+            {
+              "tMs": 89329,
+              "requestedMs": 89325,
+              "bytes": 65743440
+            },
+            {
+              "tMs": 89533,
+              "requestedMs": 89530,
+              "bytes": 65743848
+            },
+            {
+              "tMs": 89735,
+              "requestedMs": 89733,
+              "bytes": 65744292
+            },
+            {
+              "tMs": 89938,
+              "requestedMs": 89936,
+              "bytes": 65744712
+            },
+            {
+              "tMs": 90144,
+              "requestedMs": 90139,
+              "bytes": 65745180
+            },
+            {
+              "tMs": 90347,
+              "requestedMs": 90345,
+              "bytes": 65745612
+            },
+            {
+              "tMs": 90550,
+              "requestedMs": 90548,
+              "bytes": 65746068
+            },
+            {
+              "tMs": 90754,
+              "requestedMs": 90750,
+              "bytes": 65746488
+            },
+            {
+              "tMs": 90959,
+              "requestedMs": 90955,
+              "bytes": 65746944
+            },
+            {
+              "tMs": 91162,
+              "requestedMs": 91159,
+              "bytes": 65747364
+            },
+            {
+              "tMs": 91370,
+              "requestedMs": 91363,
+              "bytes": 65747820
+            },
+            {
+              "tMs": 91572,
+              "requestedMs": 91570,
+              "bytes": 65748276
+            },
+            {
+              "tMs": 91775,
+              "requestedMs": 91773,
+              "bytes": 65748708
+            },
+            {
+              "tMs": 91977,
+              "requestedMs": 91975,
+              "bytes": 65749140
+            },
+            {
+              "tMs": 92180,
+              "requestedMs": 92177,
+              "bytes": 65749560
+            },
+            {
+              "tMs": 92385,
+              "requestedMs": 92382,
+              "bytes": 65750016
+            },
+            {
+              "tMs": 92588,
+              "requestedMs": 92585,
+              "bytes": 65750424
+            },
+            {
+              "tMs": 92790,
+              "requestedMs": 92788,
+              "bytes": 65750880
+            },
+            {
+              "tMs": 92992,
+              "requestedMs": 92991,
+              "bytes": 65751312
+            },
+            {
+              "tMs": 93202,
+              "requestedMs": 93197,
+              "bytes": 65751744
+            },
+            {
+              "tMs": 93404,
+              "requestedMs": 93403,
+              "bytes": 65752152
+            },
+            {
+              "tMs": 93606,
+              "requestedMs": 93605,
+              "bytes": 65752620
+            },
+            {
+              "tMs": 93809,
+              "requestedMs": 93807,
+              "bytes": 65753040
+            },
+            {
+              "tMs": 94011,
+              "requestedMs": 94009,
+              "bytes": 65753496
+            },
+            {
+              "tMs": 94213,
+              "requestedMs": 94211,
+              "bytes": 65753928
+            },
+            {
+              "tMs": 94415,
+              "requestedMs": 94413,
+              "bytes": 65754384
+            },
+            {
+              "tMs": 94617,
+              "requestedMs": 94615,
+              "bytes": 65754780
+            },
+            {
+              "tMs": 94819,
+              "requestedMs": 94817,
+              "bytes": 65755236
+            },
+            {
+              "tMs": 95023,
+              "requestedMs": 95019,
+              "bytes": 65755656
+            },
+            {
+              "tMs": 95228,
+              "requestedMs": 95223,
+              "bytes": 65756124
+            },
+            {
+              "tMs": 95430,
+              "requestedMs": 95428,
+              "bytes": 65756556
+            },
+            {
+              "tMs": 95632,
+              "requestedMs": 95630,
+              "bytes": 65757000
+            },
+            {
+              "tMs": 95862,
+              "requestedMs": 95841,
+              "bytes": 65757420
+            },
+            {
+              "tMs": 96064,
+              "requestedMs": 96063,
+              "bytes": 65757888
+            },
+            {
+              "tMs": 96265,
+              "requestedMs": 96263,
+              "bytes": 65758332
+            },
+            {
+              "tMs": 96467,
+              "requestedMs": 96466,
+              "bytes": 65758752
+            },
+            {
+              "tMs": 96670,
+              "requestedMs": 96668,
+              "bytes": 65759220
+            },
+            {
+              "tMs": 96872,
+              "requestedMs": 96871,
+              "bytes": 65759628
+            },
+            {
+              "tMs": 97074,
+              "requestedMs": 97073,
+              "bytes": 65760072
+            },
+            {
+              "tMs": 97276,
+              "requestedMs": 97274,
+              "bytes": 65760492
+            },
+            {
+              "tMs": 97480,
+              "requestedMs": 97476,
+              "bytes": 65760912
+            },
+            {
+              "tMs": 97731,
+              "requestedMs": 97680,
+              "bytes": 65761464
+            },
+            {
+              "tMs": 98152,
+              "requestedMs": 97934,
+              "bytes": 65761968
+            },
+            {
+              "tMs": 99133,
+              "requestedMs": 98354,
+              "bytes": 80104440
+            },
+            {
+              "tMs": 99334,
+              "requestedMs": 99333,
+              "bytes": 80111716
+            },
+            {
+              "tMs": 99538,
+              "requestedMs": 99535,
+              "bytes": 80113512
+            },
+            {
+              "tMs": 99740,
+              "requestedMs": 99739,
+              "bytes": 80116152
+            },
+            {
+              "tMs": 99984,
+              "requestedMs": 99946,
+              "bytes": 86472256
+            },
+            {
+              "tMs": 100265,
+              "requestedMs": 100193,
+              "bytes": 86473992
+            },
+            {
+              "tMs": 100518,
+              "requestedMs": 100487,
+              "bytes": 86476572
+            },
+            {
+              "tMs": 100726,
+              "requestedMs": 100722,
+              "bytes": 86478356
+            },
+            {
+              "tMs": 100927,
+              "requestedMs": 100926,
+              "bytes": 86480128
+            },
+            {
+              "tMs": 101130,
+              "requestedMs": 101128,
+              "bytes": 86481924
+            },
+            {
+              "tMs": 101335,
+              "requestedMs": 101332,
+              "bytes": 86483708
+            },
+            {
+              "tMs": 101538,
+              "requestedMs": 101535,
+              "bytes": 86486360
+            },
+            {
+              "tMs": 101745,
+              "requestedMs": 101738,
+              "bytes": 86488156
+            },
+            {
+              "tMs": 101947,
+              "requestedMs": 101946,
+              "bytes": 86489940
+            },
+            {
+              "tMs": 102150,
+              "requestedMs": 102148,
+              "bytes": 86491748
+            },
+            {
+              "tMs": 102352,
+              "requestedMs": 102351,
+              "bytes": 86493544
+            },
+            {
+              "tMs": 102554,
+              "requestedMs": 102553,
+              "bytes": 86495340
+            },
+            {
+              "tMs": 102812,
+              "requestedMs": 102760,
+              "bytes": 86497088
+            },
+            {
+              "tMs": 103070,
+              "requestedMs": 103019,
+              "bytes": 86499004
+            },
+            {
+              "tMs": 103274,
+              "requestedMs": 103271,
+              "bytes": 86501608
+            },
+            {
+              "tMs": 103476,
+              "requestedMs": 103474,
+              "bytes": 86503404
+            },
+            {
+              "tMs": 103678,
+              "requestedMs": 103676,
+              "bytes": 86505200
+            },
+            {
+              "tMs": 103880,
+              "requestedMs": 103879,
+              "bytes": 86508064
+            },
+            {
+              "tMs": 104085,
+              "requestedMs": 104081,
+              "bytes": 86509860
+            },
+            {
+              "tMs": 104287,
+              "requestedMs": 104285,
+              "bytes": 86511668
+            },
+            {
+              "tMs": 104489,
+              "requestedMs": 104488,
+              "bytes": 86513440
+            },
+            {
+              "tMs": 104696,
+              "requestedMs": 104692,
+              "bytes": 86515236
+            },
+            {
+              "tMs": 104898,
+              "requestedMs": 104896,
+              "bytes": 86517056
+            },
+            {
+              "tMs": 105102,
+              "requestedMs": 105098,
+              "bytes": 86518840
+            },
+            {
+              "tMs": 105348,
+              "requestedMs": 105311,
+              "bytes": 86520636
+            },
+            {
+              "tMs": 105627,
+              "requestedMs": 105563,
+              "bytes": 86523228
+            },
+            {
+              "tMs": 105832,
+              "requestedMs": 105828,
+              "bytes": 86525048
+            },
+            {
+              "tMs": 106034,
+              "requestedMs": 106033,
+              "bytes": 86526844
+            },
+            {
+              "tMs": 106482,
+              "requestedMs": 106234,
+              "bytes": 96962548
+            },
+            {
+              "tMs": 106729,
+              "requestedMs": 106683,
+              "bytes": 99165468
+            },
+            {
+              "tMs": 106931,
+              "requestedMs": 106929,
+              "bytes": 102916116
+            },
+            {
+              "tMs": 107184,
+              "requestedMs": 107131,
+              "bytes": 103825688
+            },
+            {
+              "tMs": 107389,
+              "requestedMs": 107384,
+              "bytes": 103840216
+            },
+            {
+              "tMs": 108337,
+              "requestedMs": 107589,
+              "bytes": 103859404
+            },
+            {
+              "tMs": 108606,
+              "requestedMs": 108538,
+              "bytes": 103908128
+            },
+            {
+              "tMs": 109367,
+              "requestedMs": 108806,
+              "bytes": 103926964
+            },
+            {
+              "tMs": 109761,
+              "requestedMs": 109568,
+              "bytes": 103932636
+            },
+            {
+              "tMs": 109966,
+              "requestedMs": 109964,
+              "bytes": 103935364
+            },
+            {
+              "tMs": 110169,
+              "requestedMs": 110167,
+              "bytes": 103935784
+            },
+            {
+              "tMs": 111017,
+              "requestedMs": 110379,
+              "bytes": 125753464
+            },
+            {
+              "tMs": 111401,
+              "requestedMs": 111217,
+              "bytes": 137145680
+            },
+            {
+              "tMs": 111655,
+              "requestedMs": 111602,
+              "bytes": 137146832
+            },
+            {
+              "tMs": 111896,
+              "requestedMs": 111855,
+              "bytes": 140775888
+            },
+            {
+              "tMs": 112697,
+              "requestedMs": 112097,
+              "bytes": 145643000
+            },
+            {
+              "tMs": 113978,
+              "requestedMs": 112901,
+              "bytes": 170375752
+            },
+            {
+              "tMs": 114257,
+              "requestedMs": 114179,
+              "bytes": 170671300
+            },
+            {
+              "tMs": 114502,
+              "requestedMs": 114458,
+              "bytes": 170754976
+            },
+            {
+              "tMs": 114801,
+              "requestedMs": 114703,
+              "bytes": 170924820
+            },
+            {
+              "tMs": 115449,
+              "requestedMs": 115001,
+              "bytes": 171182284
+            },
+            {
+              "tMs": 116265,
+              "requestedMs": 115649,
+              "bytes": 29034160
+            },
+            {
+              "tMs": 116566,
+              "requestedMs": 116465,
+              "bytes": 29377272
+            },
+            {
+              "tMs": 117272,
+              "requestedMs": 116767,
+              "bytes": 29654040
+            },
+            {
+              "tMs": 118005,
+              "requestedMs": 117475,
+              "bytes": 29069892
+            },
+            {
+              "tMs": 118272,
+              "requestedMs": 118205,
+              "bytes": 29157944
+            },
+            {
+              "tMs": 118668,
+              "requestedMs": 118473,
+              "bytes": 29413416
+            },
+            {
+              "tMs": 118963,
+              "requestedMs": 118869,
+              "bytes": 29573016
+            },
+            {
+              "tMs": 119719,
+              "requestedMs": 119163,
+              "bytes": 29808468
+            },
+            {
+              "tMs": 119926,
+              "requestedMs": 119919,
+              "bytes": 7623080
+            },
+            {
+              "tMs": 120163,
+              "requestedMs": 120128,
+              "bytes": 11794960
+            }
+          ],
+          "maximumSampledTargetHeapBytes": 171182284,
+          "SLA": {
+            "sourceAfterCancel": true,
+            "preview": true,
+            "reedit": true,
+            "print": true,
+            "firstProgress": true,
+            "progressGap": true,
+            "cancel": true,
+            "responsiveness": false,
+            "observedHeap": true
+          },
+          "physical": {
+            "sections": 590,
+            "rep": 1,
+            "pdfSha256": "16ae58382195601d8e1c31a25524771873deaa7e91a3aec1711292577acbe18d",
+            "pages": 1000,
+            "bytes": 8471391,
+            "fontNames": [
+              "AAAAAA+Inter-Regular",
+              "BAAAAA+Inter-Bold",
+              "CAAAAA+Inter-SemiBold"
+            ],
+            "expectedMarkers": 9440,
+            "observedMarkers": 9440,
+            "expectedCells": 4720,
+            "observedCells": 4720,
+            "expectedParagraphs": 3540,
+            "physicalParagraphs": 3540,
+            "expectedProseSha256": "185d83bb8c650cfb33f52ba1c560eaa623bfb2ee7a9a1d85ebf3e6bf2cb16b06",
+            "physicalProseSha256": "185d83bb8c650cfb33f52ba1c560eaa623bfb2ee7a9a1d85ebf3e6bf2cb16b06",
+            "sentences": 35400,
+            "physicalSentenceStarts": 35400,
+            "physicalSentenceEnds": 35400,
+            "checks": {
+              "pdfDigest": true,
+              "pdfBytes": true,
+              "sourceDigest": true,
+              "physicalPages": true,
+              "orderedMarkers": true,
+              "orderedTableValues": true,
+              "sentenceStartsAndEnds": true,
+              "completeOrderedProse": true,
+              "embeddedFonts": true
+            },
+            "pass": true
+          }
+        }
+      ],
+      "closedProjectHeapDriftBytes": 0,
+      "closedProjectDriftWithinSla": true,
+      "pages": 1000,
+      "reps": 1,
+      "allVerified": true,
+      "failures": [],
+      "summary": {
+        "previewMs": {
+          "n": 1,
+          "median": 8072,
+          "min": 8072,
+          "max": 8072
+        },
+        "workerParseRenderMs": {
+          "n": 1,
+          "median": 2931,
+          "min": 2931,
+          "max": 2931
+        },
+        "workerCharsMs": {
+          "n": 1,
+          "median": 18,
+          "min": 18,
+          "max": 18
+        },
+        "workerIntegrityModelMs": {
+          "n": 1,
+          "median": 2185,
+          "min": 2185,
+          "max": 2185
+        },
+        "workerReferencesMs": {
+          "n": 1,
+          "median": 6,
+          "min": 6,
+          "max": 6
+        },
+        "analyzeWallMs": {
+          "n": 1,
+          "median": 5290,
+          "min": 5290,
+          "max": 5290
+        },
+        "mainFinishMs": {
+          "n": 1,
+          "median": 409,
+          "min": 409,
+          "max": 409
+        },
+        "mainIntegrityMs": {
+          "n": 1,
+          "median": 390,
+          "min": 390,
+          "max": 390
+        },
+        "composeMs": {
+          "n": 1,
+          "median": 498,
+          "min": 498,
+          "max": 498
+        },
+        "layoutWallMs": {
+          "n": 1,
+          "median": 47588,
+          "min": 47588,
+          "max": 47588
+        },
+        "paginatePassesMs": {
+          "n": 1,
+          "median": 26628,
+          "min": 26628,
+          "max": 26628
+        },
+        "contentVerifyMs": {
+          "n": 1,
+          "median": 9798,
+          "min": 9798,
+          "max": 9798
+        },
+        "flattenMs": {
+          "n": 1,
+          "median": 516,
+          "min": 516,
+          "max": 516
+        },
+        "printReadyMs": {
+          "n": 1,
+          "median": 55660,
+          "min": 55660,
+          "max": 55660
+        },
+        "pdfExportMs": {
+          "n": 1,
+          "median": 40726,
+          "min": 40726,
+          "max": 40726
+        },
+        "pdfBytes": {
+          "n": 1,
+          "median": 8471391,
+          "min": 8471391,
+          "max": 8471391
+        },
+        "reeditPreviewMs": {
+          "n": 1,
+          "median": 8789,
+          "min": 8789,
+          "max": 8789
+        },
+        "maximumSampledTargetHeapBytes": {
+          "n": 1,
+          "median": 171182284,
+          "min": 171182284,
+          "max": 171182284
+        },
+        "heapAfterGcBytes": {
+          "n": 1,
+          "median": 29034160,
+          "min": 29034160,
+          "max": 29034160
+        },
+        "closedProjectHeapAfterGcBytes": {
+          "n": 1,
+          "median": 7033216,
+          "min": 7033216,
+          "max": 7033216
+        },
+        "maxEventLoopGapMs": {
+          "preview": {
+            "n": 1,
+            "median": 1248,
+            "min": 1248,
+            "max": 1248
+          },
+          "layout": {
+            "n": 1,
+            "median": 1009,
+            "min": 1009,
+            "max": 1009
+          },
+          "reedit": {
+            "n": 1,
+            "median": 922,
+            "min": 922,
+            "max": 922
+          }
+        },
+        "longTaskMaxMs": {
+          "preview": {
+            "n": 1,
+            "median": 492,
+            "min": 492,
+            "max": 492
+          },
+          "layout": {
+            "n": 1,
+            "median": 370,
+            "min": 370,
+            "max": 370
+          }
+        }
+      },
+      "cancel": {
+        "ms": 1715,
+        "outcome": "Proses dibatalkan. Sumber dan pengaturan tetap utuh.Coba lagi",
+        "sessionLeft": null
+      }
+    }
+  ],
+  "status": "FAIL",
+  "started": "2026-11-29T18:04:32.594Z",
+  "after": {
+    "candidate": {
+      "candidateSha256": "82f3112c37af51895d143d2906f697b7e2d44a1d696af61edfcfd2813b3bf70a",
+      "distTreeSha256": "a5a1b51743ed74706d0837749be4d81b94629c36d09a5dbb32076eba3064f54f",
+      "manifestSha256": "0ee42abf8ebc3f8582196263f6091cb2506a967e5c3819167893eb77c6295e93",
+      "version": "3.0.0-rc.14"
+    },
+    "qa": {
+      "candidateSha256": "82f3112c37af51895d143d2906f697b7e2d44a1d696af61edfcfd2813b3bf70a",
+      "distTreeSha256": "9575331701a3476f34da7d491e1995f970ed21dd22e8c4536357ada0cf20aeb5",
+      "manifestSha256": "f2af80d7602aac52cdb0c3650664647792e60491be1e622fb7e664af149b4f90",
+      "version": "3.0.0-rc.14"
+    },
+    "protocol": "abbe39f8b456fc9d2b8f95e16f08062e38864bae6e507ac20b1ba78be01b737e"
+  },
+  "tool": "tests/e2e/perf-matrix.mjs",
+  "candidateSha256": "82f3112c37af51895d143d2906f697b7e2d44a1d696af61edfcfd2813b3bf70a",
+  "distQaTreeSha256": "9575331701a3476f34da7d491e1995f970ed21dd22e8c4536357ada0cf20aeb5",
+  "at": "2026-11-29T18:06:34.593Z",
+  "browser": "Chrome headless (lihat evidence/toolchain.txt)",
+  "env": "Kontainer Linux, CPU bersama; bukan perangkat referensi. Angka untuk perbandingan relatif antar-kandidat.",
+  "baselineRc1": {
+    "sections": 115,
+    "pages": 196,
+    "layoutWallMs": 9256,
+    "previewMs": 2942,
+    "mainThreadLongestTaskMs": 888,
+    "source": "evidence RC1 stress-115.json + profil awal sesi ini"
+  },
+  "physicalOracle": {
+    "engine": "PyMuPDF",
+    "version": "1.26.6",
+    "negativeControls": {
+      "alteredSection": true,
+      "alteredSignedCell": true,
+      "alteredInternalWord": true,
+      "incorrectPageCount": true
+    },
+    "timing": "Every PDF reopened after browser collection. Editor recovery checks the exact new revision held after cancellation."
+  }
+}

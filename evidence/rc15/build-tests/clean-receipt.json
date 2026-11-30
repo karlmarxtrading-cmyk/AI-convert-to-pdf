@@ -1,0 +1,20 @@
+{
+  "archive": "PAPERFORMA_RC15_QUALIFICATION_89e198c8a028ba4f.zip",
+  "zipBytes": 414144534,
+  "zipSha256": "6aeec8f0942e89a4899f0b00aab0de5abef691b50addf1f506564a5d2caa5702",
+  "verifiedChecksums": 8440,
+  "identicalDistFiles": 186,
+  "build": {
+    "app": "paperforma",
+    "version": "3.0.0-rc.15",
+    "profile": "production",
+    "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+    "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+    "node": "v24.22.3",
+    "engines": {
+      "node": "24.22.3",
+      "npm": ">=11.6.0 <12"
+    }
+  },
+  "status": "PASS"
+}

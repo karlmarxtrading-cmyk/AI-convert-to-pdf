@@ -1,0 +1,23 @@
+PASS {
+  productionIdentity: true,
+  installationComplete: true,
+  originStopped: true,
+  freshInstalledProcess: true,
+  parallelHasParallelCapableDevice: true,
+  parallelExactSource: true,
+  parallelDeliveredIndependentContent: true,
+  nestedSourceModelFromRealWorker: true,
+  sourceModelMatchesIndependentFixture: true,
+  offlineStandaloneExport: true,
+  serialHasParallelCapableDevice: true,
+  serialExactSource: true,
+  serialDeliveredIndependentContent: true,
+  realSerialFallback: true,
+  equivalentOutputs: true,
+  nestedNetworkTargetObserved: true,
+  offlineStaticResponse: true,
+  networkAllowlist: true,
+  observedDocumentTargets: true,
+  noProjectEgress: true,
+  unchangedBuild: true
+}

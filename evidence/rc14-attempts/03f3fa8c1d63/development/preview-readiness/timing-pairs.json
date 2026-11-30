@@ -1,0 +1,301 @@
+{
+  "schema": "development-original-trig-pairs/1",
+  "environment": {
+    "node": "v24.22.3",
+    "nodeExecutableSha256": "acbe4b8d9153b841ed0697cbfc4f93e767386620edb745ab9358306c0a6f31aa",
+    "browserExecutableSha256": "cda5016f3e446906cb5d109602e63659aa8ab0e8f3fc48723cb134e0986d340e",
+    "os": [
+      "linux",
+      "6.18.57",
+      "x64"
+    ],
+    "cpus": 2,
+    "model": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "memoryBytes": 10451423232,
+    "initialLoad": {
+      "loadavg": [
+        3.33,
+        2.83,
+        2.43
+      ],
+      "at": "2026-11-29T20:50:09.914Z"
+    },
+    "affinity": "0-1",
+    "browser": "HeadlessChrome/156.0.8078.108"
+  },
+  "runs": [
+    {
+      "label": "previous",
+      "task": "trig",
+      "round": 0,
+      "times": {
+        "emptyReadyMs": 590.3999999985099,
+        "previewMs": 1198.9000000022352,
+        "htmlExportMs": 332.19999999925494,
+        "pageReadyMs": 6818.199999999255
+      },
+      "observations": {
+        "htmlBytes": 906847,
+        "pagination": "Revision 1 · 15 pages · 4 passes",
+        "pages": 15
+      },
+      "inputSha256": "1f4b9345ef5a092c40e66290821f110cee2656a093a889c0f51800bdd54bb16f",
+      "oracle": {
+        "pass": true,
+        "digest": "77ffbfb4e833b7d24b660394ad62767ffd0ed1ebd41f029480eac60dd4270f39",
+        "projection": {
+          "preview": {
+            "math": "18e95cfc86746f088967c37ad7172a09b448fd0fc367220711d6006294ec87a3",
+            "body": "ed1721e62662e7188b64af50778bd1f8b4f76c2e2368e830975a5afc096c9040"
+          },
+          "html": {
+            "math": "18e95cfc86746f088967c37ad7172a09b448fd0fc367220711d6006294ec87a3",
+            "body": "ed1721e62662e7188b64af50778bd1f8b4f76c2e2368e830975a5afc096c9040",
+            "css": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+            "fonts": "598769e024bb93a78eb9f31d4b070924d6bdd72878157ff249a6eeb8a75ceaac"
+          },
+          "print": "18e95cfc86746f088967c37ad7172a09b448fd0fc367220711d6006294ec87a3"
+        }
+      }
+    },
+    {
+      "label": "fixed",
+      "task": "trig",
+      "round": 1,
+      "times": {
+        "emptyReadyMs": 1101.699999999255,
+        "previewMs": 1694.199999999255,
+        "htmlExportMs": 828.6999999992549,
+        "pageReadyMs": 7719.500000003725
+      },
+      "observations": {
+        "htmlBytes": 906847,
+        "pagination": "Revision 1 · 15 pages · 4 passes",
+        "pages": 15
+      },
+      "inputSha256": "1f4b9345ef5a092c40e66290821f110cee2656a093a889c0f51800bdd54bb16f",
+      "oracle": {
+        "pass": true,
+        "digest": "77ffbfb4e833b7d24b660394ad62767ffd0ed1ebd41f029480eac60dd4270f39",
+        "projection": {
+          "preview": {
+            "math": "18e95cfc86746f088967c37ad7172a09b448fd0fc367220711d6006294ec87a3",
+            "body": "ed1721e62662e7188b64af50778bd1f8b4f76c2e2368e830975a5afc096c9040"
+          },
+          "html": {
+            "math": "18e95cfc86746f088967c37ad7172a09b448fd0fc367220711d6006294ec87a3",
+            "body": "ed1721e62662e7188b64af50778bd1f8b4f76c2e2368e830975a5afc096c9040",
+            "css": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+            "fonts": "598769e024bb93a78eb9f31d4b070924d6bdd72878157ff249a6eeb8a75ceaac"
+          },
+          "print": "18e95cfc86746f088967c37ad7172a09b448fd0fc367220711d6006294ec87a3"
+        }
+      }
+    },
+    {
+      "label": "fixed",
+      "task": "trig",
+      "round": 2,
+      "times": {
+        "emptyReadyMs": 299.79999999701977,
+        "previewMs": 921.2999999970198,
+        "htmlExportMs": 358.90000000596046,
+        "pageReadyMs": 5267.19999999553
+      },
+      "observations": {
+        "htmlBytes": 906847,
+        "pagination": "Revision 1 · 15 pages · 4 passes",
+        "pages": 15
+      },
+      "inputSha256": "1f4b9345ef5a092c40e66290821f110cee2656a093a889c0f51800bdd54bb16f",
+      "oracle": {
+        "pass": true,
+        "digest": "77ffbfb4e833b7d24b660394ad62767ffd0ed1ebd41f029480eac60dd4270f39",
+        "projection": {
+          "preview": {
+            "math": "18e95cfc86746f088967c37ad7172a09b448fd0fc367220711d6006294ec87a3",
+            "body": "ed1721e62662e7188b64af50778bd1f8b4f76c2e2368e830975a5afc096c9040"
+          },
+          "html": {
+            "math": "18e95cfc86746f088967c37ad7172a09b448fd0fc367220711d6006294ec87a3",
+            "body": "ed1721e62662e7188b64af50778bd1f8b4f76c2e2368e830975a5afc096c9040",
+            "css": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+            "fonts": "598769e024bb93a78eb9f31d4b070924d6bdd72878157ff249a6eeb8a75ceaac"
+          },
+          "print": "18e95cfc86746f088967c37ad7172a09b448fd0fc367220711d6006294ec87a3"
+        }
+      }
+    },
+    {
+      "label": "previous",
+      "task": "trig",
+      "round": 3,
+      "times": {
+        "emptyReadyMs": 493.79999999701977,
+        "previewMs": 1021.5,
+        "htmlExportMs": 322.30000000447035,
+        "pageReadyMs": 4950.29999999702
+      },
+      "observations": {
+        "htmlBytes": 906847,
+        "pagination": "Revision 1 · 15 pages · 4 passes",
+        "pages": 15
+      },
+      "inputSha256": "1f4b9345ef5a092c40e66290821f110cee2656a093a889c0f51800bdd54bb16f",
+      "oracle": {
+        "pass": true,
+        "digest": "77ffbfb4e833b7d24b660394ad62767ffd0ed1ebd41f029480eac60dd4270f39",
+        "projection": {
+          "preview": {
+            "math": "18e95cfc86746f088967c37ad7172a09b448fd0fc367220711d6006294ec87a3",
+            "body": "ed1721e62662e7188b64af50778bd1f8b4f76c2e2368e830975a5afc096c9040"
+          },
+          "html": {
+            "math": "18e95cfc86746f088967c37ad7172a09b448fd0fc367220711d6006294ec87a3",
+            "body": "ed1721e62662e7188b64af50778bd1f8b4f76c2e2368e830975a5afc096c9040",
+            "css": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+            "fonts": "598769e024bb93a78eb9f31d4b070924d6bdd72878157ff249a6eeb8a75ceaac"
+          },
+          "print": "18e95cfc86746f088967c37ad7172a09b448fd0fc367220711d6006294ec87a3"
+        }
+      }
+    },
+    {
+      "label": "fixed",
+      "task": "trig",
+      "round": 4,
+      "times": {
+        "emptyReadyMs": 306.8999999985099,
+        "previewMs": 940.2999999970198,
+        "htmlExportMs": 268.6000000014901,
+        "pageReadyMs": 5166.9000000059605
+      },
+      "observations": {
+        "htmlBytes": 906847,
+        "pagination": "Revision 1 · 15 pages · 4 passes",
+        "pages": 15
+      },
+      "inputSha256": "1f4b9345ef5a092c40e66290821f110cee2656a093a889c0f51800bdd54bb16f",
+      "oracle": {
+        "pass": true,
+        "digest": "77ffbfb4e833b7d24b660394ad62767ffd0ed1ebd41f029480eac60dd4270f39",
+        "projection": {
+          "preview": {
+            "math": "18e95cfc86746f088967c37ad7172a09b448fd0fc367220711d6006294ec87a3",
+            "body": "ed1721e62662e7188b64af50778bd1f8b4f76c2e2368e830975a5afc096c9040"
+          },
+          "html": {
+            "math": "18e95cfc86746f088967c37ad7172a09b448fd0fc367220711d6006294ec87a3",
+            "body": "ed1721e62662e7188b64af50778bd1f8b4f76c2e2368e830975a5afc096c9040",
+            "css": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+            "fonts": "598769e024bb93a78eb9f31d4b070924d6bdd72878157ff249a6eeb8a75ceaac"
+          },
+          "print": "18e95cfc86746f088967c37ad7172a09b448fd0fc367220711d6006294ec87a3"
+        }
+      }
+    },
+    {
+      "label": "previous",
+      "task": "trig",
+      "round": 5,
+      "times": {
+        "emptyReadyMs": 284.19999999552965,
+        "previewMs": 946,
+        "htmlExportMs": 312.19999999552965,
+        "pageReadyMs": 4968.80000000447
+      },
+      "observations": {
+        "htmlBytes": 906847,
+        "pagination": "Revision 1 · 15 pages · 4 passes",
+        "pages": 15
+      },
+      "inputSha256": "1f4b9345ef5a092c40e66290821f110cee2656a093a889c0f51800bdd54bb16f",
+      "oracle": {
+        "pass": true,
+        "digest": "77ffbfb4e833b7d24b660394ad62767ffd0ed1ebd41f029480eac60dd4270f39",
+        "projection": {
+          "preview": {
+            "math": "18e95cfc86746f088967c37ad7172a09b448fd0fc367220711d6006294ec87a3",
+            "body": "ed1721e62662e7188b64af50778bd1f8b4f76c2e2368e830975a5afc096c9040"
+          },
+          "html": {
+            "math": "18e95cfc86746f088967c37ad7172a09b448fd0fc367220711d6006294ec87a3",
+            "body": "ed1721e62662e7188b64af50778bd1f8b4f76c2e2368e830975a5afc096c9040",
+            "css": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+            "fonts": "598769e024bb93a78eb9f31d4b070924d6bdd72878157ff249a6eeb8a75ceaac"
+          },
+          "print": "18e95cfc86746f088967c37ad7172a09b448fd0fc367220711d6006294ec87a3"
+        }
+      }
+    },
+    {
+      "label": "previous",
+      "task": "trig",
+      "round": 6,
+      "times": {
+        "emptyReadyMs": 245.10000000149012,
+        "previewMs": 894,
+        "htmlExportMs": 298.5,
+        "pageReadyMs": 5059.80000000447
+      },
+      "observations": {
+        "htmlBytes": 906847,
+        "pagination": "Revision 1 · 15 pages · 4 passes",
+        "pages": 15
+      },
+      "inputSha256": "1f4b9345ef5a092c40e66290821f110cee2656a093a889c0f51800bdd54bb16f",
+      "oracle": {
+        "pass": true,
+        "digest": "77ffbfb4e833b7d24b660394ad62767ffd0ed1ebd41f029480eac60dd4270f39",
+        "projection": {
+          "preview": {
+            "math": "18e95cfc86746f088967c37ad7172a09b448fd0fc367220711d6006294ec87a3",
+            "body": "ed1721e62662e7188b64af50778bd1f8b4f76c2e2368e830975a5afc096c9040"
+          },
+          "html": {
+            "math": "18e95cfc86746f088967c37ad7172a09b448fd0fc367220711d6006294ec87a3",
+            "body": "ed1721e62662e7188b64af50778bd1f8b4f76c2e2368e830975a5afc096c9040",
+            "css": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+            "fonts": "598769e024bb93a78eb9f31d4b070924d6bdd72878157ff249a6eeb8a75ceaac"
+          },
+          "print": "18e95cfc86746f088967c37ad7172a09b448fd0fc367220711d6006294ec87a3"
+        }
+      }
+    },
+    {
+      "label": "fixed",
+      "task": "trig",
+      "round": 7,
+      "times": {
+        "emptyReadyMs": 522.5,
+        "previewMs": 903.2000000029802,
+        "htmlExportMs": 268.5,
+        "pageReadyMs": 5442.20000000298
+      },
+      "observations": {
+        "htmlBytes": 906847,
+        "pagination": "Revision 1 · 15 pages · 4 passes",
+        "pages": 15
+      },
+      "inputSha256": "1f4b9345ef5a092c40e66290821f110cee2656a093a889c0f51800bdd54bb16f",
+      "oracle": {
+        "pass": true,
+        "digest": "77ffbfb4e833b7d24b660394ad62767ffd0ed1ebd41f029480eac60dd4270f39",
+        "projection": {
+          "preview": {
+            "math": "18e95cfc86746f088967c37ad7172a09b448fd0fc367220711d6006294ec87a3",
+            "body": "ed1721e62662e7188b64af50778bd1f8b4f76c2e2368e830975a5afc096c9040"
+          },
+          "html": {
+            "math": "18e95cfc86746f088967c37ad7172a09b448fd0fc367220711d6006294ec87a3",
+            "body": "ed1721e62662e7188b64af50778bd1f8b4f76c2e2368e830975a5afc096c9040",
+            "css": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+            "fonts": "598769e024bb93a78eb9f31d4b070924d6bdd72878157ff249a6eeb8a75ceaac"
+          },
+          "print": "18e95cfc86746f088967c37ad7172a09b448fd0fc367220711d6006294ec87a3"
+        }
+      }
+    }
+  ],
+  "status": "DIAGNOSTIC_COMPLETE"
+}

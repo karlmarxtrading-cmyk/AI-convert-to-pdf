@@ -1,0 +1,3 @@
+AssertionError [ERR_ASSERTION]: editStart: {"sha256":"efe4f12d8a14b74a9da17ce5117907fbc65d7c024fff3362fd90e5b0ced7bdff","chars":2852754,"start":2,"end":2,"expectedSha256":"e6a2466b54f49956e21ac0bdb99eca5dcef7f86210dcf0c72505ae3b34c2ea19"}
+    at verify (file:///workspace/scratch/a43bde8b2f56/rc15/candidate/tests/local15/native-large-input.mjs:31:10)
+    at file:///workspace/scratch/a43bde8b2f56/rc15/candidate/tests/local15/native-large-input.mjs:158:3

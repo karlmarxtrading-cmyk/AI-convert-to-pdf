@@ -1,0 +1,74 @@
+[
+  {
+    "job": "offline",
+    "command": [
+      "node",
+      "tests/offline/run.mjs"
+    ],
+    "runId": "d3714e2d-2ec0-4892-aa95-63ec203b0d08",
+    "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+    "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+    "started": "2026-11-30T07:31:27.578469+00:00",
+    "finished": "2026-11-30T07:32:23.407552+00:00",
+    "elapsedMs": 55829,
+    "exitCode": 0,
+    "status": "PASS",
+    "resultSha256": "4c2ec3a0223913e386c89138c3510b32654a3b112f5545af89a2e00065f98d41",
+    "output": "evidence/local15/offline/results.json",
+    "assetA": null
+  },
+  {
+    "job": "offline-large",
+    "command": [
+      "node",
+      "tests/offline/large-worker.mjs"
+    ],
+    "runId": "d3714e2d-2ec0-4892-aa95-63ec203b0d08",
+    "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+    "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+    "started": "2026-11-30T07:32:23.408278+00:00",
+    "finished": "2026-11-30T07:32:37.344211+00:00",
+    "elapsedMs": 13936,
+    "exitCode": 0,
+    "status": "PASS",
+    "resultSha256": "3a708826a62864803f0479cbdbaaef3a195aaedc56feaf52ce2dc4fe52bf8b05",
+    "output": "evidence/local15/offline-large/results.json",
+    "assetA": null
+  },
+  {
+    "job": "mixed-recovery",
+    "command": [
+      "node",
+      "tests/offline/mixed-recovery.mjs"
+    ],
+    "runId": "d3714e2d-2ec0-4892-aa95-63ec203b0d08",
+    "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+    "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+    "started": "2026-11-30T07:32:37.348024+00:00",
+    "finished": "2026-11-30T07:33:39.024265+00:00",
+    "elapsedMs": 61676,
+    "exitCode": 0,
+    "status": "PASS",
+    "resultSha256": "0aac0171fd8ec297babb13c8c3c13dad59de551b2c56f1eea3741d537ea2e097",
+    "output": "evidence/local15/mixed-recovery/results.json",
+    "assetA": "RC14 archive a4a879ad7302679682b10686d1d00bdcabfe11bffc4bc5743c4adbff701df20f"
+  },
+  {
+    "job": "primary-fallback",
+    "command": [
+      "node",
+      "tests/offline/primary-fallback.mjs"
+    ],
+    "runId": "d3714e2d-2ec0-4892-aa95-63ec203b0d08",
+    "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+    "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+    "started": "2026-11-30T07:33:49.029085+00:00",
+    "finished": "2026-11-30T07:34:00.324511+00:00",
+    "elapsedMs": 11295,
+    "exitCode": 0,
+    "status": "PASS",
+    "resultSha256": "56477fd92a816cc36c87c02628c2b1a668d5d224569e9b334ff927e9c558d142",
+    "output": "evidence/local15/primary-fallback/results.json",
+    "assetA": null
+  }
+]

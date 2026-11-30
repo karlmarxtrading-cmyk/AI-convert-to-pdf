@@ -1,0 +1,22 @@
+{
+  "scheduledStartUtc": "2026-11-29T12:28:02Z",
+  "policy": "Separate repeat with the other release agents asked to pause bulk PDF, benchmark and capacity runs. Default processor scheduling, same package/browser/budgets. No claim of exclusive physical hardware. First attempts kept separately.",
+  "affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "startLoad": [
+    2.458984375,
+    5.86669921875,
+    4.2236328125
+  ],
+  "activeExternalGates": [],
+  "browser": "HeadlessChrome/156.0.8078.108"
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "ID": "PERF14-01",
+    "Prioritas": "P1",
+    "Temuan": "Jeda preview 1.000 halaman melampaui 1.000 ms pada tiga repetisi",
+    "Jenis": "KEGAGALAN_RUNTIME_TERKONFIRMASI",
+    "Status_RC14": "TERBUKA",
+    "Status_RC15": "PASS",
+    "Bukti": "evidence/rc15/performance/capacity-extended.json",
+    "Keterangan": "Periksa semua lima repetisi 590 bagian beserta setiap ambang."
+  },
+  {
+    "ID": "R14-REL-01",
+    "Prioritas": "P1",
+    "Temuan": "Verifier LOC-07 dapat memberi PASS dari ringkasan yang bertentangan dengan raw",
+    "Jenis": "CACAT_KONTROL_RILIS_TERKONFIRMASI",
+    "Status_RC14": "TERBUKA",
+    "Status_RC15": "PASS",
+    "Bukti": "evidence/local15/verifier-controls/results.json",
+    "Keterangan": "Kontrol audit RC14 dan suite regresi verifier. Perubahan ringkasan tunggal pada RC14 asli menghasilkan PASS LOC-07 sebelum perbaikan."
+  },
+  {
+    "ID": "R14-REL-OBS-01",
+    "Prioritas": "P1",
+    "Temuan": "Bukti native dan deployment wajib belum lengkap",
+    "Jenis": "BLOCKER_KUALIFIKASI_DIKETAHUI",
+    "Status_RC14": "BLOCKED",
+    "Status_RC15": "BLOCKED",
+    "Bukti": "evidence/rc15/external-forms/",
+    "Keterangan": "Bukti Windows dan penerapan Pages memerlukan perangkat, target serta otorisasi sesuai gerbang."
+  },
+  {
+    "ID": "LS-01",
+    "Prioritas": "P2",
+    "Temuan": "Repair cache A ketika host tetap B belum teruji lengkap",
+    "Jenis": "GAP_VALIDASI",
+    "Status_RC14": "RISIKO_RUNTIME_BELUM_DIREPRODUKSI",
+    "Status_RC15": "PASS",
+    "Bukti": "evidence/local15/mixed-recovery/results.json",
+    "Keterangan": "Perubahan origin yang melayani B selama sesi A, pemeriksaan indeks dan entry produksi, kemudian recovery dan proyek."
+  },
+  {
+    "ID": "PERF14-02",
+    "Prioritas": "P2",
+    "Temuan": "Raw trace tidak dibundel; elemen penyebab layout belum teridentifikasi",
+    "Jenis": "BATAS_DIAGNOSIS",
+    "Status_RC14": "PERLU_ATRIBUSI",
+    "Status_RC15": "TRACE_DISERTAKAN",
+    "Bukti": "evidence/local15/editor-diagnosis/",
+    "Keterangan": "Fixture publik. Bandingkan jejak asli dengan hasil sesudah perubahan dan jeda tanpa tracer."
+  },
+  {
+    "ID": "PERF14-03",
+    "Prioritas": "P2",
+    "Temuan": "Fallback primary Worker ke main thread pada kapasitas penuh belum dibuktikan",
+    "Jenis": "GAP_CAKUPAN",
+    "Status_RC14": "PERLU_VALIDASI_SESUAI_KLAIM",
+    "Status_RC15": "PASS_28_BAGIAN; BATAS_RESPONS_590_TERUKUR",
+    "Bukti": "evidence/local15/primary-fallback/results.json",
+    "Keterangan": "Worker utama, kerusakan file engine pada cold cache dan fallback main-thread. Uji 590 bagian dipisah dari fixture kualifikasi."
+  },
+  {
+    "ID": "PERF14-04",
+    "Prioritas": "P2",
+    "Temuan": "28 dari 30 PDF extended tidak disimpan untuk replay audit",
+    "Jenis": "BATAS_ARTEFAK",
+    "Status_RC14": "RECEIPT_SAJA_UNTUK_28_OUTPUT",
+    "Status_RC15": "30_PDF_DISERTAKAN",
+    "Bukti": "examples/rc15/capacity/extended/",
+    "Keterangan": "PDF disimpan terpisah per repetisi. Pembacaan kembali menguji hash, halaman, urutan paragraf, sel dan penanda."
+  },
+  {
+    "ID": "PERF14-05",
+    "Prioritas": "P2",
+    "Temuan": "Fase timer, progress dan heap harus dilaporkan sesuai cakupan pengukuran",
+    "Jenis": "BATAS_METRIK",
+    "Status_RC14": "PERJELAS_KLAIM",
+    "Status_RC15": "DIDOKUMENTASIKAN",
+    "Bukti": "docs/PERFORMANCE_REPORT.md",
+    "Keterangan": "Jeda event-loop, fase progress, umur target heap dan durasi cetak dijabarkan dalam laporan."
+  },
+  {
+    "ID": "PERF14-06",
+    "Prioritas": "P2",
+    "Temuan": "Input native pada fixture 1.000 halaman perlu validasi setelah optimasi",
+    "Jenis": "GAP_CAKUPAN",
+    "Status_RC14": "PERLU_VALIDASI_SESUAI_KLAIM",
+    "Status_RC15": "PASS",
+    "Bukti": "evidence/local15/native-large/results.json",
+    "Keterangan": "Input browser, seleksi, commit, ekspor dan pemulihan pada fixture lengkap."
+  },
+  {
+    "ID": "LS-02",
+    "Prioritas": "P3",
+    "Temuan": "Kalimat kunjungan pertama luring ambigu terhadap kontrol negatif",
+    "Jenis": "DOKUMENTASI",
+    "Status_RC14": "TERKONFIRMASI",
+    "Status_RC15": "PASS",
+    "Bukti": "docs/local/OFFLINE.md",
+    "Keterangan": "Profil baru yang sepenuhnya luring dan belum memiliki aset harus gagal memuat aplikasi."
+  },
+  {
+    "ID": "R14-REL-OBS-02",
+    "Prioritas": "INFO",
+    "Temuan": "Refresh advisori historis terblokir sudah terselesaikan pada audit baru",
+    "Jenis": "OBSERVASI_TERESELESAIKAN",
+    "Status_RC14": "RESOLVED",
+    "Status_RC15": "RESOLVED",
+    "Bukti": "evidence/local15/dependency-review/applicability.json",
+    "Keterangan": "439 lokasi dependensi tetap cocok. Audit seluruh dependensi tertanggal 30 November 2026 menghasilkan 0 advisori."
+  },
+  {
+    "ID": "R14-REL-OBS-03",
+    "Prioritas": "INFO",
+    "Temuan": "Naskah dan PDF privat tidak tersedia untuk pembacaan ulang audit",
+    "Jenis": "BATAS_CAKUPAN_AUDIT",
+    "Status_RC14": "BUKTI_PRIVAT_TIDAK_TERSEDIA",
+    "Status_RC15": "TERBATAS_PADA_RECEIPT_PUBLIK",
+    "Bukti": "evidence/rc15/book/original-default.json",
+    "Keterangan": "Regresi privat dicatat melalui sidik jari dan statistik fisik. Source dan PDF privat tidak disertakan untuk replay publik."
+  }
+]

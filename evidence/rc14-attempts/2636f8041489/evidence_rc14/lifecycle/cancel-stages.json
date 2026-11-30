@@ -1,0 +1,4732 @@
+{
+  "method": "Production workspace and actual print Cancel button, triggered by a matching same-origin print-frame message. A 50 ms main-window timer measures scheduling gaps from Publish through visible idle. Heap is the CDP target after GC, not the native renderer footprint.",
+  "source": "97fdede313fc6c83a166efa7f9f966ac9c459b8fe7cc358f741bbc2fd6f4a840",
+  "large": false,
+  "identity": {
+    "app": "paperforma",
+    "version": "3.0.0-rc.14",
+    "profile": "production",
+    "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+    "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+    "node": "v24.22.3",
+    "engines": {
+      "node": "24.22.3",
+      "npm": ">=11.6.0 <12"
+    }
+  },
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "rows": [
+    {
+      "target": "startup-ready",
+      "progress": [
+        {
+          "ms": 644.5999999977648,
+          "phase": "startup-ready",
+          "job": null,
+          "pass": 0,
+          "units": 0
+        }
+      ],
+      "loop": [
+        0,
+        50.30000000074506,
+        100.30000000074506,
+        151.69999999925494,
+        200.19999999925494,
+        251.5,
+        300.30000000074506,
+        350.30000000074506,
+        400.30000000074506,
+        450.19999999925494,
+        570,
+        614.1999999992549,
+        649.3999999985099
+      ],
+      "cross": {
+        "ms": 644.5999999977648,
+        "job": null,
+        "phase": "startup-ready"
+      },
+      "started": 2013.699999999255,
+      "idle": 649.3999999985099,
+      "cancelled": true,
+      "frames": 0,
+      "source": "97fdede313fc6c83a166efa7f9f966ac9c459b8fe7cc358f741bbc2fd6f4a840",
+      "heapBefore": 8788544,
+      "heapAfter": 9638268,
+      "phase": "startup-ready",
+      "elapsed": 4.800000000745058,
+      "pass": true
+    },
+    {
+      "target": "fonts",
+      "progress": [
+        {
+          "ms": 26.899999998509884,
+          "phase": "startup-ready",
+          "job": null,
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 43.69999999925494,
+          "phase": "fonts",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 0,
+          "units": 0
+        }
+      ],
+      "loop": [
+        0,
+        49.600000001490116
+      ],
+      "cross": {
+        "ms": 43.69999999925494,
+        "job": "pf-1-50b241fe7d4c-mx26c81y",
+        "phase": "fonts"
+      },
+      "started": 2963.89999999851,
+      "idle": 49.600000001490116,
+      "cancelled": true,
+      "frames": 0,
+      "source": "97fdede313fc6c83a166efa7f9f966ac9c459b8fe7cc358f741bbc2fd6f4a840",
+      "heapBefore": 9633464,
+      "heapAfter": 9658924,
+      "phase": "fonts",
+      "elapsed": 5.900000002235174,
+      "pass": true
+    },
+    {
+      "target": "images",
+      "progress": [
+        {
+          "ms": 27.399999998509884,
+          "phase": "startup-ready",
+          "job": null,
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 35.80000000074506,
+          "phase": "fonts",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 64.19999999925494,
+          "phase": "images",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 0,
+          "units": 0
+        }
+      ],
+      "loop": [
+        0,
+        67.5
+      ],
+      "cross": {
+        "ms": 64.19999999925494,
+        "job": "pf-1-50b241fe7d4c-mx26c81y",
+        "phase": "images"
+      },
+      "started": 3237.699999999255,
+      "idle": 67.5,
+      "cancelled": true,
+      "frames": 0,
+      "source": "97fdede313fc6c83a166efa7f9f966ac9c459b8fe7cc358f741bbc2fd6f4a840",
+      "heapBefore": 9655392,
+      "heapAfter": 9676700,
+      "phase": "images",
+      "elapsed": 3.300000000745058,
+      "pass": true
+    },
+    {
+      "target": "paginate",
+      "progress": [
+        {
+          "ms": 21.900000002235174,
+          "phase": "startup-ready",
+          "job": null,
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 57.600000001490116,
+          "phase": "fonts",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 58,
+          "phase": "images",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 175.20000000298023,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 0
+        }
+      ],
+      "loop": [
+        0,
+        58.30000000074506,
+        179.70000000298023
+      ],
+      "cross": {
+        "ms": 175.20000000298023,
+        "job": "pf-1-50b241fe7d4c-mx26c81y",
+        "phase": "paginate"
+      },
+      "started": 3485.2999999970198,
+      "idle": 179.70000000298023,
+      "cancelled": true,
+      "frames": 0,
+      "source": "97fdede313fc6c83a166efa7f9f966ac9c459b8fe7cc358f741bbc2fd6f4a840",
+      "heapBefore": 9670908,
+      "heapAfter": 9694636,
+      "phase": "paginate",
+      "elapsed": 4.5,
+      "pass": true
+    },
+    {
+      "target": "heading-check",
+      "progress": [
+        {
+          "ms": 25.299999997019768,
+          "phase": "startup-ready",
+          "job": null,
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 69.59999999776483,
+          "phase": "fonts",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 70,
+          "phase": "images",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 204.89999999850988,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 0
+        },
+        {
+          "ms": 457.5999999977648,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 10
+        },
+        {
+          "ms": 811.0999999977648,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 1175.3999999985099,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 54
+        },
+        {
+          "ms": 1526.199999999255,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 73
+        },
+        {
+          "ms": 1894.5,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 95
+        },
+        {
+          "ms": 2245.699999999255,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 114
+        },
+        {
+          "ms": 2612.199999999255,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 2963.099999997765,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 157
+        },
+        {
+          "ms": 3273.599999997765,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3274,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3335.39999999851,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 3412.199999999255,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 3471.599999997765,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 3536,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 3569,
+          "phase": "heading-check",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 172
+        }
+      ],
+      "loop": [
+        0,
+        71,
+        205.19999999925494,
+        298.0999999977648,
+        373.69999999925494,
+        400.79999999701977,
+        457.69999999925494,
+        506.19999999925494,
+        560.8999999985099,
+        609.1999999992549,
+        657,
+        710,
+        759.0999999977648,
+        811.1999999992549,
+        882.0999999977648,
+        911.2999999970198,
+        957.5,
+        1010.8999999985099,
+        1058.5,
+        1114.8999999985099,
+        1160.199999999255,
+        1208.699999999255,
+        1251.5999999977648,
+        1315,
+        1359.7999999970198,
+        1407.699999999255,
+        1457.5,
+        1509.5,
+        1556.5999999977648,
+        1607.7999999970198,
+        1659.199999999255,
+        1709.2999999970198,
+        1759.199999999255,
+        1808.5,
+        1858.5999999977648,
+        1909.3999999985099,
+        1960.7999999970198,
+        2008.3999999985099,
+        2059.199999999255,
+        2109,
+        2160.89999999851,
+        2235.599999997765,
+        2261.5,
+        2308.699999999255,
+        2368.2999999970198,
+        2409.199999999255,
+        2459.7999999970198,
+        2513.199999999255,
+        2561,
+        2612.39999999851,
+        2660.2999999970198,
+        2710.5,
+        2761.89999999851,
+        2810,
+        2863.7999999970198,
+        2910.5,
+        2963.199999999255,
+        3001,
+        3061.199999999255,
+        3127.89999999851,
+        3162,
+        3208,
+        3335.2999999970198,
+        3466.099999997765,
+        3568.89999999851,
+        3589
+      ],
+      "cross": {
+        "ms": 3569,
+        "job": "pf-1-50b241fe7d4c-mx26c81y",
+        "phase": "heading-check"
+      },
+      "started": 3877,
+      "idle": 3589,
+      "cancelled": true,
+      "frames": 0,
+      "source": "97fdede313fc6c83a166efa7f9f966ac9c459b8fe7cc358f741bbc2fd6f4a840",
+      "heapBefore": 9690192,
+      "heapAfter": 9728932,
+      "phase": "heading-check",
+      "elapsed": 20,
+      "pass": true
+    },
+    {
+      "target": "diagnostics",
+      "progress": [
+        {
+          "ms": 28.799999997019768,
+          "phase": "startup-ready",
+          "job": null,
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 67.89999999850988,
+          "phase": "fonts",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 68.69999999925494,
+          "phase": "images",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 151.39999999850988,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 0
+        },
+        {
+          "ms": 435.5,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 19
+        },
+        {
+          "ms": 807,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 41
+        },
+        {
+          "ms": 1168.5999999977648,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 63
+        },
+        {
+          "ms": 1531.699999999255,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 83
+        },
+        {
+          "ms": 1887.5999999977648,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 2255.89999999851,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 2619.699999999255,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 142
+        },
+        {
+          "ms": 2973.599999997765,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 163
+        },
+        {
+          "ms": 3168,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3168.2999999970198,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3208.599999997765,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 3248.2999999970198,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 3322.099999997765,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 3322.2999999970198,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 3361.199999999255,
+          "phase": "heading-check",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3361.39999999851,
+          "phase": "diagnostics",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 172
+        }
+      ],
+      "loop": [
+        0,
+        68.79999999701977,
+        151.69999999925494,
+        204.29999999701977,
+        250.59999999776483,
+        319.5,
+        350.5999999977648,
+        401.8999999985099,
+        451.19999999925494,
+        502,
+        550.5999999977648,
+        602.3999999985099,
+        653,
+        707.5999999977648,
+        750.8999999985099,
+        807.0999999977648,
+        850.6999999992549,
+        902.6999999992549,
+        950.7999999970198,
+        1002.0999999977648,
+        1051.3999999985099,
+        1101.8999999985099,
+        1152.5,
+        1203.699999999255,
+        1253.2999999970198,
+        1303.199999999255,
+        1353.699999999255,
+        1404.199999999255,
+        1472.7999999970198,
+        1514.3999999985099,
+        1572.699999999255,
+        1609.199999999255,
+        1652.0999999977648,
+        1703.5999999977648,
+        1753.699999999255,
+        1803.8999999985099,
+        1853.199999999255,
+        1906.5999999977648,
+        2053.7999999970198,
+        2105.199999999255,
+        2154.099999997765,
+        2204.099999997765,
+        2256.099999997765,
+        2304.199999999255,
+        2353.699999999255,
+        2404.599999997765,
+        2452.2999999970198,
+        2503,
+        2552.5,
+        2602.89999999851,
+        2657.2999999970198,
+        2704.7999999970198,
+        2756.199999999255,
+        2805.5,
+        2854.199999999255,
+        2907,
+        2954.5,
+        3009.699999999255,
+        3055.39999999851,
+        3104,
+        3208.199999999255,
+        3355.199999999255,
+        3379
+      ],
+      "cross": {
+        "ms": 3361.39999999851,
+        "job": "pf-1-50b241fe7d4c-mx26c81y",
+        "phase": "diagnostics"
+      },
+      "started": 7732,
+      "idle": 3379,
+      "cancelled": true,
+      "frames": 0,
+      "source": "97fdede313fc6c83a166efa7f9f966ac9c459b8fe7cc358f741bbc2fd6f4a840",
+      "heapBefore": 9720872,
+      "heapAfter": 9731084,
+      "phase": "diagnostics",
+      "elapsed": 17.600000001490116,
+      "pass": true
+    },
+    {
+      "target": "flatten",
+      "progress": [
+        {
+          "ms": 21.199999999254942,
+          "phase": "startup-ready",
+          "job": null,
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 56.900000002235174,
+          "phase": "fonts",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 57.100000001490116,
+          "phase": "images",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 149.10000000149012,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 0
+        },
+        {
+          "ms": 420.69999999925494,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 18
+        },
+        {
+          "ms": 845.1999999992549,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 29
+        },
+        {
+          "ms": 1185.699999999255,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 46
+        },
+        {
+          "ms": 1536.699999999255,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 67
+        },
+        {
+          "ms": 1903.800000000745,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 89
+        },
+        {
+          "ms": 2269.900000002235,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 111
+        },
+        {
+          "ms": 2623.800000000745,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 132
+        },
+        {
+          "ms": 2989.900000002235,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 154
+        },
+        {
+          "ms": 3403.800000000745,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3404.10000000149,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3454.900000002235,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 3507.60000000149,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 3560,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 3616.60000000149,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 3660.800000000745,
+          "phase": "heading-check",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3661,
+          "phase": "diagnostics",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3661,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 3661,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 3661.10000000149,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 3661.10000000149,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3661.10000000149,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 3661.10000000149,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 3661.199999999255,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 3661.199999999255,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 3661.199999999255,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 3661.199999999255,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 3750.900000002235,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 3751.10000000149,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 3751.10000000149,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 3751.199999999255,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 3751.199999999255,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 3751.199999999255,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 3751.199999999255,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 3751.300000000745,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 3751.300000000745,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 3751.300000000745,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 3751.400000002235,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 3751.400000002235,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 3751.400000002235,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 3751.400000002235,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 3751.5,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3751.5,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 3751.5,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 3751.5,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 3751.5,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 3751.60000000149,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 3751.60000000149,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 3751.60000000149,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 3753.699999999255,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 3753.900000002235,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 3753.900000002235,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 3754.10000000149,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 3754.199999999255,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 3754.199999999255,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 3754.300000000745,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 3754.300000000745,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 3758.199999999255,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 3758.300000000745,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 3758.300000000745,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 3758.400000002235,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 3758.400000002235,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 3758.5,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3758.5,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 3758.5,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 3758.5,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 3758.60000000149,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 3758.60000000149,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 3758.60000000149,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 3758.60000000149,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 3758.699999999255,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 3758.800000000745,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 3758.800000000745,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 3758.800000000745,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 3758.800000000745,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 3758.800000000745,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 3758.900000002235,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 3758.900000002235,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 3758.900000002235,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 3758.900000002235,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 3758.900000002235,
+          "phase": "flatten",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 0
+        }
+      ],
+      "loop": [
+        0,
+        57.900000002235174,
+        149.30000000074506,
+        202.60000000149012,
+        256.69999999925494,
+        301.4000000022352,
+        356.80000000074506,
+        402.5,
+        451.6000000014901,
+        503.19999999925494,
+        550.1999999992549,
+        600.3000000007451,
+        657.6000000014901,
+        744.6999999992549,
+        930.3000000007451,
+        955.1999999992549,
+        1002.5,
+        1052,
+        1101.199999999255,
+        1154.4000000022352,
+        1203.5,
+        1253.300000000745,
+        1301.199999999255,
+        1356.9000000022352,
+        1403.199999999255,
+        1451.9000000022352,
+        1502,
+        1553.4000000022352,
+        1602.1000000014901,
+        1654.9000000022352,
+        1701.5,
+        1751.9000000022352,
+        1801.9000000022352,
+        1851.699999999255,
+        1904,
+        1956.199999999255,
+        2003.9000000022352,
+        2055.800000000745,
+        2111,
+        2158.699999999255,
+        2202.400000002235,
+        2253.199999999255,
+        2302.10000000149,
+        2352.699999999255,
+        2404.699999999255,
+        2452,
+        2501.800000000745,
+        2554.900000002235,
+        2603,
+        2655.699999999255,
+        2702.199999999255,
+        2752.699999999255,
+        2802.60000000149,
+        2855.400000002235,
+        2904.5,
+        2952.5,
+        3007.800000000745,
+        3103.5,
+        3153.900000002235,
+        3205.400000002235,
+        3256,
+        3305.800000000745,
+        3454.800000000745,
+        3553.300000000745,
+        3651.60000000149,
+        3784.5
+      ],
+      "cross": {
+        "ms": 3758.900000002235,
+        "job": "pf-1-50b241fe7d4c-mx26c81y",
+        "phase": "flatten"
+      },
+      "started": 11398.599999997765,
+      "idle": 3784.5,
+      "cancelled": true,
+      "frames": 0,
+      "source": "97fdede313fc6c83a166efa7f9f966ac9c459b8fe7cc358f741bbc2fd6f4a840",
+      "heapBefore": 9722868,
+      "heapAfter": 9741800,
+      "phase": "flatten",
+      "elapsed": 25.599999997764826,
+      "pass": true
+    },
+    {
+      "target": "inventory",
+      "progress": [
+        {
+          "ms": 24.400000002235174,
+          "phase": "startup-ready",
+          "job": null,
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 57.80000000074506,
+          "phase": "fonts",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 58,
+          "phase": "images",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 132.90000000223517,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 0
+        },
+        {
+          "ms": 444.19999999925494,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 18
+        },
+        {
+          "ms": 806.8000000007451,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 39
+        },
+        {
+          "ms": 1169.5,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 61
+        },
+        {
+          "ms": 1537,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 83
+        },
+        {
+          "ms": 1901.699999999255,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 100
+        },
+        {
+          "ms": 2266.60000000149,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 122
+        },
+        {
+          "ms": 2631.10000000149,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 2982.699999999255,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 165
+        },
+        {
+          "ms": 3146.400000002235,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3146.60000000149,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3228.400000002235,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 3228.60000000149,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 3269.10000000149,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 3324,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 3361.400000002235,
+          "phase": "heading-check",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3361.60000000149,
+          "phase": "diagnostics",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3361.60000000149,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 3363.199999999255,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 3363.400000002235,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 3363.400000002235,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3363.699999999255,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 3363.699999999255,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 3363.699999999255,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 3363.699999999255,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 3399.5,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 3399.800000000745,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 3399.900000002235,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 3399.900000002235,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 3399.900000002235,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 3400.10000000149,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 3400.10000000149,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 3400.10000000149,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 3400.300000000745,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 3400.300000000745,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 3400.300000000745,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 3400.400000002235,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 3400.400000002235,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 3400.5,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 3400.5,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 3400.5,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 3400.60000000149,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3400.60000000149,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 3400.699999999255,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 3400.699999999255,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 3400.699999999255,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 3400.699999999255,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 3400.699999999255,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 3400.800000000745,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 3400.800000000745,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 3400.800000000745,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 3400.800000000745,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 3400.800000000745,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 3400.800000000745,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 3400.900000002235,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 3400.900000002235,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 3401,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 3401,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 3401.10000000149,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 3401.10000000149,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 3401.10000000149,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 3401.10000000149,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 3401.199999999255,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3401.300000000745,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 3401.300000000745,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 3401.400000002235,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 3401.400000002235,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 3401.5,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 3401.5,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 3401.5,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 3401.5,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 3401.5,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 3401.60000000149,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 3401.60000000149,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 3401.60000000149,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 3401.60000000149,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 3482.60000000149,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 3482.800000000745,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 3482.800000000745,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 3482.800000000745,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 3482.900000002235,
+          "phase": "flatten",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 0
+        },
+        {
+          "ms": 3482.900000002235,
+          "phase": "inventory",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 0
+        }
+      ],
+      "loop": [
+        0,
+        58.30000000074506,
+        163.19999999925494,
+        211.40000000223517,
+        250.19999999925494,
+        300.19999999925494,
+        350.19999999925494,
+        400.19999999925494,
+        468,
+        500.1000000014901,
+        577.5,
+        600.1999999992549,
+        650.3000000007451,
+        703.3000000007451,
+        762.6999999992549,
+        806.9000000022352,
+        851.9000000022352,
+        900.1999999992549,
+        951.1999999992549,
+        1000.1999999992549,
+        1051.800000000745,
+        1100.199999999255,
+        1150.199999999255,
+        1200.199999999255,
+        1250.199999999255,
+        1300.1000000014901,
+        1351.5,
+        1400.199999999255,
+        1450.199999999255,
+        1501.199999999255,
+        1550.9000000022352,
+        1704.6000000014901,
+        1750.4000000022352,
+        1801.199999999255,
+        1850.199999999255,
+        1902,
+        1951,
+        2001.699999999255,
+        2050.199999999255,
+        2100.800000000745,
+        2150.10000000149,
+        2202.199999999255,
+        2250.199999999255,
+        2300.10000000149,
+        2350.199999999255,
+        2401.699999999255,
+        2450.5,
+        2500.699999999255,
+        2552.400000002235,
+        2600.300000000745,
+        2650.199999999255,
+        2700.199999999255,
+        2750.199999999255,
+        2800.300000000745,
+        2850.199999999255,
+        2901.900000002235,
+        2950.199999999255,
+        3000.10000000149,
+        3051.300000000745,
+        3100.10000000149,
+        3264,
+        3356.400000002235,
+        3482.5,
+        3500.699999999255
+      ],
+      "cross": {
+        "ms": 3482.900000002235,
+        "job": "pf-1-50b241fe7d4c-mx26c81y",
+        "phase": "inventory"
+      },
+      "started": 15486.099999997765,
+      "idle": 3500.699999999255,
+      "cancelled": true,
+      "frames": 0,
+      "source": "97fdede313fc6c83a166efa7f9f966ac9c459b8fe7cc358f741bbc2fd6f4a840",
+      "heapBefore": 9747884,
+      "heapAfter": 9761168,
+      "phase": "inventory",
+      "elapsed": 17.799999997019768,
+      "pass": true
+    },
+    {
+      "target": "inventory-reopen",
+      "progress": [
+        {
+          "ms": 25.600000001490116,
+          "phase": "startup-ready",
+          "job": null,
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 61.399999998509884,
+          "phase": "fonts",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 61.5,
+          "phase": "images",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 123.5,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 0
+        },
+        {
+          "ms": 438.3999999985099,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 19
+        },
+        {
+          "ms": 803.3999999985099,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 41
+        },
+        {
+          "ms": 1154.699999999255,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 62
+        },
+        {
+          "ms": 1519.3999999985099,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 84
+        },
+        {
+          "ms": 1870,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 105
+        },
+        {
+          "ms": 2222.800000000745,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 122
+        },
+        {
+          "ms": 2587.5,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 2960,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 166
+        },
+        {
+          "ms": 3111,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3111.199999999255,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3159.800000000745,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 3211.199999999255,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 3273.10000000149,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 3313.800000000745,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 3357.5,
+          "phase": "heading-check",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3357.699999999255,
+          "phase": "diagnostics",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3357.699999999255,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 3357.800000000745,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 3395.60000000149,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 3396.39999999851,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3396.39999999851,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 3396.699999999255,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 3396.699999999255,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 3396.800000000745,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 3396.800000000745,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 3396.800000000745,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 3396.800000000745,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 3396.89999999851,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 3397,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 3397,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 3397.10000000149,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 3397.10000000149,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 3397.199999999255,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 3397.199999999255,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 3397.199999999255,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 3397.199999999255,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 3397.300000000745,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 3397.39999999851,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 3397.39999999851,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 3397.39999999851,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 3397.39999999851,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3397.39999999851,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 3397.39999999851,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 3397.39999999851,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 3397.60000000149,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 3397.60000000149,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 3397.60000000149,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 3397.60000000149,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 3397.699999999255,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 3397.699999999255,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 3397.699999999255,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 3397.699999999255,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 3397.699999999255,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 3397.699999999255,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 3397.800000000745,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 3397.800000000745,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 3397.89999999851,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 3397.89999999851,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 3397.89999999851,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 3398,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 3398.10000000149,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 3398.10000000149,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3398.10000000149,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 3478.800000000745,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 3478.89999999851,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 3479.10000000149,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 3479.10000000149,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 3479.10000000149,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 3479.10000000149,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 3479.10000000149,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 3479.199999999255,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 3479.300000000745,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 3479.300000000745,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 3479.300000000745,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 3479.39999999851,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 3479.39999999851,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 3479.39999999851,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 3479.39999999851,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 3479.5,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 3479.5,
+          "phase": "flatten",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 0
+        },
+        {
+          "ms": 3485.5,
+          "phase": "inventory",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 0
+        },
+        {
+          "ms": 3543.39999999851,
+          "phase": "inventory-source-ready",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 1200
+        },
+        {
+          "ms": 3821.39999999851,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 3867.5,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3914.300000000745,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 3961.199999999255,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 4010.699999999255,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 4089.300000000745,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 4089.800000000745,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 4159.60000000149,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 4208.10000000149,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 4257.39999999851,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 4309.39999999851,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 4347.89999999851,
+          "phase": "inventory-reopen",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 172
+        }
+      ],
+      "loop": [
+        0,
+        61.69999999925494,
+        148.10000000149012,
+        202.19999999925494,
+        252.19999999925494,
+        301.69999999925494,
+        356.6000000014901,
+        401.6000000014901,
+        453.30000000074506,
+        501.30000000074506,
+        553.3999999985099,
+        603.3999999985099,
+        654.1000000014901,
+        703.5,
+        754.3000000007451,
+        803.6000000014901,
+        853.8000000007451,
+        902.3000000007451,
+        955.5,
+        1002.5,
+        1053.6000000014901,
+        1103.1000000014901,
+        1154.800000000745,
+        1202.699999999255,
+        1253.199999999255,
+        1306.8999999985099,
+        1354,
+        1402.800000000745,
+        1452.699999999255,
+        1503.300000000745,
+        1553.3999999985099,
+        1603,
+        1660.300000000745,
+        1703.3999999985099,
+        1755.800000000745,
+        1803.199999999255,
+        1853.3999999985099,
+        1902.6000000014901,
+        1957.5,
+        2022.800000000745,
+        2091,
+        2107.10000000149,
+        2155.5,
+        2204.300000000745,
+        2253.800000000745,
+        2303.39999999851,
+        2357.10000000149,
+        2403.5,
+        2458.60000000149,
+        2504.10000000149,
+        2555.5,
+        2608.10000000149,
+        2653.89999999851,
+        2703.5,
+        2755.199999999255,
+        2803.199999999255,
+        2858.800000000745,
+        2904.60000000149,
+        2960.10000000149,
+        3004.10000000149,
+        3057.10000000149,
+        3159.699999999255,
+        3267.60000000149,
+        3346.300000000745,
+        3391.60000000149,
+        3485.60000000149,
+        3543.5,
+        3614.60000000149,
+        3650.199999999255,
+        3739.5,
+        3766.800000000745,
+        3860.39999999851,
+        3953.89999999851,
+        4075.800000000745,
+        4159.699999999255,
+        4208.300000000745,
+        4301.300000000745,
+        4392.300000000745
+      ],
+      "cross": {
+        "ms": 4347.89999999851,
+        "job": "pf-1-50b241fe7d4c-mx26c81y",
+        "phase": "inventory-reopen"
+      },
+      "started": 19414.39999999851,
+      "idle": 4392.300000000745,
+      "cancelled": true,
+      "frames": 0,
+      "source": "97fdede313fc6c83a166efa7f9f966ac9c459b8fe7cc358f741bbc2fd6f4a840",
+      "heapBefore": 9762984,
+      "heapAfter": 9797064,
+      "phase": "inventory-reopen",
+      "elapsed": 44.400000002235174,
+      "pass": true
+    },
+    {
+      "target": "geometry",
+      "progress": [
+        {
+          "ms": 21.899999998509884,
+          "phase": "startup-ready",
+          "job": null,
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 64.69999999925494,
+          "phase": "fonts",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 64.89999999850988,
+          "phase": "images",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 131.19999999925494,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 0
+        },
+        {
+          "ms": 466.29999999701977,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 18
+        },
+        {
+          "ms": 822.3999999985099,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 39
+        },
+        {
+          "ms": 1176.5,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 60
+        },
+        {
+          "ms": 1534.0999999977648,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 81
+        },
+        {
+          "ms": 1917.2999999970198,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 83
+        },
+        {
+          "ms": 2260.699999999255,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 89
+        },
+        {
+          "ms": 2624.7999999970198,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 102
+        },
+        {
+          "ms": 2979.099999997765,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 121
+        },
+        {
+          "ms": 3400.599999997765,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 137
+        },
+        {
+          "ms": 3756.699999999255,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 156
+        },
+        {
+          "ms": 4161.099999997765,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 4162.199999999255,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 4215.199999999255,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 4259.29999999702,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 4309.099999997765,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 4382,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 4415.79999999702,
+          "phase": "heading-check",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 4416.099999997765,
+          "phase": "diagnostics",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 4421.699999999255,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 4421.89999999851,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 4421.89999999851,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 4421.89999999851,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 4421.89999999851,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 4422,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 4481.89999999851,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 4482.29999999702,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 4482.29999999702,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 4482.39999999851,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 4482.39999999851,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 4482.39999999851,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 4482.39999999851,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 4539.79999999702,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 4539.89999999851,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 4539.89999999851,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 4540,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 4540,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 4540,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 4540.099999997765,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 4540.099999997765,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 4540.099999997765,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 4540.099999997765,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 4540.199999999255,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 4540.199999999255,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 4540.199999999255,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 4540.199999999255,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 4540.29999999702,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 4540.29999999702,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 4540.29999999702,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 4540.29999999702,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 4540.39999999851,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 4540.39999999851,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 4540.5,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 4540.5,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 4540.5,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 4540.5,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 4540.599999997765,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 4540.599999997765,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 4540.599999997765,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 4540.599999997765,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 4540.599999997765,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 4544.199999999255,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 4544.29999999702,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 4544.29999999702,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 4544.29999999702,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 4544.39999999851,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 4544.39999999851,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 4544.39999999851,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 4544.5,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 4544.5,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 4544.5,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 4544.5,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 4544.599999997765,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 4544.599999997765,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 4544.599999997765,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 4544.599999997765,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 4544.599999997765,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 4544.599999997765,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 4544.599999997765,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 4544.699999999255,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 4544.79999999702,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 4544.79999999702,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 4544.79999999702,
+          "phase": "flatten",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 0
+        },
+        {
+          "ms": 4544.79999999702,
+          "phase": "inventory",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 0
+        },
+        {
+          "ms": 4651.699999999255,
+          "phase": "inventory-source-ready",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 1200
+        },
+        {
+          "ms": 4952.699999999255,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 4994.5,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 5039.79999999702,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 5085.5,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 5138.39999999851,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 5181.199999999255,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 5249.199999999255,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 5302,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 5368.599999997765,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 5432.89999999851,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 5487,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 5543.5,
+          "phase": "inventory-reopen",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 5543.699999999255,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 5543.79999999702,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 5543.79999999702,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 5543.79999999702,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 5543.79999999702,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 5543.79999999702,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 5543.89999999851,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 5543.89999999851,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 5544,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 5544,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 5544.099999997765,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 5544.099999997765,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 5544.099999997765,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 5544.199999999255,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 5544.199999999255,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 5544.39999999851,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 5544.39999999851,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 5544.39999999851,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 5544.39999999851,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 5544.5,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 5544.5,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 5544.599999997765,
+          "phase": "geometry",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 0
+        }
+      ],
+      "loop": [
+        0,
+        65.09999999776483,
+        157.59999999776483,
+        212.5,
+        258.5999999977648,
+        307,
+        356.79999999701977,
+        427.8999999985099,
+        466.3999999985099,
+        512.7999999970198,
+        575.3999999985099,
+        600.6999999992549,
+        657.3999999985099,
+        708.3999999985099,
+        756,
+        805.7999999970198,
+        855.1999999992549,
+        906.0999999977648,
+        955.0999999977648,
+        1005.8999999985099,
+        1055.3999999985099,
+        1109.7999999970198,
+        1156,
+        1207.5999999977648,
+        1254.699999999255,
+        1311.5999999977648,
+        1355.3999999985099,
+        1406,
+        1454.8999999985099,
+        1519.5999999977648,
+        1838.5999999977648,
+        2042.3999999985099,
+        2223.2999999970198,
+        2260.7999999970198,
+        2307.2999999970198,
+        2355.699999999255,
+        2405.5,
+        2456,
+        2625,
+        2657.2999999970198,
+        2710.89999999851,
+        2755.5,
+        2814.599999997765,
+        2860.89999999851,
+        2910.199999999255,
+        2978.89999999851,
+        3016.699999999255,
+        3058,
+        3123.099999997765,
+        3213.099999997765,
+        3256.599999997765,
+        3308.599999997765,
+        3400.7999999970198,
+        3502.39999999851,
+        3557.39999999851,
+        3626.2999999970198,
+        3655.699999999255,
+        3710.199999999255,
+        3756.89999999851,
+        3807.199999999255,
+        3864.699999999255,
+        3908.599999997765,
+        3958.199999999255,
+        4008.699999999255,
+        4214.89999999851,
+        4303.599999997765,
+        4415.599999997765,
+        4485.5,
+        4544.79999999702,
+        4656,
+        4717.5,
+        4750.79999999702,
+        4849.29999999702,
+        4987.099999997765,
+        5078.79999999702,
+        5173.599999997765,
+        5249.39999999851,
+        5355.699999999255,
+        5433,
+        5487.39999999851,
+        5584.79999999702
+      ],
+      "cross": {
+        "ms": 5544.599999997765,
+        "job": "pf-1-50b241fe7d4c-mx26c81y",
+        "phase": "geometry"
+      },
+      "started": 24095,
+      "idle": 5584.79999999702,
+      "cancelled": true,
+      "frames": 0,
+      "source": "97fdede313fc6c83a166efa7f9f966ac9c459b8fe7cc358f741bbc2fd6f4a840",
+      "heapBefore": 9790088,
+      "heapAfter": 9805204,
+      "phase": "geometry",
+      "elapsed": 40.19999999925494,
+      "pass": true
+    },
+    {
+      "target": "verified-pages",
+      "progress": [
+        {
+          "ms": 28.400000002235174,
+          "phase": "startup-ready",
+          "job": null,
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 60.69999999925494,
+          "phase": "fonts",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 60.900000002235174,
+          "phase": "images",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 134.69999999925494,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 0
+        },
+        {
+          "ms": 441.5,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 12
+        },
+        {
+          "ms": 808.6999999992549,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 34
+        },
+        {
+          "ms": 1159.6000000014901,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 55
+        },
+        {
+          "ms": 1509.1000000014901,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 75
+        },
+        {
+          "ms": 1862.1000000014901,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 2226.800000000745,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 117
+        },
+        {
+          "ms": 2579.5,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 2931.900000002235,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 157
+        },
+        {
+          "ms": 3236.300000000745,
+          "phase": "paginate",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3236.400000002235,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3273.5,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 3351.400000002235,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 3409.400000002235,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 3462.60000000149,
+          "phase": "number-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 3503.300000000745,
+          "phase": "heading-check",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3503.60000000149,
+          "phase": "diagnostics",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3503.60000000149,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 3503.60000000149,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 3503.60000000149,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 3503.699999999255,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3503.699999999255,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 3503.800000000745,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 3503.800000000745,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 3503.900000002235,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 3503.900000002235,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 3503.900000002235,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 3503.900000002235,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 3503.900000002235,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 3504,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 3504,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 3504,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 3504.10000000149,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 3504.10000000149,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 3504.10000000149,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 3504.199999999255,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 3504.199999999255,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 3504.300000000745,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 3504.300000000745,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 3571.900000002235,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 3571.900000002235,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 3571.900000002235,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3571.900000002235,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 3572,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 3572,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 3572.10000000149,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 3572.10000000149,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 3572.10000000149,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 3572.199999999255,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 3572.199999999255,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 3572.199999999255,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 3572.199999999255,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 3572.300000000745,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 3572.300000000745,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 3572.5,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 3572.5,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 3572.5,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 3572.5,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 3572.60000000149,
+          "phase": "widow-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 3572.60000000149,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 3572.60000000149,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 3572.699999999255,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 3572.800000000745,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3572.800000000745,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 3572.800000000745,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 3581.10000000149,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 3581.300000000745,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 3581.400000002235,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 3581.5,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 3581.60000000149,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 3581.60000000149,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 3581.60000000149,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 3581.699999999255,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 3581.699999999255,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 3581.699999999255,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 3581.699999999255,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 3581.800000000745,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 3581.800000000745,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 3581.800000000745,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 3581.900000002235,
+          "phase": "font-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 3582.10000000149,
+          "phase": "flatten",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 0
+        },
+        {
+          "ms": 3582.5,
+          "phase": "inventory",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 0
+        },
+        {
+          "ms": 3624.900000002235,
+          "phase": "inventory-source-ready",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 1200
+        },
+        {
+          "ms": 3864.400000002235,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 3904.900000002235,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3954.300000000745,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 4002.699999999255,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 4045.5,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 4090.699999999255,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 4137.699999999255,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 4201.300000000745,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 4264.60000000149,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 4329.300000000745,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 4379,
+          "phase": "reopen-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 4415.800000000745,
+          "phase": "inventory-reopen",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 4416.400000002235,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 4416.60000000149,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 4416.699999999255,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 4416.699999999255,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 4416.699999999255,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 4416.699999999255,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 4416.800000000745,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 4416.800000000745,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 4416.800000000745,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 4416.900000002235,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 4452.60000000149,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 4452.699999999255,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 4452.699999999255,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 4452.800000000745,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 4452.800000000745,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 4452.800000000745,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 4455.900000002235,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 4456.10000000149,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 4456.10000000149,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 4497.5,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 4498.10000000149,
+          "phase": "inventory-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 4506.400000002235,
+          "phase": "geometry",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 0
+        },
+        {
+          "ms": 4601.400000002235,
+          "phase": "geometry",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 4602.10000000149,
+          "phase": "geometry",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 4602.10000000149,
+          "phase": "geometry",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 4602.199999999255,
+          "phase": "geometry",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 4614.60000000149,
+          "phase": "geometry",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 4614.900000002235,
+          "phase": "verified-pages",
+          "job": "pf-1-50b241fe7d4c-mx26c81y",
+          "pass": 1,
+          "units": 172
+        }
+      ],
+      "loop": [
+        0,
+        64.90000000223517,
+        160.10000000149012,
+        226.80000000074506,
+        291,
+        344.4000000022352,
+        360.1000000014901,
+        412.1000000014901,
+        457.69999999925494,
+        510,
+        557.6999999992549,
+        611.5,
+        657.8000000007451,
+        712.9000000022352,
+        762.1999999992549,
+        808.8000000007451,
+        860.6000000014901,
+        908.4000000022352,
+        958.9000000022352,
+        1009.6999999992549,
+        1059,
+        1109.699999999255,
+        1159.800000000745,
+        1210.9000000022352,
+        1256.199999999255,
+        1322.800000000745,
+        1361,
+        1402.9000000022352,
+        1461.300000000745,
+        1509.300000000745,
+        1564.1000000014901,
+        1607.6000000014901,
+        1660,
+        1708.1000000014901,
+        1766.1000000014901,
+        1808.1000000014901,
+        1862.4000000022352,
+        1909.699999999255,
+        1963.9000000022352,
+        2010,
+        2059,
+        2110.300000000745,
+        2161.300000000745,
+        2210.900000002235,
+        2260,
+        2310.60000000149,
+        2359.800000000745,
+        2448.60000000149,
+        2510.400000002235,
+        2559.10000000149,
+        2610.300000000745,
+        2658.5,
+        2711.900000002235,
+        2759.400000002235,
+        2802.5,
+        2854.699999999255,
+        2912.400000002235,
+        2960.900000002235,
+        3010.800000000745,
+        3058.900000002235,
+        3113,
+        3159.5,
+        3273.400000002235,
+        3398.400000002235,
+        3495.199999999255,
+        3571.699999999255,
+        3625.5,
+        3658.5,
+        3700.199999999255,
+        3762.699999999255,
+        3857.60000000149,
+        3947.10000000149,
+        3994.60000000149,
+        4038.400000002235,
+        4130.10000000149,
+        4201.60000000149,
+        4264.800000000745,
+        4329.5,
+        4379.199999999255,
+        4417,
+        4459.900000002235,
+        4600.5,
+        4637
+      ],
+      "cross": {
+        "ms": 4614.900000002235,
+        "job": "pf-1-50b241fe7d4c-mx26c81y",
+        "phase": "verified-pages"
+      },
+      "started": 30041.099999997765,
+      "idle": 4637,
+      "cancelled": true,
+      "frames": 0,
+      "source": "97fdede313fc6c83a166efa7f9f966ac9c459b8fe7cc358f741bbc2fd6f4a840",
+      "heapBefore": 9794068,
+      "heapAfter": 9798760,
+      "phase": "verified-pages",
+      "elapsed": 22.099999997764826,
+      "pass": true
+    }
+  ],
+  "pass": true
+}

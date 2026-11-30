@@ -1,0 +1,35 @@
+--- a/tests/e2e/scenarios.mjs
++++ b/tests/e2e/scenarios.mjs
+@@ -171,9 +171,32 @@
+       const src = `﻿# Uji ${P0}${P1}${P4}${PF}\r\n\r\nHarga $5 dan $10 ${P1}x${P4} lalu $a+b$ dan \\(c\\).  \r\nIndonesia: Rp1.250.000, −5%, 😀, é (é), 𝒳.\r\n\r\n| a | b |\r\n|---|---|\r\n| ${P1}${P4} | 0,50 |\r\n\r\n\`\`\`text\r\n${P1}literal${P4}\r\n\`\`\`\r\n`;
+       // via pintu Buka berkas: sumber mentah (BOM/CRLF) dipertahankan apa adanya
+       const f = join(mkdtempSync(join(tmpdir(), 'pf-pua-')), 'pua.md'); writeFileSync(f, src, 'utf8');
++      // The model can commit the revision before Chromium navigates the preview.
++      // Bind native load to this document using its ASCII heading, independently
++      // of the private-use characters and currency asserted below.
++      const loaded = await p.evaluateHandle(() => {
++        const frame = document.querySelector('#live-frame');
++        const previous = frame.contentDocument;
++        const witness = { document: null, revision: null };
++        function onLoad() {
++          const doc = frame.contentDocument, state = window.__pf.state();
++          if (doc === previous || !doc?.querySelector('article h1')?.textContent.startsWith('Uji') ||
++              state.view.status !== 'ready' || state.view.revision !== state.revision) return;
++          witness.document = doc;
++          witness.revision = state.revision;
++          frame.removeEventListener('load', onLoad);
++        }
++        frame.addEventListener('load', onLoad);
++        return witness;
++      });
+       await (await p.$('#file-open')).uploadFile(f);
+       await p.waitForFunction(() => window.__pf.state().source.includes('Uji'), { timeout: 20000 });
+       await ctx.waitReady(p);
++      await p.waitForFunction(witness =>
++        witness.revision === window.__pf.state().revision &&
++        witness.document === document.querySelector('#live-frame').contentDocument &&
++        witness.document?.readyState === 'complete', { timeout: 20000 }, loaded);
++      await loaded.dispose();
+       const live = await liveText(p);
+       for (const ch of [P0, P1, P4, PF]) assert(live.includes(ch), `pratinjau kehilangan U+${ch.charCodeAt(0).toString(16)}`);
+       assert(live.includes('Harga $5 dan $10'), 'mata uang berubah');

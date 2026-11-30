@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "runId": "c86febe0-a586-4bb1-9ead-b0ee768a7e7a",
+  "candidateSha256": "e3123530e0ad6dd0112e5585fd444030777cb2cddd38b9662714af03d06aeced",
+  "distTreeSha256": "8867a1317bff93a913536c90c12da76afc01aad179a44a5976b5a14eed3b5988",
+  "case": "paragraphs-on",
+  "sourceSha256": "7ae082466becd7b1776b354a2abf28d0a7947108613f8f1a2fc813e3df3454b6",
+  "sourceBytes": 2397443,
+  "route": "print-book",
+  "toc": "on",
+  "platform": "linux 6.18.57",
+  "startedAt": "2026-11-29T12:57:37.022Z",
+  "status": "PASS",
+  "events": [
+    {
+      "phase": "import",
+      "elapsedMs": 1344
+    },
+    {
+      "phase": "editor-verified",
+      "elapsedMs": 8260
+    },
+    {
+      "phase": "standalone-request",
+      "elapsedMs": 8708
+    },
+    {
+      "phase": "standalone-downloaded",
+      "elapsedMs": 16972
+    },
+    {
+      "phase": "prepare-book",
+      "elapsedMs": 17415
+    },
+    {
+      "phase": "book-downloaded",
+      "elapsedMs": 22975
+    },
+    {
+      "phase": "product-print-requested",
+      "elapsedMs": 23175
+    },
+    {
+      "phase": "product-document-bound",
+      "elapsedMs": 27228
+    },
+    {
+      "phase": "pdf-saved",
+      "elapsedMs": 34757
+    },
+    {
+      "phase": "offline-reopened",
+      "elapsedMs": 37966
+    },
+    {
+      "phase": "physical-reopened",
+      "elapsedMs": 60581
+    }
+  ],
+  "method": "Production import, standalone HTML browser download, book print control, exact official book document rendered by Chromium PrintToPDF (headless). Native OS Save is a separate gate.",
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "sourceEditorSha256": "7ae082466becd7b1776b354a2abf28d0a7947108613f8f1a2fc813e3df3454b6",
+  "settings": {
+    "paper": "A4",
+    "orientation": "portrait",
+    "bodyFont": "inter",
+    "baseSizePt": "10.5",
+    "lineHeight": "1.5",
+    "cover": false,
+    "toc": true,
+    "tocDepth": "2",
+    "chapterBreak": false,
+    "pageNumbers": true,
+    "pageNumberStart": "1",
+    "contentLang": "id"
+  },
+  "settingsTitleSha256": "0d1ae15e2c37283c4b64d6a9ad6f6661c514511d3b364a3851b8151093d98868",
+  "settingsTitleLength": 18,
+  "htmlBytes": 2596231,
+  "htmlSha256": "2ec634a42cccac6a58ea2d1fd5e9b79e950597c02d05cc393bb02ab148971c6a",
+  "receiptSha256": "9821d9fb5b947b86203d687947a2836273ec34a8be087d46632522aa5b0cbe81",
+  "bookHtmlBytes": 2575197,
+  "bookHtmlSha256": "9821d9fb5b947b86203d687947a2836273ec34a8be087d46632522aa5b0cbe81",
+  "printResponseSha256": "9821d9fb5b947b86203d687947a2836273ec34a8be087d46632522aa5b0cbe81",
+  "profile": {
+    "browserPaginationAndPdfSerializationMs": 7407,
+    "readPdfStreamAndWriteFileMs": 86,
+    "independentReopenAndComparisonMs": 22507
+  },
+  "pdfSha256": "94d9478588d963204312c7202fb072a3ff7e9cc60787f00e466a4d68372e2820",
+  "pdfBytes": 2522355,
+  "savedPdfSha256": "94d9478588d963204312c7202fb072a3ff7e9cc60787f00e466a4d68372e2820",
+  "offline": {
+    "sourceBlocks": 1092,
+    "anchors": 1,
+    "valid": 1,
+    "firstAnchorNavigates": true,
+    "selectionReadable": true,
+    "scripts": 0,
+    "fonts": 3,
+    "fontsLoaded": 3,
+    "images": 0,
+    "imagesLoaded": 0,
+    "networkRequests": [],
+    "expectedTextSha256": "6316d2fecca68dd25d945399c18b7355a23423838d69378e796cc90753fea94f",
+    "actualTextSha256": "6316d2fecca68dd25d945399c18b7355a23423838d69378e796cc90753fea94f",
+    "expectedStructureSha256": "85a0b2c39e1369b7287f5d708e62516dbd36c4fad0da6fea9b31c1b8e1b43d1e",
+    "actualStructureSha256": "85a0b2c39e1369b7287f5d708e62516dbd36c4fad0da6fea9b31c1b8e1b43d1e"
+  },
+  "pageErrorHashes": [],
+  "physical": {
+    "pass": true,
+    "sourceWordGaps": 216758,
+    "missingWordGapCount": 0,
+    "firstMissingGapOffsets": [],
+    "normalization": "HTML compares NFC prose with separated words and verbatim code. Physical comparisons check ordered characters and source word gaps after pagination; FE0E removed only if absent from source. Physical extraction also excludes FE0F. Table header repetitions removed only at real page boundaries inside the source table.",
+    "oracle": "Pandoc GFM → independent ordered block, list and table projections; PyMuPDF reopen of the saved document",
+    "pandoc": "pandoc 3.1.11.1",
+    "pymupdf": "1.26.6",
+    "sourceSha256": "7ae082466becd7b1776b354a2abf28d0a7947108613f8f1a2fc813e3df3454b6",
+    "pdfSha256": "94d9478588d963204312c7202fb072a3ff7e9cc60787f00e466a4d68372e2820",
+    "pdfBytes": 2522355,
+    "pages": 628,
+    "sourceBlocks": 1092,
+    "visitedBlocks": 1092,
+    "sourceTextBlocks": 1092,
+    "confirmedTextBlocks": 1092,
+    "expectedEmptyMarkers": 0,
+    "confirmedEmptyMarkers": 0,
+    "sourceTables": 1,
+    "sourceRows": 2,
+    "sourceCells": 4,
+    "sourceHeadings": 1,
+    "confirmedHeadings": 1,
+    "expectedBodySha256": "1f23057dd2aedec168e7d310eb6af2068f9bed1d827e060db57668dfc33384e3",
+    "actualBodySha256": "1f23057dd2aedec168e7d310eb6af2068f9bed1d827e060db57668dfc33384e3",
+    "expectedBodyCharacters": 2178478,
+    "actualBodyCharacters": 2178478,
+    "endMatches": true,
+    "verifiedFooterPages": 628,
+    "expectedFooterPages": 628,
+    "visibleEmptyMarkers": 0,
+    "minimumMarkerInkPixels": null,
+    "titleSettingMatchesSource": true,
+    "pdfDocumentTitleMatchesSource": true,
+    "expectedCoverPages": 0,
+    "actualCoverHeaders": 0,
+    "expectedTocLinks": 0,
+    "resolvedTocLinks": 0,
+    "physicalLinkAnnotations": 0,
+    "targetSequenceMatches": true,
+    "standaloneTocMatchesSource": true,
+    "bookTocMatchesSource": true,
+    "standaloneAssets": {
+      "scripts": 0,
+      "invalidFonts": 0,
+      "fontPayloads": 3,
+      "externalResources": 0,
+      "duplicateIds": 0
+    },
+    "bookAssets": {
+      "scripts": 0,
+      "invalidFonts": 0,
+      "fontPayloads": 3,
+      "externalResources": 0,
+      "duplicateIds": 0
+    },
+    "htmlSourceProjection": {
+      "text": "6316d2fecca68dd25d945399c18b7355a23423838d69378e796cc90753fea94f",
+      "shape": "85a0b2c39e1369b7287f5d708e62516dbd36c4fad0da6fea9b31c1b8e1b43d1e",
+      "blocks": 1092
+    },
+    "standaloneProjection": {
+      "text": "6316d2fecca68dd25d945399c18b7355a23423838d69378e796cc90753fea94f",
+      "shape": "85a0b2c39e1369b7287f5d708e62516dbd36c4fad0da6fea9b31c1b8e1b43d1e",
+      "blocks": 1092
+    },
+    "bookProjection": {
+      "text": "6316d2fecca68dd25d945399c18b7355a23423838d69378e796cc90753fea94f",
+      "shape": "85a0b2c39e1369b7287f5d708e62516dbd36c4fad0da6fea9b31c1b8e1b43d1e",
+      "blocks": 1092
+    },
+    "repeatedTableHeaders": 0,
+    "geometry": {
+      "footerFailures": [],
+      "headerFailures": [],
+      "unexpectedMediaBoxes": [],
+      "nulCharacters": 0,
+      "replacementCharacters": 0,
+      "outsideMediaBoxGlyphs": 0,
+      "invisibleTextLayerGlyphs": 0,
+      "unpaintedTextLayerGlyphs": 0,
+      "rasterCheckedFallback": {},
+      "missingGlyphCodepoints": {},
+      "blankPages": [],
+      "longTableFit": {
+        "applies": false,
+        "nonterminalPagesChecked": 0,
+        "minimumFractionOfPrintableHeightReached": null,
+        "threshold": 0.5,
+        "nonterminalPagesEndingInUpperHalf": []
+      },
+      "fontObjects": 5,
+      "embeddedOrType3Fonts": 5
+    },
+    "negativeControls": {
+      "validAccepted": true,
+      "addedTextRejected": true,
+      "missingEndRejected": true,
+      "changedCaseRejected": true,
+      "changedTableCellRejected": true,
+      "reorderedBlocksRejected": true
+    },
+    "differences": []
+  },
+  "finishedAt": "2026-11-29T12:58:37.643Z"
+}

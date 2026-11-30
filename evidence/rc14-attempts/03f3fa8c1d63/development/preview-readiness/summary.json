@@ -1,0 +1,150 @@
+{
+  "kind": "Pre-freeze scratch preview-readiness investigation; laboratory results separate from official G09 and G10",
+  "baseline": {
+    "app": "paperforma",
+    "version": "3.0.0-rc.14",
+    "profile": "production",
+    "candidateSha256": "03f3fa8c1d633ed9c69aaab6abe33e71ce47cb1687d5f786a7e7a470bf5cd2bd",
+    "distTreeSha256": "b56a9c0e40cc3788fb5ff24f7e9289328c409f502f70117ca483703654068df0",
+    "node": "v24.22.3",
+    "engines": {
+      "node": "24.22.3",
+      "npm": ">=11.6.0 <12"
+    }
+  },
+  "patchSha256": "a9ec2d2935e969e6381ff2d623ad0fa7079b921d4b4e75e630304d142689f1fd",
+  "productFiles": {
+    "src/ui/main.ts": "46db2fde50c51685b2ac312d78354464ed8b4fae8dfae39d42f09ab89d68ecbe",
+    "src/ui/live-preview.ts": "f6fc43ea7ce8e84e8857be70e1945735762767f7e12072d275537e3d16006855"
+  },
+  "qaDist": {
+    "files": 186,
+    "normalizedTreeSha256": "aa8587c7cbca150a98624239c8a633d78881ba506c41e4207decf5667c42de71"
+  },
+  "productionDist": {
+    "files": 186,
+    "normalizedTreeSha256": "4b6460cfb0b3732cdc2721c34e1dbb4f40609558be842bbb74c8feae5f7da4d0"
+  },
+  "nativeRegression": {
+    "before": {
+      "correctSourceMarker": true,
+      "mathCount": 0,
+      "mathSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "logSha256": "70c3244ca3086c673f2b09a95d4986571efb25815fbe4d820220a5d5a0000943"
+    },
+    "after": {
+      "pass": true,
+      "firstMarker": {
+        "text": " \u00b7 raw 1f4b9345ef \u00b7 rev 1",
+        "state": "complete",
+        "sourceHead": "# **Kumpulan Rumus Trigonometri Lengkap**\n\nBerikut kumpulan rumus trigon",
+        "visibleHash": "b16346112b728527a493ccef99a33a94ccdc0201eb1d01c753538068ca7f0874",
+        "hash": "b16346112b728527a493ccef99a33a94ccdc0201eb1d01c753538068ca7f0874",
+        "mathCount": 231,
+        "article": true,
+        "mathSha256": "18e95cfc86746f088967c37ad7172a09b448fd0fc367220711d6006294ec87a3"
+      },
+      "sameHashAssignments": 1,
+      "anchors": true,
+      "actions": [
+        {
+          "kind": "join",
+          "ready": "processing"
+        },
+        {
+          "kind": "edit",
+          "ready": "processing"
+        },
+        {
+          "kind": "undo",
+          "ready": "processing"
+        },
+        {
+          "kind": "new",
+          "ready": "processing"
+        },
+        {
+          "kind": "bad",
+          "ready": "processing"
+        }
+      ],
+      "blankReopened": true,
+      "retried": true
+    },
+    "afterLogSha256": "55fd4226676f5c83997a66e509cb694ebf1e00cca1ef53f9c3aa3b4e23eb04eb"
+  },
+  "originalFunctional": {
+    "status": "DIAGNOSTIC_COMPLETE",
+    "flows": [
+      [
+        "trig",
+        true
+      ],
+      [
+        "long",
+        true
+      ],
+      [
+        "small",
+        true
+      ]
+    ],
+    "sha256": "07a557402229db915f551c5a50007cb5bf63bcf7cc511e9600724f5df5a7603f"
+  },
+  "originalTrigTiming": {
+    "previous": {
+      "arms": 4,
+      "passed": 4,
+      "medianMs": {
+        "emptyReadyMs": 389.0,
+        "previewMs": 983.75,
+        "htmlExportMs": 317.25,
+        "pageReadyMs": 5014.3
+      },
+      "oracleDigests": [
+        "77ffbfb4e833b7d24b660394ad62767ffd0ed1ebd41f029480eac60dd4270f39"
+      ]
+    },
+    "fixed": {
+      "arms": 4,
+      "passed": 4,
+      "medianMs": {
+        "emptyReadyMs": 414.7,
+        "previewMs": 930.8,
+        "htmlExportMs": 313.75,
+        "pageReadyMs": 5354.7
+      },
+      "oracleDigests": [
+        "77ffbfb4e833b7d24b660394ad62767ffd0ed1ebd41f029480eac60dd4270f39"
+      ]
+    },
+    "sha256": "8a073c87046441f950d9e3d062c4b2f88558bd8eb9f5e01aee468d526a5fb10d"
+  },
+  "typecheckExitCode": 0,
+  "unitAttempts": [
+    {
+      "log": "ui-units.log",
+      "exitCode": 1,
+      "reason": "Vitest denied original tree raw font notices through scratch public symlink."
+    },
+    {
+      "log": "ui-units-local-assets.log",
+      "exitCode": 1,
+      "reason": "The shared Vitest transform cache retained the original external path even with copied assets."
+    },
+    {
+      "log": "ui-units-fresh-cache.log",
+      "exitCode": 1,
+      "testsPassed": 9,
+      "reason": "All test assertions passed but the jsdom navigation emulator did not give the parsed document its iframe window. The existing interaction guard correctly requires this."
+    },
+    {
+      "log": "ui-units-final.log",
+      "exitCode": 0,
+      "testFiles": 3,
+      "testsPassed": 9,
+      "reason": "Parsed jsdom documents are linked to the actual iframe window in the test fixture. Production code is identical to the native green and original timing runs.",
+      "sha256": "aa00757df3115458efce7c71efb015b2bf4d1a25cc81e82e0aaba6aa0c5ae4b3"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "label": "control",
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "bytes": 145136,
+  "rows": [],
+  "passResult": {
+    "pages": 52,
+    "verified": "pass",
+    "chars": 676765
+  },
+  "pageCount": 52,
+  "blocks": 351,
+  "blockTextSha256": "eac808b9d7205917889486b3fdf2629d253ac9af1a341f8847e369c78b10e800",
+  "workerCount": 0,
+  "status": "PASS"
+}

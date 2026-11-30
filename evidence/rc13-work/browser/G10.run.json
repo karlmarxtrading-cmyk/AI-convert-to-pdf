@@ -1,0 +1,20 @@
+{
+  "command": [
+    "/workspace/scratch/a43bde8b2f56/work/qualification-inputs/locked/env/bin/python",
+    "docs/verification-tools/measure-local-gates.py",
+    "capacity",
+    "--attempt",
+    "1"
+  ],
+  "started": "2026-11-29T13:28:58.386369+00:00",
+  "ended": "2026-11-29T13:32:56.549340+00:00",
+  "seconds": 238.163,
+  "exit": 0,
+  "node": "v24.22.3",
+  "browser": {
+    "chromium": "Chromium 156.0.8078.108",
+    "firefox": "Mozilla Firefox 161.0"
+  },
+  "candidateSha256": "60c73f8b68110e4270009fb5007caa4afa7c22abff34c32c8862f79b642fe8b2",
+  "distTreeSha256": "d8f75198693dbaa0afd7713f3fb0f6f1a9f091306f730bfdaec3282c275b05d3"
+}

@@ -1,0 +1,18 @@
+{
+  "command": [
+    "npm",
+    "run",
+    "test:browsers"
+  ],
+  "started": "2026-11-29T12:21:52.423796+00:00",
+  "ended": "2026-11-29T12:28:01.763282+00:00",
+  "seconds": 369.34,
+  "exit": 1,
+  "node": "v24.22.3",
+  "browser": {
+    "chromium": "Debian native headless shell 156.0.8078.108",
+    "firefox": "Debian Firefox ESR 153.7.0"
+  },
+  "candidateSha256": "bea3e293336978ad6f8aebe9d6de79e2de50cfed6fd33ef428c8b1e4d664c1b8",
+  "distTreeSha256": "bc066e9c3704b70ac3d8bfe500ab693007e9c3d6c7efa49a787d035ab9890380"
+}

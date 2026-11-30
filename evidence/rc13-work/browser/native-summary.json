@@ -1,0 +1,334 @@
+{
+  "candidateSha256": "60c73f8b68110e4270009fb5007caa4afa7c22abff34c32c8862f79b642fe8b2",
+  "distTreeSha256": "d8f75198693dbaa0afd7713f3fb0f6f1a9f091306f730bfdaec3282c275b05d3",
+  "productionSmoke": {
+    "checks": 12,
+    "pass": true
+  },
+  "e2e": {
+    "total": 33,
+    "pass": 33,
+    "fail": 0
+  },
+  "crossBrowser": {
+    "exit": 1,
+    "engines": [
+      {
+        "engine": "chromium",
+        "version": "Chromium HeadlessChrome/156.0.8078.108",
+        "status": "pass",
+        "detail": "12 pages mixed / 86 pages stress"
+      },
+      {
+        "engine": "firefox",
+        "version": "Firefox firefox/161.0",
+        "status": "pass",
+        "detail": "11 pages mixed / 86 pages stress"
+      },
+      {
+        "engine": "webkit",
+        "version": null,
+        "status": "fail",
+        "detail": "TypeError: fetch failed"
+      }
+    ]
+  },
+  "pdf": {
+    "summary": {
+      "total": 8,
+      "pass": 8,
+      "fail": 0
+    },
+    "samples": {
+      "small-mixed-A4": {
+        "appPages": 10,
+        "checks": [
+          {
+            "engine": "Chrome HeadlessChrome/156.0.8078.108",
+            "pages": 10,
+            "status": "pass",
+            "textPagesChecked": 10,
+            "problems": []
+          },
+          {
+            "engine": "Firefox firefox/161.0",
+            "pages": 10,
+            "status": "pass",
+            "textPagesChecked": 10,
+            "problems": []
+          }
+        ]
+      },
+      "trigonometry-A4": {
+        "appPages": 3,
+        "checks": [
+          {
+            "engine": "Chrome HeadlessChrome/156.0.8078.108",
+            "pages": 3,
+            "status": "pass",
+            "textPagesChecked": 3,
+            "problems": []
+          },
+          {
+            "engine": "Firefox firefox/161.0",
+            "pages": 3,
+            "status": "pass",
+            "textPagesChecked": 3,
+            "problems": []
+          }
+        ]
+      },
+      "einstein-A4": {
+        "appPages": 1,
+        "checks": [
+          {
+            "engine": "Chrome HeadlessChrome/156.0.8078.108",
+            "pages": 1,
+            "status": "pass",
+            "textPagesChecked": 1,
+            "problems": []
+          },
+          {
+            "engine": "Firefox firefox/161.0",
+            "pages": 1,
+            "status": "pass",
+            "textPagesChecked": 1,
+            "problems": []
+          }
+        ]
+      },
+      "small-mixed-Letter-landscape": {
+        "appPages": 13,
+        "checks": [
+          {
+            "engine": "Chrome HeadlessChrome/156.0.8078.108",
+            "pages": 13,
+            "status": "pass",
+            "textPagesChecked": 13,
+            "problems": []
+          },
+          {
+            "engine": "Firefox firefox/161.0",
+            "pages": 13,
+            "status": "pass",
+            "textPagesChecked": 13,
+            "problems": []
+          }
+        ]
+      },
+      "small-mixed-A5": {
+        "appPages": 20,
+        "checks": [
+          {
+            "engine": "Chrome HeadlessChrome/156.0.8078.108",
+            "pages": 20,
+            "status": "pass",
+            "textPagesChecked": 20,
+            "problems": []
+          },
+          {
+            "engine": "Firefox firefox/161.0",
+            "pages": 20,
+            "status": "pass",
+            "textPagesChecked": 20,
+            "problems": []
+          }
+        ]
+      },
+      "medium-30": {
+        "appPages": 62,
+        "checks": [
+          {
+            "engine": "Chrome HeadlessChrome/156.0.8078.108",
+            "pages": 62,
+            "status": "pass",
+            "textPagesChecked": 62,
+            "problems": []
+          },
+          {
+            "engine": "Firefox firefox/161.0",
+            "pages": 62,
+            "status": "pass",
+            "textPagesChecked": 62,
+            "problems": []
+          }
+        ]
+      },
+      "large-115": {
+        "appPages": 195,
+        "checks": [
+          {
+            "engine": "Chrome HeadlessChrome/156.0.8078.108",
+            "pages": 195,
+            "status": "pass",
+            "textPagesChecked": 195,
+            "problems": []
+          },
+          {
+            "engine": "Firefox firefox/161.0",
+            "pages": 195,
+            "status": "pass",
+            "textPagesChecked": 195,
+            "problems": []
+          }
+        ]
+      }
+    },
+    "repeat": {
+      "id": "memory-repeat-layout",
+      "privateGlyphControl": {
+        "count": 2,
+        "expected": 2,
+        "pass": true
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "verifiedLayout": true,
+          "usedMiB": 20.9,
+          "iframes": 3
+        },
+        {
+          "round": 2,
+          "verifiedLayout": true,
+          "usedMiB": 21.2,
+          "iframes": 3
+        },
+        {
+          "round": 3,
+          "verifiedLayout": true,
+          "usedMiB": 21.5,
+          "iframes": 3
+        },
+        {
+          "round": 4,
+          "verifiedLayout": true,
+          "usedMiB": 21.8,
+          "iframes": 3
+        },
+        {
+          "round": 5,
+          "verifiedLayout": true,
+          "usedMiB": 22,
+          "iframes": 3
+        },
+        {
+          "round": 6,
+          "verifiedLayout": true,
+          "usedMiB": 22.3,
+          "iframes": 3
+        }
+      ],
+      "growthMiBRound2to6": 1.1,
+      "status": "pass"
+    }
+  },
+  "templates": {
+    "pass": true,
+    "cases": 8
+  },
+  "responsive": {
+    "pass": true,
+    "measurements": [
+      {
+        "width": 390,
+        "height": 844,
+        "scrollWidth": 390,
+        "docLang": "id",
+        "uiLang": "id",
+        "status": "Revisi 1 \u00b7 2 halaman \u00b7 2 lintasan",
+        "paperWidth": 358,
+        "pages": 2,
+        "frameWidth": 390,
+        "paneWidth": 390,
+        "finalHeading": true
+      },
+      {
+        "width": 1366,
+        "height": 900,
+        "scrollWidth": 1366,
+        "docLang": "id",
+        "uiLang": "en",
+        "status": "Revision 1 \u00b7 2 pages \u00b7 2 passes",
+        "paperWidth": 595,
+        "pages": 2,
+        "frameWidth": 627,
+        "paneWidth": 627,
+        "finalHeading": true
+      }
+    ]
+  },
+  "capacity": {
+    "status": "PASS",
+    "rows": [
+      {
+        "sections": 6,
+        "pages": 12,
+        "runs": 5,
+        "allVerified": true,
+        "failedSlaChecks": 0
+      },
+      {
+        "sections": 30,
+        "pages": 52,
+        "runs": 5,
+        "allVerified": true,
+        "failedSlaChecks": 0
+      },
+      {
+        "sections": 118,
+        "pages": 201,
+        "runs": 5,
+        "allVerified": true,
+        "failedSlaChecks": 0
+      }
+    ]
+  },
+  "extended": {
+    "status": "FAIL",
+    "rows": [
+      {
+        "sections": 6,
+        "pages": 12,
+        "runs": 5,
+        "allVerified": true,
+        "failedSlaChecks": 0
+      },
+      {
+        "sections": 30,
+        "pages": 52,
+        "runs": 5,
+        "allVerified": true,
+        "failedSlaChecks": 0
+      },
+      {
+        "sections": 59,
+        "pages": 101,
+        "runs": 5,
+        "allVerified": true,
+        "failedSlaChecks": 0
+      },
+      {
+        "sections": 118,
+        "pages": 201,
+        "runs": 5,
+        "allVerified": true,
+        "failedSlaChecks": 0
+      },
+      {
+        "sections": 295,
+        "pages": 500,
+        "runs": 5,
+        "allVerified": true,
+        "failedSlaChecks": 1
+      },
+      {
+        "sections": 590,
+        "pages": 999,
+        "runs": 5,
+        "allVerified": false,
+        "failedSlaChecks": 21
+      }
+    ]
+  }
+}

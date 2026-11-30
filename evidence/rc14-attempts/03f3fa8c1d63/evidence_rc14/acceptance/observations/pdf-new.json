@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "runId": "3ed3d63c-76a1-4851-b07c-357408cbab04",
+  "name": "pdf-new",
+  "before": {
+    "candidateSha256": "03f3fa8c1d633ed9c69aaab6abe33e71ce47cb1687d5f786a7e7a470bf5cd2bd",
+    "distTreeSha256": "b56a9c0e40cc3788fb5ff24f7e9289328c409f502f70117ca483703654068df0",
+    "version": "3.0.0-rc.14",
+    "browserDriverSha256": "ab5f5a9ea1d8bfb40da6267aaf7bd9d6ef00343f14e544822b0c2fa38a20fa01",
+    "browserProcedureSha256": "8bab7df86397ea5287c8a589603aa51da1c196f78ce1c1cce4a4db30f5161c7f",
+    "fixtureSha256": "c9752e18e0543e3cc18380bf6c08e1b3707974bd2b3649a5c22913cf5230370f",
+    "trigSourceSha256": "1f4b9345ef5a092c40e66290821f110cee2656a093a889c0f51800bdd54bb16f",
+    "attachedHarnessSha256": "2ca0685713a9dce5122d9d6a4e4a7aefe931a5ca463842e6f9c5173586aabc1c",
+    "benchmarkHarnessSha256": "9148d2171ab0b47ecd5fa01971a61b2210da1e9de26f8dd92fe4d68561fb70a1",
+    "oracleSha256": "5fc50ac50f7514df26b99583cf709521e8df67917c6ef1dc7f52336e11783c4d",
+    "harnessSha256": "969eef5e50ec5413308529bda75a995d9a03bf359811adef7afcf2c1bc0c7f27",
+    "settingsSha256": "abbe39f8b456fc9d2b8f95e16f08062e38864bae6e507ac20b1ba78be01b737e",
+    "referenceHtmlSha256": "a82ecec4f37617d9730b1aeaf427c446c1e0f1acaa3ea9ffa37372f0126108ff",
+    "lockfileSha256": "a480086af4d3d2b9947baf7e48a8bf2d70d68d6ed5770116d94e60f77975afaf"
+  },
+  "after": {
+    "candidateSha256": "03f3fa8c1d633ed9c69aaab6abe33e71ce47cb1687d5f786a7e7a470bf5cd2bd",
+    "distTreeSha256": "b56a9c0e40cc3788fb5ff24f7e9289328c409f502f70117ca483703654068df0",
+    "version": "3.0.0-rc.14",
+    "browserDriverSha256": "ab5f5a9ea1d8bfb40da6267aaf7bd9d6ef00343f14e544822b0c2fa38a20fa01",
+    "browserProcedureSha256": "8bab7df86397ea5287c8a589603aa51da1c196f78ce1c1cce4a4db30f5161c7f",
+    "fixtureSha256": "c9752e18e0543e3cc18380bf6c08e1b3707974bd2b3649a5c22913cf5230370f",
+    "trigSourceSha256": "1f4b9345ef5a092c40e66290821f110cee2656a093a889c0f51800bdd54bb16f",
+    "attachedHarnessSha256": "2ca0685713a9dce5122d9d6a4e4a7aefe931a5ca463842e6f9c5173586aabc1c",
+    "benchmarkHarnessSha256": "9148d2171ab0b47ecd5fa01971a61b2210da1e9de26f8dd92fe4d68561fb70a1",
+    "oracleSha256": "5fc50ac50f7514df26b99583cf709521e8df67917c6ef1dc7f52336e11783c4d",
+    "harnessSha256": "969eef5e50ec5413308529bda75a995d9a03bf359811adef7afcf2c1bc0c7f27",
+    "settingsSha256": "abbe39f8b456fc9d2b8f95e16f08062e38864bae6e507ac20b1ba78be01b737e",
+    "referenceHtmlSha256": "a82ecec4f37617d9730b1aeaf427c446c1e0f1acaa3ea9ffa37372f0126108ff",
+    "lockfileSha256": "a480086af4d3d2b9947baf7e48a8bf2d70d68d6ed5770116d94e60f77975afaf"
+  },
+  "started": "2026-11-29T19:30:25.595Z",
+  "ended": "2026-11-29T19:34:51.901Z",
+  "environment": {
+    "platform": "linux",
+    "osRelease": "6.18.57",
+    "arch": "x64",
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "logicalCpuCount": 9,
+    "node": "v24.22.3",
+    "nodeExecutableSha256": "acbe4b8d9153b841ed0697cbfc4f93e767386620edb745ab9358306c0a6f31aa"
+  },
+  "command": [
+    "node",
+    "tests/e2e/rc8-pdf.mjs"
+  ],
+  "executable": {
+    "name": "node",
+    "sha256": "acbe4b8d9153b841ed0697cbfc4f93e767386620edb745ab9358306c0a6f31aa"
+  },
+  "commandFiles": {
+    "tests/e2e/rc8-pdf.mjs": "bd3c40161638aa9f5e170e72fefa283793562676debca7664d95e2aa5853cdf6"
+  },
+  "projectInputs": {
+    "tests/e2e/rc8-pdf.mjs": "bd3c40161638aa9f5e170e72fefa283793562676debca7664d95e2aa5853cdf6"
+  },
+  "log": "evidence/rc14/acceptance/observations/pdf-new.log",
+  "logSha256": "88c5194c556306fe1834ce709914d01e436a911a78762860cd6edb10294100e9",
+  "exitCode": 0,
+  "signal": null,
+  "failures": [],
+  "artifacts": {
+    "evidence/rc14/pdf/coverage.json": "1996eff82719bbb69a383da8719bc1189d504644edb8d0671c29868f95b512eb",
+    "evidence/rc14/pdf/physical-verification.json": "13e6fab629817c671b9b87f0a5eca1dba43dae5ab9bf21c9acbbd552cb8f6307",
+    "evidence/rc14/pdf/portrait-landscape.json": "6622e1be2e6ff283a6c30ac55cc7fc509f5f9a4f7c6d63ff0daa8c40920bce88",
+    "evidence/rc14/pdf/results.json": "618ba5582f0052199a0170ba7d16b7d54df1a5faeb459003fb155def560c428b",
+    "evidence/rc14/pdf/diagnostics/DIAGNOSTIC-mixed-original-BUS-01-Letter-landscape.pdf": "c40b554d16c9e41c10ce93eef93ddcc693bff251035c6eb75d2b640781f0c80b",
+    "evidence/rc14/pdf/diagnostics/DIAGNOSTIC-mixed-original-EDT-01-A5-portrait.pdf": "93fb030eee52e9478db4a89c7214576456f02443deb9a679bc36b12dbefa9393",
+    "evidence/rc14/pdf/diagnostics/DIAGNOSTIC-mixed-original-EDU-01-A4-portrait.pdf": "a5305b8563869ae9e2f3b4d84aa4a567064a675fae50c739e61b18e44892e387",
+    "examples/rc14/pdf/conversation-BUS-01-A5-landscape.pdf": "96956087d0b0fb6deb06a981868d2755720a0da1ee45ad77684afe6a3dc08d66",
+    "examples/rc14/pdf/conversation-BUS-01-Letter-portrait.pdf": "c1ff4ac6d5fc4d8c7b89512d5c0869946e295f5740a62b17839b5b0ce47018ec",
+    "examples/rc14/pdf/conversation-CON-01-A5-landscape.pdf": "5f7cfa3af4be1e0bb2a40c71ab912593d579c67386388c50311a4aae7d7bc89c",
+    "examples/rc14/pdf/conversation-CON-01-Letter-portrait.pdf": "07e32407d75c975572fd161b73cbf6235866c4c7c36280b838634cfd4a67fead",
+    "examples/rc14/pdf/conversation-EDT-01-A4-portrait.pdf": "6bca8f9de67c038224e125789d7eb3fa4e763e44632838d83d99f9a9440b99f1",
+    "examples/rc14/pdf/conversation-EDT-01-Letter-landscape.pdf": "2b1b0ddc5cb5a588b4e8c7d00a73bb054e0f6cd4b54dad27cf331b72769b2d71",
+    "examples/rc14/pdf/conversation-EDU-01-A4-landscape.pdf": "eb769d54904b7758224ca6b4316fc0f64b9704d198e2faaa64255eedc43898d4",
+    "examples/rc14/pdf/conversation-EDU-01-A5-portrait.pdf": "6392cc44fb00fb65b4c6be401b725202250b8e2af04ab0561acd0a7d9de0c21a",
+    "examples/rc14/pdf/mixed-supported-BUS-01-A4-landscape.pdf": "f24921625ef3013e6b2b13226bee9c36adaad80a789960495655ceb2efa27056",
+    "examples/rc14/pdf/mixed-supported-BUS-01-A5-portrait.pdf": "6a7d37f601c6e9d7157cf503fe6669e04bea095fa3bd681f70e1010b7ab0a551",
+    "examples/rc14/pdf/mixed-supported-CON-01-A4-landscape.pdf": "1aea0f16da046666ee544dd454100cf047e6aa172dc5e4492d8aa60b4301c938",
+    "examples/rc14/pdf/mixed-supported-CON-01-A5-portrait.pdf": "4a7a3267e26363b74546021e9093187a4d82ebc2f38196d1078eafdbe4816c98",
+    "examples/rc14/pdf/mixed-supported-EDT-01-A5-landscape.pdf": "ab69a2b316f73ce8d576283ab4d076cbfd5ee0eeaa530ee094a585944f632f90",
+    "examples/rc14/pdf/mixed-supported-EDT-01-A5-portrait.pdf": "c81c19f6a1eba7282c087ad30818fa723543e6dafcaf8e1f31051a62be53a216",
+    "examples/rc14/pdf/mixed-supported-EDT-01-Letter-portrait.pdf": "d7e93efb50fb264943def11757d75ec4969e543656d891e9bfb51678dd10acaf",
+    "examples/rc14/pdf/mixed-supported-EDU-01-A4-portrait.pdf": "a10323be1c33be1f15a4f4bc57aa667bb74df3e2eda75a956e250ba2b2127484",
+    "examples/rc14/pdf/mixed-supported-EDU-01-Letter-landscape.pdf": "98dc566dc8c641f1de7c55730f082b5c7a156088c1b6ae8f45c9ac7d6bc7c690",
+    "examples/rc14/pdf/trigonometry-BUS-01-A4-portrait.pdf": "bcaa1af4f382a4d0741a707cc9841d77e81e6f8bc4a632b02f872e13dca46041",
+    "examples/rc14/pdf/trigonometry-BUS-01-Letter-landscape.pdf": "cb1e84028eaf7f6e2c82d6747658b0eb3a258582c182002272070862886716e1",
+    "examples/rc14/pdf/trigonometry-CON-01-A4-portrait.pdf": "d6feef8dd557d0c63199ebb148927f3983052aac48e97ade73d511b18998b9cb",
+    "examples/rc14/pdf/trigonometry-CON-01-Letter-landscape.pdf": "736e94bac58e602c0b808030ef7edbc6bcded88f182554a792ff4a67aba443d9",
+    "examples/rc14/pdf/trigonometry-EDT-01-A4-landscape.pdf": "c7de93d2277b3ef26cbd36991cc3a50ec198bcbd9dfbd3a30bd610d0a4d37e0d",
+    "examples/rc14/pdf/trigonometry-EDT-01-A5-portrait.pdf": "58d8f3f56c1e42525bf63809f1956c14cd8c548c3335fe84735c25bdae6bab75",
+    "examples/rc14/pdf/trigonometry-EDU-01-A4-portrait.pdf": "3d02d917d08e3c8093220fd7b99be6b6c291e7bb3f1a7d8be0c96d4c086abd69",
+    "examples/rc14/pdf/trigonometry-EDU-01-A5-landscape.pdf": "cddca57e8c8aad11be98869e01e95e2b9ae2c6879e198683ab6c4d7d3dccc89c",
+    "examples/rc14/pdf/trigonometry-EDU-01-Letter-portrait.pdf": "b7e45a1ac1f1bc1ba4de4ca3e7b2f8bd99aea9413ac485c46e59fd280941e31a"
+  }
+}

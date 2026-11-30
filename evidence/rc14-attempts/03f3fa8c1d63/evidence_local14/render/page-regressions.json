@@ -1,0 +1,184 @@
+{
+  "runId": "3ed3d63c-76a1-4851-b07c-357408cbab04",
+  "checkpointSha256": "1018d4adc3cd7ec8b431c8e2a7250cef0c22446f8f029be160d49d2fe7601acb",
+  "before": {
+    "candidateSha256": "03f3fa8c1d633ed9c69aaab6abe33e71ce47cb1687d5f786a7e7a470bf5cd2bd",
+    "distTreeSha256": "b56a9c0e40cc3788fb5ff24f7e9289328c409f502f70117ca483703654068df0",
+    "distQaTreeSha256": "058c3afc373b8c75f3923b476b4072171a0e2052cd1b9130f14868d998f20954"
+  },
+  "after": {
+    "candidateSha256": "03f3fa8c1d633ed9c69aaab6abe33e71ce47cb1687d5f786a7e7a470bf5cd2bd",
+    "distTreeSha256": "b56a9c0e40cc3788fb5ff24f7e9289328c409f502f70117ca483703654068df0",
+    "distQaTreeSha256": "058c3afc373b8c75f3923b476b4072171a0e2052cd1b9130f14868d998f20954"
+  },
+  "node": "v24.22.3",
+  "native": {
+    "name": "Chromium 156.0.8078.108",
+    "sha256": "cda5016f3e446906cb5d109602e63659aa8ab0e8f3fc48723cb134e0986d340e"
+  },
+  "all": [
+    {
+      "file": "tests/local14/layout-progress.mjs",
+      "command": "node tests/local14/layout-progress.mjs",
+      "testSha256": "6f960e11ac62ca77f549fec127b870f7cbfd4c718a929a59aeab33ed15c43d87",
+      "startedAt": "2026-11-29T19:25:49.127Z",
+      "finishedAt": "2026-11-29T19:25:52.444Z",
+      "exitCode": 0,
+      "output": {
+        "pass": true,
+        "join": {
+          "revision": 2,
+          "id": 2,
+          "joinedId": 2,
+          "prior": "Document findings checked",
+          "fromChecks": "Page check for revision 2 (302 blocks) · Document findings checked",
+          "joined": "Page check for revision 2 (302 blocks) · Document findings checked",
+          "firstWrites": 1,
+          "repeatedWrites": 0,
+          "screen": "center",
+          "description": "render-state"
+        },
+        "finalRevision": 3,
+        "finalJob": 3
+      }
+    },
+    {
+      "file": "tests/local14/layout-lifecycle.mjs",
+      "command": "node tests/local14/layout-lifecycle.mjs",
+      "testSha256": "bcc493e34720bfd40f6cabc0abebb3fd2d858d7d9daf80b21fb3d1dd71c94bed",
+      "startedAt": "2026-11-29T19:25:52.444Z",
+      "finishedAt": "2026-11-29T19:25:55.899Z",
+      "exitCode": 0,
+      "output": {
+        "pass": true,
+        "oldId": 1,
+        "newId": 2,
+        "afterEdit": {
+          "proof": null,
+          "frames": 0,
+          "installed": 1,
+          "released": 1
+        }
+      }
+    },
+    {
+      "file": "tests/local14/foreground-pages.mjs",
+      "command": "node tests/local14/foreground-pages.mjs",
+      "testSha256": "9ccd314c3be7fb4b5b1a044a54f004ed49e0f6b76d42288154093752cddad864",
+      "startedAt": "2026-11-29T19:25:55.899Z",
+      "finishedAt": "2026-11-29T19:26:05.393Z",
+      "exitCode": 0,
+      "output": {
+        "pass": true,
+        "behindModal": {
+          "state": "none",
+          "frames": 0
+        },
+        "events": [
+          {
+            "event": "started",
+            "live": 1,
+            "modal": true
+          },
+          {
+            "event": "source",
+            "live": 1
+          },
+          {
+            "event": "released",
+            "live": 0
+          }
+        ],
+        "resumed": {
+          "pages": 52,
+          "proof": "pass",
+          "previous": 2,
+          "current": 3,
+          "frames": 1
+        },
+        "explicit": {
+          "id": 4,
+          "observed": 4,
+          "status": "running"
+        },
+        "completed": {
+          "status": "done",
+          "id": 4,
+          "verified": "pass",
+          "frames": 1
+        },
+        "empty": {
+          "source": "",
+          "status": "none",
+          "frames": 0
+        }
+      }
+    },
+    {
+      "file": "tests/e2e/medium-print-projection.mjs",
+      "command": "PF_PROJECTION_DIST=dist PF_PROJECTION_OUTPUT=evidence/local14/render/medium-print-projection node tests/e2e/medium-print-projection.mjs",
+      "testSha256": "14704c9be645a5ce61a4a490911080aad37423135eb8ed5d5821a620c05df59f",
+      "startedAt": "2026-11-29T19:26:05.393Z",
+      "finishedAt": "2026-11-29T19:26:20.371Z",
+      "exitCode": 0,
+      "output": {
+        "pass": true,
+        "result": {
+          "browser": "HeadlessChrome/156.0.8078.108",
+          "sourceChars": 145136,
+          "checks": [
+            {
+              "mode": "worker",
+              "action": "cancel",
+              "status": "PASS",
+              "requests": 1,
+              "frames": 0
+            },
+            {
+              "mode": "worker",
+              "action": "stale",
+              "status": "PASS",
+              "requests": 2,
+              "frames": 0
+            },
+            {
+              "mode": "worker",
+              "action": "validate",
+              "status": "PASS",
+              "pages": 52,
+              "blocks": 351,
+              "hash": "eac808b9d7205917889486b3fdf2629d253ac9af1a341f8847e369c78b10e800"
+            },
+            {
+              "mode": "fallback",
+              "action": "validate",
+              "status": "PASS",
+              "pages": 52,
+              "blocks": 351,
+              "hash": "eac808b9d7205917889486b3fdf2629d253ac9af1a341f8847e369c78b10e800"
+            }
+          ],
+          "status": "PASS"
+        },
+        "resultsSha256": "3f6bd08438cb2d384bca1d884ea82c26126ee9a1c93bf5b20fb881279422fbee"
+      }
+    },
+    {
+      "files": [
+        "tests/unit/render/book-page-tick.test.ts",
+        "tests/unit/render/print-projection.test.ts"
+      ],
+      "command": "node node_modules/vitest/vitest.mjs run tests/unit/render/book-page-tick.test.ts tests/unit/render/print-projection.test.ts",
+      "testSha256": [
+        "ea4fa0fd77ead6a73cba561d0a3629b1d1e33ac0a5dba9c740605a3e53cd8a8c",
+        "a288758b3de1a52f6d8656fa8659af472fd83134fa08c3f31367f09eac1f8d6e"
+      ],
+      "startedAt": "2026-11-29T19:26:20.371Z",
+      "finishedAt": "2026-11-29T19:26:22.990Z",
+      "exitCode": 0,
+      "output": {
+        "pass": true
+      }
+    }
+  ]
+}

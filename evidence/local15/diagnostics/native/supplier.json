@@ -1,0 +1,10 @@
+{
+  "status": "pre-freeze toolchain setup",
+  "signedAptRelease": "Mozilla official vendor, mozilla/main amd64",
+  "signingKeyFingerprint": "35BAA0B33E9EB396F59CA838C0BA5CE6DC6315A3",
+  "package": "firefox_161.0~build1_amd64.deb",
+  "sha256": "fd8c4b9ceca8d15e9cf5c5f51ad8f101af60a44cfc5ca55eb13f63f1b4051bb5",
+  "alternativeDebianSid": "161.0-1 package requires newer glibc, GCC C++ runtime and libffi than the host; it was not used for native runs.",
+  "puppeteerDefaultSupplier": "Mozilla release archive probe with the pinned browser installer returned Connection to establish proxy tunnel timed out after 5000ms. No Firefox settings service was contacted.",
+  "debianSidArchiveSha256": "ed06664c134edf5ae67806592098895df6d401c8d6cfe9e706a5ffb28d3c9ca9"
+}

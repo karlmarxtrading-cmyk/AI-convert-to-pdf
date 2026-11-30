@@ -1,0 +1,16 @@
+{
+  "name": "npm-audit-all",
+  "command": [
+    "npm",
+    "audit",
+    "--json",
+    "--fetch-retries=0",
+    "--fetch-timeout=15000"
+  ],
+  "cwd": "/workspace/scratch/79c8b3d73462/audit_rc14_20261130/work",
+  "exit_code": 0,
+  "timed_out": false,
+  "elapsed_seconds": 5.615,
+  "started_utc": "2026-11-30T05:15:14Z",
+  "log": "/workspace/scratch/79c8b3d73462/audit_rc14_20261130/evidence/fresh/npm-audit-all.log"
+}

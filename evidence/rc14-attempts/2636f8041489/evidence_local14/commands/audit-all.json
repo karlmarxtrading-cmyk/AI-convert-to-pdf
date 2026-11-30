@@ -1,0 +1,20 @@
+{
+  "job": "audit-all",
+  "version": "3.0.0-rc.14",
+  "profile": "production",
+  "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+  "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+  "identityUnchanged": true,
+  "started": "2026-11-29T18:17:12.079714+00:00",
+  "finished": "2026-11-29T18:17:20.317129+00:00",
+  "seconds": 8.237,
+  "command": [
+    "npm",
+    "audit",
+    "--json"
+  ],
+  "exitCode": 0,
+  "log": "evidence/local14/commands/audit-all.log",
+  "logSha256": "88123022a0303cd7542b1fc4043b9f64695d286639ae34d9227fecc4e604d517",
+  "environment": "Linux \u00b7 Node v24.22.3"
+}

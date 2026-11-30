@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "runId": "d3714e2d-2ec0-4892-aa95-63ec203b0d08",
+  "readerVersion": "1.26.6",
+  "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+  "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+  "formal": [],
+  "extended": [],
+  "errors": [
+    "formal: FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/a43bde8b2f56/rc15/candidate/evidence/rc15/performance/capacity.json'",
+    "extended: FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/a43bde8b2f56/rc15/candidate/evidence/rc15/performance/capacity-extended.json'"
+  ],
+  "pass": false
+}

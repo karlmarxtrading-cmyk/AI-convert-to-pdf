@@ -1,0 +1,45 @@
+{
+  "pass": true,
+  "behindModal": {
+    "state": "none",
+    "frames": 0
+  },
+  "events": [
+    {
+      "event": "started",
+      "live": 1,
+      "modal": true
+    },
+    {
+      "event": "source",
+      "live": 1
+    },
+    {
+      "event": "released",
+      "live": 0
+    }
+  ],
+  "resumed": {
+    "pages": 52,
+    "proof": "pass",
+    "previous": 2,
+    "current": 3,
+    "frames": 1
+  },
+  "explicit": {
+    "id": 4,
+    "observed": 4,
+    "status": "running"
+  },
+  "completed": {
+    "status": "done",
+    "id": 4,
+    "verified": "pass",
+    "frames": 1
+  },
+  "empty": {
+    "source": "",
+    "status": "none",
+    "frames": 0
+  }
+}

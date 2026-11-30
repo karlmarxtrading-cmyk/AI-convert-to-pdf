@@ -1,0 +1,161 @@
+{
+  "version": "3.0.0-rc.14",
+  "candidateSha256": "7d6a041fb3e7260e7bbee39d3b2c7c3f2194ec99441f9fc8031cb90b484445c5",
+  "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+  "runId": "b3a13466-2653-418e-b241-c6327784616d",
+  "generatedAt": "2026-11-29T21:18:06.011048+00:00",
+  "localComparison": "PASS",
+  "currentOnlineRefresh": {
+    "status": "BLOCKED",
+    "scanPerformed": false,
+    "reason": "Automatic approval rejected a fresh connection to the npm advisory endpoint. This local comparison did not access any remote service."
+  },
+  "archivedAudit": {
+    "version": "3.0.0-rc.14",
+    "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+    "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+    "runId": "d4a5f2e0-056e-4b54-8f94-8801e02d653e",
+    "sourceArchiveName": "RC14-2636f8041489-detached-qualification.zip",
+    "sourceArchiveSha256": "a30658e8d5aec513902af1ae49dd804c7d53484a53cb723acb684aee9f4981c2",
+    "records": {
+      "production": {
+        "command": [
+          "npm",
+          "audit",
+          "--omit=dev",
+          "--json"
+        ],
+        "started": "2026-11-29T18:17:04.633009+00:00",
+        "finished": "2026-11-29T18:17:11.158122+00:00",
+        "exitCode": 0,
+        "logHashVerified": true,
+        "vulnerabilitiesBySeverity": {
+          "info": 0,
+          "low": 0,
+          "moderate": 0,
+          "high": 0,
+          "critical": 0,
+          "total": 0
+        },
+        "dependencyCountsAsReportedByNpm": {
+          "prod": 256,
+          "dev": 183,
+          "optional": 93,
+          "peer": 0,
+          "peerOptional": 0,
+          "total": 439
+        },
+        "receipt": {
+          "path": "evidence/rc14-attempts/2636f8041489/evidence_local14/commands/audit-prod.json",
+          "sha256": "0bbc5445f3cee511956e366304f96c5ea82263ee94f4bf3c5d9d340ec5e0428f"
+        },
+        "log": {
+          "path": "evidence/rc14-attempts/2636f8041489/evidence_local14/commands/audit-prod.log",
+          "sha256": "88123022a0303cd7542b1fc4043b9f64695d286639ae34d9227fecc4e604d517"
+        }
+      },
+      "all": {
+        "command": [
+          "npm",
+          "audit",
+          "--json"
+        ],
+        "started": "2026-11-29T18:17:12.079714+00:00",
+        "finished": "2026-11-29T18:17:20.317129+00:00",
+        "exitCode": 0,
+        "logHashVerified": true,
+        "vulnerabilitiesBySeverity": {
+          "info": 0,
+          "low": 0,
+          "moderate": 0,
+          "high": 0,
+          "critical": 0,
+          "total": 0
+        },
+        "dependencyCountsAsReportedByNpm": {
+          "prod": 256,
+          "dev": 183,
+          "optional": 93,
+          "peer": 0,
+          "peerOptional": 0,
+          "total": 439
+        },
+        "receipt": {
+          "path": "evidence/rc14-attempts/2636f8041489/evidence_local14/commands/audit-all.json",
+          "sha256": "b24cb1999a8a062ee297ad73099224a7bbe525ab3d89f3ccfb715c0a7d0f5a48"
+        },
+        "log": {
+          "path": "evidence/rc14-attempts/2636f8041489/evidence_local14/commands/audit-all.log",
+          "sha256": "88123022a0303cd7542b1fc4043b9f64695d286639ae34d9227fecc4e604d517"
+        }
+      }
+    }
+  },
+  "locks": {
+    "previousAcceptanceSha256": "a480086af4d3d2b9947baf7e48a8bf2d70d68d6ed5770116d94e60f77975afaf",
+    "currentAcceptanceSha256": "a480086af4d3d2b9947baf7e48a8bf2d70d68d6ed5770116d94e60f77975afaf",
+    "finalFileSha256": "a480086af4d3d2b9947baf7e48a8bf2d70d68d6ed5770116d94e60f77975afaf",
+    "archivedFileSha256": "a480086af4d3d2b9947baf7e48a8bf2d70d68d6ed5770116d94e60f77975afaf",
+    "byteIdentical": true,
+    "archivedCopy": {
+      "path": "evidence/local14/dependency-review/archived-package-lock.json.gz",
+      "sha256": "fb57689c28c9c46facabef1d8f0f8793a6237d12c3d63e306aca7c6ba3878af7"
+    }
+  },
+  "inventory": {
+    "lockPlacements": 439,
+    "uniqueNamesAndVersions": 438,
+    "currentAndArchivedNameVersionIntegrityMatch": true,
+    "installedManifestCount": 353,
+    "installedIndexCount": 353,
+    "allInstalledNamesAndVersionsMatch": true,
+    "installedIndexIntegrityMatchesLock": true,
+    "unexpectedPhysicalPackages": 0,
+    "currentAndArchivedLockDifferences": 0,
+    "optionalPlacementsForOtherPlatforms": 86,
+    "physicalScope": "Traversed all npm installation directories and read package manifests. Registry integrity is the SRI of a package archive recorded in npm locks. The extracted files were not hashed as an archive.",
+    "installedIndexRootVersion": "3.0.0-rc.12",
+    "packageRootVersion": "3.0.0-rc.14",
+    "indexRootNote": "The installed npm index retains the earlier root release label. Its root label is metadata, excluded from dependency counts. All package records and present manifests were compared.",
+    "target": {
+      "os": "linux",
+      "cpu": "x64",
+      "libc": "glibc"
+    },
+    "list": {
+      "path": "evidence/local14/dependency-review/inventory.json",
+      "sha256": "b690d504a0c74576781e000e9738f2235003bf2a08ae57d6d5bd3ecb2ae3e7cb"
+    }
+  },
+  "support": [
+    {
+      "path": "dist.build-manifest.json",
+      "sha256": "f6511999ee2d4114a096ca63072836cd091976e3eaa3a653466d0212fdabe3e4"
+    },
+    {
+      "path": "evidence/rc14/acceptance/start.json",
+      "sha256": "0c865d82209dc89788b1857aeb53d12c16d5f95ca4bdf3f9b1f6686092645418"
+    },
+    {
+      "path": "evidence/rc14-attempts/2636f8041489/README.json",
+      "sha256": "16302f2526bea6a5cbb57a76f594b73e7f7c8a7a2b877f986545ff300d10a143"
+    },
+    {
+      "path": "evidence/rc14-attempts/2636f8041489/evidence_rc14/acceptance/start.json",
+      "sha256": "e67309f2ecf30ac5ce076581be663a9d697d84e130085a3d49f70a204d889580"
+    },
+    {
+      "path": "evidence/local14/dependency-review/archived-package-lock.json.gz",
+      "sha256": "fb57689c28c9c46facabef1d8f0f8793a6237d12c3d63e306aca7c6ba3878af7"
+    },
+    {
+      "path": "evidence/local14/dependency-review/inventory.json",
+      "sha256": "b690d504a0c74576781e000e9738f2235003bf2a08ae57d6d5bd3ecb2ae3e7cb"
+    },
+    {
+      "path": "evidence/local14/dependency-review/review.py",
+      "sha256": "e89a22fbb8c4fb8a805bb33de1596f5635c72bf0c169fc7d1636fa600b5a0b3f"
+    }
+  ],
+  "interpretation": "The locked inventory and installed platform subset are verified locally. The advisory counts below apply at their archived acquisition times. New or changed advisories since then are unverified."
+}

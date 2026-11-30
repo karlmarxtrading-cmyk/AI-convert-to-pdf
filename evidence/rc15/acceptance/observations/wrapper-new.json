@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "runId": "d3714e2d-2ec0-4892-aa95-63ec203b0d08",
+  "name": "wrapper-new",
+  "before": {
+    "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+    "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+    "version": "3.0.0-rc.15",
+    "browserDriverSha256": "ab5f5a9ea1d8bfb40da6267aaf7bd9d6ef00343f14e544822b0c2fa38a20fa01",
+    "browserProcedureSha256": "8bab7df86397ea5287c8a589603aa51da1c196f78ce1c1cce4a4db30f5161c7f",
+    "fixtureSha256": "c9752e18e0543e3cc18380bf6c08e1b3707974bd2b3649a5c22913cf5230370f",
+    "trigSourceSha256": "1f4b9345ef5a092c40e66290821f110cee2656a093a889c0f51800bdd54bb16f",
+    "attachedHarnessSha256": "e58bfdd5d9b629a2f333952592a78e0ff0337ff5ebb06a127042745006656162",
+    "benchmarkHarnessSha256": "8e88f3aaf76017e3abd8a05a4fc7d96a81cfff7f2e81a249b6b2aaf2fc773e1e",
+    "oracleSha256": "5fc50ac50f7514df26b99583cf709521e8df67917c6ef1dc7f52336e11783c4d",
+    "harnessSha256": "6b369ee3104e1fc4ede3f259ddc4b3bc3b5c2c55bb38093c3a9d6a8a2cfefbea",
+    "settingsSha256": "abbe39f8b456fc9d2b8f95e16f08062e38864bae6e507ac20b1ba78be01b737e",
+    "referenceHtmlSha256": "a82ecec4f37617d9730b1aeaf427c446c1e0f1acaa3ea9ffa37372f0126108ff",
+    "lockfileSha256": "e62446a98c83f1c014d78e47489c754215a9981560d58edcb7814ba58ea7197c"
+  },
+  "after": {
+    "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+    "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+    "version": "3.0.0-rc.15",
+    "browserDriverSha256": "ab5f5a9ea1d8bfb40da6267aaf7bd9d6ef00343f14e544822b0c2fa38a20fa01",
+    "browserProcedureSha256": "8bab7df86397ea5287c8a589603aa51da1c196f78ce1c1cce4a4db30f5161c7f",
+    "fixtureSha256": "c9752e18e0543e3cc18380bf6c08e1b3707974bd2b3649a5c22913cf5230370f",
+    "trigSourceSha256": "1f4b9345ef5a092c40e66290821f110cee2656a093a889c0f51800bdd54bb16f",
+    "attachedHarnessSha256": "e58bfdd5d9b629a2f333952592a78e0ff0337ff5ebb06a127042745006656162",
+    "benchmarkHarnessSha256": "8e88f3aaf76017e3abd8a05a4fc7d96a81cfff7f2e81a249b6b2aaf2fc773e1e",
+    "oracleSha256": "5fc50ac50f7514df26b99583cf709521e8df67917c6ef1dc7f52336e11783c4d",
+    "harnessSha256": "6b369ee3104e1fc4ede3f259ddc4b3bc3b5c2c55bb38093c3a9d6a8a2cfefbea",
+    "settingsSha256": "abbe39f8b456fc9d2b8f95e16f08062e38864bae6e507ac20b1ba78be01b737e",
+    "referenceHtmlSha256": "a82ecec4f37617d9730b1aeaf427c446c1e0f1acaa3ea9ffa37372f0126108ff",
+    "lockfileSha256": "e62446a98c83f1c014d78e47489c754215a9981560d58edcb7814ba58ea7197c"
+  },
+  "started": "2026-11-30T07:33:17.122Z",
+  "ended": "2026-11-30T07:33:31.784Z",
+  "environment": {
+    "platform": "linux",
+    "osRelease": "6.18.57",
+    "arch": "x64",
+    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "logicalCpuCount": 9,
+    "node": "v24.22.3",
+    "nodeExecutableSha256": "acbe4b8d9153b841ed0697cbfc4f93e767386620edb745ab9358306c0a6f31aa"
+  },
+  "command": [
+    "bash",
+    "-c",
+    "node node_modules/vitest/vitest.mjs run tests/unit/core/rc8-mixed-wrappers.test.ts tests/unit/core/rc8-compat-corpus.test.ts tests/unit/core/wrapper-clipboard.test.ts --reporter=dot && node tests/e2e/rc8-wrapper-download.mjs"
+  ],
+  "executable": {
+    "name": "bash",
+    "sha256": "223fe8564b60636bc738b6178d3ba9a50ef7d791266b0efae6363bb716e4c47f"
+  },
+  "commandFiles": {},
+  "projectInputs": {},
+  "log": "evidence/rc15/acceptance/observations/wrapper-new.log",
+  "logSha256": "d262c857d74882f430a702c4bfa9edc7b6b47835e17d42d26090bfc5802c0f10",
+  "exitCode": 0,
+  "signal": null,
+  "failures": [],
+  "artifacts": {
+    "evidence/rc15/wrappers/wrapper-final.json": "453f5fea31199ba6fb0f8832b9b9fe35ad53814a3e0acb96bfe3fb2510a4fa15",
+    "evidence/rc15/wrappers/compatibility-final.json": "559562ef2e5f7e93161ee19192041e50d55b202b539acac2205ee10ed7d6def4",
+    "evidence/rc15/wrappers/mixed-wrappers-clipboard.html": "31d4221b2c36bce21ea1d30585c3fe479f4c613bac26eb441c8280d1c01a8b3b",
+    "evidence/rc15/wrappers/mixed-wrappers-raw.html": "c1a4433b44dc8b069edb8030dc6bfa4202994d25f7c050f8106a8dfa3af6a4e0",
+    "evidence/rc15/wrappers/wrapper-downloads.json": "53fa1ac0d627dae2b1151647afc8d62102b2bd06e28a5fcb8a1e950a80d3a2cb"
+  }
+}

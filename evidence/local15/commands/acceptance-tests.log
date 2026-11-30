@@ -1,0 +1,80 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> paperforma@3.0.0-rc.15 test:acceptance
+> node --test tests/scripts/release-acceptance.test.mjs tests/scripts/large-acceptance.test.mjs tests/scripts/trace-acceptance.test.mjs tests/scripts/local-acceptance.test.mjs tests/scripts/local-capacity.test.mjs
+
+✔ U01 and U04 reject failed one-shot, external assembly, partial and stale production artifacts with coherent hashes (10.516951ms)
+✔ one failed JSON cannot satisfy any of eight claimed PASS rows; aggregate always reports 24 dispositions (34.860185ms)
+✔ U06 positive capacity control, repeated observation and altered heap after coherently rebinding (6.807985ms)
+✔ U07 independent A/B TeX, modes and eighteen same-count mutations (3.938475ms)
+✔ U08 reopens physical ordered markers and both HTML routes; rebound empty PDF label and native paste discrepancy reject (3879.723205ms)
+✔ U05 full offline control and same-digest rebound mutations of source text, requests and link counts (13044.779581ms)
+✔ fails closed for partial local evidence and honors real failures with external blockers (2.428586ms)
+✔ a reserved browser shortcut alone cannot qualify the interaction gate (0.424733ms)
+✔ promotion rejects wrong rehearsal mode, missing proof, stale identity and altered build log (13.08763ms)
+✔ LOC-07 independently computes five synthetic samples per scheduled group (89.726762ms)
+▶ LOC-07 refuses missing/duplicate schedules, wrong bindings, nonfinite metrics and contradictory raw aggregates
+  ✔ one late heartbeat behind green flags (41.061888ms)
+  ✔ regression in print arithmetic (73.885341ms)
+  ✔ timing missing (31.077262ms)
+  ✔ null latency (45.393228ms)
+  ✔ NaN (32.468208ms)
+  ✔ Infinity (29.286797ms)
+  ✔ negative gap (31.788278ms)
+  ✔ missing repetition (34.334594ms)
+  ✔ duplicate repetition (19.112274ms)
+  ✔ duplicate size (31.697469ms)
+  ✔ wrong kind (20.28239ms)
+  ✔ foreign run (25.085601ms)
+  ✔ foreign source (24.635009ms)
+  ✔ foreign QA (28.663031ms)
+  ✔ version mismatch (15.856594ms)
+  ✔ threshold changed (12.622323ms)
+  ✔ regressed threshold in contract and raw (12.862933ms)
+  ✔ edited source lost (21.512087ms)
+  ✔ missing progress (34.794132ms)
+  ✔ wrong heap peak (26.816513ms)
+  ✔ incorrect heap drift (34.098943ms)
+  ✔ digest disagreement (51.356054ms)
+  ✔ lost font (35.989626ms)
+  ✔ missing ordered word (61.846777ms)
+  ✔ group median unchanged samples (23.078912ms)
+  ✔ false group completion (14.774684ms)
+  ✔ incorrect decision (20.633155ms)
+  ✔ missing negative control (29.694999ms)
+✔ LOC-07 refuses missing/duplicate schedules, wrong bindings, nonfinite metrics and contradictory raw aggregates (880.067788ms)
+✔ LOC-07 never promotes a contradicted summary even with unchanged support hashes (0.919858ms)
+✔ public historical RC14 data still fail three 1000-page heartbeats (119.228294ms)
+✔ physical replay requires identical actual file bytes and a matching reopen per repetition (138.707224ms)
+✔ the former summary-only rule and the release capacity rule disagree on a contradicted synthetic receipt (9.64345ms)
+✔ additional native controls reject pilot runs, old runs and summaries without native measurements (1.049921ms)
+▶ one synthetic release, real files and processes, mutation rejection
+  ✔ all sixteen complete synthetic controls yield exit 0 (2679.008632ms)
+  ✔ three attached input mutations invalidate sealed receipts and recording (1222.601464ms)
+  ✔ U06 positive, fully rebound invalid raw capacity, stale run and aggregate after G FAIL (10388.888121ms)
+  ✔ six capacity contradictions fail after receipt rebinding and at record time (13355.221065ms)
+  ✔ median mutation rejects promotion even with coherent byte hashes (1723.07898ms)
+  ✔ p95 mutation rejects, but one slow sample alone does not (4121.563914ms)
+  ✔ one modified production byte rejects before any receipt (205.679123ms)
+  ✔ operator mutation at constant formula count fails independent HTML oracle (1305.113437ms)
+  ✔ missing receipt rejects promotion (2180.426948ms)
+  ✔ old run ID rejects otherwise identical receipt (2376.312176ms)
+  ✔ short cohort rejects promotion (3473.161726ms)
+  ✔ changed immutable browser driver or procedure rejects before any receipt (251.38238ms)
+  ✔ forged driver identity and dropped failed block reject even after rebinding evidence (32687.981632ms)
+  ✔ native-save BLOCKED blocks production (2685.683036ms)
+  ✔ failed check, altered evidence and missing observations each reject (4789.900468ms)
+✔ one synthetic release, real files and processes, mutation rejection (100888.649205ms)
+✔ wrong AB order, missing warmup, or mismatched same-count formula oracle cannot pass (6.043876ms)
+✔ each flow requires ten consecutive four-pair blocks with paired, equivalent warmups (21.327366ms)
+✔ reconstructs invocation, logical pass, repair and interrupted phase accounting (154.46874ms)
+✔ rejects lifecycle overruns and missing observations even when the caller reports success (8.628856ms)
+✔ retains historical full traces and rejects a failed or wrongly mounted positive cache control (39.195991ms)
+ℹ tests 65
+ℹ suites 0
+ℹ pass 65
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 101830.035952

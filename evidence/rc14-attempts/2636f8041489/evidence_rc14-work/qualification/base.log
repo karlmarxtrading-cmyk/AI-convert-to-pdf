@@ -1,0 +1,9 @@
++ ["node", "scripts/acceptance.mjs", "observe", "input-1", "--out", "evidence/rc14/input/identity.json", "--", "/workspace/scratch/a43bde8b2f56/work/qualification-inputs/locked/env/bin/python", "docs/verification-tools/verify-rc14-input.py", "/workspace/scratch/a43bde8b2f56/deliverables/PAPERFORMA_STATIC_3.0.0-rc.13_KANDIDAT_NO_GO.zip", "/workspace/scratch/a43bde8b2f56/local14/inputs/PAPERFORMA_RC13_AUDIT_DAN_ARSITEKTUR_LOKAL_20261129.zip", "/workspace/scratch/a43bde8b2f56/local14/RC14-2636f8041489-detached-qualification.zip"]
+Measuring input-1; command log: evidence/rc14/acceptance/observations/input-1.log
++ ["node", "scripts/acceptance.mjs", "record", "G01", "PASS", "evidence/rc14/acceptance/facts/G01.json"]
+{"id":"G01","status":"PASS","facts":"evidence/rc14/acceptance/facts/G01.json","observations":["input-1"]}
++ ["node", "scripts/acceptance.mjs", "observe", "clean-build-1", "--out", "evidence/rc14/build-tests", "--", "/workspace/scratch/a43bde8b2f56/work/qualification-inputs/locked/env/bin/python", "scripts/verify-local-bundle.py", "/workspace/scratch/a43bde8b2f56/local14/RC14-2636f8041489-detached-qualification.zip"]
+Measuring clean-build-1; command log: evidence/rc14/acceptance/observations/clean-build-1.log
++ ["node", "scripts/acceptance.mjs", "record", "G02", "PASS", "evidence/rc14/acceptance/facts/G02.json"]
+{"id":"G02","status":"PASS","facts":"evidence/rc14/acceptance/facts/G02.json","observations":["clean-build-1"]}
+{"section": "base", "unsuccessfulCommands": []}

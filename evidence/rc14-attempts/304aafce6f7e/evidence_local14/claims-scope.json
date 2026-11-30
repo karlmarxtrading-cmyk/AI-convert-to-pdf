@@ -1,0 +1,70 @@
+{
+  "runId": "0104596d-1f4b-414c-9aca-a11404b31e83",
+  "candidateSha256": "304aafce6f7ebafaaef2bd1dec18808fb74b096705f09ff8baefefde37d45626",
+  "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+  "requiredText": [
+    "Chromium",
+    "Firefox",
+    "WebKit",
+    "Windows",
+    "Cloudflare",
+    "G09",
+    "LOC-10",
+    "IG-11",
+    "PDF",
+    "SHA-256",
+    "RC13"
+  ],
+  "scopeDocuments": [
+    {
+      "path": "docs/local/PF-LOCAL-1.0.json",
+      "sha256": "5bb8a84db580481906c99270aead108579974aaebf5f54b6fb1d910aeab600d8"
+    },
+    {
+      "path": "docs/local/PF-INTERAKSI-1.0.md",
+      "sha256": "5b5747f660539ca066cebe2d60f762204fea5ab7a232b723bcc18c154c38bd58"
+    },
+    {
+      "path": "docs/local/OVERRIDE_KOMERSIAL.txt",
+      "sha256": "ac4aefbbf3f975922b4ac8b186e6886e3c5bd5a84f4ce97d68be55c76215021e"
+    },
+    {
+      "path": "docs/COMPATIBILITY_RC14.md",
+      "sha256": "22cd28ec4d165340b972fafbd206027ab7632a92cb383803debf43e8bb6982a6"
+    },
+    {
+      "path": "docs/local/OFFLINE.md",
+      "sha256": "919c44cf0e03ada2e77f0255ab848cf4ea6c1272297ffbd6472ba743eadc7cff"
+    },
+    {
+      "path": "docs/DEPLOY_CLOUDFLARE.md",
+      "sha256": "3c28341f6d744b0db04ed74cd51bbfe4eb3c6ff13570bac00123fd967ab66d6d"
+    }
+  ],
+  "legacyIds": [
+    "G01",
+    "G02",
+    "G03",
+    "G04",
+    "G05",
+    "G06",
+    "G07",
+    "G08",
+    "G09",
+    "G10",
+    "G11",
+    "G12",
+    "G13",
+    "G14",
+    "G15",
+    "G16",
+    "U01",
+    "U02",
+    "U03",
+    "U04",
+    "U05",
+    "U06",
+    "U07",
+    "U08"
+  ]
+}

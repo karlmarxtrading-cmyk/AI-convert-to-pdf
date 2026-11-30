@@ -1,0 +1,4 @@
+PaperForma lokal 3.0.0-rc.14
+Semua empat cohort G09 selesai untuk 03f3fa8c: Node 1 dan 2 lulus, Chromium 2 lulus, Chromium 1 gagal karena pembacaan pratinjau parsial dan rasio p95 siap cetak 1,212. Seluruh bukti asli dipertahankan; perbaikan sinkronisasi dan daftar isi diuji terpisah.
+Lihat STATUS_PEKERJAAN.json dan release.json untuk status terukur. Periksa fixture serta candidateSha256 dan distTreeSha256 sebelum menggunakan bukti.
+Mulai kembali dari docs/ACCEPTANCE.md dan docs/local/OFFLINE.md. Untuk kriteria yang bergantung pada perangkat, baca gerbang G12–G14. Untuk hosting baca docs/DEPLOY_CLOUDFLARE.md.

@@ -1,0 +1,2 @@
+{"id":"U06","status":"PASS","facts":"evidence/rc13/u-facts/U06.json","observations":["capacity-control-1"]}
+{"id":"U07","status":"PASS","facts":"evidence/rc13/u-facts/U07.json","observations":["interleaved-1"]}

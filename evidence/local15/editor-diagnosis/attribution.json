@@ -1,0 +1,1871 @@
+{
+  "before": {
+    "fixture": {
+      "bytes": 2852736,
+      "sha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+      "sections": 590
+    },
+    "root": "RC14 with local stage marks only",
+    "dist": "dist-qa",
+    "distTreeSha256": "9f8e511c05bd6769cc899a409dc6fb47e488537125075d8cce1fd092a1418d20",
+    "sourceSha256": "af5327d545404c7789632043e205e0252cc441114a64a3e1522100a204b2f011",
+    "browser": "156.0.8078.108",
+    "playwright": "1.62.1",
+    "browserSha256": "cda5016f3e446906cb5d109602e63659aa8ab0e8f3fc48723cb134e0986d340e",
+    "node": "v24.22.3",
+    "affinity": "Cpus_allowed_list:\t4-6",
+    "arms": [
+      {
+        "name": "fresh",
+        "wallMs": 5986.958549,
+        "maxEventLoopGapMs": 1336.6000000005588,
+        "hasEnd": true,
+        "editorBefore": {
+          "backendNodeId": 13,
+          "shadow": [
+            {
+              "backendNodeId": 14,
+              "inner": [
+                {
+                  "backendNodeId": 15,
+                  "nodeName": "DIV",
+                  "childNodeCount": 1
+                }
+              ]
+            }
+          ],
+          "id": "editor",
+          "tag": "TEXTAREA",
+          "wrap": "off",
+          "sourceLength": 0,
+          "clientWidth": 368,
+          "scrollHeight": 690,
+          "scrollWidth": 368,
+          "clientHeight": 690,
+          "whiteSpace": "pre",
+          "fontFamily": "monospace",
+          "direction": "ltr"
+        },
+        "editorAfter": {
+          "backendNodeId": 13,
+          "shadow": [
+            {
+              "backendNodeId": 14,
+              "inner": [
+                {
+                  "backendNodeId": 15,
+                  "nodeName": "DIV",
+                  "childNodeCount": 29506
+                }
+              ]
+            }
+          ],
+          "id": "editor",
+          "tag": "TEXTAREA",
+          "wrap": "off",
+          "sourceLength": 2852736,
+          "clientWidth": 368,
+          "scrollHeight": 382757,
+          "scrollWidth": 6244,
+          "clientHeight": 690,
+          "whiteSpace": "pre",
+          "fontFamily": "monospace",
+          "direction": "ltr"
+        },
+        "rawSha256": "412bd2e33c2030bd64a714fbb6bf3329654e373bd7be978721f216b6b6acb8b7",
+        "trace": {
+          "path": "fresh.trace.json.gz",
+          "sha256": "007f87a585dd614f9d92edca57326e7067b550118074716ec16356a82cfa6ab6",
+          "bytes": 3293368
+        },
+        "editorDom": {
+          "file": "fresh.editor-nodes.json.gz",
+          "sha256": "b1f93dd2f4757ce0a0975a896596bf536282784910e31594140aa2eb7d2d8582",
+          "nodes": 29509
+        },
+        "elementNodesMatched": 77313,
+        "byEditorInvalidation": [
+          {
+            "name": "LayoutInvalidationTracking",
+            "node": "DIV",
+            "reason": "Added to layout",
+            "count": 18294
+          },
+          {
+            "name": "StyleRecalcInvalidationTracking",
+            "node": "BR",
+            "reason": "Node was inserted into tree",
+            "count": 18293
+          },
+          {
+            "name": "LayoutInvalidationTracking",
+            "node": "BR",
+            "reason": "Added to layout",
+            "count": 18293
+          },
+          {
+            "name": "StyleRecalcInvalidationTracking",
+            "node": "#text",
+            "reason": "Node was inserted into tree",
+            "count": 11212
+          },
+          {
+            "name": "LayoutInvalidationTracking",
+            "node": "#text",
+            "reason": "Added to layout",
+            "count": 11212
+          },
+          {
+            "name": "StyleRecalcInvalidationTracking",
+            "node": "TEXTAREA id='editor'",
+            "reason": "PseudoClass",
+            "count": 2
+          },
+          {
+            "name": "StyleRecalcInvalidationTracking",
+            "node": "DIV",
+            "reason": "Control",
+            "count": 2
+          },
+          {
+            "name": "LayoutInvalidationTracking",
+            "node": "DIV",
+            "reason": "Removed from layout",
+            "count": 1
+          },
+          {
+            "name": "StyleRecalcInvalidationTracking",
+            "node": "BR id='textarea-placeholder-break'",
+            "reason": "Node was inserted into tree",
+            "count": 1
+          },
+          {
+            "name": "StyleRecalcInvalidationTracking",
+            "node": "TEXTAREA id='editor'",
+            "reason": "ControlValue",
+            "count": 1
+          },
+          {
+            "name": "LayoutInvalidationTracking",
+            "node": "TEXTAREA id='editor'",
+            "reason": "Text control changed",
+            "count": 1
+          },
+          {
+            "name": "LayoutInvalidationTracking",
+            "node": "BR id='textarea-placeholder-break'",
+            "reason": "Added to layout",
+            "count": 1
+          }
+        ],
+        "allInvalidations": {
+          "StyleRecalcInvalidationTracking": 29532,
+          "LayoutInvalidationTracking": 47816,
+          "ScheduleStyleInvalidationTracking": 22,
+          "StyleInvalidatorInvalidationTracking": 19
+        },
+        "mainThread": [
+          92,
+          92
+        ],
+        "layoutInGap": [
+          {
+            "ms": 551.66,
+            "afterBeginMs": 699.1,
+            "dirtyObjects": 47826,
+            "totalObjects": 48025,
+            "roots": [
+              [
+                1,
+                "#document"
+              ]
+            ]
+          },
+          {
+            "ms": 0.03,
+            "afterBeginMs": 1252.75,
+            "dirtyObjects": 1,
+            "totalObjects": 7,
+            "roots": [
+              [
+                12,
+                "#document"
+              ]
+            ]
+          }
+        ],
+        "gapAfterBeginMs": [
+          146.6,
+          1483.2
+        ],
+        "stagesAfterBeginMs": {
+          "begin": 0.0,
+          "editorValue.begin": 302.1,
+          "editorValue.end": 543.0,
+          "input.capture": 543.3,
+          "phase.ledger.begin": 543.4,
+          "phase.ledger.end": 548.2,
+          "phase.commitRevision.begin": 548.5,
+          "phase.commitRevision.end": 574.3,
+          "phase.undoRecorded": 574.6,
+          "phase.invalidate.begin": 574.6,
+          "phase.invalidate.end": 577.7,
+          "input.bubble": 578.4,
+          "phase.refresh.begin": 1403.8,
+          "phase.snapshot.begin": 1408.7,
+          "phase.snapshot.end": 1481.9,
+          "worker.dispatch": 1482.0,
+          "phase.finish.begin": 4495.8,
+          "phase.finish.end": 4760.2,
+          "worker.received": 4760.3,
+          "phase.integrity.begin": 4776.7,
+          "phase.integrity.end": 4992.5,
+          "phase.compose.begin": 5008.7,
+          "phase.compose.end": 5366.0,
+          "srcdoc.begin": 5382.4,
+          "srcdoc.end": 5391.7,
+          "iframe.load": 5928.0,
+          "ready": 5989.8
+        },
+        "recordedExclusiveMs": {
+          "Layout": 538.26,
+          "Receive mojo message": 394.13,
+          "UpdateLayoutTree": 120.48,
+          "PrePaint": 72.14,
+          "FunctionCall": 72.12,
+          "Commit": 70.93,
+          "v8.callFunction": 35.26,
+          "V8.GC_MC_INCREMENTAL_EMBEDDER_TRACING": 6.73,
+          "Paint": 6.49,
+          "DoDigest": 4.08,
+          "ThreadControllerImpl::RunTask": 2.82,
+          "RunMicrotasks": 1.95,
+          "V8.GC_SCAVENGER_SCAVENGE_PARALLEL_PHASE": 1.13,
+          "V8.GC_MC_INCREMENTAL": 1.04,
+          "V8.GCIncrementalMarking": 0.98,
+          "(no recorded slice)": 0.97,
+          "V8.GC_MARK_COMPACTOR": 0.95,
+          "V8.GC_MC_EVACUATE_UPDATE_POINTERS_TO_NEW_ROOTS": 0.87,
+          "V8.GC_MC_MARK": 0.51,
+          "V8.GC_SCAVENGER_SCAVENGE_PARALLEL": 0.41,
+          "V8.GC_MC_MARK_EMBEDDER_TRACING": 0.34,
+          "Layerize": 0.25,
+          "V8.GC_HEAP_EMBEDDER_TRACING_EPILOGUE": 0.18,
+          "V8.GC_MC_FINISH": 0.18,
+          "HitTest": 0.16,
+          "MinorGC": 0.16,
+          "V8.GC_MC_EVACUATE_UPDATE_POINTERS_POINTER_TABLES": 0.15,
+          "RunTask": 0.15,
+          "V8.GCIncrementalMarkingStart": 0.15,
+          "V8.GC_MC_CLEAR_JOIN_JOB": 0.14,
+          "V8.GC_MC_CLEAR_STRING_TABLE": 0.12,
+          "V8.GC_MC_INCREMENTAL_START": 0.11,
+          "V8.GC_SCAVENGER_TRACED_HANDLES_RESET_PARALLEL": 0.1,
+          "V8.GC_MC_MARK_ROOTS": 0.1
+        }
+      },
+      {
+        "name": "history",
+        "wallMs": 6060.522493999999,
+        "maxEventLoopGapMs": 1310.2000000001863,
+        "hasEnd": true,
+        "editorBefore": {
+          "backendNodeId": 13,
+          "shadow": [
+            {
+              "backendNodeId": 22,
+              "inner": [
+                {
+                  "backendNodeId": 23,
+                  "nodeName": "DIV",
+                  "childNodeCount": 4
+                }
+              ]
+            }
+          ],
+          "id": "editor",
+          "tag": "TEXTAREA",
+          "wrap": "off",
+          "sourceLength": 31,
+          "clientWidth": 383,
+          "scrollHeight": 690,
+          "scrollWidth": 383,
+          "clientHeight": 690,
+          "whiteSpace": "pre",
+          "fontFamily": "\"JetBrains Mono\", ui-monospace, Consolas, monospace",
+          "direction": "ltr"
+        },
+        "editorAfter": {
+          "backendNodeId": 13,
+          "shadow": [
+            {
+              "backendNodeId": 22,
+              "inner": [
+                {
+                  "backendNodeId": 23,
+                  "nodeName": "DIV",
+                  "childNodeCount": 29506
+                }
+              ]
+            }
+          ],
+          "id": "editor",
+          "tag": "TEXTAREA",
+          "wrap": "off",
+          "sourceLength": 2852736,
+          "clientWidth": 368,
+          "scrollHeight": 382757,
+          "scrollWidth": 6244,
+          "clientHeight": 690,
+          "whiteSpace": "pre",
+          "fontFamily": "monospace",
+          "direction": "ltr"
+        },
+        "rawSha256": "84b9eb63f8ae526313a7d88e10133ca853171b9bd0fa2f5ebb96e134400241d1",
+        "trace": {
+          "path": "history.trace.json.gz",
+          "sha256": "9d54f59bff39a904fd236f0427c13f4e67d153d3477c04e752abaf4e0adb066e",
+          "bytes": 3347167
+        },
+        "editorDom": {
+          "file": "history.editor-nodes.json.gz",
+          "sha256": "b015113d767c172a6f30428e6128e4cd4e7c1428f8c5ccfd1a76e2cb3195e06e",
+          "nodes": 29509
+        },
+        "elementNodesMatched": 77313,
+        "byEditorInvalidation": [
+          {
+            "name": "LayoutInvalidationTracking",
+            "node": "DIV",
+            "reason": "Added to layout",
+            "count": 18294
+          },
+          {
+            "name": "StyleRecalcInvalidationTracking",
+            "node": "BR",
+            "reason": "Node was inserted into tree",
+            "count": 18293
+          },
+          {
+            "name": "LayoutInvalidationTracking",
+            "node": "BR",
+            "reason": "Added to layout",
+            "count": 18293
+          },
+          {
+            "name": "StyleRecalcInvalidationTracking",
+            "node": "#text",
+            "reason": "Node was inserted into tree",
+            "count": 11212
+          },
+          {
+            "name": "LayoutInvalidationTracking",
+            "node": "#text",
+            "reason": "Added to layout",
+            "count": 11212
+          },
+          {
+            "name": "LayoutInvalidationTracking",
+            "node": "DIV",
+            "reason": "Removed from layout",
+            "count": 3
+          },
+          {
+            "name": "StyleRecalcInvalidationTracking",
+            "node": "BR id='textarea-placeholder-break'",
+            "reason": "Node was inserted into tree",
+            "count": 1
+          },
+          {
+            "name": "StyleRecalcInvalidationTracking",
+            "node": "TEXTAREA id='editor'",
+            "reason": "ControlValue",
+            "count": 1
+          },
+          {
+            "name": "LayoutInvalidationTracking",
+            "node": "TEXTAREA id='editor'",
+            "reason": "Text control changed",
+            "count": 1
+          },
+          {
+            "name": "StyleRecalcInvalidationTracking",
+            "node": "DIV",
+            "reason": "Control",
+            "count": 1
+          },
+          {
+            "name": "LayoutInvalidationTracking",
+            "node": "DIV",
+            "reason": "Style changed",
+            "count": 1
+          },
+          {
+            "name": "LayoutInvalidationTracking",
+            "node": "BR id='textarea-placeholder-break'",
+            "reason": "Added to layout",
+            "count": 1
+          }
+        ],
+        "allInvalidations": {
+          "LayoutInvalidationTracking": 47820,
+          "StyleRecalcInvalidationTracking": 29519,
+          "ScheduleStyleInvalidationTracking": 20,
+          "StyleInvalidatorInvalidationTracking": 6
+        },
+        "mainThread": [
+          126,
+          126
+        ],
+        "layoutInGap": [
+          {
+            "ms": 721.27,
+            "afterBeginMs": 494.15,
+            "dirtyObjects": 47822,
+            "totalObjects": 48005,
+            "roots": [
+              [
+                1,
+                "#document"
+              ]
+            ]
+          },
+          {
+            "ms": 0.04,
+            "afterBeginMs": 1217.7,
+            "dirtyObjects": 1,
+            "totalObjects": 11,
+            "roots": [
+              [
+                21,
+                "#document"
+              ]
+            ]
+          }
+        ],
+        "gapAfterBeginMs": [
+          50.2,
+          1360.4
+        ],
+        "stagesAfterBeginMs": {
+          "begin": 0.0,
+          "editorValue.begin": 106.9,
+          "editorValue.end": 345.0,
+          "input.capture": 345.1,
+          "phase.ledger.begin": 345.1,
+          "phase.ledger.end": 349.8,
+          "phase.commitRevision.begin": 349.8,
+          "phase.commitRevision.end": 367.6,
+          "phase.undoRecorded": 367.6,
+          "phase.invalidate.begin": 367.6,
+          "phase.invalidate.end": 370.0,
+          "input.bubble": 370.4,
+          "phase.refresh.begin": 1330.2,
+          "phase.snapshot.begin": 1335.3,
+          "phase.snapshot.end": 1358.8,
+          "worker.dispatch": 1358.9,
+          "phase.finish.begin": 4350.5,
+          "phase.finish.end": 4634.8,
+          "worker.received": 4635.0,
+          "phase.integrity.begin": 4651.7,
+          "phase.integrity.end": 4922.8,
+          "phase.compose.begin": 4939.6,
+          "phase.compose.end": 5522.2,
+          "srcdoc.begin": 5538.5,
+          "srcdoc.end": 5562.1,
+          "iframe.load": 5983.9,
+          "ready": 6062.8
+        },
+        "recordedExclusiveMs": {
+          "Layout": 656.94,
+          "Receive mojo message": 294.06,
+          "UpdateLayoutTree": 122.86,
+          "PrePaint": 75.42,
+          "V8.GC_MC_INCREMENTAL_EMBEDDER_TRACING": 26.49,
+          "Commit": 26.1,
+          "v8.callFunction": 24.92,
+          "FunctionCall": 23.22,
+          "V8.GC_MC_MARK_EMBEDDER_TRACING": 12.41,
+          "Paint": 9.48,
+          "V8.GCIncrementalMarking": 6.09,
+          "V8.GC_MC_INCREMENTAL": 3.8,
+          "DoDigest": 3.68,
+          "V8.GC_MC_MARK": 3.29,
+          "ThreadControllerImpl::RunTask": 3.29,
+          "V8.GC_HEAP_EMBEDDER_TRACING_EPILOGUE": 2.92,
+          "RunMicrotasks": 2.2,
+          "V8.GC_MARK_COMPACTOR": 2.16,
+          "V8.GC_MC_EVACUATE_UPDATE_POINTERS_TO_NEW_ROOTS": 1.15,
+          "V8.GC_SCAVENGER_SCAVENGE_PARALLEL_PHASE": 0.8,
+          "V8.GC_HEAP_EXTERNAL_PROLOGUE": 0.78,
+          "V8.GC_MC_MARK_ROOTS": 0.73,
+          "V8.GC_MC_EVACUATE_UPDATE_POINTERS_POINTER_TABLES": 0.53,
+          "V8.GC_MC_CLEAR_SWEEP_EXTERNAL_POINTER_TABLE": 0.52,
+          "V8.GC_MC_MARK_EMBEDDER_PROLOGUE": 0.47,
+          "V8.GC_SCAVENGER_SCAVENGE_PARALLEL": 0.42,
+          "V8.GC_MC_FINISH": 0.35,
+          "Layerize": 0.26,
+          "MajorGC": 0.26,
+          "v8.newInstance": 0.23,
+          "V8.GC_MC_CLEAR_WEAK_GLOBAL_HANDLES": 0.21,
+          "V8.GC_SCAVENGER_TRACED_HANDLES_COMPUTE_WEAKNESS_PARALLEL": 0.19,
+          "V8.GC_MC_CLEAR_WEAK_COLLECTIONS": 0.19,
+          "V8.GC_MC_EVACUATE_COPY": 0.19,
+          "V8.GC_MC_MARK_FULL_CLOSURE_PARALLEL": 0.19,
+          "V8.GC_MC_INCREMENTAL_START": 0.16,
+          "RunTask": 0.15,
+          "V8.GC_MC_CLEAR_SWEEP_JS_DISPATCH_TABLE": 0.15,
+          "V8.GC_MC_CLEAR_STRING_TABLE": 0.14,
+          "V8.GC_SCAVENGER_SCAVENGE_ROOTS": 0.13,
+          "V8.GC_MC_PROLOGUE": 0.13,
+          "V8.GC_MC_SWEEP": 0.13,
+          "V8.GC_SCAVENGER_SCAVENGE_WEAK_GLOBAL_HANDLES_IDENTIFY": 0.12,
+          "V8.GC_MC_MARK_RETAIN_MAPS": 0.12,
+          "MinorGC": 0.12,
+          "V8.GC_MC_CLEAR": 0.11,
+          "V8.GC_SCAVENGER_SCAVENGE": 0.1
+        }
+      },
+      {
+        "name": "post-pdf",
+        "wallMs": 5717.599522000004,
+        "maxEventLoopGapMs": 941.5,
+        "hasEnd": true,
+        "editorBefore": {
+          "backendNodeId": 13,
+          "shadow": [
+            {
+              "backendNodeId": 68,
+              "inner": [
+                {
+                  "backendNodeId": 69,
+                  "nodeName": "DIV",
+                  "childNodeCount": 1
+                }
+              ]
+            }
+          ],
+          "id": "editor",
+          "tag": "TEXTAREA",
+          "wrap": "off",
+          "sourceLength": 0,
+          "clientWidth": 368,
+          "scrollHeight": 690,
+          "scrollWidth": 368,
+          "clientHeight": 690,
+          "whiteSpace": "pre",
+          "fontFamily": "monospace",
+          "direction": "ltr"
+        },
+        "editorAfter": {
+          "backendNodeId": 13,
+          "shadow": [
+            {
+              "backendNodeId": 68,
+              "inner": [
+                {
+                  "backendNodeId": 69,
+                  "nodeName": "DIV",
+                  "childNodeCount": 29506
+                }
+              ]
+            }
+          ],
+          "id": "editor",
+          "tag": "TEXTAREA",
+          "wrap": "off",
+          "sourceLength": 2852736,
+          "clientWidth": 368,
+          "scrollHeight": 382757,
+          "scrollWidth": 6244,
+          "clientHeight": 690,
+          "whiteSpace": "pre",
+          "fontFamily": "monospace",
+          "direction": "ltr"
+        },
+        "rawSha256": "2c9a1fe0cf063c2f0096fe34d43ba5af1dc4e56ed17819660eefc5f487043f75",
+        "priorPdf": {
+          "pages": 1000,
+          "bytes": 1927820,
+          "sha256": "293d01ab9caf86f97fddeaf562a01bb3181642cf97597213d15ee86c20556679"
+        },
+        "trace": {
+          "path": "post-pdf.trace.json.gz",
+          "sha256": "105971d15ce9c1a43ff057adf6c4811897d5eca6d470f13ddb66a9344e1c086e",
+          "bytes": 3352877
+        },
+        "editorDom": {
+          "file": "post-pdf.editor-nodes.json.gz",
+          "sha256": "97e28183b963c2465249169ec9c00a131abe4e83d2d0e5bc187818da41c6564d",
+          "nodes": 29509
+        },
+        "elementNodesMatched": 77313,
+        "byEditorInvalidation": [
+          {
+            "name": "LayoutInvalidationTracking",
+            "node": "DIV",
+            "reason": "Added to layout",
+            "count": 18294
+          },
+          {
+            "name": "StyleRecalcInvalidationTracking",
+            "node": "BR",
+            "reason": "Node was inserted into tree",
+            "count": 18293
+          },
+          {
+            "name": "LayoutInvalidationTracking",
+            "node": "BR",
+            "reason": "Added to layout",
+            "count": 18293
+          },
+          {
+            "name": "StyleRecalcInvalidationTracking",
+            "node": "#text",
+            "reason": "Node was inserted into tree",
+            "count": 11212
+          },
+          {
+            "name": "LayoutInvalidationTracking",
+            "node": "#text",
+            "reason": "Added to layout",
+            "count": 11212
+          },
+          {
+            "name": "StyleRecalcInvalidationTracking",
+            "node": "TEXTAREA id='editor'",
+            "reason": "PseudoClass",
+            "count": 2
+          },
+          {
+            "name": "StyleRecalcInvalidationTracking",
+            "node": "DIV",
+            "reason": "Control",
+            "count": 2
+          },
+          {
+            "name": "LayoutInvalidationTracking",
+            "node": "DIV",
+            "reason": "Removed from layout",
+            "count": 1
+          },
+          {
+            "name": "StyleRecalcInvalidationTracking",
+            "node": "BR id='textarea-placeholder-break'",
+            "reason": "Node was inserted into tree",
+            "count": 1
+          },
+          {
+            "name": "StyleRecalcInvalidationTracking",
+            "node": "TEXTAREA id='editor'",
+            "reason": "ControlValue",
+            "count": 1
+          },
+          {
+            "name": "LayoutInvalidationTracking",
+            "node": "TEXTAREA id='editor'",
+            "reason": "Text control changed",
+            "count": 1
+          },
+          {
+            "name": "LayoutInvalidationTracking",
+            "node": "BR id='textarea-placeholder-break'",
+            "reason": "Added to layout",
+            "count": 1
+          }
+        ],
+        "allInvalidations": {
+          "StyleRecalcInvalidationTracking": 29534,
+          "LayoutInvalidationTracking": 47898,
+          "ScheduleStyleInvalidationTracking": 26,
+          "StyleInvalidatorInvalidationTracking": 15
+        },
+        "mainThread": [
+          152,
+          152
+        ],
+        "layoutInGap": [
+          {
+            "ms": 334.06,
+            "afterBeginMs": 490.48,
+            "dirtyObjects": 47845,
+            "totalObjects": 48005,
+            "roots": [
+              [
+                1,
+                "#document"
+              ]
+            ]
+          }
+        ],
+        "gapAfterBeginMs": [
+          32.6,
+          974.1
+        ],
+        "stagesAfterBeginMs": {
+          "begin": 0.0,
+          "editorValue.begin": 89.5,
+          "editorValue.end": 319.8,
+          "input.capture": 320.1,
+          "phase.ledger.begin": 320.1,
+          "phase.ledger.end": 324.1,
+          "phase.commitRevision.begin": 324.1,
+          "phase.commitRevision.end": 349.3,
+          "phase.undoRecorded": 349.4,
+          "phase.invalidate.begin": 349.4,
+          "phase.invalidate.end": 352.6,
+          "input.bubble": 353.1,
+          "phase.refresh.begin": 935.5,
+          "phase.snapshot.begin": 944.5,
+          "phase.snapshot.end": 972.8,
+          "worker.dispatch": 972.9,
+          "phase.finish.begin": 4365.9,
+          "phase.finish.end": 4600.3,
+          "worker.received": 4600.4,
+          "phase.integrity.begin": 4616.5,
+          "phase.integrity.end": 4828.5,
+          "phase.compose.begin": 4844.6,
+          "phase.compose.end": 5266.0,
+          "srcdoc.begin": 5282.4,
+          "srcdoc.end": 5292.3,
+          "iframe.load": 5649.5,
+          "ready": 5720.4
+        },
+        "recordedExclusiveMs": {
+          "Layout": 304.58,
+          "Receive mojo message": 280.01,
+          "UpdateLayoutTree": 135.8,
+          "PrePaint": 74.24,
+          "v8.callFunction": 28.84,
+          "FunctionCall": 28.37,
+          "Commit": 23.39,
+          "V8.GC_MC_INCREMENTAL_EMBEDDER_TRACING": 19.81,
+          "(no recorded slice)": 7.13,
+          "Paint": 6.89,
+          "V8.GC_HEAP_ENSURE_SWEEPING_COMPLETED": 4.63,
+          "DoDigest": 4.02,
+          "ThreadControllerImpl::RunTask": 2.93,
+          "V8.GC_MC_MARK_EMBEDDER_TRACING": 2.8,
+          "V8.GC_MC_EVACUATE_UPDATE_POINTERS_TO_NEW_ROOTS": 2.75,
+          "V8.GC_MARK_COMPACTOR": 2.74,
+          "V8.GC_MC_INCREMENTAL": 2.07,
+          "RunMicrotasks": 1.74,
+          "V8.GCIncrementalMarking": 1.36,
+          "V8.GC_MC_MARK": 0.93,
+          "V8.GC_MC_EVACUATE_UPDATE_POINTERS_POINTER_TABLES": 0.65,
+          "V8.GC_MC_SWEEP": 0.64,
+          "V8.GC_HEAP_EMBEDDER_TRACING_EPILOGUE": 0.43,
+          "V8.GC_MC_EVACUATE_COPY_PARALLEL": 0.43,
+          "V8.GC_MC_CLEAR_STRING_TABLE": 0.34,
+          "V8.GC_MC_INCREMENTAL_START": 0.24,
+          "Layerize": 0.23,
+          "V8.GC_MC_CLEAR_JOIN_JOB": 0.22,
+          "V8.GC_MC_MARK_ROOTS": 0.22,
+          "V8.GC_MC_CLEAR_SWEEP_EXTERNAL_POINTER_TABLE": 0.17,
+          "V8.GC_MC_EVACUATE_UPDATE_POINTERS_SLOTS_MAIN": 0.15,
+          "V8.GC_MC_EVACUATE_COPY": 0.15,
+          "V8.GC_MC_CLEAR_MAPS": 0.14,
+          "RunTask": 0.14,
+          "MajorGC": 0.12,
+          "V8.GC_MC_MARK_WEAK_CLOSURE_EPHEMERON_MARKING": 0.12,
+          "V8.GC_MC_MARK_FULL_CLOSURE_PARALLEL": 0.11,
+          "V8.GC_MC_EVACUATE_UPDATE_POINTERS_PARALLEL": 0.1,
+          "V8.GC_MC_MARK_EMBEDDER_PROLOGUE": 0.1
+        }
+      }
+    ]
+  },
+  "after": {
+    "fixture": {
+      "bytes": 2852736,
+      "sha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+      "sections": 590
+    },
+    "root": "editor fix plus identical local stage marks",
+    "dist": "dist-qa",
+    "distTreeSha256": "52416b0cea41af91da13d314ff06fb6361b712ee9dab7262e90aaa6ad3f9c4e7",
+    "sourceSha256": "9191c24626bd8c8ef76a56bad4b89af5f6a661a18af742c65de8af1a1a78f41e",
+    "browser": "156.0.8078.108",
+    "playwright": "1.62.1",
+    "browserSha256": "cda5016f3e446906cb5d109602e63659aa8ab0e8f3fc48723cb134e0986d340e",
+    "node": "v24.22.3",
+    "affinity": "Cpus_allowed_list:\t4-6",
+    "arms": [
+      {
+        "name": "fresh",
+        "wallMs": 5185.145477,
+        "maxEventLoopGapMs": 482.09999999962747,
+        "hasEnd": true,
+        "editorBefore": {
+          "backendNodeId": 13,
+          "shadow": [
+            {
+              "backendNodeId": 14,
+              "inner": [
+                {
+                  "backendNodeId": 15,
+                  "nodeName": "DIV",
+                  "childNodeCount": 1
+                }
+              ]
+            }
+          ],
+          "id": "editor",
+          "tag": "TEXTAREA",
+          "wrap": "off",
+          "sourceLength": 0,
+          "clientWidth": 368,
+          "scrollHeight": 690,
+          "scrollWidth": 368,
+          "clientHeight": 690,
+          "whiteSpace": "pre",
+          "fontFamily": "monospace",
+          "direction": "ltr"
+        },
+        "editorAfter": {
+          "backendNodeId": 29524,
+          "id": "editor",
+          "tag": "PF-SOURCE-TEXT",
+          "sourceLength": 2852736,
+          "clientWidth": 368,
+          "scrollHeight": 382757,
+          "scrollWidth": 6254,
+          "clientHeight": 690,
+          "whiteSpace": "pre",
+          "fontFamily": "monospace",
+          "direction": "ltr"
+        },
+        "rawSha256": "dbf514706e8a633730c00d704f2946eddd06164ea5e221a952de1e2807007fde",
+        "trace": {
+          "path": "fresh.trace.json.gz",
+          "sha256": "b03ac7efb26629fd6fa134dbcc551470ef1db96155f832fe04832717a626a9ec",
+          "bytes": 2690911
+        },
+        "editorDom": {
+          "file": "fresh.editor-nodes.json.gz",
+          "sha256": "1ce34030265d9163729713222b8600de12a74cb84f5275bb057430232381a206",
+          "nodes": 573
+        },
+        "elementNodesMatched": 309,
+        "byEditorInvalidation": [
+          {
+            "name": "LayoutInvalidationTracking",
+            "node": "SPAN class='source-lines'",
+            "reason": "Added to layout",
+            "count": 291
+          },
+          {
+            "name": "StyleRecalcInvalidationTracking",
+            "node": "SPAN class='source-lines'",
+            "reason": "DisplayLock",
+            "count": 6
+          },
+          {
+            "name": "LayoutInvalidationTracking",
+            "node": "SPAN class='source-lines'",
+            "reason": "Removed from layout",
+            "count": 3
+          },
+          {
+            "name": "LayoutInvalidationTracking",
+            "node": "#text",
+            "reason": "Added to layout",
+            "count": 3
+          },
+          {
+            "name": "StyleRecalcInvalidationTracking",
+            "node": "PF-SOURCE-TEXT id='editor' class='long-source'",
+            "reason": "PseudoClass",
+            "count": 2
+          },
+          {
+            "name": "StyleRecalcInvalidationTracking",
+            "node": "PF-SOURCE-TEXT id='editor' class='long-source'",
+            "reason": "Node was inserted into tree",
+            "count": 1
+          },
+          {
+            "name": "LayoutInvalidationTracking",
+            "node": "PF-SOURCE-TEXT id='editor' class='long-source'",
+            "reason": "Added to layout",
+            "count": 1
+          },
+          {
+            "name": "StyleInvalidatorInvalidationTracking",
+            "node": "PF-SOURCE-TEXT id='editor' class='long-source'",
+            "reason": "Invalidation set matched id",
+            "count": 1
+          },
+          {
+            "name": "StyleRecalcInvalidationTracking",
+            "node": "PF-SOURCE-TEXT id='editor' class='long-source'",
+            "reason": "Related style rule",
+            "count": 1
+          }
+        ],
+        "allInvalidations": {
+          "StyleRecalcInvalidationTracking": 29546,
+          "LayoutInvalidationTracking": 315,
+          "ScheduleStyleInvalidationTracking": 23,
+          "StyleInvalidatorInvalidationTracking": 20
+        },
+        "mainThread": [
+          250,
+          250
+        ],
+        "layoutInGap": [
+          {
+            "ms": 0.26,
+            "afterBeginMs": 446.85,
+            "dirtyObjects": 7,
+            "totalObjects": 222,
+            "roots": [
+              [
+                1,
+                "#document"
+              ]
+            ]
+          },
+          {
+            "ms": 0.96,
+            "afterBeginMs": 464.74,
+            "dirtyObjects": 294,
+            "totalObjects": 509,
+            "roots": [
+              [
+                1,
+                "#document"
+              ]
+            ]
+          },
+          {
+            "ms": 1.67,
+            "afterBeginMs": 466.54,
+            "dirtyObjects": 12,
+            "totalObjects": 512,
+            "roots": [
+              [
+                1,
+                "#document"
+              ]
+            ]
+          },
+          {
+            "ms": 1.0,
+            "afterBeginMs": 472.71,
+            "dirtyObjects": 24,
+            "totalObjects": 513,
+            "roots": [
+              [
+                1,
+                "#document"
+              ]
+            ]
+          },
+          {
+            "ms": 0.03,
+            "afterBeginMs": 473.97,
+            "dirtyObjects": 1,
+            "totalObjects": 7,
+            "roots": [
+              [
+                12,
+                "#document"
+              ]
+            ]
+          },
+          {
+            "ms": 1.88,
+            "afterBeginMs": 476.18,
+            "dirtyObjects": 12,
+            "totalObjects": 515,
+            "roots": [
+              [
+                1,
+                "#document"
+              ]
+            ]
+          }
+        ],
+        "gapAfterBeginMs": [
+          35.3,
+          517.4
+        ],
+        "stagesAfterBeginMs": {
+          "begin": 0,
+          "editorValue.begin": 172.4,
+          "editorValue.end": 419.7,
+          "input.capture": 419.9,
+          "phase.ledger.begin": 420,
+          "phase.ledger.end": 424.9,
+          "phase.commitRevision.begin": 425.1,
+          "phase.commitRevision.end": 444.3,
+          "phase.undoRecorded": 444.4,
+          "phase.invalidate.begin": 444.4,
+          "phase.invalidate.end": 470.5,
+          "input.bubble": 471.1,
+          "phase.refresh.begin": 486,
+          "phase.snapshot.begin": 494.6,
+          "phase.snapshot.end": 516.4,
+          "worker.dispatch": 516.5,
+          "phase.finish.begin": 3633.8,
+          "phase.finish.end": 3920.8,
+          "worker.received": 3920.9,
+          "phase.integrity.begin": 3937,
+          "phase.integrity.end": 4153,
+          "phase.compose.begin": 4169.2,
+          "phase.compose.end": 4550.6,
+          "srcdoc.begin": 4567.2,
+          "srcdoc.end": 4637.2,
+          "iframe.load": 5140.6,
+          "ready": 5192.7
+        },
+        "recordedExclusiveMs": {
+          "Receive mojo message": 379.8,
+          "v8.callFunction": 40.35,
+          "FunctionCall": 25.72,
+          "UpdateLayoutTree": 9.31,
+          "Layout": 5.8,
+          "DoDigest": 3.67,
+          "(no recorded slice)": 3.66,
+          "ThreadControllerImpl::RunTask": 2.07,
+          "RunMicrotasks": 1.81,
+          "PrePaint": 1.77,
+          "Paint": 1.64,
+          "IntersectionObserverController::computeIntersections": 0.93,
+          "RunTask": 0.83,
+          "EventDispatch": 0.78,
+          "Commit": 0.52,
+          "V8.GC_SCAVENGER_SCAVENGE_PARALLEL_PHASE": 0.48,
+          "V8.GC_SCAVENGER_SCAVENGE_PARALLEL": 0.46,
+          "HitTest": 0.39,
+          "Layerize": 0.27,
+          "BlinkScheduler_PerformMicrotaskCheckpoint": 0.23,
+          "V8.HandleInterrupts": 0.16,
+          "V8.BytecodeBudgetInterrupt": 0.14,
+          "V8.GC_SCAVENGER_SCAVENGE_FINALIZE": 0.13,
+          "V8.GC_SCAVENGER_SCAVENGE": 0.12,
+          "V8.GC_SCAVENGER_TRACED_HANDLES_RESET_PARALLEL": 0.11,
+          "V8.BytecodeBudgetInterruptWithStackCheck": 0.1,
+          "V8.GC_SCAVENGER_SCAVENGE_ROOTS": 0.1
+        }
+      },
+      {
+        "name": "history",
+        "wallMs": 5338.642007000002,
+        "maxEventLoopGapMs": 618.2999999988824,
+        "hasEnd": true,
+        "editorBefore": {
+          "backendNodeId": 13,
+          "shadow": [
+            {
+              "backendNodeId": 22,
+              "inner": [
+                {
+                  "backendNodeId": 23,
+                  "nodeName": "DIV",
+                  "childNodeCount": 4
+                }
+              ]
+            }
+          ],
+          "id": "editor",
+          "tag": "TEXTAREA",
+          "wrap": "off",
+          "sourceLength": 31,
+          "clientWidth": 383,
+          "scrollHeight": 690,
+          "scrollWidth": 383,
+          "clientHeight": 690,
+          "whiteSpace": "pre",
+          "fontFamily": "\"JetBrains Mono\", ui-monospace, Consolas, monospace",
+          "direction": "ltr"
+        },
+        "editorAfter": {
+          "backendNodeId": 29536,
+          "id": "editor",
+          "tag": "PF-SOURCE-TEXT",
+          "sourceLength": 2852736,
+          "clientWidth": 368,
+          "scrollHeight": 382757,
+          "scrollWidth": 6254,
+          "clientHeight": 690,
+          "whiteSpace": "pre",
+          "fontFamily": "monospace",
+          "direction": "ltr"
+        },
+        "rawSha256": "973ecf558ebc84edeaa7f1839bca50f343ace6325dbb7f3b8abcf3e268e2d083",
+        "trace": {
+          "path": "history.trace.json.gz",
+          "sha256": "42a5b5c883d5834f59951ce45bed20e9cfd7e5d3b234cfb2df58f0a762b3d325",
+          "bytes": 2753633
+        },
+        "editorDom": {
+          "file": "history.editor-nodes.json.gz",
+          "sha256": "1cacfd8c8fd26db770c89d88c63dc640c7c44cc784d125a5818f674264320782",
+          "nodes": 573
+        },
+        "elementNodesMatched": 311,
+        "byEditorInvalidation": [
+          {
+            "name": "LayoutInvalidationTracking",
+            "node": "SPAN class='source-lines'",
+            "reason": "Added to layout",
+            "count": 291
+          },
+          {
+            "name": "StyleRecalcInvalidationTracking",
+            "node": "SPAN class='source-lines'",
+            "reason": "DisplayLock",
+            "count": 6
+          },
+          {
+            "name": "LayoutInvalidationTracking",
+            "node": "SPAN class='source-lines'",
+            "reason": "Removed from layout",
+            "count": 3
+          },
+          {
+            "name": "LayoutInvalidationTracking",
+            "node": "#text",
+            "reason": "Added to layout",
+            "count": 3
+          },
+          {
+            "name": "StyleInvalidatorInvalidationTracking",
+            "node": "PF-SOURCE-TEXT id='editor' class='long-source'",
+            "reason": "Invalidation set matched id",
+            "count": 2
+          },
+          {
+            "name": "StyleRecalcInvalidationTracking",
+            "node": "PF-SOURCE-TEXT id='editor' class='long-source'",
+            "reason": "Related style rule",
+            "count": 2
+          },
+          {
+            "name": "StyleRecalcInvalidationTracking",
+            "node": "PF-SOURCE-TEXT id='editor' class='long-source'",
+            "reason": "PseudoClass",
+            "count": 2
+          },
+          {
+            "name": "StyleRecalcInvalidationTracking",
+            "node": "PF-SOURCE-TEXT id='editor' class='long-source'",
+            "reason": "Node was inserted into tree",
+            "count": 1
+          },
+          {
+            "name": "LayoutInvalidationTracking",
+            "node": "PF-SOURCE-TEXT id='editor' class='long-source'",
+            "reason": "Added to layout",
+            "count": 1
+          }
+        ],
+        "allInvalidations": {
+          "LayoutInvalidationTracking": 318,
+          "StyleRecalcInvalidationTracking": 29533,
+          "ScheduleStyleInvalidationTracking": 24,
+          "StyleInvalidatorInvalidationTracking": 10
+        },
+        "mainThread": [
+          284,
+          284
+        ],
+        "layoutInGap": [
+          {
+            "ms": 0.38,
+            "afterBeginMs": 574.29,
+            "dirtyObjects": 7,
+            "totalObjects": 202,
+            "roots": [
+              [
+                1,
+                "#document"
+              ]
+            ]
+          },
+          {
+            "ms": 1.05,
+            "afterBeginMs": 597.65,
+            "dirtyObjects": 294,
+            "totalObjects": 489,
+            "roots": [
+              [
+                1,
+                "#document"
+              ]
+            ]
+          },
+          {
+            "ms": 2.01,
+            "afterBeginMs": 599.86,
+            "dirtyObjects": 12,
+            "totalObjects": 492,
+            "roots": [
+              [
+                1,
+                "#document"
+              ]
+            ]
+          },
+          {
+            "ms": 1.17,
+            "afterBeginMs": 606.63,
+            "dirtyObjects": 20,
+            "totalObjects": 493,
+            "roots": [
+              [
+                1,
+                "#document"
+              ]
+            ]
+          },
+          {
+            "ms": 0.04,
+            "afterBeginMs": 608.57,
+            "dirtyObjects": 1,
+            "totalObjects": 11,
+            "roots": [
+              [
+                21,
+                "#document"
+              ]
+            ]
+          },
+          {
+            "ms": 2.6,
+            "afterBeginMs": 610.65,
+            "dirtyObjects": 12,
+            "totalObjects": 495,
+            "roots": [
+              [
+                1,
+                "#document"
+              ]
+            ]
+          }
+        ],
+        "gapAfterBeginMs": [
+          37.4,
+          655.7
+        ],
+        "stagesAfterBeginMs": {
+          "begin": 0.0,
+          "editorValue.begin": 84.9,
+          "editorValue.end": 532.5,
+          "input.capture": 533.0,
+          "phase.ledger.begin": 533.1,
+          "phase.ledger.end": 543.1,
+          "phase.commitRevision.begin": 543.1,
+          "phase.commitRevision.end": 568.3,
+          "phase.undoRecorded": 568.4,
+          "phase.invalidate.begin": 568.4,
+          "phase.invalidate.end": 604.4,
+          "input.bubble": 604.7,
+          "phase.refresh.begin": 620.9,
+          "phase.snapshot.begin": 626.8,
+          "phase.snapshot.end": 654.4,
+          "worker.dispatch": 654.6,
+          "phase.finish.begin": 3826.6,
+          "phase.finish.end": 4092.8,
+          "worker.received": 4093.2,
+          "phase.integrity.begin": 4109.2,
+          "phase.integrity.end": 4346.8,
+          "phase.compose.begin": 4363.1,
+          "phase.compose.end": 4857.2,
+          "srcdoc.begin": 4885.7,
+          "srcdoc.end": 4896.2,
+          "iframe.load": 5286.1,
+          "ready": 5347.2
+        },
+        "recordedExclusiveMs": {
+          "Receive mojo message": 493.1,
+          "v8.callFunction": 57.22,
+          "FunctionCall": 27.35,
+          "UpdateLayoutTree": 10.39,
+          "Layout": 7.24,
+          "DoDigest": 3.8,
+          "RunMicrotasks": 3.09,
+          "(no recorded slice)": 2.62,
+          "ThreadControllerImpl::RunTask": 2.38,
+          "PrePaint": 1.82,
+          "RunTask": 1.28,
+          "V8.GC_SCAVENGER_SCAVENGE_PARALLEL_PHASE": 1.19,
+          "EventDispatch": 0.98,
+          "Paint": 0.79,
+          "IntersectionObserverController::computeIntersections": 0.7,
+          "V8.GC_SCAVENGER_SCAVENGE_PARALLEL": 0.45,
+          "Commit": 0.43,
+          "V8.GCScavenger": 0.35,
+          "BlinkScheduler_PerformMicrotaskCheckpoint": 0.3,
+          "V8.GC_SCAVENGER_SCAVENGE_ROOTS": 0.25,
+          "HitTest": 0.25,
+          "MinorGC": 0.23,
+          "V8.HandleInterrupts": 0.2,
+          "V8.GC_SCAVENGER_SCAVENGE": 0.19,
+          "V8.BytecodeBudgetInterrupt": 0.19,
+          "Layerize": 0.15,
+          "V8.BytecodeBudgetInterruptWithStackCheck": 0.14,
+          "V8.GC_SCAVENGER_SCAVENGE_FINALIZE": 0.13,
+          "V8.GC_SCAVENGER_TRACED_HANDLES_RESET_PARALLEL": 0.12,
+          "V8.GC_SCAVENGER_SCAVENGE_WEAK_GLOBAL_HANDLES_IDENTIFY": 0.11,
+          "v8.callAsConstructor": 0.11,
+          "V8.GC_SCAVENGER_SCAVENGE_WEAK_GLOBAL_HANDLES_PROCESS": 0.11
+        }
+      },
+      {
+        "name": "post-pdf",
+        "wallMs": 5396.826266999997,
+        "maxEventLoopGapMs": 686.5,
+        "hasEnd": true,
+        "editorBefore": {
+          "backendNodeId": 85,
+          "shadow": [
+            {
+              "backendNodeId": 86,
+              "inner": [
+                {
+                  "backendNodeId": 87,
+                  "nodeName": "DIV",
+                  "childNodeCount": 1
+                }
+              ]
+            }
+          ],
+          "id": "editor",
+          "tag": "TEXTAREA",
+          "wrap": "off",
+          "sourceLength": 0,
+          "clientWidth": 368,
+          "scrollHeight": 690,
+          "scrollWidth": 368,
+          "clientHeight": 690,
+          "whiteSpace": "pre",
+          "fontFamily": "monospace",
+          "direction": "ltr"
+        },
+        "editorAfter": {
+          "backendNodeId": 29598,
+          "id": "editor",
+          "tag": "PF-SOURCE-TEXT",
+          "sourceLength": 2852736,
+          "clientWidth": 368,
+          "scrollHeight": 382757,
+          "scrollWidth": 6254,
+          "clientHeight": 690,
+          "whiteSpace": "pre",
+          "fontFamily": "monospace",
+          "direction": "ltr"
+        },
+        "rawSha256": "c52666069768e0fe5db6b47931032a15b6d654b4a9047515574905962df1a9ba",
+        "priorPdf": {
+          "pages": 1000,
+          "bytes": 1927820,
+          "sha256": "31072e8e5a090431be681f4f9b1897e2ece492f887b41d36963d21b818504759"
+        },
+        "trace": {
+          "path": "post-pdf.trace.json.gz",
+          "sha256": "9b9845a4eb2ac917297e63f7504d961e0bda37aa8de594bd6e17d93e605cce32",
+          "bytes": 2734818
+        },
+        "editorDom": {
+          "file": "post-pdf.editor-nodes.json.gz",
+          "sha256": "4353f54a96ec35ab1edec9aa4c5c823234de914a30cf3390bc4828bca95735bb",
+          "nodes": 573
+        },
+        "elementNodesMatched": 2,
+        "byEditorInvalidation": [
+          {
+            "name": "StyleInvalidatorInvalidationTracking",
+            "node": "PF-SOURCE-TEXT id='editor' class='long-source'",
+            "reason": "Invalidation set matched id",
+            "count": 1
+          },
+          {
+            "name": "StyleRecalcInvalidationTracking",
+            "node": "PF-SOURCE-TEXT id='editor' class='long-source'",
+            "reason": "Related style rule",
+            "count": 1
+          }
+        ],
+        "allInvalidations": {
+          "LayoutInvalidationTracking": 4,
+          "ScheduleStyleInvalidationTracking": 2,
+          "StyleRecalcInvalidationTracking": 3,
+          "StyleInvalidatorInvalidationTracking": 2
+        },
+        "mainThread": [
+          310,
+          310
+        ],
+        "layoutInGap": [
+          {
+            "ms": 0.6,
+            "afterBeginMs": 4316.52,
+            "dirtyObjects": 11,
+            "totalObjects": 495,
+            "roots": [
+              [
+                1,
+                "#document"
+              ]
+            ]
+          }
+        ],
+        "gapAfterBeginMs": [
+          3632.8,
+          4319.3
+        ],
+        "stagesAfterBeginMs": {
+          "begin": 0,
+          "editorValue.begin": 81.5,
+          "editorValue.end": 301.2,
+          "input.capture": 301.4,
+          "phase.ledger.begin": 301.4,
+          "phase.ledger.end": 305.2,
+          "phase.commitRevision.begin": 305.2,
+          "phase.commitRevision.end": 322.7,
+          "phase.undoRecorded": 322.8,
+          "phase.invalidate.begin": 322.8,
+          "phase.invalidate.end": 351.1,
+          "input.bubble": 351.6,
+          "phase.refresh.begin": 363.9,
+          "phase.snapshot.begin": 371.9,
+          "phase.snapshot.end": 404.3,
+          "worker.dispatch": 404.8,
+          "phase.finish.begin": 3744.4,
+          "phase.finish.end": 4316,
+          "worker.received": 4316.1,
+          "phase.integrity.begin": 4332.2,
+          "phase.integrity.end": 4548.1,
+          "phase.compose.begin": 4595.1,
+          "phase.compose.end": 4981,
+          "srcdoc.begin": 4997.3,
+          "srcdoc.end": 5005.7,
+          "iframe.load": 5375.2,
+          "ready": 5423.4
+        },
+        "recordedExclusiveMs": {
+          "RunMicrotasks": 440.07,
+          "FunctionCall": 76.64,
+          "V8.GC_SCAVENGER_TRACED_HANDLES_RESET_PARALLEL": 43.58,
+          "ParseHTML": 37.87,
+          "V8.GC_MC_INCREMENTAL": 11.03,
+          "V8.GC_MC_INCREMENTAL_EMBEDDER_TRACING": 8.65,
+          "(no recorded slice)": 7.67,
+          "V8.GC_SCAVENGER_TRACED_HANDLES_COMPUTE_WEAKNESS_PARALLEL": 7.4,
+          "V8.GC_HEAP_ENSURE_SWEEPING_COMPLETED": 5.53,
+          "V8.GC_MC_EVACUATE_COPY": 4.96,
+          "V8.GCIncrementalMarking": 4.39,
+          "V8.GC_SCAVENGER_SCAVENGE": 4.14,
+          "V8.GC_MC_EVACUATE_COPY_PARALLEL": 3.26,
+          "V8.GC_MC_CLEAR_EXTERNAL_STRING_TABLE": 2.9,
+          "V8.GC_MC_EVACUATE_UPDATE_POINTERS_TO_NEW_ROOTS": 2.66,
+          "V8.GC_SCAVENGER_SCAVENGE_FINALIZE": 2.36,
+          "V8.GC_HEAP_EXTERNAL_WEAK_GLOBAL_HANDLES": 2.2,
+          "V8.GC_SCAVENGER_SCAVENGE_WEAK_GLOBAL_HANDLES_PROCESS": 1.87,
+          "V8.GC_MC_SWEEP": 1.6,
+          "V8.GC_SCAVENGER_SCAVENGE_ROOTS": 1.48,
+          "V8.GC_SCAVENGER_SCAVENGE_COLLECT_OLD_TO_NEW_PAGES": 1.35,
+          "V8.HandleInterrupts": 1.3,
+          "V8.GC_MC_INCREMENTAL_START": 0.86,
+          "V8.GC_SCAVENGER_SCAVENGE_RESTORE_AND_QUARANTINE_PINNED": 0.7,
+          "ThreadControllerImpl::RunTask": 0.66,
+          "V8.GC_MC_CLEAR_JOIN_JOB": 0.66,
+          "Layout": 0.6,
+          "V8.GC_MARK_COMPACTOR": 0.59,
+          "V8.BytecodeBudgetInterrupt": 0.59,
+          "V8.GC_SCAVENGER_SCAVENGE_WEAK_GLOBAL_HANDLES_IDENTIFY": 0.53,
+          "V8.GC_MC_FINISH": 0.48,
+          "V8.GC_MC_MARK_ROOTS": 0.4,
+          "IntersectionObserverController::computeIntersections": 0.39,
+          "MinorGC": 0.38,
+          "V8.GC_MC_CLEAR_SWEEP_EXTERNAL_POINTER_TABLE": 0.37,
+          "V8.GC_MC_EVACUATE_UPDATE_POINTERS_POINTER_TABLES": 0.35,
+          "V8.GC_MC_MARK": 0.31,
+          "Paint": 0.3,
+          "V8.GC_HEAP_EXTERNAL_PROLOGUE": 0.3,
+          "UpdateLayoutTree": 0.29,
+          "V8.GCScavenger": 0.28,
+          "V8.GC_SCAVENGER": 0.28,
+          "V8.GC_SCAVENGER_SCAVENGE_PARALLEL_PHASE": 0.28,
+          "V8.GC_HEAP_EXTERNAL_SECOND_PASS_CALLBACKS": 0.26,
+          "PrePaint": 0.23,
+          "V8.BytecodeBudgetInterruptWithStackCheck": 0.23,
+          "V8.GC_MC_COMPLETE_SWEEP_ARRAY_BUFFERS": 0.21,
+          "V8.GC_MC_EVACUATE_UPDATE_POINTERS_PARALLEL": 0.21,
+          "V8.GC_HEAP_EXTERNAL_EPILOGUE": 0.21,
+          "V8.GC_MC_MARK_FULL_CLOSURE_PARALLEL": 0.19,
+          "V8.GC_MC_MARK_EMBEDDER_PROLOGUE": 0.18,
+          "V8.GC_HEAP_EMBEDDER_TRACING_EPILOGUE": 0.18,
+          "Commit": 0.18,
+          "V8.GCIncrementalMarkingStart": 0.16,
+          "V8.GC_MC_EVACUATE_UPDATE_POINTERS_SLOTS_MAIN": 0.15,
+          "V8.GC_MC_COMPLETE_SWEEPING": 0.13
+        }
+      }
+    ]
+  },
+  "before-plain": {
+    "fixture": {
+      "bytes": 2852736,
+      "sha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+      "sections": 590
+    },
+    "root": "unmodified RC14 QA; browser tracing and field hooks off",
+    "dist": "dist-qa",
+    "distTreeSha256": "17845af1a7a900f97150a63a068db9526347be64fc6a935227bc4bcbc939cae7",
+    "sourceSha256": "7d6a041fb3e7260e7bbee39d3b2c7c3f2194ec99441f9fc8031cb90b484445c5",
+    "browser": "156.0.8078.108",
+    "playwright": "1.62.1",
+    "browserSha256": "cda5016f3e446906cb5d109602e63659aa8ab0e8f3fc48723cb134e0986d340e",
+    "node": "v24.22.3",
+    "affinity": "Cpus_allowed_list:\t4-6",
+    "arms": [
+      {
+        "name": "fresh",
+        "wallMs": 5126.876135,
+        "maxEventLoopGapMs": 820.2999999998137,
+        "hasEnd": true,
+        "editorBefore": {
+          "backendNodeId": 13,
+          "shadow": [
+            {
+              "backendNodeId": 14,
+              "inner": [
+                {
+                  "backendNodeId": 15,
+                  "nodeName": "DIV",
+                  "childNodeCount": 1
+                }
+              ]
+            }
+          ],
+          "id": "editor",
+          "tag": "TEXTAREA",
+          "wrap": "off",
+          "sourceLength": 0,
+          "clientWidth": 368,
+          "scrollHeight": 690,
+          "scrollWidth": 368,
+          "clientHeight": 690,
+          "whiteSpace": "pre",
+          "fontFamily": "monospace",
+          "direction": "ltr"
+        },
+        "editorAfter": {
+          "backendNodeId": 13,
+          "shadow": [
+            {
+              "backendNodeId": 14,
+              "inner": [
+                {
+                  "backendNodeId": 15,
+                  "nodeName": "DIV",
+                  "childNodeCount": 29506
+                }
+              ]
+            }
+          ],
+          "id": "editor",
+          "tag": "TEXTAREA",
+          "wrap": "off",
+          "sourceLength": 2852736,
+          "clientWidth": 368,
+          "scrollHeight": 382757,
+          "scrollWidth": 6244,
+          "clientHeight": 690,
+          "whiteSpace": "pre",
+          "fontFamily": "monospace",
+          "direction": "ltr"
+        },
+        "rawSha256": "9291c65105f0540cd21e6d5784d777481d976be323e9707f91c6bbc1c98d1efd"
+      },
+      {
+        "name": "history",
+        "wallMs": 4744.863036,
+        "maxEventLoopGapMs": 556,
+        "hasEnd": true,
+        "editorBefore": {
+          "backendNodeId": 13,
+          "shadow": [
+            {
+              "backendNodeId": 22,
+              "inner": [
+                {
+                  "backendNodeId": 23,
+                  "nodeName": "DIV",
+                  "childNodeCount": 4
+                }
+              ]
+            }
+          ],
+          "id": "editor",
+          "tag": "TEXTAREA",
+          "wrap": "off",
+          "sourceLength": 31,
+          "clientWidth": 383,
+          "scrollHeight": 690,
+          "scrollWidth": 383,
+          "clientHeight": 690,
+          "whiteSpace": "pre",
+          "fontFamily": "\"JetBrains Mono\", ui-monospace, Consolas, monospace",
+          "direction": "ltr"
+        },
+        "editorAfter": {
+          "backendNodeId": 13,
+          "shadow": [
+            {
+              "backendNodeId": 22,
+              "inner": [
+                {
+                  "backendNodeId": 23,
+                  "nodeName": "DIV",
+                  "childNodeCount": 29506
+                }
+              ]
+            }
+          ],
+          "id": "editor",
+          "tag": "TEXTAREA",
+          "wrap": "off",
+          "sourceLength": 2852736,
+          "clientWidth": 368,
+          "scrollHeight": 382757,
+          "scrollWidth": 6244,
+          "clientHeight": 690,
+          "whiteSpace": "pre",
+          "fontFamily": "monospace",
+          "direction": "ltr"
+        },
+        "rawSha256": "be447878b87f43525ce221a44f3cffb2826c82fd09036058315568a36a5ca91b"
+      },
+      {
+        "name": "post-pdf",
+        "wallMs": 5347.860883000001,
+        "maxEventLoopGapMs": 616.6999999992549,
+        "hasEnd": true,
+        "editorBefore": {
+          "backendNodeId": 13,
+          "shadow": [
+            {
+              "backendNodeId": 69,
+              "inner": [
+                {
+                  "backendNodeId": 70,
+                  "nodeName": "DIV",
+                  "childNodeCount": 1
+                }
+              ]
+            }
+          ],
+          "id": "editor",
+          "tag": "TEXTAREA",
+          "wrap": "off",
+          "sourceLength": 0,
+          "clientWidth": 368,
+          "scrollHeight": 690,
+          "scrollWidth": 368,
+          "clientHeight": 690,
+          "whiteSpace": "pre",
+          "fontFamily": "monospace",
+          "direction": "ltr"
+        },
+        "editorAfter": {
+          "backendNodeId": 13,
+          "shadow": [
+            {
+              "backendNodeId": 69,
+              "inner": [
+                {
+                  "backendNodeId": 70,
+                  "nodeName": "DIV",
+                  "childNodeCount": 29506
+                }
+              ]
+            }
+          ],
+          "id": "editor",
+          "tag": "TEXTAREA",
+          "wrap": "off",
+          "sourceLength": 2852736,
+          "clientWidth": 368,
+          "scrollHeight": 382757,
+          "scrollWidth": 6244,
+          "clientHeight": 690,
+          "whiteSpace": "pre",
+          "fontFamily": "monospace",
+          "direction": "ltr"
+        },
+        "rawSha256": "ebf15cdda02f0bdfd3e5a4cf44832c4cbe9e07047936cc282ef3aa04109e1c9a",
+        "priorPdf": {
+          "pages": 1000,
+          "bytes": 1927820,
+          "sha256": "c4bf13947633035c1b2997522206d28cd57085ee9c7d90a60ded08f10a928cc6"
+        }
+      }
+    ]
+  },
+  "after-plain": {
+    "fixture": {
+      "bytes": 2852736,
+      "sha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+      "sections": 590
+    },
+    "root": "same release code except the measured editor changes; tracing and field hooks off",
+    "dist": "dist-qa",
+    "distTreeSha256": "f41199bd308725a137699d4ccb5b8264b1d71616d5becae8da877c4d191f87b0",
+    "sourceSha256": "0a22ae9bfe63b0d5beec5f5521818c435ce1ded7bb5ed28a846c43a083aecd72",
+    "browser": "156.0.8078.108",
+    "playwright": "1.62.1",
+    "browserSha256": "cda5016f3e446906cb5d109602e63659aa8ab0e8f3fc48723cb134e0986d340e",
+    "node": "v24.22.3",
+    "affinity": "Cpus_allowed_list:\t4-6",
+    "arms": [
+      {
+        "name": "fresh",
+        "wallMs": 5180.085395,
+        "maxEventLoopGapMs": 420.09999999962747,
+        "hasEnd": true,
+        "editorBefore": {
+          "backendNodeId": 13,
+          "shadow": [
+            {
+              "backendNodeId": 14,
+              "inner": [
+                {
+                  "backendNodeId": 15,
+                  "nodeName": "DIV",
+                  "childNodeCount": 1
+                }
+              ]
+            }
+          ],
+          "id": "editor",
+          "tag": "TEXTAREA",
+          "wrap": "off",
+          "sourceLength": 0,
+          "clientWidth": 368,
+          "scrollHeight": 690,
+          "scrollWidth": 368,
+          "clientHeight": 690,
+          "whiteSpace": "pre",
+          "fontFamily": "monospace",
+          "direction": "ltr"
+        },
+        "editorAfter": {
+          "backendNodeId": 16,
+          "id": "editor",
+          "tag": "PF-SOURCE-TEXT",
+          "sourceLength": 2852736,
+          "clientWidth": 368,
+          "scrollHeight": 382757,
+          "scrollWidth": 6254,
+          "clientHeight": 690,
+          "whiteSpace": "pre",
+          "fontFamily": "monospace",
+          "direction": "ltr"
+        },
+        "rawSha256": "29f65b03551373948546d67c06b207b57d1b702f059971d8a43c65c658d9c571"
+      },
+      {
+        "name": "history",
+        "wallMs": 4393.427583999999,
+        "maxEventLoopGapMs": 363.5,
+        "hasEnd": true,
+        "editorBefore": {
+          "backendNodeId": 13,
+          "shadow": [
+            {
+              "backendNodeId": 22,
+              "inner": [
+                {
+                  "backendNodeId": 23,
+                  "nodeName": "DIV",
+                  "childNodeCount": 4
+                }
+              ]
+            }
+          ],
+          "id": "editor",
+          "tag": "TEXTAREA",
+          "wrap": "off",
+          "sourceLength": 31,
+          "clientWidth": 383,
+          "scrollHeight": 690,
+          "scrollWidth": 383,
+          "clientHeight": 690,
+          "whiteSpace": "pre",
+          "fontFamily": "\"JetBrains Mono\", ui-monospace, Consolas, monospace",
+          "direction": "ltr"
+        },
+        "editorAfter": {
+          "backendNodeId": 24,
+          "id": "editor",
+          "tag": "PF-SOURCE-TEXT",
+          "sourceLength": 2852736,
+          "clientWidth": 368,
+          "scrollHeight": 382757,
+          "scrollWidth": 6254,
+          "clientHeight": 690,
+          "whiteSpace": "pre",
+          "fontFamily": "monospace",
+          "direction": "ltr"
+        },
+        "rawSha256": "45e2aa37674d571365ac0ed78d587bfbc17ff06559316968ed61324875769c73"
+      },
+      {
+        "name": "post-pdf",
+        "wallMs": 4842.304357000001,
+        "maxEventLoopGapMs": 352.6000000014901,
+        "hasEnd": true,
+        "editorBefore": {
+          "backendNodeId": 59,
+          "shadow": [
+            {
+              "backendNodeId": 60,
+              "inner": [
+                {
+                  "backendNodeId": 61,
+                  "nodeName": "DIV",
+                  "childNodeCount": 1
+                }
+              ]
+            }
+          ],
+          "id": "editor",
+          "tag": "TEXTAREA",
+          "wrap": "off",
+          "sourceLength": 0,
+          "clientWidth": 368,
+          "scrollHeight": 690,
+          "scrollWidth": 368,
+          "clientHeight": 690,
+          "whiteSpace": "pre",
+          "fontFamily": "monospace",
+          "direction": "ltr"
+        },
+        "editorAfter": {
+          "backendNodeId": 62,
+          "id": "editor",
+          "tag": "PF-SOURCE-TEXT",
+          "sourceLength": 2852736,
+          "clientWidth": 368,
+          "scrollHeight": 382757,
+          "scrollWidth": 6254,
+          "clientHeight": 690,
+          "whiteSpace": "pre",
+          "fontFamily": "monospace",
+          "direction": "ltr"
+        },
+        "rawSha256": "998bb060630c06bdc788308a92cf327120454212a14578a847dd203d269e9357",
+        "priorPdf": {
+          "pages": 1000,
+          "bytes": 1927820,
+          "sha256": "713a661a459bd47e7665d2d51f47274ae97a220abbf7b3d8077a22177050d448"
+        }
+      }
+    ]
+  }
+}

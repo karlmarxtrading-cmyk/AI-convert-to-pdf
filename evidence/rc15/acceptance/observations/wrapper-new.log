@@ -1,0 +1,12 @@
+
+ RUN  v5.1.0 /workspace/scratch/a43bde8b2f56/rc15/candidate
+
+············································
+
+ Test Files  3 passed (3)
+      Tests  44 passed (44)
+   Start at  14:33:18
+   Duration  7.00s (environment 50%, import 28%, tests 14%, transform 8%)
+
+raw PASS c1a4433b44dc8b069edb8030dc6bfa4202994d25f7c050f8106a8dfa3af6a4e0 
+clipboard PASS 31d4221b2c36bce21ea1d30585c3fe479f4c613bac26eb441c8280d1c01a8b3b 

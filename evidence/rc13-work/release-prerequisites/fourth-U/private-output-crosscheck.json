@@ -1,0 +1,29 @@
+{
+  "runId": "c667e9c0-8c41-438f-9e8d-dcc85541f2b9",
+  "candidateSha256": "60c73f8b68110e4270009fb5007caa4afa7c22abff34c32c8862f79b642fe8b2",
+  "distTreeSha256": "d8f75198693dbaa0afd7713f3fb0f6f1a9f091306f730bfdaec3282c275b05d3",
+  "privateStorage": "outside candidate tree",
+  "exports": [
+    {
+      "artifact": "dokumen.html",
+      "sizeBytes": 4187118,
+      "digestMatchesCurrentBookCase": true,
+      "writtenDuringCase": true,
+      "sha256": "c57eb78c3afddb3b7d2ac4946ec4d8875f03b2045c1d409e69c6a3add6db4edd"
+    },
+    {
+      "artifact": "buku.html",
+      "sizeBytes": 4170485,
+      "digestMatchesCurrentBookCase": true,
+      "writtenDuringCase": true,
+      "sha256": "4285ae7925a236454ef199cbb86d4e537ab7fc5c58f0d290f625587447c9e918"
+    },
+    {
+      "artifact": "dokumen.pdf",
+      "sizeBytes": 11079204,
+      "digestMatchesCurrentBookCase": true,
+      "writtenDuringCase": true,
+      "sha256": "2614d4976a4e67b36823e21666f99fd154afe5cf41544a8dd39ea02366949f02"
+    }
+  ]
+}

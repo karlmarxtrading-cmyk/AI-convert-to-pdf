@@ -1,0 +1,21 @@
+{
+  "candidateSha256": "bea3e293336978ad6f8aebe9d6de79e2de50cfed6fd33ef428c8b1e4d664c1b8",
+  "distTreeSha256": "bc066e9c3704b70ac3d8bfe500ab693007e9c3d6c7efa49a787d035ab9890380",
+  "command": "node evidence/rc13-work/template-languages/run.mjs",
+  "environment": "Set PF_CHROME to a working Chromium headless executable. This run used Debian HeadlessChrome/156.0.8078.108 on Linux.",
+  "started": "2026-11-29T12:26:20.107Z",
+  "finished": "2026-11-29T12:26:42.143Z",
+  "exitCode": 0,
+  "pass": 8,
+  "fail": 0,
+  "skip": 0,
+  "offlineHttpRequests": 0,
+  "pageErrors": 0,
+  "storedOutputs": {
+    "originalMarkdown": 8,
+    "reopenedProjectBundles": 8,
+    "downloadedStandaloneHtml": 8
+  },
+  "method": "Native production studio on local HTTP. New browser storage context per case. Import .md, select template and UI/content language, edit final character by keyboard, validate live frame, save .pfproj, export standalone HTML, reopen project in a fresh context, then open the actual downloaded HTML in Chromium offline. Expected contents established from public input.",
+  "diagnostics": "Earlier harness attempts used the nonfunctional Chromium wrapper, an invalid Puppeteer key chord, an iframe wait without a document-element null check, and navigation away from a guarded active editor. The successful run used the Debian headless binary, individual Control and End events, a bounded null-safe polling wait and a separate offline tab. Project input and assertions are unchanged throughout this diagnostic."
+}

@@ -1,0 +1,226 @@
+{
+  "candidateSha256": "e3123530e0ad6dd0112e5585fd444030777cb2cddd38b9662714af03d06aeced",
+  "distTreeSha256": "8867a1317bff93a913536c90c12da76afc01aad179a44a5976b5a14eed3b5988",
+  "productionSmoke": {
+    "checks": 12,
+    "pass": true
+  },
+  "e2e": {
+    "total": 33,
+    "pass": 32,
+    "fail": 1
+  },
+  "crossBrowser": {
+    "exit": 1,
+    "engines": [
+      {
+        "engine": "chromium",
+        "version": "Chromium HeadlessChrome/156.0.8078.108",
+        "status": "pass",
+        "detail": "12 pages mixed / 86 pages stress"
+      },
+      {
+        "engine": "firefox",
+        "version": "Firefox firefox/161.0",
+        "status": "pass",
+        "detail": "11 pages mixed / 86 pages stress"
+      },
+      {
+        "engine": "webkit",
+        "version": null,
+        "status": "fail",
+        "detail": "TypeError: fetch failed"
+      }
+    ]
+  },
+  "pdf": {
+    "summary": {
+      "total": 8,
+      "pass": 8,
+      "fail": 0
+    },
+    "samples": {
+      "small-mixed-A4": {
+        "appPages": 10,
+        "checks": [
+          {
+            "engine": "Chrome HeadlessChrome/156.0.8078.108",
+            "pages": 10,
+            "status": "pass",
+            "textPagesChecked": 10,
+            "problems": []
+          },
+          {
+            "engine": "Firefox firefox/161.0",
+            "pages": 10,
+            "status": "pass",
+            "textPagesChecked": 10,
+            "problems": []
+          }
+        ]
+      },
+      "trigonometry-A4": {
+        "appPages": 3,
+        "checks": [
+          {
+            "engine": "Chrome HeadlessChrome/156.0.8078.108",
+            "pages": 3,
+            "status": "pass",
+            "textPagesChecked": 3,
+            "problems": []
+          },
+          {
+            "engine": "Firefox firefox/161.0",
+            "pages": 3,
+            "status": "pass",
+            "textPagesChecked": 3,
+            "problems": []
+          }
+        ]
+      },
+      "einstein-A4": {
+        "appPages": 1,
+        "checks": [
+          {
+            "engine": "Chrome HeadlessChrome/156.0.8078.108",
+            "pages": 1,
+            "status": "pass",
+            "textPagesChecked": 1,
+            "problems": []
+          },
+          {
+            "engine": "Firefox firefox/161.0",
+            "pages": 1,
+            "status": "pass",
+            "textPagesChecked": 1,
+            "problems": []
+          }
+        ]
+      },
+      "small-mixed-Letter-landscape": {
+        "appPages": 13,
+        "checks": [
+          {
+            "engine": "Chrome HeadlessChrome/156.0.8078.108",
+            "pages": 13,
+            "status": "pass",
+            "textPagesChecked": 13,
+            "problems": []
+          },
+          {
+            "engine": "Firefox firefox/161.0",
+            "pages": 13,
+            "status": "pass",
+            "textPagesChecked": 13,
+            "problems": []
+          }
+        ]
+      },
+      "small-mixed-A5": {
+        "appPages": 20,
+        "checks": [
+          {
+            "engine": "Chrome HeadlessChrome/156.0.8078.108",
+            "pages": 20,
+            "status": "pass",
+            "textPagesChecked": 20,
+            "problems": []
+          },
+          {
+            "engine": "Firefox firefox/161.0",
+            "pages": 20,
+            "status": "pass",
+            "textPagesChecked": 20,
+            "problems": []
+          }
+        ]
+      },
+      "medium-30": {
+        "appPages": 62,
+        "checks": [
+          {
+            "engine": "Chrome HeadlessChrome/156.0.8078.108",
+            "pages": 62,
+            "status": "pass",
+            "textPagesChecked": 62,
+            "problems": []
+          },
+          {
+            "engine": "Firefox firefox/161.0",
+            "pages": 62,
+            "status": "pass",
+            "textPagesChecked": 62,
+            "problems": []
+          }
+        ]
+      },
+      "large-115": {
+        "appPages": 195,
+        "checks": [
+          {
+            "engine": "Chrome HeadlessChrome/156.0.8078.108",
+            "pages": 195,
+            "status": "pass",
+            "textPagesChecked": 195,
+            "problems": []
+          },
+          {
+            "engine": "Firefox firefox/161.0",
+            "pages": 195,
+            "status": "pass",
+            "textPagesChecked": 195,
+            "problems": []
+          }
+        ]
+      }
+    },
+    "repeat": {
+      "id": "memory-repeat-layout",
+      "privateGlyphControl": {
+        "count": 2,
+        "expected": 2,
+        "pass": true
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "verifiedLayout": true,
+          "usedMiB": 21.2,
+          "iframes": 3
+        },
+        {
+          "round": 2,
+          "verifiedLayout": true,
+          "usedMiB": 21.7,
+          "iframes": 3
+        },
+        {
+          "round": 3,
+          "verifiedLayout": true,
+          "usedMiB": 22,
+          "iframes": 3
+        },
+        {
+          "round": 4,
+          "verifiedLayout": true,
+          "usedMiB": 22.3,
+          "iframes": 3
+        },
+        {
+          "round": 5,
+          "verifiedLayout": true,
+          "usedMiB": 22.4,
+          "iframes": 3
+        },
+        {
+          "round": 6,
+          "verifiedLayout": true,
+          "usedMiB": 22.7,
+          "iframes": 3
+        }
+      ],
+      "growthMiBRound2to6": 1,
+      "status": "pass"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert.ok(mid > expected.length * .35 && mid < expected.length * .65)
+
+    at file:///workspace/scratch/a43bde8b2f56/rc15/candidate/tests/local15/native-large-input.mjs:200:10

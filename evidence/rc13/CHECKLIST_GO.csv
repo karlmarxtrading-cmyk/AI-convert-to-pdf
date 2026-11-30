@@ -1,0 +1,27 @@
+ID,Persyaratan,Status,Bukti atau alasan
+G01,Identitas arsip dan manifest sumber,PASS,evidence/rc13/acceptance/facts/G01.json
+G02,"Ekstraksi bersih, build, tes dan HTTP",PASS,evidence/rc13/acceptance/facts/G02.json
+G03,Unduhan HTML empat template,PASS,evidence/rc13/acceptance/facts/G03.json
+G04,"Wrapper, prosa dan struktur",PASS,evidence/rc13/acceptance/facts/G04.json
+G05,"Rumus, mode, KaTeX dan MathML",PASS,evidence/rc13/acceptance/facts/G05.json
+G06,Penolakan perubahan isi,PASS,evidence/rc13/acceptance/facts/G06.json
+G07,"Teks, glif dan font PDF",PASS,evidence/rc13/acceptance/facts/G07.json
+G08,Kode lintas halaman dan indentasi,PASS,evidence/rc13/acceptance/facts/G08.json
+G09,Performa terhadap RC6 dalam empat cohort,FAIL,Frozen cohort/oracle requirements were not all met. See raw measurements in evidence/rc13/performance and g09-summary.json.
+G10,"Kapasitas, respons, pembatalan dan memori",PASS,evidence/rc13/acceptance/facts/G10.json
+G11,Kontrol negatif verifier,PASS,evidence/rc13/acceptance/facts/G11.json
+G12,Clipboard penyedia pada Windows,BLOCKED,"Windows dan clipboard asli provider terpilih belum tersedia. Diperlukan HTML Format dan UnicodeText dari tindakan salin pengguna, oracle serta HTML hasil ekspor."
+G13,Dialog cetak sistem pada Windows,BLOCKED,"Dialog cetak Windows belum dioperasikan untuk Save A, Cancel, Retry dan Save B. Diperlukan PDF A/B dan rekaman tindakan dari perangkat target."
+G14,"Keyboard, fokus, recovery dan pembaca layar",BLOCKED,"Belum ada sesi Windows dengan keyboard serta screen reader aktif untuk mencatat ucapan, fokus, recovery dan roundtrip proyek."
+G15,Deployment HTTPS preview biasa,BLOCKED,"Belum ada otorisasi push ke branch preview tertentu dan deployment Cloudflare Pages RC13 dalam mode preview biasa beserta URL tetap, ID, commit serta log build."
+G16,Rollback produksi dan otorisasi promosi,BLOCKED,"Belum tersedia pasangan ID deployment produksi asal/tujuan yang diketahui baik, otorisasi rollback aktual dan otorisasi promotion terpisah. Perlu pemeriksaan index serta ekspor sesudah rollback."
+U01,Cetak buku melalui UI,PASS,evidence/rc13/u-facts/U01.json
+U02,"Respons, pembatalan dan pembersihan",PASS,evidence/rc13/u-facts/U02.json
+U03,Akuntansi percobaan dan fase layout,PASS,evidence/rc13/u-facts/U03.json
+U04,Keutuhan PDF enam buku besar,PASS,evidence/rc13/u-facts/U04.json
+U05,Navigasi dan isi HTML luring,PASS,evidence/rc13/u-facts/U05.json
+U06,Penolakan bukti kapasitas kontradiktif,PASS,evidence/rc13/u-facts/U06.json
+U07,Urutan dan konteks mode TeX,PASS,evidence/rc13/u-facts/U07.json
+U08,Nomor fisik daftar berurut,PASS,evidence/rc13/u-facts/U08.json
+A07,Catat penerimaan 24 gerbang,BLOCKED,Verifier putaran ini belum menghasilkan 24 PASS.
+A08,Rehearsal Cloudflare Pages,NOT_RUN,"Menunggu 24 PASS, ledger A07 dan akses proyek rehearsal."

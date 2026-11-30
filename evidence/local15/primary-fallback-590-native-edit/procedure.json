@@ -1,0 +1,17 @@
+{
+  "procedure": "supplemental independent diagnostic v1",
+  "directory": "candidate root",
+  "command": [
+    "node",
+    "../offline-dev/primary-fallback-590-native-v1.mjs",
+    "dist",
+    "evidence/local15/primary-fallback-590-native-edit",
+    "--extended-590"
+  ],
+  "originalDriver": "tests/offline/primary-fallback.mjs",
+  "originalDriverSha256": "d19fe2700b3f2e4218f7c011a4f8ca4166f037d773e119d1b82d84904d7820c0",
+  "driverSha256": "5d7454d0c007a2d0465e4625e0771022333e87b9036d2584922cb090f57d1fb1",
+  "driverSourceFile": "primary-fallback-590-native-v1.mjs.txt",
+  "difference": "The stage observer obtains the current editing host, then a trusted browser insertion replaces the selected marker in that host. Case size, physical PDF readback, observed timing, rollback/cancellation, and coverage checks are retained. Recorded separately from the original frozen procedure.",
+  "reproduction": "Create a sibling offline-dev directory. Copy the .mjs.txt source there as .mjs, make the candidate node_modules available in offline-dev, and execute the command from the candidate root."
+}

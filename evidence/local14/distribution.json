@@ -1,0 +1,41 @@
+{
+  "candidateSha256": "7d6a041fb3e7260e7bbee39d3b2c7c3f2194ec99441f9fc8031cb90b484445c5",
+  "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+  "runId": "b3a13466-2653-418e-b241-c6327784616d",
+  "profile": "PF-LOCAL-1.0",
+  "checks": {
+    "cleanBuild": true,
+    "staticHeaders": true,
+    "noBackend": true,
+    "noPrivateKeys": true,
+    "cacheUpdate": true,
+    "cacheRollback": true
+  },
+  "support": [
+    {
+      "path": "evidence/rc14/build-tests/clean-receipt.json",
+      "sha256": "0998b3eddc4ee3efab49273f026871bcaf938aff358362bb1c3e2de65e9a8e54"
+    },
+    {
+      "path": "evidence/local14/http-assets.json",
+      "sha256": "b6becd6e22521ca867639dde00a8e8ff95c570f1669347bf5f1e7f980086ab8a"
+    },
+    {
+      "path": "evidence/secret-scan.json",
+      "sha256": "fd622d26bc18444e38fa9aa9bd7d512bff24aff5ce0d1ee6ff636eb5745880e0"
+    },
+    {
+      "path": "evidence/local14/offline/results.json",
+      "sha256": "6e550f5596e5913f1f7a4016ec7194931c62812e28a1cfa309dee6ddd18ca36e"
+    },
+    {
+      "path": "evidence/local14/commands/static.json",
+      "sha256": "c19ce285b8d4dfe6e9466cd492514d3e5a921a808911e2d48e312758900ba8b3"
+    },
+    {
+      "path": "evidence/local14/commands/static.log",
+      "sha256": "c2d90aa133f53a55a3807a19b037e8349d78845087412e585ea65152be1fe39a"
+    }
+  ],
+  "command": "python3 evidence/local14/recount.py distribution"
+}

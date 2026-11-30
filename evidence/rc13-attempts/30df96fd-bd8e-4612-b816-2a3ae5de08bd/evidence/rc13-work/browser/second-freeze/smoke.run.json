@@ -1,0 +1,18 @@
+{
+  "command": [
+    "npm",
+    "run",
+    "test:smoke"
+  ],
+  "started": "2026-11-29T12:51:07.801709+00:00",
+  "ended": "2026-11-29T12:51:11.236931+00:00",
+  "seconds": 3.435,
+  "exit": 0,
+  "node": "v24.22.3",
+  "browser": {
+    "chromium": "Chromium 156.0.8078.108",
+    "firefox": "Mozilla Firefox 161.0"
+  },
+  "candidateSha256": "e3123530e0ad6dd0112e5585fd444030777cb2cddd38b9662714af03d06aeced",
+  "distTreeSha256": "8867a1317bff93a913536c90c12da76afc01aad179a44a5976b5a14eed3b5988"
+}

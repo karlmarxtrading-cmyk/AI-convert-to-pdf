@@ -1,0 +1,214 @@
+{
+  "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+  "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+  "runId": "d3714e2d-2ec0-4892-aa95-63ec203b0d08",
+  "scope": "qualification",
+  "status": "PASS",
+  "origin": "http://127.0.0.1:4612",
+  "started": "2026-11-30T07:33:49.297Z",
+  "releaseId": "1ad38e0de216c3c22ba812977abf55ee60a77f7ae390c05b6101f79f8468c1b3",
+  "checks": {
+    "primaryWorkerFailed": true,
+    "fallbackVisible": true,
+    "progressObserved": true,
+    "eventLoopMeasured": true,
+    "responsiveWithinTestedScope": true,
+    "sourceExact": true,
+    "cancelObserved": true,
+    "cancelPreservedSource": true,
+    "recoveryOutputComplete": true,
+    "localOnly": true
+  },
+  "errors": [],
+  "tested": {
+    "sections": 28,
+    "characters": 135492,
+    "bytes": 135492,
+    "sourceSha256": "cbebbef1a9e9300962ffa0f1244b4f298539a8de017f0a14822536050fbac309",
+    "engine": {
+      "path": "/assets/engine.worker-Bg9flJ8E.js",
+      "bytes": 676559,
+      "sha256": "026d467b62656ce0ee623a4c2435c7ca24e5e924a87a4246b22e63aa2ad77d2e"
+    },
+    "maximumEventLoopGapMs": 1000,
+    "maximumCancelMs": 2000,
+    "scope": "Local primary module Worker load failure. Only the measured fixture and binary are covered.",
+    "actualPdfPages": 48,
+    "paragraphs": 168,
+    "tableRows": 224
+  },
+  "diagnostic": false,
+  "milestones": [
+    {
+      "phase": "production studio open",
+      "elapsedMs": 331
+    },
+    {
+      "phase": "fallback preview and supersession",
+      "elapsedMs": 1677
+    },
+    {
+      "phase": "latest source revision preview complete",
+      "elapsedMs": 3566
+    },
+    {
+      "phase": "explicit print cancellation",
+      "elapsedMs": 3664
+    },
+    {
+      "phase": "recovered local exports",
+      "elapsedMs": 4498
+    },
+    {
+      "phase": "physical PDF after real cancellation",
+      "elapsedMs": 5308
+    },
+    {
+      "phase": "independent full physical readback",
+      "elapsedMs": 10058
+    }
+  ],
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "mode": {
+    "visible": true,
+    "text": "Analysis runs on the main thread (Worker unavailable: worker-load-failed: worker error). Results are the same; large documents feel slower."
+  },
+  "preview": {
+    "gapsMs": [
+      814.9000000003725,
+      61.09999999962747,
+      24.199999999254942,
+      25,
+      25,
+      25.100000001490116,
+      25,
+      25,
+      25,
+      25.09999999962747,
+      24.90000000037253,
+      25.299999998882413,
+      24.59999999962747,
+      25.100000001490116,
+      25.09999999962747,
+      24.90000000037253,
+      24.899999998509884,
+      25.100000001490116,
+      24.899999998509884,
+      27,
+      23,
+      25.100000001490116,
+      24.899999998509884,
+      25.100000001490116,
+      301,
+      30.399999998509884,
+      30.200000001117587,
+      14.099999999627471,
+      48.59999999962747,
+      29.5
+    ],
+    "longGaps": [
+      {
+        "fromMs": 0,
+        "toMs": 814.9000000003725,
+        "gapMs": 814.9000000003725,
+        "before": "",
+        "after": "Processing revision 2 — step 5/5: sanitizing & previewing…"
+      },
+      {
+        "fromMs": 1425.300000000745,
+        "toMs": 1726.300000000745,
+        "gapMs": 301,
+        "before": "Processing revision 3…",
+        "after": "Processing revision 3 — step 5/5: sanitizing & previewing…"
+      }
+    ],
+    "progress": [
+      {
+        "t": 39.5,
+        "text": "Processing revision 2…"
+      },
+      {
+        "t": 120,
+        "text": "Processing revision 2 — step 1/4: checking characters…"
+      },
+      {
+        "t": 124.69999999925494,
+        "text": "Processing revision 2 — step 2/4: parsing & building…"
+      },
+      {
+        "t": 495.5,
+        "text": "Processing revision 2 — step 3/4: building the integrity model…"
+      },
+      {
+        "t": 785.5,
+        "text": "Processing revision 2 — step 4/4: checking image references…"
+      },
+      {
+        "t": 814.5999999996275,
+        "text": "Processing revision 2 — step 5/5: sanitizing & previewing…"
+      },
+      {
+        "t": 832,
+        "text": "Processing revision 3…"
+      },
+      {
+        "t": 1451.5999999996275,
+        "text": "Processing revision 3 — step 1/4: checking characters…"
+      },
+      {
+        "t": 1453.699999999255,
+        "text": "Processing revision 3 — step 2/4: parsing & building…"
+      },
+      {
+        "t": 1632.0999999996275,
+        "text": "Processing revision 3 — step 3/4: building the integrity model…"
+      },
+      {
+        "t": 1711.300000000745,
+        "text": "Processing revision 3 — step 4/4: checking image references…"
+      },
+      {
+        "t": 1726.199999999255,
+        "text": "Processing revision 3 — step 5/5: sanitizing & previewing…"
+      },
+      {
+        "t": 1875,
+        "text": "Revision 3 · 16367 words"
+      }
+    ],
+    "revisionEdit": {
+      "requested": 120,
+      "applied": 831.9000000003725
+    },
+    "frames": [
+      {
+        "time": 1873.199999999255,
+        "stale": false,
+        "current": true
+      }
+    ],
+    "elapsedMs": 1879.0999999996275,
+    "maxGapMs": 814.9000000003725
+  },
+  "cancel": {
+    "actualMs": 74.80000000074506,
+    "kind": "visible publish Cancel during real print job",
+    "sourceUnmodified": true,
+    "within2000Ms": true
+  },
+  "html": {
+    "sha256": "2a79b405ec43faee42e1fdf1955ef3f83e19484a20c9a1f7ba5c2366ff01dcc6",
+    "bytes": 309559
+  },
+  "pdf": {
+    "sha256": "d83f84a9b18c221a91392249e8685d86adec5846fad2e38948839102471c0878",
+    "bytes": 419634,
+    "pages": 48,
+    "physicalPages": 48,
+    "flattenedSha256": "5f6976f6dcb0f999470ad4690394ecd53fbfa26452ef6adad5d9f2f6d9d2b8d7",
+    "textSha256": "979393d1737132c4c6e4a3f3d100bad26cfadb05ccdf16b6466129b98f1570f4"
+  },
+  "physicalSha256": "ea6e71b53739f4375b1966571a69fdfe0b98d834691094b52ee57352ce2dcf12",
+  "finished": "2026-11-30T07:34:00.285Z",
+  "networkSha256": "69f3cb699f8e3578253e7c45a32404878e22c9949b25e9875b8982d4b4fb481e"
+}

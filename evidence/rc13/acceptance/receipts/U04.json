@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "runId": "c667e9c0-8c41-438f-9e8d-dcc85541f2b9",
+  "identity": {
+    "candidateSha256": "60c73f8b68110e4270009fb5007caa4afa7c22abff34c32c8862f79b642fe8b2",
+    "distTreeSha256": "d8f75198693dbaa0afd7713f3fb0f6f1a9f091306f730bfdaec3282c275b05d3",
+    "version": "3.0.0-rc.13",
+    "browserDriverSha256": "ab5f5a9ea1d8bfb40da6267aaf7bd9d6ef00343f14e544822b0c2fa38a20fa01",
+    "browserProcedureSha256": "8bab7df86397ea5287c8a589603aa51da1c196f78ce1c1cce4a4db30f5161c7f",
+    "fixtureSha256": "c41df1df044e3481ebf487aa32de57693bd7a17ccfa49770c2262b3043d06816",
+    "trigSourceSha256": "1f4b9345ef5a092c40e66290821f110cee2656a093a889c0f51800bdd54bb16f",
+    "attachedHarnessSha256": "e3e8dd2629c9c06e133f33a53ac3de7a3017cc001459f5977806813b15c28f85",
+    "benchmarkHarnessSha256": "ec70eb110aa33ed0bfb830556edc6a3a2a9995b3005def9b6c0990945ab55279",
+    "oracleSha256": "5fc50ac50f7514df26b99583cf709521e8df67917c6ef1dc7f52336e11783c4d",
+    "harnessSha256": "fbd7936d3ff34bd6b4cb253290758ba0bf3731a1126ed9d04ea943e1ea9b3433",
+    "settingsSha256": "abbe39f8b456fc9d2b8f95e16f08062e38864bae6e507ac20b1ba78be01b737e",
+    "referenceHtmlSha256": "a82ecec4f37617d9730b1aeaf427c446c1e0f1acaa3ea9ffa37372f0126108ff",
+    "lockfileSha256": "48ff325e2a38752d9e1e3a2cf9450a9bad5f47b85a6b19094ba1d8db3c1c881b"
+  },
+  "at": "2026-11-29T14:47:56.816Z",
+  "id": "U04",
+  "status": "PASS",
+  "facts": "evidence/rc13/u-facts/U04.json",
+  "factsSha256": "bf7565d21fcd478f5df8bcb5c1ecd060e4db30b1cae8d012812f3ff74eb780d2",
+  "observationHashes": {
+    "book-headings-on-1": "a080239b6f1a8f55a4a364d0bac142459190a54159d699237d903b0154fb629b",
+    "book-long-table-off-1": "63f59822a35d697f93fd5fdf25ba06137a4e8138272518458ac212d478af3593",
+    "book-original-default-1": "2043ae5808d6df190844270d59cff24ad43ae45d98091dd40c408e793513b7f6",
+    "book-paragraphs-off-1": "060ff3eecefd0247e62e8dba0d68b65229a1207cd5688accb240c034486023c5",
+    "book-paragraphs-on-1": "dafb80886dab66cffc0945fe51f2f4d15c1433e7381473c078141f350d989e3c",
+    "book-single-paragraph-off-1": "19cd9da8dcb3105e8f4703411e771d6f63129352c61795be4b88710b32bc05b2"
+  }
+}

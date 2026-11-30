@@ -1,0 +1,4229 @@
+{
+  "method": "Production workspace and actual print Cancel button, triggered by a matching same-origin print-frame message. A 50 ms main-window timer measures scheduling gaps from Publish through visible idle. Heap is the CDP target after GC, not the native renderer footprint.",
+  "source": "97fdede313fc6c83a166efa7f9f966ac9c459b8fe7cc358f741bbc2fd6f4a840",
+  "large": false,
+  "identity": {
+    "app": "paperforma",
+    "version": "3.0.0-rc.13",
+    "profile": "production",
+    "candidateSha256": "bea3e293336978ad6f8aebe9d6de79e2de50cfed6fd33ef428c8b1e4d664c1b8",
+    "distTreeSha256": "bc066e9c3704b70ac3d8bfe500ab693007e9c3d6c7efa49a787d035ab9890380",
+    "node": "v24.22.3",
+    "engines": {
+      "node": "24.22.3",
+      "npm": ">=11.6.0 <12"
+    }
+  },
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "rows": [
+    {
+      "target": "startup-ready",
+      "progress": [
+        {
+          "ms": 479.60000000009313,
+          "phase": "startup-ready",
+          "job": null,
+          "pass": 0,
+          "units": 0
+        }
+      ],
+      "loop": [
+        0,
+        387.39999999990687,
+        453.5,
+        483
+      ],
+      "cross": {
+        "ms": 479.60000000009313,
+        "job": null,
+        "phase": "startup-ready"
+      },
+      "started": 3775.100000000093,
+      "idle": 483,
+      "cancelled": true,
+      "frames": 0,
+      "source": "97fdede313fc6c83a166efa7f9f966ac9c459b8fe7cc358f741bbc2fd6f4a840",
+      "heapBefore": 8760828,
+      "heapAfter": 14088308,
+      "phase": "startup-ready",
+      "elapsed": 3.3999999999068677,
+      "pass": true
+    },
+    {
+      "target": "fonts",
+      "progress": [
+        {
+          "ms": 25.799999999813735,
+          "phase": "startup-ready",
+          "job": null,
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 40.39999999990687,
+          "phase": "fonts",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 0,
+          "units": 0
+        }
+      ],
+      "loop": [
+        0,
+        43.39999999990687
+      ],
+      "cross": {
+        "ms": 40.39999999990687,
+        "job": "pf-1-18b357785385-mx1tentd",
+        "phase": "fonts"
+      },
+      "started": 4503.700000000186,
+      "idle": 43.39999999990687,
+      "cancelled": true,
+      "frames": 0,
+      "source": "97fdede313fc6c83a166efa7f9f966ac9c459b8fe7cc358f741bbc2fd6f4a840",
+      "heapBefore": 14083580,
+      "heapAfter": 14101524,
+      "phase": "fonts",
+      "elapsed": 3,
+      "pass": true
+    },
+    {
+      "target": "images",
+      "progress": [
+        {
+          "ms": 24.800000000279397,
+          "phase": "startup-ready",
+          "job": null,
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 33.89999999990687,
+          "phase": "fonts",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 373.5,
+          "phase": "images",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 0,
+          "units": 0
+        }
+      ],
+      "loop": [
+        0,
+        401.70000000018626
+      ],
+      "cross": {
+        "ms": 373.5,
+        "job": "pf-1-18b357785385-mx1tentd",
+        "phase": "images"
+      },
+      "started": 4760.399999999907,
+      "idle": 401.70000000018626,
+      "cancelled": true,
+      "frames": 0,
+      "source": "97fdede313fc6c83a166efa7f9f966ac9c459b8fe7cc358f741bbc2fd6f4a840",
+      "heapBefore": 14098008,
+      "heapAfter": 14119752,
+      "phase": "images",
+      "elapsed": 28.200000000186265,
+      "pass": true
+    },
+    {
+      "target": "paginate",
+      "progress": [
+        {
+          "ms": 20.699999999720603,
+          "phase": "startup-ready",
+          "job": null,
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 204.59999999962747,
+          "phase": "fonts",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 205.29999999981374,
+          "phase": "images",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 297.29999999981374,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 0
+        }
+      ],
+      "loop": [
+        0,
+        206,
+        300.5
+      ],
+      "cross": {
+        "ms": 297.29999999981374,
+        "job": "pf-1-18b357785385-mx1tentd",
+        "phase": "paginate"
+      },
+      "started": 5474.200000000186,
+      "idle": 300.5,
+      "cancelled": true,
+      "frames": 0,
+      "source": "97fdede313fc6c83a166efa7f9f966ac9c459b8fe7cc358f741bbc2fd6f4a840",
+      "heapBefore": 14113900,
+      "heapAfter": 14138212,
+      "phase": "paginate",
+      "elapsed": 3.2000000001862645,
+      "pass": true
+    },
+    {
+      "target": "heading-check",
+      "progress": [
+        {
+          "ms": 20.300000000279397,
+          "phase": "startup-ready",
+          "job": null,
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 252.10000000009313,
+          "phase": "fonts",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 252.3000000002794,
+          "phase": "images",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 377.89999999990687,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 0
+        },
+        {
+          "ms": 637.3000000002794,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 18
+        },
+        {
+          "ms": 992,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 39
+        },
+        {
+          "ms": 1356.2000000001863,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 61
+        },
+        {
+          "ms": 1711.6000000000931,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 82
+        },
+        {
+          "ms": 2071.8000000002794,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 2426.7000000001863,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 125
+        },
+        {
+          "ms": 2789.899999999907,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 147
+        },
+        {
+          "ms": 3140.899999999907,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 3465.399999999907,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3465.7000000001863,
+          "phase": "heading-check",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 172
+        }
+      ],
+      "loop": [
+        0,
+        253.89999999990687,
+        378,
+        409.3000000002794,
+        453.8000000002794,
+        503.89999999990687,
+        553.8000000002794,
+        603.6000000000931,
+        655.7000000001863,
+        703.8000000002794,
+        753.3999999999069,
+        803.8999999999069,
+        853.3999999999069,
+        907.3000000002794,
+        954,
+        1004.5,
+        1053.8999999999069,
+        1105.6000000000931,
+        1153.2000000001863,
+        1208.8000000002794,
+        1250.3999999999069,
+        1308.1000000000931,
+        1356.3000000002794,
+        1407.8000000002794,
+        1456.8000000002794,
+        1507,
+        1556.8000000002794,
+        1607.6000000000931,
+        1655.8999999999069,
+        1711.7000000001863,
+        1756,
+        1807.1000000000931,
+        1856.6000000000931,
+        1905.2000000001863,
+        1955.1000000000931,
+        2005.1000000000931,
+        2054.899999999907,
+        2106.7000000001863,
+        2156.2000000001863,
+        2208,
+        2257.600000000093,
+        2306.2000000001863,
+        2358.7000000001863,
+        2400.8000000002794,
+        2465.2000000001863,
+        2515.5,
+        2558,
+        2611.399999999907,
+        2657,
+        2707.7000000001863,
+        2758.7000000001863,
+        2806.7000000001863,
+        2855.3000000002794,
+        2905.600000000093,
+        2957.399999999907,
+        3008.899999999907,
+        3057.899999999907,
+        3107.8000000002794,
+        3158.399999999907,
+        3205.7000000001863,
+        3487.600000000093
+      ],
+      "cross": {
+        "ms": 3465.7000000001863,
+        "job": "pf-1-18b357785385-mx1tentd",
+        "phase": "heading-check"
+      },
+      "started": 5984.899999999907,
+      "idle": 3487.600000000093,
+      "cancelled": true,
+      "frames": 0,
+      "source": "97fdede313fc6c83a166efa7f9f966ac9c459b8fe7cc358f741bbc2fd6f4a840",
+      "heapBefore": 14131812,
+      "heapAfter": 14171844,
+      "phase": "heading-check",
+      "elapsed": 21.899999999906868,
+      "pass": true
+    },
+    {
+      "target": "diagnostics",
+      "progress": [
+        {
+          "ms": 19.299999999813735,
+          "phase": "startup-ready",
+          "job": null,
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 204.79999999981374,
+          "phase": "fonts",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 205.09999999962747,
+          "phase": "images",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 297.5,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 0
+        },
+        {
+          "ms": 588.5999999996275,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 19
+        },
+        {
+          "ms": 940.0999999996275,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 1304.3999999999069,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 62
+        },
+        {
+          "ms": 1671.0999999996275,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 84
+        },
+        {
+          "ms": 2022,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 100
+        },
+        {
+          "ms": 2372.1999999997206,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 121
+        },
+        {
+          "ms": 2739.2999999998137,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 143
+        },
+        {
+          "ms": 3089.5999999996275,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 164
+        },
+        {
+          "ms": 3401.5,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3401.7999999998137,
+          "phase": "heading-check",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3429,
+          "phase": "diagnostics",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 172
+        }
+      ],
+      "loop": [
+        0,
+        205.39999999990687,
+        297.79999999981374,
+        353.29999999981374,
+        404.09999999962747,
+        456.09999999962747,
+        504,
+        552.5,
+        605.7999999998137,
+        652.5,
+        704.0999999996275,
+        753.5,
+        804.6999999997206,
+        854.3999999999069,
+        904.1999999997206,
+        954.1999999997206,
+        1004.3999999999069,
+        1054,
+        1105.6999999997206,
+        1153.5999999996275,
+        1205.7999999998137,
+        1254.0999999996275,
+        1305.5,
+        1354.5999999996275,
+        1405.2999999998137,
+        1455.7999999998137,
+        1504.1999999997206,
+        1554.3999999999069,
+        1607.0999999996275,
+        1654.1999999997206,
+        1705.2999999998137,
+        1754.5999999996275,
+        1804.7999999998137,
+        1861.3999999999069,
+        1945.3999999999069,
+        1956.3999999999069,
+        2005.2999999998137,
+        2055.5999999996275,
+        2114.2999999998137,
+        2155.2999999998137,
+        2206.0999999996275,
+        2254.5999999996275,
+        2305.6999999997206,
+        2355.7999999998137,
+        2406.5999999996275,
+        2459.2999999998137,
+        2505.5999999996275,
+        2554.5,
+        2606.7999999998137,
+        2655.2999999998137,
+        2706.2999999998137,
+        2755.1999999997206,
+        2806.899999999907,
+        2855.7999999998137,
+        2907.6999999997206,
+        2956.899999999907,
+        3007.2999999998137,
+        3055.1999999997206,
+        3108.5,
+        3155.899999999907,
+        3208.0999999996275,
+        3425.1999999997206,
+        3450.899999999907
+      ],
+      "cross": {
+        "ms": 3429,
+        "job": "pf-1-18b357785385-mx1tentd",
+        "phase": "diagnostics"
+      },
+      "started": 9784.700000000186,
+      "idle": 3450.899999999907,
+      "cancelled": true,
+      "frames": 0,
+      "source": "97fdede313fc6c83a166efa7f9f966ac9c459b8fe7cc358f741bbc2fd6f4a840",
+      "heapBefore": 14164108,
+      "heapAfter": 14174712,
+      "phase": "diagnostics",
+      "elapsed": 21.899999999906868,
+      "pass": true
+    },
+    {
+      "target": "flatten",
+      "progress": [
+        {
+          "ms": 23.90000000037253,
+          "phase": "startup-ready",
+          "job": null,
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 219.90000000037253,
+          "phase": "fonts",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 220.5,
+          "phase": "images",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 390.3000000002794,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 0
+        },
+        {
+          "ms": 591,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 14
+        },
+        {
+          "ms": 957.9000000003725,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 36
+        },
+        {
+          "ms": 1322.2000000001863,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 58
+        },
+        {
+          "ms": 1672.5,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 79
+        },
+        {
+          "ms": 2023.2000000001863,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 100
+        },
+        {
+          "ms": 2395,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 121
+        },
+        {
+          "ms": 2745.7000000001863,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 142
+        },
+        {
+          "ms": 3107.4000000003725,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 164
+        },
+        {
+          "ms": 3475.5,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3475.8000000002794,
+          "phase": "heading-check",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3500.600000000093,
+          "phase": "diagnostics",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3507.5,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 3508.8000000002794,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 3509.8000000002794,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 3514.4000000003725,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3515.5,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 3520.5,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 3525.4000000003725,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 3532.4000000003725,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 3537.2000000001863,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 3542.3000000002794,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 3549,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 3554,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 3558.9000000003725,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 3565.5,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 3570.5,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 3575.5,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 3582.2000000001863,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 3587,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 3591.9000000003725,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 3598.5,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 3603.5,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 3608.5,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 3614.5,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 3618.8000000002794,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 3623.100000000093,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3627.3000000002794,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 3631.600000000093,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 3635.9000000003725,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 3640.3000000002794,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 3644.4000000003725,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 3648.8000000002794,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 3653,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 3657.2000000001863,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 3661.4000000003725,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 3665.7000000001863,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 3670,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 3674.5,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 3681.8000000002794,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 3686,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 3690.2000000001863,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 3694.5,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 3699.600000000093,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 3705.4000000003725,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 3710.4000000003725,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 3715.9000000003725,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 3721.4000000003725,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3726.2000000001863,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 3735.7000000001863,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 3740.7000000001863,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 3748.4000000003725,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 3750.3000000002794,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 3755.2000000001863,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 3760,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 3765.2000000001863,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 3770.100000000093,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 3775.2000000001863,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 3782.3000000002794,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 3787.2000000001863,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 3791.9000000003725,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 3798.600000000093,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 3803.5,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 3808.600000000093,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 3815.4000000003725,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 3820.9000000003725,
+          "phase": "flatten",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 0
+        }
+      ],
+      "loop": [
+        0,
+        220.8000000002794,
+        390.5,
+        411.10000000009313,
+        453.8000000002794,
+        503.90000000037253,
+        553.3000000002794,
+        607.6000000000931,
+        653.7000000001863,
+        703.3000000002794,
+        753.8000000002794,
+        806.3000000002794,
+        854.5,
+        903.6000000000931,
+        958,
+        1003.5,
+        1053.9000000003725,
+        1103.2000000001863,
+        1154.3000000002794,
+        1204,
+        1254.3000000002794,
+        1303.6000000000931,
+        1353.6000000000931,
+        1404.3000000002794,
+        1455.7000000001863,
+        1505.4000000003725,
+        1555.2000000001863,
+        1604.3000000002794,
+        1655.3000000002794,
+        1705.7000000001863,
+        1754.1000000000931,
+        1806.2000000001863,
+        1855.9000000003725,
+        1907.6000000000931,
+        1953.8000000002794,
+        2005.1000000000931,
+        2055.600000000093,
+        2106.2000000001863,
+        2155.9000000003725,
+        2206.3000000002794,
+        2256.8000000002794,
+        2307.3000000002794,
+        2357.8000000002794,
+        2408.5,
+        2457,
+        2506.3000000002794,
+        2557.8000000002794,
+        2605.5,
+        2655,
+        2705.5,
+        2757.8000000002794,
+        2806.2000000001863,
+        2857.5,
+        2907.100000000093,
+        2959.7000000001863,
+        3010.100000000093,
+        3057.5,
+        3107.5,
+        3158,
+        3207.100000000093,
+        3496.600000000093,
+        3508.7000000001863,
+        3558.8000000002794,
+        3608.5,
+        3657.4000000003725,
+        3705.5,
+        3756.5,
+        3808.5,
+        3841.5
+      ],
+      "cross": {
+        "ms": 3820.9000000003725,
+        "job": "pf-1-18b357785385-mx1tentd",
+        "phase": "flatten"
+      },
+      "started": 13501.299999999814,
+      "idle": 3841.5,
+      "cancelled": true,
+      "frames": 0,
+      "source": "97fdede313fc6c83a166efa7f9f966ac9c459b8fe7cc358f741bbc2fd6f4a840",
+      "heapBefore": 14166568,
+      "heapAfter": 14180576,
+      "phase": "flatten",
+      "elapsed": 20.59999999962747,
+      "pass": true
+    },
+    {
+      "target": "inventory",
+      "progress": [
+        {
+          "ms": 20.299999999813735,
+          "phase": "startup-ready",
+          "job": null,
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 208.10000000009313,
+          "phase": "fonts",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 208.29999999981374,
+          "phase": "images",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 277.20000000018626,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 0
+        },
+        {
+          "ms": 586.6000000000931,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 11
+        },
+        {
+          "ms": 952.1000000000931,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 33
+        },
+        {
+          "ms": 1319.7000000001863,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 55
+        },
+        {
+          "ms": 1685.2000000001863,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 76
+        },
+        {
+          "ms": 2035.5,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 97
+        },
+        {
+          "ms": 2386.600000000093,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 118
+        },
+        {
+          "ms": 2738.100000000093,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 133
+        },
+        {
+          "ms": 3088.600000000093,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 154
+        },
+        {
+          "ms": 3649,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3649.399999999907,
+          "phase": "heading-check",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3671.2999999998137,
+          "phase": "diagnostics",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3678.600000000093,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 3682.7000000001863,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 3684.5,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 3687,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3688.100000000093,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 3695,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 3700.100000000093,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 3705.399999999907,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 3712.5,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 3717.600000000093,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 3723,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 3729.600000000093,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 3734.7000000001863,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 3739.7000000001863,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 3746.5,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 3751.5,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 3756.7000000001863,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 3763.2000000001863,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 3768.2000000001863,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 3773.399999999907,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 3778.7000000001863,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 3783.5,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 3787.7000000001863,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 3795.399999999907,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 3799.600000000093,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3803.7999999998137,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 3808.2000000001863,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 3812.399999999907,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 3816.7999999998137,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 3821.2000000001863,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 3828.600000000093,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 3832.899999999907,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 3837.2000000001863,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 3841.5,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 3845.7999999998137,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 3850.100000000093,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 3854.5,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 3861.5,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 3865.7000000001863,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 3869.899999999907,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 3874.2000000001863,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 3878.600000000093,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 3883.7999999998137,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 3888.899999999907,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 3896.7000000001863,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 3901.7000000001863,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3907.5,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 3913,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 3917.7999999998137,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 3922.7999999998137,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 3928.600000000093,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 3933.5,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 3938.2999999998137,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 3946.100000000093,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 3950.899999999907,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 3955.600000000093,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 3962.7000000001863,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 3967.5,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 3972.399999999907,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 3978.899999999907,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 3984,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 3988.600000000093,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 3995.399999999907,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 4001.5,
+          "phase": "flatten",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 0
+        },
+        {
+          "ms": 4074,
+          "phase": "inventory",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 0
+        }
+      ],
+      "loop": [
+        0,
+        208.70000000018626,
+        293.89999999990687,
+        307.39999999990687,
+        510.89999999990687,
+        553.3999999999069,
+        602.5,
+        652.7000000001863,
+        701.2999999998137,
+        751.2000000001863,
+        801.2999999998137,
+        851.5,
+        903.2000000001863,
+        952.3999999999069,
+        1003.1000000000931,
+        1052.7000000001863,
+        1101.2000000001863,
+        1153.2999999998137,
+        1201.8999999999069,
+        1252.3999999999069,
+        1302,
+        1351.5,
+        1404.1000000000931,
+        1478.3999999999069,
+        1511.5,
+        1558.7000000001863,
+        1601.7999999998137,
+        1652.2000000001863,
+        1703.3999999999069,
+        1751.7999999998137,
+        1801.2999999998137,
+        1852.2000000001863,
+        1902,
+        1951.2999999998137,
+        2002.6000000000931,
+        2052.2000000001863,
+        2102.399999999907,
+        2151.899999999907,
+        2201.7000000001863,
+        2252.2999999998137,
+        2301.7999999998137,
+        2352.2999999998137,
+        2404.100000000093,
+        2452,
+        2501.100000000093,
+        2681.899999999907,
+        2709.2000000001863,
+        2756.2999999998137,
+        2804.2999999998137,
+        2854.7999999998137,
+        2905.100000000093,
+        2955.7000000001863,
+        3004.7999999998137,
+        3054.5,
+        3105.7000000001863,
+        3155.5,
+        3203.7999999998137,
+        3254.399999999907,
+        3304.2000000001863,
+        3355.2999999998137,
+        3667.7000000001863,
+        3705.2999999998137,
+        3756.600000000093,
+        3803.7000000001863,
+        3854.5,
+        3907.399999999907,
+        3955.600000000093,
+        4063,
+        4098.200000000186
+      ],
+      "cross": {
+        "ms": 4074,
+        "job": "pf-1-18b357785385-mx1tentd",
+        "phase": "inventory"
+      },
+      "started": 17604.5,
+      "idle": 4098.200000000186,
+      "cancelled": true,
+      "frames": 0,
+      "source": "97fdede313fc6c83a166efa7f9f966ac9c459b8fe7cc358f741bbc2fd6f4a840",
+      "heapBefore": 14182000,
+      "heapAfter": 14203064,
+      "phase": "inventory",
+      "elapsed": 24.200000000186265,
+      "pass": true
+    },
+    {
+      "target": "inventory-reopen",
+      "progress": [
+        {
+          "ms": 21.399999999906868,
+          "phase": "startup-ready",
+          "job": null,
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 211.29999999981374,
+          "phase": "fonts",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 212.10000000009313,
+          "phase": "images",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 288,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 0
+        },
+        {
+          "ms": 590.1000000000931,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 12
+        },
+        {
+          "ms": 942.3999999999069,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 29
+        },
+        {
+          "ms": 1303.2999999998137,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 51
+        },
+        {
+          "ms": 1654,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 2021.6999999997206,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 94
+        },
+        {
+          "ms": 2371.7999999998137,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 115
+        },
+        {
+          "ms": 2739.2999999998137,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 131
+        },
+        {
+          "ms": 3105.2999999998137,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 153
+        },
+        {
+          "ms": 3664.600000000093,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3664.899999999907,
+          "phase": "heading-check",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3685.600000000093,
+          "phase": "diagnostics",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3693,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 3696.6999999997206,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 3698.6999999997206,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 3700.100000000093,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3701.399999999907,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 3706.2999999998137,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 3713.7999999998137,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 3716.2999999998137,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 3721.2999999998137,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 3726.399999999907,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 3731.100000000093,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 3736.2999999998137,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 3741.399999999907,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 3747.6999999997206,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 3752.7999999998137,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 3757.6999999997206,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 3764.1999999997206,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 3769.2999999998137,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 3774.2999999998137,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 3780.6999999997206,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 3785.899999999907,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 3790.600000000093,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 3797.600000000093,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 3801.899999999907,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 3806.100000000093,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3810.399999999907,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 3814.600000000093,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 3819.100000000093,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 3823.2999999998137,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 3830.1999999997206,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 3834.399999999907,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 3839.100000000093,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 3843.2999999998137,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 3847.600000000093,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 3852.1999999997206,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 3856.2999999998137,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 3860.600000000093,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 3865,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 3869.1999999997206,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 3873.2999999998137,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 3880.5,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 3884.6999999997206,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 3890,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 3897.6999999997206,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 3902.5,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 3908.1999999997206,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3915.5,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 3920.399999999907,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 3925.600000000093,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 3931,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 3935.7999999998137,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 3940.600000000093,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 3947.6999999997206,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 3953.100000000093,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 3958,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 3964.600000000093,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 3969.6999999997206,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 3974.5,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 3980.7999999998137,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 3985.600000000093,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 3990.399999999907,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 3997.600000000093,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 4002.399999999907,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 4007.6999999997206,
+          "phase": "flatten",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 0
+        },
+        {
+          "ms": 4061.7999999998137,
+          "phase": "inventory",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 0
+        },
+        {
+          "ms": 4134.199999999721,
+          "phase": "inventory-source-ready",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 1200
+        },
+        {
+          "ms": 4788.799999999814,
+          "phase": "inventory-reopen",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 172
+        }
+      ],
+      "loop": [
+        0,
+        212.5,
+        302.10000000009313,
+        483,
+        520,
+        554.7999999998137,
+        605.2999999998137,
+        652.6000000000931,
+        704.3999999999069,
+        752.3999999999069,
+        803.1999999997206,
+        858.3999999999069,
+        931,
+        954.1000000000931,
+        1003.6000000000931,
+        1052.3999999999069,
+        1104.1000000000931,
+        1152.7999999998137,
+        1203.8999999999069,
+        1253.1000000000931,
+        1303.3999999999069,
+        1353.3999999999069,
+        1403.3999999999069,
+        1453.3999999999069,
+        1504.3999999999069,
+        1554,
+        1604.1000000000931,
+        1654.1000000000931,
+        1704.5,
+        1753.7999999998137,
+        1803.7999999998137,
+        1854.6999999997206,
+        1903.1999999997206,
+        1956.1999999997206,
+        2004.2999999998137,
+        2055.6999999997206,
+        2103.6999999997206,
+        2154.1999999997206,
+        2204.600000000093,
+        2256.100000000093,
+        2303.7999999998137,
+        2355.5,
+        2404.100000000093,
+        2455.6999999997206,
+        2504.6999999997206,
+        2660.399999999907,
+        2706.1999999997206,
+        2756.2999999998137,
+        2804.5,
+        2855.5,
+        2905.600000000093,
+        2957.899999999907,
+        3006.6999999997206,
+        3058.600000000093,
+        3105.399999999907,
+        3157.600000000093,
+        3206.6999999997206,
+        3257.600000000093,
+        3308,
+        3357,
+        3406.399999999907,
+        3685.399999999907,
+        3701.399999999907,
+        3757.600000000093,
+        3806,
+        3856.2999999998137,
+        3908.1999999997206,
+        3957.899999999907,
+        4007.600000000093,
+        4062,
+        4134.399999999907,
+        4169.600000000093,
+        4200.100000000093,
+        4280.100000000093,
+        4333.5,
+        4665.299999999814,
+        4835
+      ],
+      "cross": {
+        "ms": 4788.799999999814,
+        "job": "pf-1-18b357785385-mx1tentd",
+        "phase": "inventory-reopen"
+      },
+      "started": 21968.600000000093,
+      "idle": 4835,
+      "cancelled": true,
+      "frames": 0,
+      "source": "97fdede313fc6c83a166efa7f9f966ac9c459b8fe7cc358f741bbc2fd6f4a840",
+      "heapBefore": 14205284,
+      "heapAfter": 14238556,
+      "phase": "inventory-reopen",
+      "elapsed": 46.200000000186265,
+      "pass": true
+    },
+    {
+      "target": "geometry",
+      "progress": [
+        {
+          "ms": 22,
+          "phase": "startup-ready",
+          "job": null,
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 222,
+          "phase": "fonts",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 222.29999999981374,
+          "phase": "images",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 318.39999999990687,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 0
+        },
+        {
+          "ms": 600.1000000000931,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 19
+        },
+        {
+          "ms": 951.2999999998137,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 39
+        },
+        {
+          "ms": 1302.2000000001863,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 60
+        },
+        {
+          "ms": 1667.7000000001863,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 2035.6000000000931,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 93
+        },
+        {
+          "ms": 2389,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 114
+        },
+        {
+          "ms": 2750.100000000093,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 3102.7000000001863,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 157
+        },
+        {
+          "ms": 3571.2999999998137,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3571.5,
+          "phase": "heading-check",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3590.7999999998137,
+          "phase": "diagnostics",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3597.2999999998137,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 3598.899999999907,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 3600.100000000093,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 3601.100000000093,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3603.100000000093,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 3610.899999999907,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 3613,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 3617.7000000001863,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 3622.399999999907,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 3627.2000000001863,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 3632.100000000093,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 3637.2000000001863,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 3644,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 3648.7999999998137,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 3653.600000000093,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 3663.2000000001863,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 3668.100000000093,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 3673,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 3677.7000000001863,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 3682.5,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 3687.5,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 3694.2000000001863,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 3698.399999999907,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 3702.7000000001863,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 3706.899999999907,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3711.2000000001863,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 3715.5,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 3719.7000000001863,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 3724,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 3728.2000000001863,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 3732.7999999998137,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 3737,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 3743.600000000093,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 3747.7999999998137,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 3752.100000000093,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 3756.2999999998137,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 3760.600000000093,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 3764.7999999998137,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 3769,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 3773.2999999998137,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 3777.5,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 3781.7999999998137,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 3787.5,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 3794.7000000001863,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 3799.7999999998137,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 3804.600000000093,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3811.7999999998137,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 3816.5,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 3821.2000000001863,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 3827.600000000093,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 3832.2999999998137,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 3837,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 3845.399999999907,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 3850.100000000093,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 3854.7999999998137,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 3860.5,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 3865.2999999998137,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 3870.100000000093,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 3877.2000000001863,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 3881.899999999907,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 3888.100000000093,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 3894.100000000093,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 3898.7999999998137,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 3904.2999999998137,
+          "phase": "flatten",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 0
+        },
+        {
+          "ms": 3946.5,
+          "phase": "inventory",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 0
+        },
+        {
+          "ms": 3991.100000000093,
+          "phase": "inventory-source-ready",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 1200
+        },
+        {
+          "ms": 4705,
+          "phase": "inventory-reopen",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 4706.399999999907,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 4707.200000000186,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 4712.5,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 4713.299999999814,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 4713.799999999814,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 4714.600000000093,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 4719.200000000186,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 4726.799999999814,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 4728.5,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 4733.200000000186,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 4738.100000000093,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 4744.299999999814,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 4748.899999999907,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 4753.600000000093,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 4760.799999999814,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 4765.399999999907,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 4770.100000000093,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 4777.700000000186,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 4782.399999999907,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 4787.100000000093,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 4794.799999999814,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 4811.399999999907,
+          "phase": "geometry",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 0
+        }
+      ],
+      "loop": [
+        0,
+        222.89999999990687,
+        318.70000000018626,
+        350.70000000018626,
+        400.20000000018626,
+        450.70000000018626,
+        500.10000000009313,
+        550.1000000000931,
+        600.2000000001863,
+        650.1000000000931,
+        701.2000000001863,
+        762.6000000000931,
+        800.6000000000931,
+        850.1000000000931,
+        901,
+        951.5,
+        1000.1000000000931,
+        1051,
+        1102.2000000001863,
+        1151.7000000001863,
+        1200.2999999998137,
+        1253.6000000000931,
+        1302.3999999999069,
+        1357.8999999999069,
+        1401.2000000001863,
+        1454.5,
+        1502.2999999998137,
+        1551.3999999999069,
+        1601.2999999998137,
+        1653.3999999999069,
+        1702.3999999999069,
+        1750.2999999998137,
+        1849,
+        1995.7000000001863,
+        2007.2000000001863,
+        2050.7000000001863,
+        2104.100000000093,
+        2152.399999999907,
+        2202,
+        2251.2999999998137,
+        2302.600000000093,
+        2350.2000000001863,
+        2402.2999999998137,
+        2450.100000000093,
+        2502.5,
+        2550.100000000093,
+        2601.2999999998137,
+        2650.100000000093,
+        2704.600000000093,
+        2750.2000000001863,
+        2801.7000000001863,
+        2850.100000000093,
+        2901.399999999907,
+        2950.5,
+        3002.2999999998137,
+        3050.2000000001863,
+        3102.899999999907,
+        3152,
+        3202.100000000093,
+        3251.399999999907,
+        3301.2000000001863,
+        3350.100000000093,
+        3587,
+        3608.100000000093,
+        3663.100000000093,
+        3706.899999999907,
+        3756.2999999998137,
+        3810.2999999998137,
+        3859.7000000001863,
+        3909.7000000001863,
+        3991.399999999907,
+        4193,
+        4255.799999999814,
+        4538.299999999814,
+        4702.299999999814,
+        4760.700000000186,
+        4844.299999999814
+      ],
+      "cross": {
+        "ms": 4811.399999999907,
+        "job": "pf-1-18b357785385-mx1tentd",
+        "phase": "geometry"
+      },
+      "started": 27138.5,
+      "idle": 4844.299999999814,
+      "cancelled": true,
+      "frames": 0,
+      "source": "97fdede313fc6c83a166efa7f9f966ac9c459b8fe7cc358f741bbc2fd6f4a840",
+      "heapBefore": 14228968,
+      "heapAfter": 14244016,
+      "phase": "geometry",
+      "elapsed": 32.89999999990687,
+      "pass": true
+    },
+    {
+      "target": "verified-pages",
+      "progress": [
+        {
+          "ms": 21.59999999962747,
+          "phase": "startup-ready",
+          "job": null,
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 204,
+          "phase": "fonts",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 204.29999999981374,
+          "phase": "images",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 0,
+          "units": 0
+        },
+        {
+          "ms": 292,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 0
+        },
+        {
+          "ms": 584.5,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 19
+        },
+        {
+          "ms": 935.1999999997206,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 1371,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 55
+        },
+        {
+          "ms": 1721.5,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 77
+        },
+        {
+          "ms": 2068.6999999997206,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 98
+        },
+        {
+          "ms": 2435.1999999997206,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 2785.0999999996275,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 141
+        },
+        {
+          "ms": 3161.7999999998137,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 159
+        },
+        {
+          "ms": 3861.899999999907,
+          "phase": "paginate",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3862.0999999996275,
+          "phase": "heading-check",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3880.0999999996275,
+          "phase": "diagnostics",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 3890.1999999997206,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 3893.899999999907,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 3895,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 3896,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 3896.899999999907,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 3901.7999999998137,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 3910.899999999907,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 3914.399999999907,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 3919.0999999996275,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 3924,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 3930,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 3934.7999999998137,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 3939.5999999996275,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 3944.6999999997206,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 3949.5999999996275,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 3954.5999999996275,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 3961.5999999996275,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 3966.5999999996275,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 3971.6999999997206,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 3979,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 3983.899999999907,
+          "phase": "diagnostic-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 3988.7999999998137,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 3993.7999999998137,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 3998.0999999996275,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 4002.5,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 4006.7999999998137,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 4011,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 4015.5,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 4019.5999999996275,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 4023.899999999907,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 4028.2999999998137,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 4032.2999999998137,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 4036.6999999997206,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 4040.899999999907,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 4045.1999999997206,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 4049.5,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 4053.5999999996275,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 4060.5999999996275,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 4064.6999999997206,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 4068.899999999907,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 4073.1999999997206,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 4077.5,
+          "phase": "widow-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 4082.7999999998137,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 4087.7999999998137,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 4094.5999999996275,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 4099.699999999721,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 4104.699999999721,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 4112.299999999814,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 4119.899999999907,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 4127.399999999907,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 4129.5,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 4134.199999999721,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 4139.5,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 4145,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 4149.699999999721,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 4154.699999999721,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 4161.5999999996275,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 4166.299999999814,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 4171.399999999907,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 4178.299999999814,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 4183,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 4188,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 4194.5999999996275,
+          "phase": "font-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 4200.299999999814,
+          "phase": "flatten",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 0
+        },
+        {
+          "ms": 4232.699999999721,
+          "phase": "inventory",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 0
+        },
+        {
+          "ms": 4283.399999999907,
+          "phase": "inventory-source-ready",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 1200
+        },
+        {
+          "ms": 4864.299999999814,
+          "phase": "inventory-reopen",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 172
+        },
+        {
+          "ms": 4866,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 8
+        },
+        {
+          "ms": 4866.899999999907,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 16
+        },
+        {
+          "ms": 4867.5,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 24
+        },
+        {
+          "ms": 4868.0999999996275,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 4868.799999999814,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 40
+        },
+        {
+          "ms": 4869.399999999907,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 48
+        },
+        {
+          "ms": 4874,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 56
+        },
+        {
+          "ms": 4878.699999999721,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 4883.399999999907,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 72
+        },
+        {
+          "ms": 4888.299999999814,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 80
+        },
+        {
+          "ms": 4894.699999999721,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 88
+        },
+        {
+          "ms": 4899.299999999814,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 4904.199999999721,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 104
+        },
+        {
+          "ms": 4911.199999999721,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 112
+        },
+        {
+          "ms": 4915.799999999814,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 120
+        },
+        {
+          "ms": 4920.5,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 4928.299999999814,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 136
+        },
+        {
+          "ms": 4932.799999999814,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 144
+        },
+        {
+          "ms": 4937.699999999721,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 152
+        },
+        {
+          "ms": 4946.5999999996275,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 4951.799999999814,
+          "phase": "inventory-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 168
+        },
+        {
+          "ms": 4974.0999999996275,
+          "phase": "geometry",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 0
+        },
+        {
+          "ms": 4980.399999999907,
+          "phase": "geometry",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 32
+        },
+        {
+          "ms": 4986.299999999814,
+          "phase": "geometry",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 64
+        },
+        {
+          "ms": 4994.399999999907,
+          "phase": "geometry",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 96
+        },
+        {
+          "ms": 4997.799999999814,
+          "phase": "geometry",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 128
+        },
+        {
+          "ms": 5004.0999999996275,
+          "phase": "geometry",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 160
+        },
+        {
+          "ms": 5011.399999999907,
+          "phase": "verified-pages",
+          "job": "pf-1-18b357785385-mx1tentd",
+          "pass": 1,
+          "units": 172
+        }
+      ],
+      "loop": [
+        0,
+        204.89999999990687,
+        292.29999999981374,
+        303.79999999981374,
+        350.1999999997206,
+        400.1999999997206,
+        450.1999999997206,
+        500.1999999997206,
+        550.1999999997206,
+        600.1999999997206,
+        650.2999999998137,
+        703.3999999999069,
+        750.1999999997206,
+        800.2999999998137,
+        850.1999999997206,
+        900.7999999998137,
+        952.2999999998137,
+        1000.2999999998137,
+        1050.2999999998137,
+        1100.1999999997206,
+        1190.6999999997206,
+        1370.5,
+        1402.5,
+        1454.8999999999069,
+        1501.1999999997206,
+        1550.1999999997206,
+        1600.1999999997206,
+        1650.7999999998137,
+        1700.6999999997206,
+        1751.5999999996275,
+        1803,
+        1850.2999999998137,
+        1901.0999999996275,
+        1952.2999999998137,
+        2000.5999999996275,
+        2050.2999999998137,
+        2100.399999999907,
+        2151.1999999997206,
+        2200.2999999998137,
+        2251.7999999998137,
+        2300.399999999907,
+        2351.899999999907,
+        2400.5,
+        2451.7999999998137,
+        2501.0999999996275,
+        2550.1999999997206,
+        2601,
+        2651.7999999998137,
+        2702.399999999907,
+        2751.0999999996275,
+        2801.5,
+        2851.1999999997206,
+        2903,
+        2951.5999999996275,
+        3001.5,
+        3051.0999999996275,
+        3142.5,
+        3162,
+        3201.5999999996275,
+        3252.2999999998137,
+        3302.1999999997206,
+        3353,
+        3876.6999999997206,
+        3901.7999999998137,
+        3954.6999999997206,
+        4002.399999999907,
+        4060.5,
+        4104.5999999996275,
+        4157.5999999996275,
+        4229.299999999814,
+        4283.5,
+        4328.799999999814,
+        4350.299999999814,
+        4425,
+        4530,
+        4808.299999999814,
+        4865.799999999814,
+        4904.299999999814,
+        4951.699999999721,
+        5011.299999999814,
+        5048.5999999996275
+      ],
+      "cross": {
+        "ms": 5011.399999999907,
+        "job": "pf-1-18b357785385-mx1tentd",
+        "phase": "verified-pages"
+      },
+      "started": 32271.200000000186,
+      "idle": 5048.5999999996275,
+      "cancelled": true,
+      "frames": 0,
+      "source": "97fdede313fc6c83a166efa7f9f966ac9c459b8fe7cc358f741bbc2fd6f4a840",
+      "heapBefore": 14232924,
+      "heapAfter": 14245304,
+      "phase": "verified-pages",
+      "elapsed": 37.1999999997206,
+      "pass": true
+    }
+  ],
+  "pass": true
+}

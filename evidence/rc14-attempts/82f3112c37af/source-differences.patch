@@ -1,0 +1,843 @@
+--- a/docs/verification-tools/verify-accounting.mjs
++++ b/docs/verification-tools/verify-accounting.mjs
+@@ -19,29 +19,36 @@
+  const ctrl=new AbortController();
+  let clock=0,previewCalls=0,finishedAttempts=0,passInAttempt=0;
+  const onProgress=[];
+- const target={classList:{contains:()=>false,add:()=>{}}};
+- const paged=()=>({children:[{matches:()=>true}],innerHTML:'<div/>',remove(){},cloneNode:()=>temp()});
+- const temp=()=>({innerHTML:'',children:[],querySelector:()=>target,querySelectorAll:()=>[],insertAdjacentHTML(){}});
+- const doc={documentElement:{},body:{className:''},title:'',head:{appendChild(){}},querySelector:()=>({textContent:''}),querySelectorAll:()=>[],createElement:temp};
+- const page={};
+- const renderTo={ownerDocument:doc,innerHTML:'',querySelectorAll:()=>[],querySelector:paged,append(){}};
+- const payload={issues:[],lang:'id',bodyClass:'',title:'fixture',fontCss:'',bodyInner:'synthetic fixture',styles:[],tocIds:toc?['heading']:[],headingIds:['heading'],page:{numberStart:1,widthMm:210},options:{imageTimeoutMs:15000,maxPasses:4},fonts:[],jobId:'audit',settings:{template:'BUS-01'},snapshot:{}};
++ const {JSDOM}=require('jsdom');
++ const dom=new JSDOM('<!doctype html><body><main></main></body>');
++ const doc=dom.window.document,renderTo=doc.querySelector('main');
++ const syntheticHeadings=Array.from({length:Math.max(1,repairCount)},(_,i)=>
++   '<h1 id="heading-'+(i+1)+'">Synthetic heading</h1>').join('');
++ const payload={issues:[],lang:'id',bodyClass:'',title:'fixture',fontCss:'',bodyInner:syntheticHeadings,styles:[],tocIds:toc?['heading']:[],headingIds:['heading'],page:{numberStart:1,widthMm:210},options:{imageTimeoutMs:15000,maxPasses:4},fonts:[],jobId:'audit',settings:{template:'BUS-01'},snapshot:{}};
+  const helpers={
+   performance:{now:()=>clock},location:{href:'https://audit.invalid/print.html'},TextEncoder,
+   PaginationError:class extends Error{constructor(failure,issues,events){super(failure.message);Object.assign(this,{failure,issues,events});}},awaitFonts:async()=>[],awaitImages:async()=>[],
+-  printBatches:(_doc,content)=>inject==='cache'?['unchanged-a','unchanged-b']:[content],preLayoutFixes:()=>({html:'synthetic fixture',issues:[],trackedCells:new Map(),tableFits:0,mathScaled:0}),
+-  loadPaged:async()=>({Previewer:class{constructor(){this.chunker={on(){}}} async preview(){previewCalls++;passInAttempt++;clock+=10;if(inject==='abort')ctrl.abort();if(inject&&inject!=='cache')throw Error('controlled failure');}}}),
+-  computeMap:(_root,ids)=>({pages:[page],labels:['1'],map:ids.length?{heading:{page:1,label:String(Math.min(passInAttempt,stabilizesAfter-1))}}:{}}),
++  printBatches:(_doc,content)=>inject==='cache'?['unchanged-a','unchanged-b']:[content],preLayoutFixes:()=>({html:syntheticHeadings,issues:[],trackedCells:new Map(),tableFits:0,mathScaled:0}),
++  loadPaged:async()=>({Previewer:class{constructor(){this.chunker={on(){}}} async preview(_batch,_css,mount){previewCalls++;passInAttempt++;clock+=10;if(inject==='abort')ctrl.abort();if(inject&&inject!=='cache')throw Error('controlled failure');
++    mount.insertAdjacentHTML('beforeend','<div class="pagedjs_pages"><div class="pagedjs_page"></div></div>');
++  }}}),
++  computeMap:(root,ids)=>({pages:[...root.querySelectorAll('.pagedjs_page')],labels:[...root.querySelectorAll('.pagedjs_page')].map((_,i)=>String(i+1)),map:ids.length?{heading:{page:1,label:String(Math.min(passInAttempt,stabilizesAfter-1))}}:{}}),
+   stripEngineHyphensInCode(){},reconcileCodeLabels(){},applyPageNumbers(){},
+-  strandedHeadings(){const repair=finishedAttempts++<repairCount;passInAttempt=0;return repair?[{key:'#heading',text:'Synthetic heading',page:1}]:[];},
++  strandedHeadings(){const repair=finishedAttempts++<repairCount;passInAttempt=0;return repair?[{key:'#heading-'+finishedAttempts,text:'Synthetic heading',page:1}]:[];},
+   diagnostics:()=>({issues:[],diag:[]}),tableContentIntact:()=>true,flatten:()=>'<html></html>',
+   contentInventory:()=>({blocks:[]}),verifyFlattened:async()=>({lost:[],inventory:[],structure:[],status:'pass',pages:1}),describeInventoryDiff:()=>'',
+  };
+  const run=new Function(...Object.keys(helpers),recorder+fn+'; return paginate;')(...Object.values(helpers));
+  let result;
+  try{result=await run(payload,{renderTo,signal:ctrl.signal,onProgress:e=>onProgress.push(e)});}
+- catch(error){if(!inject)throw error;return {inject,code:error.failure.code,events:error.events};}
+- return {cachedPages:result.timings.reusedPages??0,toc,stabilizesAfter:toc?stabilizesAfter:1,repairCount,actualPreviewCalls:previewCalls,events:result.events,trace:result.trace,enginePreviewCalls:result.timings.totalPreviewCalls,finalAttemptPasses:result.timings.finalAttemptPasses,returnedPasses:result.passes,returnedPaginatePassesMs:result.timings.paginatePasses,syntheticActualPreviewTimeMs:previewCalls*10,returnedTotalMs:result.timings.total,returnedForcedBreaks:result.timings.forcedBreaks,progressPassSequence:onProgress.filter(p=>p.phase==='paginate'&&!('pages'in p)).map(p=>p.pass)};
++ catch(error){
++   dom.window.close();
++   if(!['abort','engine-error'].includes(inject))throw error;
++   return {inject,code:error.failure.code,events:error.events};
++ }
++ const mountedPageNumbers=[...renderTo.querySelectorAll('.pagedjs_page')].map(el=>el.getAttribute('data-page-number'));
++ dom.window.close();
++ return {mountedPageNumbers,cachedPages:result.timings.reusedPages??0,toc,stabilizesAfter:toc?stabilizesAfter:1,repairCount,actualPreviewCalls:previewCalls,events:result.events,trace:result.trace,enginePreviewCalls:result.timings.totalPreviewCalls,finalAttemptPasses:result.timings.finalAttemptPasses,returnedPasses:result.passes,returnedPaginatePassesMs:result.timings.paginatePasses,syntheticActualPreviewTimeMs:previewCalls*10,returnedTotalMs:result.timings.total,returnedForcedBreaks:result.timings.forcedBreaks,progressPassSequence:onProgress.filter(p=>p.phase==='paginate'&&!('pages'in p)).map(p=>p.pass)};
+ }
+ const rows=[];
+ for(const [toc,passes,repairs] of [[false,1,0],[true,2,0],[false,1,1],[false,1,6],[true,2,6],[true,4,6]])rows.push(await scenario(toc,passes,repairs));
+@@ -53,8 +60,9 @@
+ const build=JSON.parse(fs.readFileSync(path.join(sourceRoot,'dist.build-manifest.json'),'utf8'));
+ if(!process.env.PF_TRACE_DIST && (build.profile!=='production'||candidateSha256(sourceRoot)!==build.candidateSha256||distTreeSha256()!==build.distTreeSha256))throw Error('Source/dist identity mismatch');
+ const cache=await scenario(true,2,0,'cache');
++if (JSON.stringify(cache.mountedPageNumbers)!==JSON.stringify(['1','2']))throw Error('Cached pages were not mounted in their original order');
+ const singleRepairToc=await scenario(true,2,1);
+-const report={singleRepairToc,cache,status:'PASS',build:process.env.PF_TRACE_DIST?null:build,method:'Actual paginate() control flow, synthetic layout helpers and clock. Not a browser benchmark or proof of actual orphan geometry.',rows,failures};
++const report={fixtureVersion:2,singleRepairToc,cache,status:'PASS',build:process.env.PF_TRACE_DIST?null:build,method:'Actual paginate() control flow, synthetic layout helpers and clock. Not a browser benchmark or proof of actual orphan geometry.',rows,failures};
+ const out=process.argv[4];
+ if(out){fs.mkdirSync(path.dirname(out),{recursive:true});fs.writeFileSync(out,JSON.stringify(report,null,2));}
+ else console.log(JSON.stringify(report,null,2));
+--- a/scripts/trace-acceptance.mjs
++++ b/scripts/trace-acceptance.mjs
+@@ -31,6 +31,8 @@
+ function successful(row,isBrowser){
+   const {events}=row, {engines,passes,sums}=spans(events);
+   const repairs=row.repairs??row.repairCount;
++  assert.ok(integer(repairs),'Missing repair count or failed positive case');
++  if(!isBrowser)assert.ok(Number.isSafeInteger(row.stabilizesAfter)&&row.stabilizesAfter>0,'Missing stabilization count in synthetic positive case');
+   const expectedPasses=(isBrowser?row.timings.globalPasses:row.stabilizesAfter*(repairs+1));
+   assert.equal(passes,expectedPasses);
+   const attempts=count(events,'attempt','end');
+@@ -70,6 +72,7 @@
+   assert.ok(hits.length&&hits.every(e=>e.detail==='reuse'&&integer(e.units)&&e.units>0));
+   assert.equal(hits.reduce((a,e)=>a+e.units,0),control.cache.cachedPages);
+   assert.equal(control.cache.actualPreviewCalls,2);
++  if(control.fixtureVersion===2)assert.deepEqual(control.cache.mountedPageNumbers,['1','2'],'Cached physical page order');
+   assert.deepEqual(control.failures.map(r=>r.inject).sort(),['abort','engine-error']);
+   for(const row of control.failures){
+     spans(row.events);
+--- a/scripts/verify-local-release.mjs
++++ b/scripts/verify-local-release.mjs
+@@ -92,6 +92,18 @@
+     "nested contenteditable selection and typing"
+   ]
+ };
++const largeWorkerRoute=folder+'/offline-large/results.json';
++const largeWorkerChecks='productionIdentity installationComplete originStopped freshInstalledProcess parallelHasParallelCapableDevice parallelExactSource parallelDeliveredIndependentContent nestedSourceModelFromRealWorker sourceModelMatchesIndependentFixture offlineStandaloneExport serialHasParallelCapableDevice serialExactSource serialDeliveredIndependentContent realSerialFallback equivalentOutputs nestedNetworkTargetObserved offlineStaticResponse networkAllowlist observedDocumentTargets noProjectEgress unchangedBuild';
++const proofCommands={
++  offline:'node tests/offline/run.mjs && node tests/offline/large-worker.mjs',
++  resources:'node tests/e2e/rc11-network-consent.mjs',
++  storage:'node tests/local14/storage.mjs',
++  regressions:'bash evidence/local14/integrity/probes/run.sh',
++  printing:'python docs/verification-tools/verify-capacity-and-print.py',
++  capacity:'python docs/verification-tools/verify-capacity-and-print.py && python evidence/local14/recount.py capacity',
++  distribution:'python evidence/local14/recount.py distribution',
++  claims:'python docs/verification-tools/verify-active-docs.py && python evidence/local14/recount.py claims',
++};
+ const interactions=['F12','Inspector','Console','Pilih elemen inspector','Lihat sumber','Simpan halaman',
+   'Menu konteks','Seret dan jatuhkan','Seleksi teks','Cetak','Pilih semua'];
+ const headlines=['Mesin lokal','Request dan kerahasiaan isi','Resource dokumen','Instalasi dan restart offline',
+@@ -155,7 +167,21 @@
+       }
+     }catch(error){parts.push({name:error.message,status:'FAIL'});}
+   }
+-  return {status:joinOutcomes(parts.map(x=>x.status)),parts,evidence:[...(path?[path]:[]),...legacyDeps.map(n=>'evidence/rc14/acceptance/receipts/'+n+'.json')],environment};
++  const evidence=[...(path?[path]:[]),...legacyDeps.map(n=>'evidence/rc14/acceptance/receipts/'+n+'.json')];
++  if(key==='offline'){
++    evidence.push(largeWorkerRoute);
++    if(!existsSync(resolve(root,largeWorkerRoute)))parts.push({name:largeWorkerRoute,status:'NOT_RUN'});
++    else try{
++      const large=readProof(largeWorkerRoute,identity);
++      numericProofs({support:[
++        {path:folder+'/offline-large/network.json',sha256:large.details?.network?.rawSha256},
++        {path:folder+'/offline-large/offline-large.html',sha256:large.details?.export?.sha256},
++      ]});
++      parts.push(...trueChecks(large,largeWorkerChecks).map(part=>({...part,name:'Worker dokumen besar · '+part.name})));
++      parts.push({name:'Dokumen besar dalam sesi luring',status:large.status==='PASS'?'PASS':'FAIL'});
++    }catch(error){parts.push({name:error.message,status:'FAIL'});}
++  }
++  return {status:joinOutcomes(parts.map(x=>x.status)),parts,evidence,environment};
+ }
+ export function interactionResult(row) {
+   if(!row || !Array.isArray(row.subcases)||!row.subcases.length)return 'NOT_RUN';
+@@ -176,17 +202,16 @@
+   const legacyMatched=Boolean(legacy?.identity && legacy.identity.candidateSha256===identity.candidateSha256 && legacy.identity.distTreeSha256===identity.distTreeSha256 && legacy.runId && legacy.gates?.length===24 && expectedIds.every(id=>legacy.gates.some(g=>g.id===id && statuses.includes(g.status))));
+   const gates=legacyMatched?legacy.gates:expectedIds.map(id=>({id,status:'FAIL',reason:'Putaran lama tidak cocok dengan kandidat atau tidak lengkap.'}));
+   const rows=rules.map(([id,key,names,deps],i)=>({
+-    id,requirement:headlines[i],required:requiredIds.has(id),...identity,...assess(id,key,names,deps,identity,gates)
++    id,requirement:headlines[i],required:requiredIds.has(id),...identity,command:proofCommands[key]||'npm run verify:release',...assess(id,key,names,deps,identity,gates)
+   }));
+   let ig,err;
+   if(existsSync(resolve(root,routes.desktop)))try{ig=readProof(routes.desktop,identity,routes.desktop);numericProofs(ig);}catch(e){err=e.message;}
+   for(const [k,title] of interactions.entries()){
+     const id='IG-'+String(k+1).padStart(2,'0');
+     const row=Array.isArray(ig?.rows)?ig.rows.find(r=>r.id===id):ig?.rows?.[id];
+-    rows.push({id,requirement:title,required:true,...identity,status:err?'FAIL':interactionResult(row),reason:err,environment:ig?.browser||'Browser produksi',parts:row?.subcases||[],evidence:[routes.desktop]});
++    rows.push({id,requirement:title,required:true,...identity,status:err?'FAIL':interactionResult(row),reason:err,command:ig?.command||'node tests/local14/interaction-firefox.mjs && node tests/local14/interaction-production.mjs',environment:[ig?.browser,ig?.firefox].filter(Boolean).join(' · ')||'Browser produksi',parts:row?.subcases||[],evidence:[routes.desktop]});
+   }
+   for(const row of rows){
+-    row.command=row.id.startsWith('IG-')?'Uji produksi PF-INTERAKSI-1.0 dan npm run verify:release':'npm run verify:release · lihat prosedur di bukti terkait';
+     row.expected=row.required?'Semua subkasus wajib memenuhi kontrak pada kandidat yang sama.':'Keputusan ruang lingkup tercatat.';
+     row.actual=row.reason||row.parts.filter(x=>!['PASS','IMPLEMENTED_AND_VERIFIED','BROWSER_RESERVED_OR_NOT_CANCELABLE'].includes(x.status)).map(x=>x.name||x.id||x.status).join(', ')||row.status;
+   }
+--- a/src/engine/analyze.ts
++++ b/src/engine/analyze.ts
+@@ -4,11 +4,11 @@
+  * dibuktikan oleh tests/unit/engine/worker-handler.test.ts yang berjalan di lingkungan Node tanpa DOM.
+  */
+ import { renderStage1, type CoreRenderOptions, type RenderStage1 } from '../core/render';
+-import { integrityFromParsed, integrityExpectation, type IntegrityExpectation } from '../core/integrity';
++import type { IntegrityExpectation } from '../core/integrity';
++import { LONG_DOCUMENT_CHARS } from '../core/limits';
++import { readSource, checkSourceImages, type ModelTask } from './source-model';
+ import { analyzeChars, type CharAnalysis } from '../core/chars';
+ import type { CoreIssue } from '../core/util';
+-import { assetPreflight, preflightImageSources } from '../core/preflight';
+-import { parseMarkdown } from '../core/markdown';
+ import type { AssetPreflight } from '../core/assets';
+ export type { CharAnalysis };
+ import type { AssetRecord } from '../core/contracts';
+@@ -22,7 +22,7 @@
+ export type Phase = 'chars' | 'render' | 'integrity-model' | 'references';
+ export const PHASES: Phase[] = ['chars', 'render', 'integrity-model', 'references'];
+ 
+-export interface PhaseHooks { onPhase?: (phase: Phase, index: number) => void | Promise<void>; checkpoint?: () => void | Promise<void> }
++export interface PhaseHooks { startIndependentModel?: (input: AnalyzeInput) => ModelTask | undefined; onPhase?: (phase: Phase, index: number) => void | Promise<void>; checkpoint?: () => void | Promise<void> }
+ 
+ /** Jalankan seluruh fase analisis. `checkpoint` dipanggil di antara fase (pembatalan / jeda ke event loop). */
+ export async function analyze(input: AnalyzeInput, hooks: PhaseHooks = {}): Promise<AnalyzeResult> {
+@@ -35,24 +35,28 @@
+   await hooks.checkpoint?.();
+   t = now();
+   await hooks.onPhase?.('render', 1);
+-  const stage1 = await renderStage1(input.source, input.options as unknown as CoreRenderOptions);
+-  timings.render = now() - t;
+-  await hooks.checkpoint?.();
+-  t = now();
+-  await hooks.onPhase?.('integrity-model', 2);
+-  // A fresh, independently validated tree is the oracle. Do not reuse the renderer's
+-  // tree or retain it across jobs. Conversation projections keep their per-message paths.
+-  const { conversation, idPrefix, sourcePath } = input.options;
+-  const parsed = conversation ? undefined : parseMarkdown(input.source);
+-  const expected = parsed ? integrityFromParsed(parsed, idPrefix) : integrityExpectation(input.source, { conversation, idPrefix });
+-  timings.integrityModel = now() - t;
+-  await hooks.checkpoint?.();
+-  t = now();
+-  await hooks.onPhase?.('references', 3);
+-  const metadata = input.options.assets as AssetRecord[];
+-  const assets = parsed
+-    ? preflightImageSources([parsed], metadata, sourcePath)
+-    : assetPreflight({ source: input.source, sourcePath, assets: metadata, conversation });
+-  timings.references = now() - t;
+-  return { stage1, expected, assets, chars, issues: [], timings };
++  const task = input.source.length >= LONG_DOCUMENT_CHARS ? hooks.startIndependentModel?.(input) : undefined;
++  try {
++    if (task) {
++      // Start the independent parser before synchronous rendering occupies the parent worker.
++      await task.started;
++      await hooks.checkpoint?.();
++    }
++    const stage1 = await renderStage1(input.source, input.options as unknown as CoreRenderOptions);
++    timings.render = now() - t;
++    await hooks.checkpoint?.();
++    t = now();
++    await hooks.onPhase?.('integrity-model', 2);
++    const concurrent = await task?.result;
++    if (task) await hooks.checkpoint?.();
++    const serial = concurrent ? undefined : readSource(input);
++    const expected = concurrent?.expected ?? serial!.expected;
++    timings.integrityModel = concurrent?.integrityMs ?? (now() - t);
++    await hooks.checkpoint?.();
++    t = now();
++    await hooks.onPhase?.('references', 3);
++    const assets = concurrent?.assets ?? checkSourceImages(input, serial?.parsed);
++    timings.references = concurrent?.referencesMs ?? (now() - t);
++    return { stage1, expected, assets, chars, issues: [], timings };
++  } finally { task?.dispose(); }
+ }
+--- a/src/engine/engine.worker.ts
++++ b/src/engine/engine.worker.ts
+@@ -4,12 +4,28 @@
+ import { BudgetError } from '../core/limits';
+ import type { ProjectionRequest, ProjectionResponse } from '../render/print-projection';
+ import { createHandler } from './handler';
++import { startIndependentModel } from './parallel-source';
++import { readSource, checkSourceImages, type ModelReply, type ModelRequest } from './source-model';
+ import { ENGINE_PROTOCOL, type EngineRequest } from './protocol';
+ 
+ const scope = self as unknown as DedicatedWorkerGlobalScope;
+-const handle = createHandler((r) => scope.postMessage(r));
+-scope.onmessage = (ev: MessageEvent<EngineRequest | ProjectionRequest>) => {
++const handle = createHandler((r) => scope.postMessage(r), undefined, input => startIndependentModel(input, scope.location.href));
++scope.onmessage = (ev: MessageEvent<EngineRequest | ProjectionRequest | ModelRequest>) => {
+   const request=ev.data;
++  if (request.type === 'source-model') {
++    scope.postMessage({ kind: 'started' } satisfies ModelReply);
++    try {
++      const begin = performance.now();
++      const { expected, parsed } = readSource(request.input);
++      const checked = performance.now();
++      const assets = checkSourceImages(request.input, parsed);
++      scope.postMessage({ kind: 'result', value: { expected, assets, integrityMs: checked - begin, referencesMs: performance.now() - checked } } satisfies ModelReply);
++    } catch {
++      // Reproduce parser/budget errors with full details on the serial path.
++      scope.postMessage({ kind: 'failed' } satisfies ModelReply);
++    }
++    return;
++  }
+   if(request.type!=='print-projection'){void handle(request);return;}
+   try {
+     const expected=integrityExpectation(request.source,{conversation:request.conversation});
+--- a/src/engine/handler.ts
++++ b/src/engine/handler.ts
+@@ -1,16 +1,18 @@
+ /** Penangan pesan Worker — dipisah dari engine.worker.ts agar dapat diuji di Node tanpa DOM. */
+-import { analyze, PHASES } from './analyze';
++import { analyze, PHASES, type PhaseHooks } from './analyze';
++import type { ModelTask } from './source-model';
+ import { ENGINE_PROTOCOL, type EngineRequest, type EngineResponse } from './protocol';
+ 
+ export class EngineCancelled extends Error { constructor() { super('cancelled'); this.name = 'EngineCancelled'; } }
+ 
+ /** Membuat penangan; `post` mengirim balasan, `yieldNow` memberi kesempatan pesan 'cancel' diproses. */
+-export function createHandler(post: (r: EngineResponse) => void, yieldNow: () => Promise<void> = () => new Promise((r) => setTimeout(r, 0))) {
++export function createHandler(post: (r: EngineResponse) => void, yieldNow: () => Promise<void> = () => new Promise((r) => setTimeout(r, 0)), beginModel?: PhaseHooks['startIndependentModel']) {
++  const models = new Map<number, ModelTask>();
+   const cancelled = new Set<number>();
+   const active = new Set<number>();
+   return async function handle(req: EngineRequest): Promise<void> {
+     // PF-RC4-ENGINE: late cancellation must not retain one id per completed edit forever.
+-    if (req.type === 'cancel') { if (active.has(req.jobId)) cancelled.add(req.jobId); return; }
++    if (req.type === 'cancel') { if (active.has(req.jobId)) { cancelled.add(req.jobId); models.get(req.jobId)?.dispose(); } return; }
+     if (req.protocol !== ENGINE_PROTOCOL) { post({ type: 'error', jobId: req.jobId, docVersion: req.docVersion, code: 'ENGINE_PROTOCOL_MISMATCH', message: `protokol ${req.protocol} ≠ ${ENGINE_PROTOCOL}` }); return; }
+     active.add(req.jobId);
+     const t0 = Date.now();
+@@ -20,12 +22,17 @@
+       const result = await analyze(req.input, {
+         onPhase: (phase, i) => post({ type: 'progress', jobId: req.jobId, docVersion: req.docVersion, phase, done: i, total: PHASES.length }),
+         checkpoint: check,
++        startIndependentModel: beginModel && (input => {
++          const model = beginModel(input);
++          if (model) models.set(req.jobId, model);
++          return model;
++        }),
+       });
+       await check();
+       post({ type: 'result', jobId: req.jobId, docVersion: req.docVersion, result, ms: Date.now() - t0 });
+     } catch (e) {
+       if (e instanceof EngineCancelled) post({ type: 'cancelled', jobId: req.jobId });
+       else post({ type: 'error', jobId: req.jobId, docVersion: req.docVersion, code: 'ENGINE_JOB_FAILED', message: (e as Error)?.message ?? String(e) });
+-    } finally { cancelled.delete(req.jobId); active.delete(req.jobId); }
++    } finally { models.delete(req.jobId); cancelled.delete(req.jobId); active.delete(req.jobId); }
+   };
+ }
+--- /dev/null
++++ b/src/engine/parallel-source.ts
+@@ -0,0 +1,45 @@
++import type { AnalyzeInput } from './analyze';
++import type { IndependentModel, ModelReply, ModelRequest, ModelTask } from './source-model';
++import { ENGINE_PROTOCOL } from './protocol';
++
++export function startIndependentModel(input: AnalyzeInput, engineUrl: string): ModelTask | undefined {
++  if (typeof Worker !== 'function' || (globalThis.navigator?.hardwareConcurrency ?? 1) < 3) return;
++  let worker: Worker;
++  try { worker = new Worker(engineUrl, { type: 'module', name: 'paperforma-source-model' }); }
++  catch { return; }
++  return watchModel(worker, input);
++}
++
++/** A worker belongs to exactly one immutable input and one parent job. A failed
++ * or unresponsive startup uses the serial parser. The parent job owns the
++ * execution deadline once parsing starts, and releases this child on cancel. */
++export function watchModel(worker: Worker, input: AnalyzeInput): ModelTask {
++  let didStart!: () => void;
++  let complete!: (result: IndependentModel | undefined) => void;
++  const started = new Promise<void>(resolve => { didStart = resolve; });
++  const result = new Promise<IndependentModel | undefined>(resolve => { complete = resolve; });
++  let closed = false;
++  const finish = (value?: IndependentModel) => {
++    if (closed) return;
++    closed = true;
++    clearTimeout(startupTimer);
++    worker.onmessage = null; worker.onerror = null; worker.onmessageerror = null;
++    worker.terminate();
++    didStart();
++    complete(value);
++  };
++  const startupTimer = setTimeout(() => finish(), 1000);
++  worker.onmessage = (event: MessageEvent<ModelReply | { type: 'ready'; protocol: number }>) => {
++    if (!event.data || typeof event.data !== 'object') { finish(); return; }
++    if ('type' in event.data) {
++      if (event.data.type !== 'ready' || event.data.protocol !== ENGINE_PROTOCOL) finish();
++      return;
++    }
++    if (event.data?.kind === 'started') { clearTimeout(startupTimer); didStart(); }
++    else finish(event.data?.kind === 'result' ? event.data.value : undefined);
++  };
++  worker.onerror = error => { error.preventDefault(); finish(); };
++  worker.onmessageerror = () => finish();
++  try { worker.postMessage({ type: 'source-model', input } satisfies ModelRequest); } catch { finish(); }
++  return { started, result, dispose: () => finish() };
++}
+--- /dev/null
++++ b/src/engine/source-model.ts
+@@ -0,0 +1,36 @@
++import { integrityExpectation, integrityFromParsed, type IntegrityExpectation } from '../core/integrity';
++import { parseMarkdown } from '../core/markdown';
++import { assetPreflight, preflightImageSources } from '../core/preflight';
++import type { AssetRecord } from '../core/contracts';
++import type { AssetPreflight } from '../core/assets';
++import type { AnalyzeInput } from './analyze';
++
++export function readSource(input: AnalyzeInput) {
++  // The source model is always parsed independently of the renderer tree.
++  const { conversation, idPrefix } = input.options;
++  const parsed = conversation ? undefined : parseMarkdown(input.source);
++  const expected = parsed ? integrityFromParsed(parsed, idPrefix) : integrityExpectation(input.source, { conversation, idPrefix });
++  return { expected, parsed };
++}
++
++export function checkSourceImages(input: AnalyzeInput, parsed: ReturnType<typeof parseMarkdown> | undefined): AssetPreflight {
++  const { conversation, sourcePath } = input.options;
++  const assets = input.options.assets as AssetRecord[];
++  return parsed ? preflightImageSources([parsed], assets, sourcePath) : assetPreflight({ source: input.source, sourcePath, assets, conversation });
++}
++
++export interface IndependentModel {
++  expected: IntegrityExpectation;
++  assets: AssetPreflight;
++  integrityMs: number;
++  referencesMs: number;
++}
++
++export interface ModelTask {
++  started: Promise<void>;
++  result: Promise<IndependentModel | undefined>;
++  dispose(): void;
++}
++
++export interface ModelRequest { type: 'source-model'; input: AnalyzeInput }
++export type ModelReply = { kind: 'started' } | { kind: 'result'; value: IndependentModel } | { kind: 'failed' };
+--- a/src/render/paginate.ts
++++ b/src/render/paginate.ts
+@@ -446,11 +446,28 @@
+     holder.setAttribute('data-pf-prelayout', '');
+     st.textContent += '\n[data-pf-prelayout] .pf-doc > p[data-block-id]:not(:has(*)) { content-visibility: hidden; contain-intrinsic-size: 0 1px; }';
+   }
+-  doc.head.appendChild(st); doc.body.appendChild(holder);
++  // Build up a long article in the measurement frame before reading table or
++  // figure dimensions. The final dimensions use every sibling in its original
++  // order, with all private staging markers removed.
++  const article = holder.querySelector<HTMLElement>('main > article#pf-content');
++  const pending = 'data-pf-waiting-to-measure';
++  const staged = holder.hasAttribute('data-pf-prelayout') && article && article.children.length >= 1500 && !article.querySelector('[' + pending + ']')
++    ? [...article.children] : [];
++  if (staged.length) {
++    st.textContent += '\n[data-pf-prelayout] .pf-doc > [' + pending + ']{display:none!important}';
++    for (const block of staged) block.setAttribute(pending, '');
++  }
++  holder.querySelectorAll<HTMLElement>('.pf-cover').forEach((c) => (c.style.display = 'none'));
++  doc.head.appendChild(st);
+   let tableFits = 0, mathScaled = 0;
+   try {
+     const pixelsPerMm = mm(doc);
+-    holder.querySelectorAll<HTMLElement>('.pf-cover').forEach((c) => (c.style.display = 'none'));
++    doc.body.appendChild(holder);
++    for (let i = 0; i < staged.length; i += 256) {
++      for (const block of staged.slice(i, i + 256)) block.removeAttribute(pending);
++      void holder.offsetHeight;
++      await checkpoint('measure-blocks', Math.min(i + 256, staged.length));
++    }
+     const avail = (el: Element) => (el.closest('.pf-msg-body:not(.pf-wide)') && !el.closest('.pf-wide') ? (el.parentElement as HTMLElement).clientWidth : (el.closest('.pf-doc') as HTMLElement).clientWidth);
+     holder.querySelectorAll<HTMLTableElement>('.pf-table-wrap > table').forEach((t, i) => {
+       const w = avail(t.parentElement!);
+--- a/src/render/print-client.ts
++++ b/src/render/print-client.ts
+@@ -9,7 +9,7 @@
+ // The watchdog only advances at known milestones or on increasing work
+ // counters for the current logical pass. Old or invented stages are inert.
+ const measuredPhases = new Set([
+-  'fonts','images','fragment-work','paginate','batch-pages','assemble','heading-check','diagnostics',
++  'fonts','images','fragment-work','measure-blocks','paginate','batch-pages','assemble','heading-check','diagnostics',
+   'diagnostic-pages','widow-pages','font-pages','flatten','serialize-pages','inventory',
+   'inventory-source-ready','number-pages','mounted-pages','reopen-pages','inventory-reopen','inventory-pages','geometry','verified-pages',
+ ]);
+--- a/src/ui/styles.css
++++ b/src/ui/styles.css
+@@ -127,7 +127,8 @@
+ .tabpanel{flex:1;overflow:auto;padding:12px;min-height:0}
+ .tabpanel-editor{display:flex;flex-direction:column;gap:8px}
+ #editor{flex:1;min-height:240px;resize:none;white-space:pre;tab-size:4;color:var(--code-ink);background:var(--code-bg)}
+-#editor.long-source{font-family:monospace;font-kerning:none;font-variant-ligatures:none;text-rendering:optimizeSpeed}
++/* Reserve both scrollbar tracks before laying out a large native text control. */
++#editor.long-source{font-family:monospace;font-kerning:none;font-variant-ligatures:none;text-rendering:optimizeSpeed;overflow:scroll;scrollbar-gutter:stable;contain:size layout paint}
+ .editor-foot{display:flex;justify-content:space-between;gap:8px;font-size:0.7812rem;color:var(--ink-3);margin:0}
+ .banner{padding:10px 12px;border-radius:8px;border:1px solid var(--line);background:var(--info-bg);font-size:0.8438rem}
+ .banner-error{background:var(--err-bg);border-color:var(--err)}
+--- a/tests/e2e/scenarios.mjs
++++ b/tests/e2e/scenarios.mjs
+@@ -171,9 +171,32 @@
+       const src = `﻿# Uji ${P0}${P1}${P4}${PF}\r\n\r\nHarga $5 dan $10 ${P1}x${P4} lalu $a+b$ dan \\(c\\).  \r\nIndonesia: Rp1.250.000, −5%, 😀, é (é), 𝒳.\r\n\r\n| a | b |\r\n|---|---|\r\n| ${P1}${P4} | 0,50 |\r\n\r\n\`\`\`text\r\n${P1}literal${P4}\r\n\`\`\`\r\n`;
+       // via pintu Buka berkas: sumber mentah (BOM/CRLF) dipertahankan apa adanya
+       const f = join(mkdtempSync(join(tmpdir(), 'pf-pua-')), 'pua.md'); writeFileSync(f, src, 'utf8');
++      // The model can commit the revision before Chromium navigates the preview.
++      // Bind native load to this document using its ASCII heading, independently
++      // of the private-use characters and currency asserted below.
++      const loaded = await p.evaluateHandle(() => {
++        const frame = document.querySelector('#live-frame');
++        const previous = frame.contentDocument;
++        const witness = { document: null, revision: null };
++        function onLoad() {
++          const doc = frame.contentDocument, state = window.__pf.state();
++          if (doc === previous || !doc?.querySelector('article h1')?.textContent.startsWith('Uji') ||
++              state.view.status !== 'ready' || state.view.revision !== state.revision) return;
++          witness.document = doc;
++          witness.revision = state.revision;
++          frame.removeEventListener('load', onLoad);
++        }
++        frame.addEventListener('load', onLoad);
++        return witness;
++      });
+       await (await p.$('#file-open')).uploadFile(f);
+       await p.waitForFunction(() => window.__pf.state().source.includes('Uji'), { timeout: 20000 });
+       await ctx.waitReady(p);
++      await p.waitForFunction(witness =>
++        witness.revision === window.__pf.state().revision &&
++        witness.document === document.querySelector('#live-frame').contentDocument &&
++        witness.document?.readyState === 'complete', { timeout: 20000 }, loaded);
++      await loaded.dispose();
+       const live = await liveText(p);
+       for (const ch of [P0, P1, P4, PF]) assert(live.includes(ch), `pratinjau kehilangan U+${ch.charCodeAt(0).toString(16)}`);
+       assert(live.includes('Harga $5 dan $10'), 'mata uang berubah');
+--- /dev/null
++++ b/tests/offline/large-worker.mjs
+@@ -0,0 +1,199 @@
++// Test the source parser started by the running engine, including a real
++// second browser process with the installation's static origin disconnected.
++import assert from 'node:assert/strict';
++import {createHash} from 'node:crypto';
++import {mkdtemp,mkdir,readFile,readdir,rm,writeFile} from 'node:fs/promises';
++import {tmpdir} from 'node:os';
++import {join,relative,resolve} from 'node:path';
++import {setTimeout as delay} from 'node:timers/promises';
++import puppeteer from 'puppeteer-core';
++import {zipSync,strToU8} from 'fflate';
++import {findChromium} from '../../scripts/browser-path.mjs';
++import {startServer} from '../../scripts/serve-dist.mjs';
++import {candidateSha256,treeHash} from '../../scripts/fingerprint.mjs';
++import {install} from './lifecycle.mjs';
++import {observeNetwork} from './network-observer.mjs';
++
++const dir=resolve(process.argv[2]||'dist'),out=resolve(process.argv[3]||'evidence/local14/offline-large');
++const root=await mkdtemp(join(tmpdir(),'paperforma-offline-large-')),profile=join(root,'profile');
++const port=Number(process.env.PF_OFFLINE_LARGE_PORT||4594),base='http://127.0.0.1:'+port;
++const inventory=JSON.parse(await readFile(join(dir,'offline-inventory.json'),'utf8'));
++const engine=inventory.entries.find(x=>/\/engine\.worker-[^/]+\.js$/.test(x.path));assert.ok(engine);
++const sha=data=>createHash('sha256').update(data).digest('hex');
++const markers=['PFLOCAL-LARGE-TITLE-1087','PFLOCAL-LARGE-OPEN-2719','PFLOCAL-LARGE-MIDDLE-3691','PFLOCAL-LARGE-CLOSE-4799','PFLOCAL-LARGE-ASSET-5021'];
++const code='\n\treturn 801;  \n\n',formula='y^2+71',lastCell='Tile 8701';
++const paragraphs=Array.from({length:180},(_,i)=>'Text '+String(i).padStart(3,'0')+': '+('Ordinary local manuscript text for proofreading, sorting and measuring the original paragraphs. '.repeat(8)).trimEnd());
++const source=['# '+markers[0],markers[1],...paragraphs.slice(0,90),markers[2],'$'+formula+'$',
++  '| Fixture | Value |\n|---|---|\n| Sample | '+lastCell+' |','```text\n'+code+'\n```',
++  '!['+markers[4]+']('+markers[4]+'.png)',...paragraphs.slice(90),markers[3]].join('\n\n');
++assert.ok(source.length>100000);
++const png=Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ncgAAAABJRU5ErkJggg==','base64');
++const manuscript=join(root,'fixture.zip');await writeFile(manuscript,zipSync({'document.md':strToU8(source),[markers[4]+'.png']:png}));
++const candidateId=candidateSha256(),distId=treeHash([relative(process.cwd(),dir)],resolve('.')).sha256;
++const capture={markers,targets:[],requests:[],frames:[],transports:[],serverRequests:[]};
++const report={candidateSha256:candidateId,distTreeSha256:distId,status:'RUNNING',command:'node tests/offline/large-worker.mjs',releaseId:inventory.id,
++  started:new Date().toISOString(),checks:{},details:{sourceChars:source.length,sourceSha256:sha(source),paragraphs:paragraphs.length,engineAsset:engine},errors:[]};
++await mkdir(out,{recursive:true});
++let server,browser,observer,phase='installation';
++function verify(key,actual){report.checks[key]=!!actual;assert.ok(actual,key);}
++async function launch(blocked){
++  browser=await puppeteer.launch({executablePath:findChromium(),userDataDir:profile,headless:true,
++    args:['--no-sandbox','--disable-dev-shm-usage','--disable-background-networking','--disable-application-cache','--no-first-run',
++      '--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1',...(blocked?['--proxy-server=http://127.0.0.1:1']:[])]});
++  observer=await observeNetwork(browser,capture,()=>phase,blocked,true);report.browser=await browser.version();
++}
++async function closeBrowser(){
++  if(observer){await observer.close();observer=undefined;}
++  if(browser){await browser.close();browser=undefined;}
++}
++async function stopOrigin(){
++  if(server){const active=server;server=undefined;await new Promise(done=>{active.close(done);active.closeAllConnections();});}
++}
++async function startWorkspace(mode){
++  const page=await browser.newPage();await page.setViewport({width:1440,height:960});
++  await page.goto(base+'/#/workspace',{waitUntil:'load'});
++  await page.waitForFunction(()=>document.querySelector('[data-offline-panel]')?.dataset.offlineState==='ready'&&!!navigator.serviceWorker.controller,{timeout:60000});
++  // Prime only the primary, reusable engine with a short, unrelated public input.
++  await page.$eval('#editor',e=>{e.value='# Warm local engine';e.dispatchEvent(new Event('input',{bubbles:true}));});
++  await page.waitForFunction(()=>document.querySelector('#live-frame')?.contentDocument?.querySelector('article h1')?.textContent==='Warm local engine',{timeout:60000});
++  const parent=page.workers().find(w=>new URL(w.url()).pathname===engine.path);
++  assert.ok(parent,'main Dedicated Worker must be active before import');
++  const hardware=await parent.evaluate(()=>navigator.hardwareConcurrency);
++  verify(mode+'HasParallelCapableDevice',hardware>=3);
++  await parent.evaluate(({mode,markers,code,formula,lastCell})=>{
++    const original=globalThis.Worker;
++    const rows=[];
++    globalThis.offlineWorkerProof={rows,hardware:navigator.hardwareConcurrency};
++    // A transparent wrapper observes the parent/child protocol. For the serial
++    // branch only, reject creation of this named child. No replies are mocked.
++    globalThis.Worker=new Proxy(original,{construct(target,args,newTarget){
++      const [url,options]=args;
++      if(options?.name!=='paperforma-source-model')return Reflect.construct(target,args,newTarget);
++      const row={requestedUrl:String(url),type:options.type,request:false,started:false,result:false,blocked:mode==='serial'};
++      rows.push(row);
++      if(mode==='serial')throw new DOMException('Controlled local child construction failure','NotSupportedError');
++      const w=Reflect.construct(target,args,newTarget),send=w.postMessage;
++      w.postMessage=function(m,...rest){
++        if(m?.type==='source-model'){
++          row.request=true;row.sourceLength=m.input.source.length;row.inputMarkers=markers.map(t=>m.input.source.includes(t));
++        }
++        return send.call(this,m,...rest);
++      };
++      w.addEventListener('message',e=>{
++        if(e.data?.kind==='started')row.started=true;
++        if(e.data?.kind!=='result')return;
++        const expected=e.data.value.expected.blocks;
++        row.result=true;row.blockCount=expected.length;row.assetComplete=e.data.value.assets.complete;
++        row.resolvedAssets=e.data.value.assets.resolved.length;
++        row.markers=markers.slice(0,4).map(t=>expected.findIndex(b=>b.text.includes(t)));
++        row.code=expected.some(b=>b.kind==='code'&&b.code===code);
++        row.formula=expected.some(b=>b.math?.includes(formula));
++        row.table=expected.some(b=>b.cells?.flat().includes(lastCell));
++        row.image=expected.some(b=>b.images?.some(path=>path.includes(markers[4])));
++      });
++      return w;
++    }});
++  },{mode,markers,code,formula,lastCell});
++  // The existing source opens a replace/import dialog; open the real file
++  // and choose the UI's explicit replacement when needed.
++  await (await page.$('#file-open')).uploadFile(manuscript);
++  await page.waitForSelector('#dlg-confirm[open] #zip-pick',{timeout:30000});
++  await page.select('#zip-pick','0');await page.click('#dlg-confirm button[value=ok]');
++  await page.waitForFunction(t=>document.querySelector('#live-frame')?.contentDocument?.querySelector('article')?.textContent.includes(t),{timeout:120000,polling:150},markers[3]);
++  const input=await page.$eval('#editor',e=>e.value);verify(mode+'ExactSource',input===source);
++  const actual=await page.evaluate(async({markers,code,formula,lastCell})=>{
++    const d=document.querySelector('#live-frame').contentDocument,a=d.querySelector('article');
++    await Promise.all([...a.querySelectorAll('img')].map(i=>i.decode()));
++    return {paragraphs:[...a.querySelectorAll('p')].map(x=>x.textContent).filter(s=>/^Text \d{3}:/.test(s)),
++      markers:markers.slice(0,4).map(t=>a.textContent.indexOf(t)),code:[...a.querySelectorAll('pre')].some(e=>e.textContent===code),
++      formula:[...a.querySelectorAll('.pf-math annotation')].some(e=>e.textContent===formula),
++      table:[...a.querySelectorAll('td')].some(e=>e.textContent===lastCell),
++      image:[...a.querySelectorAll('img')].some(e=>e.alt===markers[4]&&e.naturalWidth===1)};
++  },{markers,code,formula,lastCell});
++  assert.deepEqual(actual.paragraphs,paragraphs);
++  verify(mode+'DeliveredIndependentContent',actual.code&&actual.formula&&actual.table&&actual.image&&actual.markers.every((v,i,arr)=>v>=0&&(!i||v>arr[i-1])));
++  const {rows}=await parent.evaluate(()=>globalThis.offlineWorkerProof);const seen=rows.at(-1);
++  assert.ok(seen&&new URL(seen.requestedUrl).pathname===engine.path&&seen.type==='module');
++  if(mode==='parallel'){
++    verify('nestedSourceModelFromRealWorker',seen.request&&seen.started&&seen.result&&!seen.blocked&&seen.sourceLength===source.length&&seen.inputMarkers.every(Boolean));
++    verify('sourceModelMatchesIndependentFixture',seen.code&&seen.formula&&seen.table&&seen.image&&seen.assetComplete&&seen.resolvedAssets===1&&seen.markers.every((n,i,a)=>n>=0&&(!i||n>a[i-1])));
++  }else verify('realSerialFallback',seen.blocked&&!seen.started&&!seen.result);
++  const summary={...actual,paragraphsSha256:sha(JSON.stringify(actual.paragraphs)),paragraphCount:actual.paragraphs.length};
++  delete summary.paragraphs;
++  report.details[mode]={hardwareConcurrency:hardware,rows,snapshot:summary};
++  if(mode==='parallel'){
++    const downloads=join(root,'downloads');await mkdir(downloads);
++    const controller=await browser.target().createCDPSession();
++    await controller.send('Browser.setDownloadBehavior',{behavior:'allow',downloadPath:downloads});
++    await page.click('.ws-actions [data-action=publish]');await page.click('input[name=pub-kind][value=html-standalone]');
++    if(await page.$('#pub-ack'))await page.click('#pub-ack');
++    await page.waitForFunction(()=>!document.querySelector('#pub-go').disabled);await page.click('#pub-go');
++    await page.waitForSelector('#publish-result:not([hidden])',{timeout:120000});
++    if(await page.$('#pub-review-ack')){await page.click('#pub-review-ack');await page.click('#publish-result .btn-primary');}
++    await page.waitForSelector('#publish-result.banner-ok',{timeout:120000});
++    let saved;
++    for(let i=0;i<100&&!saved;i++){saved=(await readdir(downloads)).find(n=>n.endsWith('.html'));if(!saved)await delay(100);}
++    assert.ok(saved,'actual standalone download');
++    const bytes=await readFile(join(downloads,saved));
++    const publication=await page.evaluate(({html,markers})=>{
++      const a=new DOMParser().parseFromString(html,'text/html').querySelector('article');
++      return {paragraphs:[...a.querySelectorAll('p')].map(n=>n.textContent).filter(x=>/^Text \d{3}:/.test(x)),
++        markers:markers.slice(0,4).map(m=>a.textContent.indexOf(m)),code:a.querySelector('pre')?.textContent,
++        tex:a.querySelector('.pf-math annotation')?.textContent,cells:[...a.querySelectorAll('td')].map(n=>n.textContent),
++        image:a.querySelector('img')?.getAttribute('src')};
++    },{html:bytes.toString('utf8'),markers});
++    assert.deepEqual(publication.paragraphs,paragraphs);
++    verify('offlineStandaloneExport',publication.code===code&&publication.tex===formula&&publication.cells.includes(lastCell)&&
++      publication.markers.every((n,i,a)=>n>=0&&(!i||n>a[i-1]))&&publication.image==='data:image/png;base64,'+png.toString('base64'));
++    await writeFile(join(out,'offline-large.html'),bytes);
++    report.details.export={file:'offline-large.html',sha256:sha(bytes),bytes:bytes.length,paragraphCount:publication.paragraphs.length};
++  }
++  await page.close();
++}
++try{
++  if(dir===resolve('dist')){
++    const manifest=JSON.parse(await readFile('dist.build-manifest.json','utf8'));
++    verify('productionIdentity',manifest.profile==='production'&&manifest.candidateSha256===candidateId&&manifest.distTreeSha256===distId);
++  }
++  server=await startServer(dir,port);server.prependListener('request',req=>{
++    const row={url:req.url,method:req.method,bodyBytes:0,markerInHeaders:markers.some(m=>JSON.stringify(req.headers).includes(m))};capture.serverRequests.push(row);
++    req.on('data',b=>{row.bodyBytes+=b.length;});
++  });
++  await launch(false);const initialPid=browser.process().pid,p=await browser.newPage();
++  await p.goto(base);verify('installationComplete',['ready','reopen'].includes(await install(p)));
++  const c=await p.createCDPSession();await c.send('Network.clearBrowserCache');
++  await closeBrowser();await stopOrigin();
++  let refused=false;try{await fetch(base);}catch(e){refused=e.cause?.code==='ECONNREFUSED';}
++  verify('originStopped',refused);
++  phase='offline restart';await launch(true);
++  report.details.restart={firstPid:initialPid,secondPid:browser.process().pid,sameProfile:true,httpCacheCleared:true,originPort:port};
++  verify('freshInstalledProcess',initialPid!==browser.process().pid);
++  for(const mode of ['parallel','serial']){phase='offline '+mode;await startWorkspace(mode);}
++  verify('equivalentOutputs',JSON.stringify(report.details.parallel.snapshot)===JSON.stringify(report.details.serial.snapshot));
++  await delay(100);
++} catch(e) {report.errors.push({phase,message:e.message,stack:e.stack});console.error(phase,e);}
++finally{
++  await closeBrowser();await stopOrigin();
++  const allow=new Set(['/','/sw.js','/offline-inventory.json',...inventory.entries.map(e=>e.path)]);
++  const bad=capture.requests.filter(r=>{
++    if(r.markerInBody||r.markerInHttpUrl||r.markerInHeaders)return true;
++    if(!/^https?:/.test(r.url))return !/^(?:blob|data|about):/.test(r.url);
++    const u=new URL(r.url);return u.origin!==base||u.search||!allow.has(u.pathname)||r.hasBody||!['GET','HEAD'].includes(r.method);
++  });
++  const nested=capture.targets.filter(t=>t.type==='worker'&&t.networkEnabled&&t.phase==='offline parallel'&&capture.targets.some(parent=>parent.id===t.parentTargetId&&parent.type==='worker'&&parent.networkEnabled));
++  const offline=capture.requests.filter(r=>r.phase.startsWith('offline'));
++  report.checks.nestedNetworkTargetObserved=nested.some(t=>t.url===base+engine.path);
++  report.checks.offlineStaticResponse=offline.some(r=>r.fromWorker&&r.status===200);
++  const endpointsClean=!bad.length&&!capture.transports.length&&!capture.serverRequests.some(r=>r.bodyBytes||r.markerInHeaders||!['GET','HEAD'].includes(r.method)||!allow.has(r.url));
++  report.checks.networkAllowlist=!!offline.length&&endpointsClean;
++  const relevant=capture.targets.filter(t=>t.phase.startsWith('offline')&&['page','iframe','worker','service_worker'].includes(t.type));
++  const uncovered=relevant.filter(t=>!t.networkEnabled);
++  report.checks.observedDocumentTargets=['page','worker','service_worker'].every(type=>relevant.some(t=>t.type===type&&t.networkEnabled))&&!uncovered.length;
++  report.checks.noProjectEgress=report.checks.originStopped===true&&report.checks.networkAllowlist&&report.checks.observedDocumentTargets&&report.checks.nestedNetworkTargetObserved;
++  const raw=JSON.stringify(capture,null,2)+'\n';await writeFile(join(out,'network.json'),raw);
++  report.details.network={requests:capture.requests.length,offline:offline.length,unexpected:bad,transports:capture.transports,nestedTargets:nested,uncoveredTargets:uncovered,rawSha256:sha(raw)};
++  if(dir===resolve('dist'))report.checks.unchangedBuild=candidateSha256()===candidateId&&treeHash(['dist']).sha256===distId;
++  report.status=!report.errors.length&&Object.values(report.checks).every(Boolean)?'PASS':'FAIL';report.finished=new Date().toISOString();
++  await writeFile(join(out,'results.json'),JSON.stringify(report,null,2)+'\n');await rm(root,{recursive:true,force:true});
++  console.log(report.status,report.checks);if(report.status!=='PASS')process.exitCode=1;
++}
+--- a/tests/offline/network-observer.mjs
++++ b/tests/offline/network-observer.mjs
+@@ -3,7 +3,7 @@
+ import { createHash } from 'node:crypto';
+ const sha = data => createHash('sha256').update(data).digest('hex');
+ const safeUrl = raw => /^(?:blob|data):/.test(raw) ? raw.split(':')[0]+':'+sha(raw) : raw;
+-export async function observeNetwork(browser, capture, phase, offline = false) {
++export async function observeNetwork(browser, capture, phase, offline = false, nestedWorkers = false) {
+   const ws = new WebSocket(browser.wsEndpoint());
+   await new Promise((resolve,reject) => {ws.onopen=resolve;ws.onerror=reject;});
+   const sessions=new Map(), pending=new Map(), targets=new Map(), inflight=new Map();
+@@ -14,9 +14,10 @@
+       pending.set(id,{resolve,reject}); ws.send(JSON.stringify({id,method,params,...(sessionId ? {sessionId}: {})}));
+     });
+   }
+-  async function attach(id,info) {
++  async function attach(id,info,parentSession) {
+     sessions.set(id,info);
+     const row={phase:phase(),id:info.targetId,type:info.type,url:safeUrl(info.url)}; targets.set(info.targetId,row);capture.targets.push(row);
++    if(nestedWorkers)row.parentTargetId=sessions.get(parentSession)?.targetId??null;
+     try {
+       const enabling=send('Network.enable',{maxPostDataSize:1048576},id);
+       // Chromium starts the worker runtime before it can acknowledge Network.enable.
+@@ -29,7 +30,7 @@
+       }
+       if (info.type === 'page' || info.type === 'iframe') await send('Page.enable',{},id);
+     } catch (error) { row.networkError=String(error); }
+-    if (info.type==='page' || info.type==='iframe') {
++    if (info.type==='page' || info.type==='iframe' || (nestedWorkers && info.type==='worker')) {
+       try {await send('Target.setAutoAttach',{autoAttach:true,waitForDebuggerOnStart:true,flatten:true,filter:[{type:'service_worker',exclude:true},{}]},id);} catch { /* closed target */ }
+     }
+     try {await send('Runtime.runIfWaitingForDebugger',{},id);} catch { /* already closed */ }
+@@ -38,7 +39,7 @@
+     const m=JSON.parse(data);
+     if (m.id) { const p=pending.get(m.id); if(p){pending.delete(m.id);if(m.error)p.reject(new Error(m.error.message));else p.resolve(m.result);}return; }
+     const {method,params:v,sessionId}=m;
+-    if(method==='Target.attachedToTarget'){void attach(v.sessionId,v.targetInfo);return;}
++    if(method==='Target.attachedToTarget'){void attach(v.sessionId,v.targetInfo,sessionId);return;}
+     if(method==='Target.targetInfoChanged'){const t=targets.get(v.targetInfo.targetId);if(t)t.url=safeUrl(v.targetInfo.url);return;}
+     const target=sessions.get(sessionId);
+     if(!target)return;
+--- a/tests/scripts/local-acceptance.test.mjs
++++ b/tests/scripts/local-acceptance.test.mjs
+@@ -18,6 +18,7 @@
+ test('a reserved browser shortcut alone cannot qualify the interaction gate',()=>{
+   const controllable={name:'key received on protected preview',status:'IMPLEMENTED_AND_VERIFIED'};
+   const boundary={name:'noncancelable event',status:'BROWSER_RESERVED_OR_NOT_CANCELABLE'};
++  assert.equal(interactionResult({id:'IG-08',status:'PASS',subcases:[controllable]}),'NOT_RUN');
+   assert.equal(interactionResult({status:'PASS',subcases:[boundary]}),'NOT_RUN');
+   assert.equal(interactionResult({status:'PASS',subcases:[controllable,boundary]}),'PASS');
+   assert.equal(interactionResult({status:'PASS',subcases:[controllable,{status:'NOT_RUN'}]}),'NOT_RUN');
+--- a/tests/scripts/trace-acceptance.test.mjs
++++ b/tests/scripts/trace-acceptance.test.mjs
+@@ -1,6 +1,7 @@
+ // Independent corruption controls. Synthetic timings are exclusively for validator tests.
+ import {execFileSync} from 'node:child_process';
+ import {test} from 'node:test';
++import {readFileSync} from 'node:fs';
+ import assert from 'node:assert/strict';
+ import {verifyTrace,verifyLifecycle} from '../../scripts/trace-acceptance.mjs';
+ const control=JSON.parse(execFileSync(process.execPath,['docs/verification-tools/verify-accounting.mjs','.','.'],{
+@@ -49,3 +50,14 @@
+   }
+   assert.throws(()=>verifyLifecycle(run,{...timing,visibility:[{state:'visible'}]}));
+ });
++
++test('retains historical full traces and rejects a failed or wrongly mounted positive cache control',()=>{
++  const historical = name => JSON.parse(readFileSync('evidence/rc13/accounting/' + name + '.json','utf8'));
++  assert.equal(verifyTrace(historical('browser'),historical('control-flow')),true);
++  assert.equal(control.fixtureVersion,2);
++  assert.deepEqual(control.cache.mountedPageNumbers,['1','2']);
++  const wrongOrder=structuredClone(control); wrongOrder.cache.mountedPageNumbers.reverse();
++  assert.throws(()=>verifyTrace(browser,wrongOrder),/Cached physical page order/);
++  const failed=structuredClone(control); failed.cache=structuredClone(control.failures[0]);
++  assert.throws(()=>verifyTrace(browser,failed));
++});
+--- /dev/null
++++ b/tests/unit/engine/parallel-source.test.ts
+@@ -0,0 +1,87 @@
++// @vitest-environment node
++import { describe, it, expect, vi } from 'vitest';
++import { analyze, type AnalyzeInput } from '../../../src/engine/analyze';
++import { createHandler } from '../../../src/engine/handler';
++import { watchModel } from '../../../src/engine/parallel-source';
++import { readSource, checkSourceImages, type ModelReply, type ModelRequest } from '../../../src/engine/source-model';
++import { ENGINE_PROTOCOL, type EngineResponse } from '../../../src/engine/protocol';
++
++const input: AnalyzeInput = {
++  source: '# Source\n\n$x$ remains intact.\n\n![diagram](missing.png)\n\n' + 'text '.repeat(20100),
++  options: { template: 'BUS-01', allowExternalImages: false, idPrefix: 'work-', assets: [] },
++};
++const fakeWorker = () => {
++  const worker = { onmessage: null as ((event: { data: ModelReply | { type:'ready';protocol:number } }) => void) | null,
++    onerror: null as ((error: { preventDefault(): void }) => void) | null, onmessageerror: null as (() => void) | null,
++    postMessage: vi.fn(), terminate: vi.fn() };
++  return { worker, start: (source: AnalyzeInput) => watchModel(worker as unknown as Worker, source) };
++};
++
++describe('Independent source parser', () => {
++  it('preserves source order, formula and asset evidence across the parallel and serial paths', async () => {
++    const serial = await analyze(input);
++    const { worker, start } = fakeWorker();
++    worker.postMessage.mockImplementation((message: ModelRequest) => {
++      const source = message.input;
++      worker.onmessage?.({ data: { type: 'ready', protocol: ENGINE_PROTOCOL } });
++      worker.onmessage?.({ data: { kind: 'started' } });
++      const { expected, parsed } = readSource(source);
++      worker.onmessage?.({ data: { kind: 'result', value: { expected, assets: checkSourceImages(source, parsed), integrityMs: 10, referencesMs: 2 } } });
++    });
++    const parallel = await analyze(input, { startIndependentModel: start });
++    expect(parallel.expected).toEqual(serial.expected);
++    expect(parallel.assets).toEqual(serial.assets);
++    expect(parallel.stage1.stats).toEqual(serial.stage1.stats);
++    expect(parallel.timings).toMatchObject({ integrityModel: 10, references: 2 });
++    expect(worker.terminate).toHaveBeenCalledOnce();
++  });
++
++  it('runs the ordinary full source check after a worker failure', async () => {
++    const { worker, start } = fakeWorker();
++    worker.postMessage.mockImplementation(() => worker.onerror?.({ preventDefault() {} }));
++    const result = await analyze(input, { startIndependentModel: start });
++    const { expected, parsed } = readSource(input);
++    expect(result.expected).toEqual(expected);
++    expect(result.assets).toEqual(checkSourceImages(input, parsed));
++    expect(worker.terminate).toHaveBeenCalledOnce();
++    expect(worker.onmessage).toBeNull();
++  });
++
++  it('releases an unavailable module or a failed message clone', async () => {
++    vi.useFakeTimers();
++    try {
++      for (const cause of ['timeout', 'clone', 'invalid reply']) {
++        const { worker, start } = fakeWorker();
++        if (cause === 'clone') worker.postMessage.mockImplementation(() => { throw Error('clone failure'); });
++        const task = start(input);
++        if (cause === 'timeout') await vi.advanceTimersByTimeAsync(1000);
++        if (cause === 'invalid reply') worker.onmessageerror?.();
++        await task.started;
++        await expect(task.result).resolves.toBeUndefined();
++        task.dispose();
++        expect(worker.terminate).toHaveBeenCalledOnce();
++      }
++    } finally { vi.useRealTimers(); }
++  });
++
++  it('cancels a pending child and never publishes its stale source', async () => {
++    const { worker, start } = fakeWorker();
++    let launched!: () => void;
++    const opened = new Promise<void>(resolve => { launched = resolve; });
++    const messages: EngineResponse[] = [];
++    const handler = createHandler(message => messages.push(message), async () => {}, source => { const value = start(source); launched(); return value; });
++    const job = handler({ type: 'job', protocol: ENGINE_PROTOCOL, jobId: 1, docVersion: 'old', kind: 'analyze', input });
++    await opened;
++    await handler({ type: 'cancel', jobId: 1 });
++    await job;
++    expect(messages.at(-1)).toEqual({ type: 'cancelled', jobId: 1 });
++    expect(messages.some(message => message.type === 'result')).toBe(false);
++    expect(worker.terminate).toHaveBeenCalledOnce();
++  });
++
++  it('keeps small documents on the existing path', async () => {
++    const start = vi.fn();
++    await analyze({ ...input, source: 'short' }, { startIndependentModel: start });
++    expect(start).not.toHaveBeenCalled();
++  });
++});

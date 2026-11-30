@@ -1,0 +1,10 @@
+{
+  "observations": [
+    "trace-browser-1",
+    "trace-control-1"
+  ],
+  "files": {
+    "browser": "evidence/rc14/accounting/browser.json",
+    "control": "evidence/rc14/accounting/control-flow.json"
+  }
+}

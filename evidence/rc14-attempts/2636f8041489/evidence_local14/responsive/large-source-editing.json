@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "width": 390,
+      "before": {
+        "large": true,
+        "focus": true,
+        "selection": "END",
+        "overflow": "scroll",
+        "scrollTop": 17655,
+        "scrollLeft": 5860,
+        "width": 349,
+        "height": 601,
+        "desktopOverflow": false
+      },
+      "after": {
+        "fullSourceMatches": true,
+        "nativeCompositionEvents": [
+          "compositionstart",
+          "compositionupdate",
+          "compositionupdate",
+          "compositionend"
+        ],
+        "selectionEnd": 67762
+      },
+      "errors": []
+    },
+    {
+      "width": 1366,
+      "before": {
+        "large": true,
+        "focus": true,
+        "selection": "END",
+        "overflow": "scroll",
+        "scrollTop": 17566,
+        "scrollLeft": 5841,
+        "width": 368,
+        "height": 690,
+        "desktopOverflow": false
+      },
+      "after": {
+        "fullSourceMatches": true,
+        "nativeCompositionEvents": [
+          "compositionstart",
+          "compositionupdate",
+          "compositionupdate",
+          "compositionend"
+        ],
+        "selectionEnd": 67762
+      },
+      "errors": []
+    }
+  ],
+  "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+  "qaDistTreeSha256": "14f5ad77bfa6d9878424f1df711a4ba17dca0bc30007bef0a09ebe8b0ef4a8a8",
+  "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+  "runId": "d4a5f2e0-056e-4b54-8f94-8801e02d653e",
+  "profile": "qa",
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "finished": "2026-11-29T18:19:19.359Z"
+}

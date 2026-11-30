@@ -1,0 +1,454 @@
+{
+  "candidateSha256": "f53de3a16f0444e73d991940bc1f9d9bea118c8e3a34e79b348ff1b2b51d7d88",
+  "qa": "f1da31c200f16e57da8c86575886aa8b1c7082a0226ec9eaf166be2887d66f8b",
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "events": [
+    {
+      "kind": "before-set-value",
+      "at": 1795958191842.2
+    },
+    {
+      "kind": "after-set-value",
+      "at": 1795958191858.6
+    },
+    {
+      "kind": "input-capture",
+      "at": 1795958191858.7
+    },
+    {
+      "kind": "input-bubble",
+      "at": 1795958191919
+    },
+    {
+      "kind": "render-state",
+      "text": "Memproses revisi 2…",
+      "at": 1795958191919.2
+    },
+    {
+      "kind": "gap",
+      "at": 1795958191829.9,
+      "ms": 196.900146484375
+    },
+    {
+      "kind": "loaf",
+      "where": "ui",
+      "at": 1795958191842,
+      "ms": 180.6000000005588,
+      "render": 0.2001953125,
+      "scripts": [
+        {
+          "by": "TEXTAREA#editor.oninput",
+          "src": "main-DagwwtyO.js",
+          "pos": 974805,
+          "time": 59.30000000074506,
+          "style": 0
+        }
+      ]
+    },
+    {
+      "kind": "render-state",
+      "text": "Memproses revisi 2…",
+      "at": 1795958193237
+    },
+    {
+      "kind": "render-state",
+      "text": "Memproses revisi 2 — tahap 1/4: memeriksa karakter…",
+      "at": 1795958193248.4
+    },
+    {
+      "kind": "render-state",
+      "text": "Memproses revisi 2 — tahap 2/4: mengurai & menyusun…",
+      "at": 1795958193277.5
+    },
+    {
+      "kind": "gap",
+      "at": 1795958193926,
+      "ms": 181.89990234375
+    },
+    {
+      "kind": "render-state",
+      "text": "Memproses revisi 2 — tahap 3/4: membuat model keutuhan…",
+      "at": 1795958194719.3
+    },
+    {
+      "kind": "render-state",
+      "text": "Memproses revisi 2 — tahap 4/4: memeriksa rujukan gambar…",
+      "at": 1795958196232.8
+    },
+    {
+      "kind": "render-state",
+      "text": "Memproses revisi 2 — tahap 5/5: sanitasi & pratinjau…",
+      "at": 1795958196484.4
+    },
+    {
+      "kind": "gap",
+      "at": 1795958196294,
+      "ms": 204.39990234375
+    },
+    {
+      "kind": "gap",
+      "at": 1795958196498.4,
+      "ms": 348.10009765625
+    },
+    {
+      "kind": "loaf",
+      "where": "ui",
+      "at": 1795958196498.4,
+      "ms": 175.4,
+      "render": 0,
+      "scripts": [
+        {
+          "by": "TimerHandler:setTimeout",
+          "src": "",
+          "pos": -1,
+          "time": 175.29999999981374,
+          "style": 0
+        }
+      ]
+    },
+    {
+      "kind": "loaf",
+      "where": "ui",
+      "at": 1795958196679.8,
+      "ms": 166.1,
+      "render": 0,
+      "scripts": [
+        {
+          "by": "TimerHandler:setTimeout",
+          "src": "",
+          "pos": -1,
+          "time": 166,
+          "style": 0
+        }
+      ]
+    },
+    {
+      "kind": "loaf",
+      "where": "ui",
+      "at": 1795958196315.8,
+      "ms": 178.20000000018626,
+      "render": 0.10009765625,
+      "scripts": [
+        {
+          "by": "Worker.onmessage",
+          "src": "main-DagwwtyO.js",
+          "pos": 959060,
+          "time": 168.6000000005588,
+          "style": 0
+        }
+      ]
+    },
+    {
+      "kind": "render-state",
+      "text": "Menyiapkan halaman…",
+      "at": 1795958197830.5
+    },
+    {
+      "kind": "gap",
+      "at": 1795958196846.5,
+      "ms": 1205.300048828125
+    },
+    {
+      "kind": "live-frame-load",
+      "at": 1795958198234.4
+    },
+    {
+      "kind": "loaf",
+      "where": "ui",
+      "at": 1795958196849.1,
+      "ms": 1133.0999999996275,
+      "render": 0.10009765625,
+      "scripts": [
+        {
+          "by": "TimerHandler:setTimeout",
+          "src": "",
+          "pos": -1,
+          "time": 1105.5999999996275,
+          "style": 0
+        }
+      ]
+    },
+    {
+      "kind": "render-state",
+      "text": "Halaman: fonts",
+      "at": 1795958198389.5
+    },
+    {
+      "kind": "render-state",
+      "text": "Halaman: images",
+      "at": 1795958198413.1
+    },
+    {
+      "kind": "render-state",
+      "text": "Halaman: fragment-work",
+      "at": 1795958198413.2
+    },
+    {
+      "kind": "gap",
+      "at": 1795958198389.1,
+      "ms": 964.599853515625
+    },
+    {
+      "kind": "gap",
+      "at": 1795958199353.7,
+      "ms": 375.300048828125
+    },
+    {
+      "kind": "loaf",
+      "where": "ui",
+      "at": 1795958198412.9,
+      "ms": 937.3999999994412,
+      "render": 2.499755859375,
+      "scripts": [
+        {
+          "by": "TimerHandler:setTimeout",
+          "src": "",
+          "pos": -1,
+          "time": 929.0999999996275,
+          "style": 868.1
+        }
+      ]
+    }
+  ],
+  "before": {
+    "pages": 201,
+    "active": [
+      "t-src",
+      "t-pages",
+      "t-checks"
+    ],
+    "scroll": 0,
+    "sourceLength": 570616
+  },
+  "method": "setter",
+  "start": 1795958191840,
+  "ready": 1795958198087.1,
+  "metrics": [
+    {
+      "phase": "snapshot",
+      "ms": 16,
+      "at": 1795958193238,
+      "revision": 2
+    },
+    {
+      "phase": "analyze-worker",
+      "ms": 3110,
+      "at": 1795958196348,
+      "revision": 2
+    },
+    {
+      "phase": "engine-chars",
+      "ms": 18,
+      "at": 1795958196348,
+      "revision": 2
+    },
+    {
+      "phase": "engine-render",
+      "ms": 1439,
+      "at": 1795958196348,
+      "revision": 2
+    },
+    {
+      "phase": "engine-integrityModel",
+      "ms": 1507,
+      "at": 1795958196348,
+      "revision": 2
+    },
+    {
+      "phase": "engine-references",
+      "ms": 2,
+      "at": 1795958196348,
+      "revision": 2
+    },
+    {
+      "phase": "finish",
+      "ms": 136,
+      "at": 1795958196484,
+      "revision": 2
+    },
+    {
+      "phase": "integrity",
+      "ms": 175,
+      "at": 1795958196673,
+      "revision": 2
+    },
+    {
+      "phase": "compose",
+      "ms": 169,
+      "at": 1795958196848,
+      "revision": 2
+    },
+    {
+      "phase": "reports",
+      "ms": 0,
+      "at": 1795958196859,
+      "revision": 2
+    },
+    {
+      "phase": "outline",
+      "ms": 1,
+      "at": 1795958196860,
+      "revision": 2
+    },
+    {
+      "phase": "checks",
+      "ms": 1,
+      "at": 1795958196860,
+      "revision": 2
+    },
+    {
+      "phase": "ui",
+      "ms": 1,
+      "at": 1795958196861,
+      "revision": 2
+    },
+    {
+      "phase": "refresh",
+      "ms": 3639,
+      "at": 1795958196861,
+      "revision": 2
+    },
+    {
+      "phase": "print-payload",
+      "ms": 1223,
+      "at": 1795958198084,
+      "revision": 2
+    }
+  ],
+  "end": 1795958199354.6,
+  "maxGaps": [
+    {
+      "kind": "gap",
+      "at": 1795958196846.5,
+      "ms": 1205.300048828125
+    },
+    {
+      "kind": "gap",
+      "at": 1795958198389.1,
+      "ms": 964.599853515625
+    },
+    {
+      "kind": "gap",
+      "at": 1795958199353.7,
+      "ms": 375.300048828125
+    },
+    {
+      "kind": "gap",
+      "at": 1795958196498.4,
+      "ms": 348.10009765625
+    },
+    {
+      "kind": "gap",
+      "at": 1795958196294,
+      "ms": 204.39990234375
+    },
+    {
+      "kind": "gap",
+      "at": 1795958191829.9,
+      "ms": 196.900146484375
+    },
+    {
+      "kind": "gap",
+      "at": 1795958193926,
+      "ms": 181.89990234375
+    }
+  ],
+  "frames": [
+    {
+      "kind": "loaf",
+      "where": "ui",
+      "at": 1795958196849.1,
+      "ms": 1133.0999999996275,
+      "render": 0.10009765625,
+      "scripts": [
+        {
+          "by": "TimerHandler:setTimeout",
+          "src": "",
+          "pos": -1,
+          "time": 1105.5999999996275,
+          "style": 0
+        }
+      ]
+    },
+    {
+      "kind": "loaf",
+      "where": "ui",
+      "at": 1795958198412.9,
+      "ms": 937.3999999994412,
+      "render": 2.499755859375,
+      "scripts": [
+        {
+          "by": "TimerHandler:setTimeout",
+          "src": "",
+          "pos": -1,
+          "time": 929.0999999996275,
+          "style": 868.1
+        }
+      ]
+    },
+    {
+      "kind": "loaf",
+      "where": "ui",
+      "at": 1795958191842,
+      "ms": 180.6000000005588,
+      "render": 0.2001953125,
+      "scripts": [
+        {
+          "by": "TEXTAREA#editor.oninput",
+          "src": "main-DagwwtyO.js",
+          "pos": 974805,
+          "time": 59.30000000074506,
+          "style": 0
+        }
+      ]
+    },
+    {
+      "kind": "loaf",
+      "where": "ui",
+      "at": 1795958196315.8,
+      "ms": 178.20000000018626,
+      "render": 0.10009765625,
+      "scripts": [
+        {
+          "by": "Worker.onmessage",
+          "src": "main-DagwwtyO.js",
+          "pos": 959060,
+          "time": 168.6000000005588,
+          "style": 0
+        }
+      ]
+    },
+    {
+      "kind": "loaf",
+      "where": "ui",
+      "at": 1795958196498.4,
+      "ms": 175.4,
+      "render": 0,
+      "scripts": [
+        {
+          "by": "TimerHandler:setTimeout",
+          "src": "",
+          "pos": -1,
+          "time": 175.29999999981374,
+          "style": 0
+        }
+      ]
+    },
+    {
+      "kind": "loaf",
+      "where": "ui",
+      "at": 1795958196679.8,
+      "ms": 166.1,
+      "render": 0,
+      "scripts": [
+        {
+          "by": "TimerHandler:setTimeout",
+          "src": "",
+          "pos": -1,
+          "time": 166,
+          "style": 0
+        }
+      ]
+    }
+  ]
+}

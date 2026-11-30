@@ -1,0 +1,25 @@
+{
+  "gate": "G15",
+  "runId": "c86febe0-a586-4bb1-9ead-b0ee768a7e7a",
+  "candidateSha256": "e3123530e0ad6dd0112e5585fd444030777cb2cddd38b9662714af03d06aeced",
+  "distTreeSha256": "8867a1317bff93a913536c90c12da76afc01aad179a44a5976b5a14eed3b5988",
+  "operator": "",
+  "observedAt": "",
+  "platform": "",
+  "browser": "",
+  "url": "",
+  "deploymentId": "",
+  "branch": "",
+  "sourceCommit": "",
+  "deploymentCommit": "",
+  "evidenceCommit": "",
+  "notes": {
+    "actualPreviewUrl": "",
+    "sourceIdentity": "",
+    "files": "",
+    "mimeCspCache": "",
+    "workersFonts": "",
+    "printRoute": "",
+    "exportOnHost": ""
+  }
+}

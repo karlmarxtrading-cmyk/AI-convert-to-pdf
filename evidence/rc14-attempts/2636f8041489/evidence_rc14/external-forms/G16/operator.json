@@ -1,0 +1,25 @@
+{
+  "gate": "G16",
+  "runId": "d4a5f2e0-056e-4b54-8f94-8801e02d653e",
+  "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+  "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+  "operator": "",
+  "observedAt": "",
+  "platform": "",
+  "browser": "",
+  "previewUrl": "",
+  "productionUrl": "",
+  "fromDeployment": "",
+  "rollbackId": "",
+  "restoredDeployment": "",
+  "expectedRestoredIndexSha256": "",
+  "actualRestoredIndexSha256": "",
+  "rollbackAuthorizationRef": "",
+  "authorizationRef": "",
+  "notes": {
+    "knownGoodTarget": "",
+    "rollbackDrill": "",
+    "restoredIdentity": "",
+    "promotionAuthorization": ""
+  }
+}

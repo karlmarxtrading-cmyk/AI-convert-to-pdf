@@ -1,0 +1,208 @@
+{
+  "build": {
+    "app": "paperforma",
+    "version": "3.0.0-rc.14",
+    "profile": "production",
+    "candidateSha256": "7d6a041fb3e7260e7bbee39d3b2c7c3f2194ec99441f9fc8031cb90b484445c5",
+    "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+    "node": "v24.22.3",
+    "engines": {
+      "node": "24.22.3",
+      "npm": ">=11.6.0 <12"
+    }
+  },
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "method": "Bundled candidate print-client.ts, real browser messages and timers, controlled responders. Full Paged.js jobs and real UI cancellation are separate evidence.",
+  "rows": [
+    {
+      "kind": "no-ready",
+      "code": "FRAME_STARTUP_TIMEOUT",
+      "progress": [],
+      "elapsedMs": 504,
+      "remainingFrames": 0,
+      "pass": true
+    },
+    {
+      "kind": "repeat",
+      "code": "FRAME_STALLED",
+      "progress": [
+        {
+          "phase": "paginate",
+          "pages": 7,
+          "at": 78
+        }
+      ],
+      "elapsedMs": 479,
+      "remainingFrames": 0,
+      "pass": true
+    },
+    {
+      "kind": "total",
+      "code": "FRAME_DEADLINE",
+      "progress": [
+        {
+          "phase": "paginate",
+          "pages": 1,
+          "at": 78
+        },
+        {
+          "phase": "paginate",
+          "pages": 2,
+          "at": 143
+        },
+        {
+          "phase": "paginate",
+          "pages": 3,
+          "at": 208
+        },
+        {
+          "phase": "paginate",
+          "pages": 4,
+          "at": 273
+        },
+        {
+          "phase": "paginate",
+          "pages": 5,
+          "at": 338
+        },
+        {
+          "phase": "paginate",
+          "pages": 6,
+          "at": 403
+        },
+        {
+          "phase": "paginate",
+          "pages": 7,
+          "at": 468
+        },
+        {
+          "phase": "paginate",
+          "pages": 8,
+          "at": 533
+        },
+        {
+          "phase": "paginate",
+          "pages": 9,
+          "at": 598
+        },
+        {
+          "phase": "paginate",
+          "pages": 10,
+          "at": 693
+        },
+        {
+          "phase": "paginate",
+          "pages": 11,
+          "at": 739
+        },
+        {
+          "phase": "paginate",
+          "pages": 12,
+          "at": 793
+        },
+        {
+          "phase": "paginate",
+          "pages": 13,
+          "at": 858
+        },
+        {
+          "phase": "paginate",
+          "pages": 14,
+          "at": 923
+        }
+      ],
+      "elapsedMs": 960,
+      "remainingFrames": 0,
+      "pass": true
+    },
+    {
+      "kind": "stale",
+      "result": "official",
+      "progress": [],
+      "elapsedMs": 266,
+      "remainingFrames": 0,
+      "pass": true
+    },
+    {
+      "kind": "near",
+      "result": "official",
+      "progress": [
+        {
+          "phase": "paginate",
+          "pages": 1,
+          "at": 123
+        },
+        {
+          "phase": "paginate",
+          "pages": 2,
+          "at": 233
+        },
+        {
+          "phase": "paginate",
+          "pages": 3,
+          "at": 343
+        },
+        {
+          "phase": "paginate",
+          "pages": 4,
+          "at": 453
+        },
+        {
+          "phase": "paginate",
+          "pages": 5,
+          "at": 563
+        },
+        {
+          "phase": "paginate",
+          "pages": 6,
+          "at": 673
+        },
+        {
+          "phase": "paginate",
+          "pages": 7,
+          "at": 783
+        },
+        {
+          "phase": "paginate",
+          "pages": 8,
+          "at": 893
+        },
+        {
+          "phase": "paginate",
+          "pages": 9,
+          "at": 1003
+        },
+        {
+          "phase": "paginate",
+          "pages": 10,
+          "at": 1113
+        },
+        {
+          "phase": "paginate",
+          "pages": 11,
+          "at": 1223
+        }
+      ],
+      "elapsedMs": 1314,
+      "remainingFrames": 0,
+      "pass": true
+    }
+  ],
+  "visibilityProtocol": "Controlled CDP freeze/resume and focus emulation, not a native OS switch",
+  "backgroundOutcome": "official",
+  "visibility": [
+    {
+      "state": "visible",
+      "ms": 3608.5
+    },
+    {
+      "state": "hidden",
+      "ms": 3655.2999999970198
+    },
+    {
+      "state": "visible",
+      "ms": 4066.1999999955297
+    }
+  ],
+  "pass": true
+}

@@ -1,0 +1,247 @@
+{
+  "candidate": "e3123530e0ad6dd0112e5585fd444030777cb2cddd38b9662714af03d06aeced",
+  "dist": "8867a1317bff93a913536c90c12da76afc01aad179a44a5976b5a14eed3b5988",
+  "cases": [
+    {
+      "browser": "firefox/153.7.0",
+      "lang": "id",
+      "kind": "print",
+      "expected": true,
+      "visible": true,
+      "text": "Firefox 153 di Linux dapat menampilkan angka, tanda, atau emoji dengan benar di PDF, tetapi karakter tersebut dapat berubah saat disalin atau gagal ditemukan lewat pencarian. Untuk menjaga teks PDF, simpan paket .pfproj lalu buka dan cetak di Firefox 161 atau Chromium 156 yang sudah diuji."
+    },
+    {
+      "browser": "firefox/153.7.0",
+      "lang": "id",
+      "kind": "print-book",
+      "expected": true,
+      "visible": true,
+      "text": "Firefox 153 di Linux dapat menampilkan angka, tanda, atau emoji dengan benar di PDF, tetapi karakter tersebut dapat berubah saat disalin atau gagal ditemukan lewat pencarian. Untuk menjaga teks PDF, simpan paket .pfproj lalu buka dan cetak di Firefox 161 atau Chromium 156 yang sudah diuji."
+    },
+    {
+      "browser": "firefox/153.7.0",
+      "lang": "id",
+      "kind": "html-standalone",
+      "expected": false,
+      "visible": false,
+      "text": "Firefox 153 di Linux dapat menampilkan angka, tanda, atau emoji dengan benar di PDF, tetapi karakter tersebut dapat berubah saat disalin atau gagal ditemukan lewat pencarian. Untuk menjaga teks PDF, simpan paket .pfproj lalu buka dan cetak di Firefox 161 atau Chromium 156 yang sudah diuji."
+    },
+    {
+      "browser": "firefox/153.7.0",
+      "lang": "id",
+      "kind": "html-zip",
+      "expected": false,
+      "visible": false,
+      "text": "Firefox 153 di Linux dapat menampilkan angka, tanda, atau emoji dengan benar di PDF, tetapi karakter tersebut dapat berubah saat disalin atau gagal ditemukan lewat pencarian. Untuk menjaga teks PDF, simpan paket .pfproj lalu buka dan cetak di Firefox 161 atau Chromium 156 yang sudah diuji."
+    },
+    {
+      "browser": "firefox/153.7.0",
+      "lang": "id",
+      "kind": "html-publication",
+      "expected": false,
+      "visible": false,
+      "text": "Firefox 153 di Linux dapat menampilkan angka, tanda, atau emoji dengan benar di PDF, tetapi karakter tersebut dapat berubah saat disalin atau gagal ditemukan lewat pencarian. Untuk menjaga teks PDF, simpan paket .pfproj lalu buka dan cetak di Firefox 161 atau Chromium 156 yang sudah diuji."
+    },
+    {
+      "browser": "firefox/153.7.0",
+      "lang": "en",
+      "kind": "print",
+      "expected": true,
+      "visible": true,
+      "text": "On Linux, Firefox 153 can display digits, signs, or emoji correctly in a saved PDF while copying them incorrectly or failing to find them in a search. To preserve searchable PDF text, save your .pfproj and open it for printing in tested Firefox 161 or Chromium 156."
+    },
+    {
+      "browser": "firefox/153.7.0",
+      "lang": "en",
+      "kind": "print-book",
+      "expected": true,
+      "visible": true,
+      "text": "On Linux, Firefox 153 can display digits, signs, or emoji correctly in a saved PDF while copying them incorrectly or failing to find them in a search. To preserve searchable PDF text, save your .pfproj and open it for printing in tested Firefox 161 or Chromium 156."
+    },
+    {
+      "browser": "firefox/153.7.0",
+      "lang": "en",
+      "kind": "html-standalone",
+      "expected": false,
+      "visible": false,
+      "text": "On Linux, Firefox 153 can display digits, signs, or emoji correctly in a saved PDF while copying them incorrectly or failing to find them in a search. To preserve searchable PDF text, save your .pfproj and open it for printing in tested Firefox 161 or Chromium 156."
+    },
+    {
+      "browser": "firefox/153.7.0",
+      "lang": "en",
+      "kind": "html-zip",
+      "expected": false,
+      "visible": false,
+      "text": "On Linux, Firefox 153 can display digits, signs, or emoji correctly in a saved PDF while copying them incorrectly or failing to find them in a search. To preserve searchable PDF text, save your .pfproj and open it for printing in tested Firefox 161 or Chromium 156."
+    },
+    {
+      "browser": "firefox/153.7.0",
+      "lang": "en",
+      "kind": "html-publication",
+      "expected": false,
+      "visible": false,
+      "text": "On Linux, Firefox 153 can display digits, signs, or emoji correctly in a saved PDF while copying them incorrectly or failing to find them in a search. To preserve searchable PDF text, save your .pfproj and open it for printing in tested Firefox 161 or Chromium 156."
+    },
+    {
+      "browser": "firefox/161.0",
+      "lang": "id",
+      "kind": "print",
+      "expected": false,
+      "visible": false,
+      "text": "Firefox 153 di Linux dapat menampilkan angka, tanda, atau emoji dengan benar di PDF, tetapi karakter tersebut dapat berubah saat disalin atau gagal ditemukan lewat pencarian. Untuk menjaga teks PDF, simpan paket .pfproj lalu buka dan cetak di Firefox 161 atau Chromium 156 yang sudah diuji."
+    },
+    {
+      "browser": "firefox/161.0",
+      "lang": "id",
+      "kind": "print-book",
+      "expected": false,
+      "visible": false,
+      "text": "Firefox 153 di Linux dapat menampilkan angka, tanda, atau emoji dengan benar di PDF, tetapi karakter tersebut dapat berubah saat disalin atau gagal ditemukan lewat pencarian. Untuk menjaga teks PDF, simpan paket .pfproj lalu buka dan cetak di Firefox 161 atau Chromium 156 yang sudah diuji."
+    },
+    {
+      "browser": "firefox/161.0",
+      "lang": "id",
+      "kind": "html-standalone",
+      "expected": false,
+      "visible": false,
+      "text": "Firefox 153 di Linux dapat menampilkan angka, tanda, atau emoji dengan benar di PDF, tetapi karakter tersebut dapat berubah saat disalin atau gagal ditemukan lewat pencarian. Untuk menjaga teks PDF, simpan paket .pfproj lalu buka dan cetak di Firefox 161 atau Chromium 156 yang sudah diuji."
+    },
+    {
+      "browser": "firefox/161.0",
+      "lang": "id",
+      "kind": "html-zip",
+      "expected": false,
+      "visible": false,
+      "text": "Firefox 153 di Linux dapat menampilkan angka, tanda, atau emoji dengan benar di PDF, tetapi karakter tersebut dapat berubah saat disalin atau gagal ditemukan lewat pencarian. Untuk menjaga teks PDF, simpan paket .pfproj lalu buka dan cetak di Firefox 161 atau Chromium 156 yang sudah diuji."
+    },
+    {
+      "browser": "firefox/161.0",
+      "lang": "id",
+      "kind": "html-publication",
+      "expected": false,
+      "visible": false,
+      "text": "Firefox 153 di Linux dapat menampilkan angka, tanda, atau emoji dengan benar di PDF, tetapi karakter tersebut dapat berubah saat disalin atau gagal ditemukan lewat pencarian. Untuk menjaga teks PDF, simpan paket .pfproj lalu buka dan cetak di Firefox 161 atau Chromium 156 yang sudah diuji."
+    },
+    {
+      "browser": "firefox/161.0",
+      "lang": "en",
+      "kind": "print",
+      "expected": false,
+      "visible": false,
+      "text": "On Linux, Firefox 153 can display digits, signs, or emoji correctly in a saved PDF while copying them incorrectly or failing to find them in a search. To preserve searchable PDF text, save your .pfproj and open it for printing in tested Firefox 161 or Chromium 156."
+    },
+    {
+      "browser": "firefox/161.0",
+      "lang": "en",
+      "kind": "print-book",
+      "expected": false,
+      "visible": false,
+      "text": "On Linux, Firefox 153 can display digits, signs, or emoji correctly in a saved PDF while copying them incorrectly or failing to find them in a search. To preserve searchable PDF text, save your .pfproj and open it for printing in tested Firefox 161 or Chromium 156."
+    },
+    {
+      "browser": "firefox/161.0",
+      "lang": "en",
+      "kind": "html-standalone",
+      "expected": false,
+      "visible": false,
+      "text": "On Linux, Firefox 153 can display digits, signs, or emoji correctly in a saved PDF while copying them incorrectly or failing to find them in a search. To preserve searchable PDF text, save your .pfproj and open it for printing in tested Firefox 161 or Chromium 156."
+    },
+    {
+      "browser": "firefox/161.0",
+      "lang": "en",
+      "kind": "html-zip",
+      "expected": false,
+      "visible": false,
+      "text": "On Linux, Firefox 153 can display digits, signs, or emoji correctly in a saved PDF while copying them incorrectly or failing to find them in a search. To preserve searchable PDF text, save your .pfproj and open it for printing in tested Firefox 161 or Chromium 156."
+    },
+    {
+      "browser": "firefox/161.0",
+      "lang": "en",
+      "kind": "html-publication",
+      "expected": false,
+      "visible": false,
+      "text": "On Linux, Firefox 153 can display digits, signs, or emoji correctly in a saved PDF while copying them incorrectly or failing to find them in a search. To preserve searchable PDF text, save your .pfproj and open it for printing in tested Firefox 161 or Chromium 156."
+    },
+    {
+      "browser": "HeadlessChrome/156.0.8078.108",
+      "lang": "id",
+      "kind": "print",
+      "expected": false,
+      "visible": false,
+      "text": "Firefox 153 di Linux dapat menampilkan angka, tanda, atau emoji dengan benar di PDF, tetapi karakter tersebut dapat berubah saat disalin atau gagal ditemukan lewat pencarian. Untuk menjaga teks PDF, simpan paket .pfproj lalu buka dan cetak di Firefox 161 atau Chromium 156 yang sudah diuji."
+    },
+    {
+      "browser": "HeadlessChrome/156.0.8078.108",
+      "lang": "id",
+      "kind": "print-book",
+      "expected": false,
+      "visible": false,
+      "text": "Firefox 153 di Linux dapat menampilkan angka, tanda, atau emoji dengan benar di PDF, tetapi karakter tersebut dapat berubah saat disalin atau gagal ditemukan lewat pencarian. Untuk menjaga teks PDF, simpan paket .pfproj lalu buka dan cetak di Firefox 161 atau Chromium 156 yang sudah diuji."
+    },
+    {
+      "browser": "HeadlessChrome/156.0.8078.108",
+      "lang": "id",
+      "kind": "html-standalone",
+      "expected": false,
+      "visible": false,
+      "text": "Firefox 153 di Linux dapat menampilkan angka, tanda, atau emoji dengan benar di PDF, tetapi karakter tersebut dapat berubah saat disalin atau gagal ditemukan lewat pencarian. Untuk menjaga teks PDF, simpan paket .pfproj lalu buka dan cetak di Firefox 161 atau Chromium 156 yang sudah diuji."
+    },
+    {
+      "browser": "HeadlessChrome/156.0.8078.108",
+      "lang": "id",
+      "kind": "html-zip",
+      "expected": false,
+      "visible": false,
+      "text": "Firefox 153 di Linux dapat menampilkan angka, tanda, atau emoji dengan benar di PDF, tetapi karakter tersebut dapat berubah saat disalin atau gagal ditemukan lewat pencarian. Untuk menjaga teks PDF, simpan paket .pfproj lalu buka dan cetak di Firefox 161 atau Chromium 156 yang sudah diuji."
+    },
+    {
+      "browser": "HeadlessChrome/156.0.8078.108",
+      "lang": "id",
+      "kind": "html-publication",
+      "expected": false,
+      "visible": false,
+      "text": "Firefox 153 di Linux dapat menampilkan angka, tanda, atau emoji dengan benar di PDF, tetapi karakter tersebut dapat berubah saat disalin atau gagal ditemukan lewat pencarian. Untuk menjaga teks PDF, simpan paket .pfproj lalu buka dan cetak di Firefox 161 atau Chromium 156 yang sudah diuji."
+    },
+    {
+      "browser": "HeadlessChrome/156.0.8078.108",
+      "lang": "en",
+      "kind": "print",
+      "expected": false,
+      "visible": false,
+      "text": "On Linux, Firefox 153 can display digits, signs, or emoji correctly in a saved PDF while copying them incorrectly or failing to find them in a search. To preserve searchable PDF text, save your .pfproj and open it for printing in tested Firefox 161 or Chromium 156."
+    },
+    {
+      "browser": "HeadlessChrome/156.0.8078.108",
+      "lang": "en",
+      "kind": "print-book",
+      "expected": false,
+      "visible": false,
+      "text": "On Linux, Firefox 153 can display digits, signs, or emoji correctly in a saved PDF while copying them incorrectly or failing to find them in a search. To preserve searchable PDF text, save your .pfproj and open it for printing in tested Firefox 161 or Chromium 156."
+    },
+    {
+      "browser": "HeadlessChrome/156.0.8078.108",
+      "lang": "en",
+      "kind": "html-standalone",
+      "expected": false,
+      "visible": false,
+      "text": "On Linux, Firefox 153 can display digits, signs, or emoji correctly in a saved PDF while copying them incorrectly or failing to find them in a search. To preserve searchable PDF text, save your .pfproj and open it for printing in tested Firefox 161 or Chromium 156."
+    },
+    {
+      "browser": "HeadlessChrome/156.0.8078.108",
+      "lang": "en",
+      "kind": "html-zip",
+      "expected": false,
+      "visible": false,
+      "text": "On Linux, Firefox 153 can display digits, signs, or emoji correctly in a saved PDF while copying them incorrectly or failing to find them in a search. To preserve searchable PDF text, save your .pfproj and open it for printing in tested Firefox 161 or Chromium 156."
+    },
+    {
+      "browser": "HeadlessChrome/156.0.8078.108",
+      "lang": "en",
+      "kind": "html-publication",
+      "expected": false,
+      "visible": false,
+      "text": "On Linux, Firefox 153 can display digits, signs, or emoji correctly in a saved PDF while copying them incorrectly or failing to find them in a search. To preserve searchable PDF text, save your .pfproj and open it for printing in tested Firefox 161 or Chromium 156."
+    }
+  ],
+  "status": "pass"
+}

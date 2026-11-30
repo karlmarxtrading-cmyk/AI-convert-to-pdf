@@ -1,0 +1,23 @@
+{
+  "job": "build-qa",
+  "started": "2026-11-29T19:23:23.379168+00:00",
+  "finished": "2026-11-29T19:24:19.225636+00:00",
+  "command": [
+    "npm",
+    "run",
+    "build:qa"
+  ],
+  "exitCode": 0,
+  "log": "evidence/local14/commands/build-qa.log",
+  "logSha256": "4e32f1afbee488eac51f4eb68a3c51bd5d921dd343ecd0e02da703514b0867fc",
+  "app": "paperforma",
+  "version": "3.0.0-rc.14",
+  "profile": "qa",
+  "candidateSha256": "03f3fa8c1d633ed9c69aaab6abe33e71ce47cb1687d5f786a7e7a470bf5cd2bd",
+  "distTreeSha256": "058c3afc373b8c75f3923b476b4072171a0e2052cd1b9130f14868d998f20954",
+  "node": "v24.22.3",
+  "engines": {
+    "node": "24.22.3",
+    "npm": ">=11.6.0 <12"
+  }
+}

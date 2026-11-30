@@ -1,0 +1,28 @@
+{
+  "command": [
+    "npm",
+    "run",
+    "verify:http",
+    "--",
+    "--local",
+    "dist",
+    "evidence/rc13-work/final/http-all-assets.json"
+  ],
+  "started": "2026-11-29T12:51:35.611822+00:00",
+  "finished": "2026-11-29T12:51:37.098494+00:00",
+  "seconds": 1.487,
+  "exitCode": 0,
+  "log": "evidence/rc13-work/final/http-full.log",
+  "manifestAtExit": {
+    "app": "paperforma",
+    "version": "3.0.0-rc.13",
+    "profile": "production",
+    "candidateSha256": "e3123530e0ad6dd0112e5585fd444030777cb2cddd38b9662714af03d06aeced",
+    "distTreeSha256": "8867a1317bff93a913536c90c12da76afc01aad179a44a5976b5a14eed3b5988",
+    "node": "v24.22.3",
+    "engines": {
+      "node": "24.22.3",
+      "npm": ">=11.6.0 <12"
+    }
+  }
+}

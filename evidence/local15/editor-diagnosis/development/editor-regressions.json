@@ -1,0 +1,50 @@
+[
+  {
+    "name": "initial-focus-layout",
+    "sourceSha256": "91f09ad6c07c65d5933d8131ac8a6aea4cb67b6ed738843f32dc383f14d78abe",
+    "distQaSha256": "844764acbe6d90ea3e00abb57c3e9c93215c9ab5a5d35718799b6b6278f83751",
+    "record": "real-flat-2.log",
+    "sha256": "8f508e450a81e6ff29034ad8cfcd9adfdd893173cfd1fa17895200d2a45c6478",
+    "observation": "forced old layout avoided but one contiguous replacement still expensive"
+  },
+  {
+    "name": "missing-final-LF",
+    "sourceSha256": "1c660a2a43f9a1b1fa446ea45cb367566bb6d5a14ca2c47fb118eed87470cc92",
+    "distQaSha256": "42c2c4d6d05787c361a94e777dcf90df630dfc2f9f529160f067730fb85bc1b5",
+    "record": "field-check-old-behavior.log",
+    "sha256": "f4863ff6cc23938ae28d999aa85a74456d49e39379e488cd4f3a61b43deaac04",
+    "observation": "native selection ended one UTF-16 unit before final LF"
+  },
+  {
+    "name": "selection-after-fix",
+    "sourceSha256": "59fcdd7edacfe8c49b3c15912b8712fe77e11f79331fd5d97caf523744a83018",
+    "distQaSha256": "c294e559502f41cd6c4383cc22f83962d3badb21311263799b56762fd329f6c4",
+    "record": "next-field-check.log",
+    "sha256": "23916e56526b4698253cd361b835fc2be0367d5c8a69c8e97c299f4cb9b60242",
+    "observation": "complete keyboard select/copy and other initial controls"
+  },
+  {
+    "name": "hard-break-delete",
+    "sourceSha256": "d0cb0bf37417807f104b89001eee1918fda9516a65b8a1c852fa6905c8fdc0ce",
+    "distQaSha256": "7d157f3c3fe35b7ce616626518521013f1b60623a900cb354fda40ae0592bcb5",
+    "record": "coords-field.log",
+    "sha256": "dbf3ce96054cd99c9107524d999f58f4bed150e27912fb47e8369ae394c1cd82",
+    "observation": "empty browser target ranges at selected group break"
+  },
+  {
+    "name": "next-node-at-boundary-only",
+    "sourceSha256": "6410aa4254ab895540d93146ca52c9107b5104cea31000f9f6125aa3e5783c12",
+    "distQaSha256": "e58496fed6363a6522d12af666d41272145b7e94011dd5727f4522b7c18178f0",
+    "record": "range-field.log",
+    "sha256": "a6227ce9f728ec8f4a19131784e9dbf6d0f27a35bac5ed01c1808d4b65ad90f5",
+    "observation": "mapping to next text position alone did not resolve native empty target ranges"
+  },
+  {
+    "name": "exact-source-selection",
+    "sourceSha256": "0a22ae9bfe63b0d5beec5f5521818c435ce1ded7bb5ed28a846c43a083aecd72",
+    "distQaSha256": "f41199bd308725a137699d4ccb5b8264b1d71616d5becae8da877c4d191f87b0",
+    "record": "reconcile-field.log",
+    "sha256": "23916e56526b4698253cd361b835fc2be0367d5c8a69c8e97c299f4cb9b60242",
+    "observation": "focused end-to-end pass including deletion/IME/complete clipboard"
+  }
+]

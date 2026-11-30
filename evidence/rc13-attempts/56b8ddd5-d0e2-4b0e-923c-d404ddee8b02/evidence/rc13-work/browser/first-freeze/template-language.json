@@ -1,0 +1,177 @@
+{
+  "command": "node evidence/rc13-work/browser/template-language.mjs",
+  "candidateSha256": "bea3e293336978ad6f8aebe9d6de79e2de50cfed6fd33ef428c8b1e4d664c1b8",
+  "distTreeSha256": "bc066e9c3704b70ac3d8bfe500ab693007e9c3d6c7efa49a787d035ab9890380",
+  "browserVersion": "HeadlessChrome/156.0.8078.108",
+  "rows": [
+    {
+      "lang": "id",
+      "template": "EDU-01",
+      "actual": {
+        "uiLang": "id",
+        "contentLang": "id",
+        "template": "EDU-01",
+        "code": "\nA\tB  \n\n",
+        "math": "x^2",
+        "cell": "22",
+        "list": [
+          "One",
+          "Two"
+        ],
+        "heading": [
+          "EDU-01-id-START",
+          "EDU-01-id-END"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "lang": "id",
+      "template": "BUS-01",
+      "actual": {
+        "uiLang": "id",
+        "contentLang": "id",
+        "template": "BUS-01",
+        "code": "\nA\tB  \n\n",
+        "math": "x^2",
+        "cell": "22",
+        "list": [
+          "One",
+          "Two"
+        ],
+        "heading": [
+          "BUS-01-id-START",
+          "BUS-01-id-END"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "lang": "id",
+      "template": "EDT-01",
+      "actual": {
+        "uiLang": "id",
+        "contentLang": "id",
+        "template": "EDT-01",
+        "code": "\nA\tB  \n\n",
+        "math": "x^2",
+        "cell": "22",
+        "list": [
+          "One",
+          "Two"
+        ],
+        "heading": [
+          "EDT-01-id-START",
+          "EDT-01-id-END"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "lang": "id",
+      "template": "CON-01",
+      "actual": {
+        "uiLang": "id",
+        "contentLang": "id",
+        "template": "CON-01",
+        "code": "\nA\tB  \n\n",
+        "math": "x^2",
+        "cell": "22",
+        "list": [
+          "One",
+          "Two"
+        ],
+        "heading": [
+          "CON-01-id-START",
+          "CON-01-id-END"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "template": "EDU-01",
+      "actual": {
+        "uiLang": "en",
+        "contentLang": "en",
+        "template": "EDU-01",
+        "code": "\nA\tB  \n\n",
+        "math": "x^2",
+        "cell": "22",
+        "list": [
+          "One",
+          "Two"
+        ],
+        "heading": [
+          "EDU-01-en-START",
+          "EDU-01-en-END"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "template": "BUS-01",
+      "actual": {
+        "uiLang": "en",
+        "contentLang": "en",
+        "template": "BUS-01",
+        "code": "\nA\tB  \n\n",
+        "math": "x^2",
+        "cell": "22",
+        "list": [
+          "One",
+          "Two"
+        ],
+        "heading": [
+          "BUS-01-en-START",
+          "BUS-01-en-END"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "template": "EDT-01",
+      "actual": {
+        "uiLang": "en",
+        "contentLang": "en",
+        "template": "EDT-01",
+        "code": "\nA\tB  \n\n",
+        "math": "x^2",
+        "cell": "22",
+        "list": [
+          "One",
+          "Two"
+        ],
+        "heading": [
+          "EDT-01-en-START",
+          "EDT-01-en-END"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "template": "CON-01",
+      "actual": {
+        "uiLang": "en",
+        "contentLang": "en",
+        "template": "CON-01",
+        "code": "\nA\tB  \n\n",
+        "math": "x^2",
+        "cell": "22",
+        "list": [
+          "One",
+          "Two"
+        ],
+        "heading": [
+          "CON-01-en-START",
+          "CON-01-en-END"
+        ]
+      },
+      "pass": true
+    }
+  ],
+  "pass": true
+}

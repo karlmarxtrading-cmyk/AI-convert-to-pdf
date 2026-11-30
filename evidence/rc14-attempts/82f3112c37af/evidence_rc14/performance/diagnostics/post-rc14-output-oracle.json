@@ -1,0 +1,100 @@
+{
+  "schema": "development-output-oracle/1",
+  "environment": {
+    "node": "v24.22.3",
+    "nodeExecutableSha256": "acbe4b8d9153b841ed0697cbfc4f93e767386620edb745ab9358306c0a6f31aa",
+    "browserExecutableSha256": "cda5016f3e446906cb5d109602e63659aa8ab0e8f3fc48723cb134e0986d340e",
+    "os": [
+      "linux",
+      "6.18.57",
+      "x64"
+    ],
+    "cpus": 3,
+    "model": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "memoryBytes": 10451423232,
+    "initialLoad": {
+      "loadavg": [
+        4.73,
+        3.32,
+        1.55
+      ],
+      "at": "2026-11-29T17:39:29.664Z"
+    },
+    "affinity": "0-2",
+    "browser": "HeadlessChrome/156.0.8078.108"
+  },
+  "runs": [
+    {
+      "label": "candidate",
+      "task": "trig",
+      "round": 0,
+      "times": {
+        "emptyReadyMs": 500.30000000074506,
+        "previewMs": 1038.300000000745,
+        "htmlExportMs": 302.30000000074506,
+        "pageReadyMs": 6513.599999997765
+      },
+      "observations": {
+        "htmlBytes": 906847,
+        "pagination": "Revision 1 · 15 pages · 4 passes",
+        "pages": 15
+      },
+      "inputSha256": "1f4b9345ef5a092c40e66290821f110cee2656a093a889c0f51800bdd54bb16f",
+      "oracle": {
+        "pass": true,
+        "digest": "77ffbfb4e833b7d24b660394ad62767ffd0ed1ebd41f029480eac60dd4270f39",
+        "projection": {
+          "preview": {
+            "math": "18e95cfc86746f088967c37ad7172a09b448fd0fc367220711d6006294ec87a3",
+            "body": "ed1721e62662e7188b64af50778bd1f8b4f76c2e2368e830975a5afc096c9040"
+          },
+          "html": {
+            "math": "18e95cfc86746f088967c37ad7172a09b448fd0fc367220711d6006294ec87a3",
+            "body": "ed1721e62662e7188b64af50778bd1f8b4f76c2e2368e830975a5afc096c9040",
+            "css": "d6bbd6714ae9afa46acb2d272a6cff805c9b8b3fbbdf70bf1d1b46d837e977c8",
+            "fonts": "598769e024bb93a78eb9f31d4b070924d6bdd72878157ff249a6eeb8a75ceaac"
+          },
+          "print": "18e95cfc86746f088967c37ad7172a09b448fd0fc367220711d6006294ec87a3"
+        }
+      }
+    },
+    {
+      "label": "candidate",
+      "task": "long",
+      "round": 0,
+      "times": {
+        "emptyReadyMs": 293.0999999977648,
+        "previewMs": 545.7999999970198
+      },
+      "observations": {},
+      "inputSha256": "bc0cafeac154e55dd52d850fef1a88a0714249a3ed01fae8efb4955f7bb8abb8",
+      "oracle": {
+        "pass": true,
+        "digest": "b0f74d76e803c230cb374d45cfa77918f900ddf6d790c1a2582d554fa397831a",
+        "projection": "49e53b112847cb4d8e71bb4bf9ee826d133486953de980d9f796bffbee8796d7"
+      }
+    },
+    {
+      "label": "candidate",
+      "task": "small",
+      "round": 0,
+      "times": {
+        "emptyReadyMs": 316.8999999985099,
+        "smallPreviewMs": 404.6000000014901,
+        "editPreviewMs": 318
+      },
+      "observations": {},
+      "inputSha256": "2bbc1d0eb0b410a0fe3b902335c5115efa01c84816b2141c2a9959ff0d299d87",
+      "editedInputSha256": "199b2a8a0b4e275ba6cf9e0829df709dfa8a101e63792f747779810a52ef7f33",
+      "oracle": {
+        "pass": true,
+        "digest": "9e09ccc3c1cf974b74df17c6f25960e57dd0cd0e2c16c3549723dcfaa1b04afe",
+        "projection": [
+          "0561b88272fa76f0d716f17813e5ed53516a78f90d516e1bcbcb4cbaa45a9a44",
+          "99cf30f531affc5d8d421986f1ccb412fe1962cd7cf3d13897710543d903cbc0"
+        ]
+      }
+    }
+  ],
+  "status": "DIAGNOSTIC_COMPLETE"
+}

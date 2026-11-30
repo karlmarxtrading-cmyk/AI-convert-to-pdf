@@ -1,0 +1,151 @@
+{
+  "candidateSha256": "ec9b5bb2a41f6001d5bb4d88c2f60c27754b9f1fd5f7195f46c5b8aa8158b34b",
+  "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+  "status": "PASS",
+  "command": "node tests/offline/large-worker.mjs",
+  "releaseId": "289bbaba18cde24cd78d284403dbeb1f748f4fd96d9ecb62b88158b89d6f71f4",
+  "started": "2026-11-29T20:58:48.292Z",
+  "checks": {
+    "productionIdentity": true,
+    "installationComplete": true,
+    "originStopped": true,
+    "freshInstalledProcess": true,
+    "parallelHasParallelCapableDevice": true,
+    "parallelExactSource": true,
+    "parallelDeliveredIndependentContent": true,
+    "nestedSourceModelFromRealWorker": true,
+    "sourceModelMatchesIndependentFixture": true,
+    "offlineStandaloneExport": true,
+    "serialHasParallelCapableDevice": true,
+    "serialExactSource": true,
+    "serialDeliveredIndependentContent": true,
+    "realSerialFallback": true,
+    "equivalentOutputs": true,
+    "nestedNetworkTargetObserved": true,
+    "offlineStaticResponse": true,
+    "networkAllowlist": true,
+    "observedDocumentTargets": true,
+    "noProjectEgress": true,
+    "unchangedBuild": true
+  },
+  "details": {
+    "sourceChars": 140478,
+    "sourceSha256": "0e7b3da169c8334705dcd32ee6d9f235d1459e933582f78938eae42dc9611ea0",
+    "paragraphs": 180,
+    "engineAsset": {
+      "path": "/assets/engine.worker-Bg9flJ8E.js",
+      "bytes": 676559,
+      "sha256": "026d467b62656ce0ee623a4c2435c7ca24e5e924a87a4246b22e63aa2ad77d2e"
+    },
+    "restart": {
+      "firstPid": 618,
+      "secondPid": 711,
+      "sameProfile": true,
+      "httpCacheCleared": true,
+      "originPort": 4594
+    },
+    "parallel": {
+      "hardwareConcurrency": 3,
+      "rows": [
+        {
+          "requestedUrl": "http://127.0.0.1:4594/assets/engine.worker-Bg9flJ8E.js",
+          "type": "module",
+          "request": true,
+          "started": true,
+          "result": true,
+          "blocked": false,
+          "sourceLength": 140478,
+          "inputMarkers": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "blockCount": 188,
+          "assetComplete": true,
+          "resolvedAssets": 1,
+          "markers": [
+            0,
+            1,
+            92,
+            187
+          ],
+          "code": true,
+          "formula": true,
+          "table": true,
+          "image": true
+        }
+      ],
+      "snapshot": {
+        "markers": [
+          3,
+          28,
+          70072,
+          140182
+        ],
+        "code": true,
+        "formula": true,
+        "table": true,
+        "image": true,
+        "paragraphsSha256": "dc66df145dea7db646546c6b0e2e018c0b2f7f73cfe5cdbb219ffd240d868ca5",
+        "paragraphCount": 180
+      }
+    },
+    "export": {
+      "file": "offline-large.html",
+      "sha256": "9bd02ccac81358319f5f7a534acdef0cea1ba80f343879ab51d903c92ee5f755",
+      "bytes": 406606,
+      "paragraphCount": 180
+    },
+    "serial": {
+      "hardwareConcurrency": 3,
+      "rows": [
+        {
+          "requestedUrl": "http://127.0.0.1:4594/assets/engine.worker-Bg9flJ8E.js",
+          "type": "module",
+          "request": false,
+          "started": false,
+          "result": false,
+          "blocked": true
+        }
+      ],
+      "snapshot": {
+        "markers": [
+          3,
+          28,
+          70072,
+          140182
+        ],
+        "code": true,
+        "formula": true,
+        "table": true,
+        "image": true,
+        "paragraphsSha256": "dc66df145dea7db646546c6b0e2e018c0b2f7f73cfe5cdbb219ffd240d868ca5",
+        "paragraphCount": 180
+      }
+    },
+    "network": {
+      "requests": 261,
+      "offline": 53,
+      "unexpected": [],
+      "transports": [],
+      "nestedTargets": [
+        {
+          "phase": "offline parallel",
+          "id": "6F8B457E70CB850A3BCE0D80C1590DBC",
+          "type": "worker",
+          "url": "http://127.0.0.1:4594/assets/engine.worker-Bg9flJ8E.js",
+          "parentTargetId": "472939CBC7C1BF5C1880EF4CE59047E1",
+          "networkEnabled": true,
+          "offlineEmulationError": "Error: Not supported"
+        }
+      ],
+      "uncoveredTargets": [],
+      "rawSha256": "d6eb3f34d990145cac81225f530723a7e93e38ef2132eea88fc4221d45810196"
+    }
+  },
+  "errors": [],
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "finished": "2026-11-29T20:59:11.058Z"
+}

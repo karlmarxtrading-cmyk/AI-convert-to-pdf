@@ -1,0 +1,12 @@
+@babel/polyfill@7.12.1
+node_modules/@babel/polyfill
+  @babel/polyfill@"^7.10.1" from pagedjs@0.4.3
+  node_modules/pagedjs
+    pagedjs@"^0.4.3" from the root project
+core-js@2.6.12
+node_modules/core-js
+  core-js@"^2.6.5" from @babel/polyfill@7.12.1
+  node_modules/@babel/polyfill
+    @babel/polyfill@"^7.10.1" from pagedjs@0.4.3
+    node_modules/pagedjs
+      pagedjs@"^0.4.3" from the root project

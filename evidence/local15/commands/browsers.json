@@ -1,0 +1,28 @@
+{
+  "job": "browsers",
+  "version": "3.0.0-rc.15",
+  "profile": "production",
+  "testedProfile": "qa",
+  "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+  "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+  "distQaTreeSha256": "deddf51e06534024f58456e7b4efc07471a7bd6e04df95cc9fbd0f6facfe9dd2",
+  "runId": "d3714e2d-2ec0-4892-aa95-63ec203b0d08",
+  "identityUnchanged": true,
+  "started": "2026-11-30T07:33:31.920929+00:00",
+  "finished": "2026-11-30T07:39:08.481098+00:00",
+  "seconds": 336.56,
+  "command": [
+    "npm",
+    "run",
+    "test:browsers"
+  ],
+  "exitCode": 1,
+  "log": "evidence/local15/commands/browsers.log",
+  "logSha256": "da3954382b1e5bcca76e7b13306b13473192ae53882151c32f0549d2ab2f9c28",
+  "environment": "Linux \u00b7 v24.22.3",
+  "localOnlyEvidence": "evidence/local15/platform/browsers-local-only.json",
+  "localOnlySha256": "5245bc74701a5f3ecec3b83a385fab8889f406e78325d6422d1464b42dad1189",
+  "rawSuiteResult": "evidence/cross-browser.json",
+  "rawBoundToCandidate": true,
+  "rawSha256": "c898ee09ce45ff4dfcba989404e907789fcb62a1c8f7c0e4b8c158f978131f0b"
+}

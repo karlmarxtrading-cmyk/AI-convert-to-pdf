@@ -1,0 +1,74 @@
+{
+  "candidateSha256": "f53de3a16f0444e73d991940bc1f9d9bea118c8e3a34e79b348ff1b2b51d7d88",
+  "distTreeSha256": "9d85b9964b6277df4d34c8a670a13297c7b3ece939ac4f07924af4708ea9c8c1",
+  "method": "All six public fixture PDF pages were rendered at the original visual-review scale in PyMuPDF and compared byte-for-byte as RGB at identical geometry. Text coordinates are additionally checked against the physical media. See ../native-final/pdf-visual-review.json for the six-page observations.",
+  "pages": [
+    {
+      "mode": "print",
+      "page": 1,
+      "pixelDimensions": [
+        548,
+        775
+      ],
+      "sha256rgb": "92e8d99030eb43e740bc6f66523793e2db4e4c8943e41c47f8d9e69c1e16b381",
+      "matchVisualReference": true,
+      "allWordBoundsInside": true
+    },
+    {
+      "mode": "print",
+      "page": 2,
+      "pixelDimensions": [
+        548,
+        775
+      ],
+      "sha256rgb": "e02626261fc266cba2652e50f6e7e795d2f3749ce6b77489f1147937a5302a27",
+      "matchVisualReference": true,
+      "allWordBoundsInside": true
+    },
+    {
+      "mode": "print",
+      "page": 3,
+      "pixelDimensions": [
+        548,
+        775
+      ],
+      "sha256rgb": "abc649647c80e8cc8250aef20e8098f7b2034e2ac15c14df7cb0a956ed2748cf",
+      "matchVisualReference": true,
+      "allWordBoundsInside": true
+    },
+    {
+      "mode": "print-book",
+      "page": 1,
+      "pixelDimensions": [
+        548,
+        775
+      ],
+      "sha256rgb": "92e8d99030eb43e740bc6f66523793e2db4e4c8943e41c47f8d9e69c1e16b381",
+      "matchVisualReference": true,
+      "allWordBoundsInside": true
+    },
+    {
+      "mode": "print-book",
+      "page": 2,
+      "pixelDimensions": [
+        548,
+        775
+      ],
+      "sha256rgb": "fbce918839a01bc3ca16b71a7b4c9cdd69c9a1d899d776e69c8876b75d6acc44",
+      "matchVisualReference": true,
+      "allWordBoundsInside": true
+    },
+    {
+      "mode": "print-book",
+      "page": 3,
+      "pixelDimensions": [
+        548,
+        775
+      ],
+      "sha256rgb": "190e229dc61c967331269f5be584f331e1d98b06b5713566bf33f76d50ea3e78",
+      "matchVisualReference": true,
+      "allWordBoundsInside": true
+    }
+  ],
+  "identical": 6
+}

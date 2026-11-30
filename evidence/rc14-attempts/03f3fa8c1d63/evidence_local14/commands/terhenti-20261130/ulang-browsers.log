@@ -1,0 +1,6 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> paperforma@3.0.0-rc.14 test:browsers
+> node tests/e2e/cross-browser.mjs
+
+✓ Chromium HeadlessChrome/156.0.8078.108: preview worker, layout 12p pass (2584 ms), 50 bagian 86p pass (5912 ms) 

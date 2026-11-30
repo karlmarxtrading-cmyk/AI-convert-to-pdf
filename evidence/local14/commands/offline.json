@@ -1,0 +1,20 @@
+{
+  "job": "offline",
+  "version": "3.0.0-rc.14",
+  "profile": "production",
+  "candidateSha256": "7d6a041fb3e7260e7bbee39d3b2c7c3f2194ec99441f9fc8031cb90b484445c5",
+  "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+  "identityUnchanged": true,
+  "started": "2026-11-29T21:18:03.926847+00:00",
+  "finished": "2026-11-29T21:19:38.668733+00:00",
+  "seconds": 94.742,
+  "command": [
+    "npm",
+    "run",
+    "test:offline"
+  ],
+  "exitCode": 0,
+  "log": "evidence/local14/commands/offline.log",
+  "logSha256": "0ca7230516e5093966b9d6e855cf789a16156a09fe6e432fc4629efa48cba9c1",
+  "environment": "Linux \u00b7 Node v24.22.3"
+}

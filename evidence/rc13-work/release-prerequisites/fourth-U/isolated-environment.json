@@ -1,0 +1,23 @@
+{
+  "runId": "c667e9c0-8c41-438f-9e8d-dcc85541f2b9",
+  "candidateSha256": "60c73f8b68110e4270009fb5007caa4afa7c22abff34c32c8862f79b642fe8b2",
+  "distTreeSha256": "d8f75198693dbaa0afd7713f3fb0f6f1a9f091306f730bfdaec3282c275b05d3",
+  "atUtc": "2026-11-29T13:33:05.681006+00:00",
+  "scheduledWork": "Pengujian kinerja G09/G10, E2E dan pengukuran PDF massal dijeda selama pengukuran U02. Penjadwal dan CPU affinity sistem dipertahankan.",
+  "load": [
+    1.18017578125,
+    2.18212890625,
+    3.7822265625
+  ],
+  "affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ]
+}

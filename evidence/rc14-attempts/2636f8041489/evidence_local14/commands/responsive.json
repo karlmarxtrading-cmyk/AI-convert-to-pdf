@@ -1,0 +1,19 @@
+{
+  "job": "responsive",
+  "version": "3.0.0-rc.14",
+  "profile": "production",
+  "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+  "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+  "identityUnchanged": true,
+  "started": "2026-11-29T18:17:28.858800+00:00",
+  "finished": "2026-11-29T18:17:52.384159+00:00",
+  "seconds": 23.525,
+  "command": [
+    "node",
+    "evidence/local14/responsive/run.mjs"
+  ],
+  "exitCode": 0,
+  "log": "evidence/local14/commands/responsive.log",
+  "logSha256": "9b221c242781b84c633348e22572124485bf4d3c9b1fbf8bbc5788b854c4f8a6",
+  "environment": "Linux \u00b7 Node v24.22.3"
+}

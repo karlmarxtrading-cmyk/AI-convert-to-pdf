@@ -1,0 +1,286 @@
+[
+  {
+    "index": 0,
+    "dist": "dist-observe",
+    "readyMs": 13458,
+    "endMs": 15810,
+    "sourceSha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+    "articleSha256": "7155ec4e82efd707870c99aaa60e3747c6024b1acf85837d5ac2cfefc47e31c1",
+    "outlineSha256": "df03a617b7dc7f092f941f4e8865df628463b32a72f88f65ba449869c8672f01",
+    "blocks": 5902,
+    "reports": {
+      "html": "ready",
+      "print": "unchecked"
+    },
+    "issues": [],
+    "engine": "worker",
+    "timing": {
+      "t": 744.3000000007451,
+      "gaps": [
+        [
+          198,
+          858,
+          "Revision 0 · 0 words"
+        ],
+        [
+          1920,
+          252,
+          "Processing revision 1 — step 2/4: parsing & building…"
+        ],
+        [
+          2172,
+          129,
+          "Processing revision 1 — step 2/4: parsing & building…"
+        ],
+        [
+          4673,
+          116,
+          "Processing revision 1 — step 2/4: parsing & building…"
+        ],
+        [
+          6905,
+          187,
+          "Processing revision 1 — step 3/4: building the integrity model…"
+        ],
+        [
+          7202,
+          117,
+          "Processing revision 1 — step 3/4: building the integrity model…"
+        ],
+        [
+          8066,
+          108,
+          "Processing revision 1 — step 3/4: building the integrity model…"
+        ],
+        [
+          8270,
+          2038,
+          "Processing revision 1 — step 4/4: checking image references…"
+        ],
+        [
+          10308,
+          1643,
+          "Processing revision 1 — step 5/5: sanitizing & previewing…"
+        ],
+        [
+          11951,
+          1036,
+          "Processing revision 1 — step 5/5: sanitizing & previewing…"
+        ],
+        [
+          13010,
+          321,
+          "Processing revision 1 — step 5/5: sanitizing & previewing…"
+        ],
+        [
+          13518,
+          524,
+          "Revision 1 · 344571 words"
+        ],
+        [
+          14042,
+          514,
+          "Revision 1 · 344571 words"
+        ],
+        [
+          14557,
+          171,
+          "Revision 1 · 344571 words"
+        ],
+        [
+          14727,
+          145,
+          "Revision 1 · 344571 words"
+        ],
+        [
+          14872,
+          437,
+          "Revision 1 · 344571 words"
+        ]
+      ],
+      "tasks": [
+        {
+          "t": 199,
+          "ms": 312
+        },
+        {
+          "t": 1002,
+          "ms": 53
+        },
+        {
+          "t": 2078,
+          "ms": 64
+        },
+        {
+          "t": 2238,
+          "ms": 55
+        },
+        {
+          "t": 4431,
+          "ms": 51
+        },
+        {
+          "t": 4702,
+          "ms": 90
+        },
+        {
+          "t": 8277,
+          "ms": 1882
+        },
+        {
+          "t": 10318,
+          "ms": 1608
+        },
+        {
+          "t": 11958,
+          "ms": 1010
+        },
+        {
+          "t": 13010,
+          "ms": 178
+        },
+        {
+          "t": 14331,
+          "ms": 225
+        },
+        {
+          "t": 14573,
+          "ms": 143
+        },
+        {
+          "t": 14733,
+          "ms": 57
+        },
+        {
+          "t": 14806,
+          "ms": 65
+        },
+        {
+          "t": 14929,
+          "ms": 221
+        },
+        {
+          "t": 15151,
+          "ms": 155
+        }
+      ]
+    },
+    "concurrency": 3,
+    "metrics": [
+      {
+        "phase": "snapshot",
+        "ms": 41,
+        "at": 1795974810664,
+        "revision": 1
+      },
+      {
+        "phase": "analyze-worker",
+        "ms": 7634,
+        "at": 1795974818298,
+        "revision": 1
+      },
+      {
+        "phase": "engine-chars",
+        "ms": 17,
+        "at": 1795974818298,
+        "revision": 1
+      },
+      {
+        "phase": "engine-render",
+        "ms": 3868,
+        "at": 1795974818298,
+        "revision": 1
+      },
+      {
+        "phase": "engine-childStarted",
+        "ms": 3958,
+        "at": 1795974818298,
+        "revision": 1
+      },
+      {
+        "phase": "engine-childDuration",
+        "ms": 2889,
+        "at": 1795974818298,
+        "revision": 1
+      },
+      {
+        "phase": "engine-parallelAvailable",
+        "ms": 1,
+        "at": 1795974818298,
+        "revision": 1
+      },
+      {
+        "phase": "engine-parallelAnswered",
+        "ms": 1,
+        "at": 1795974818298,
+        "revision": 1
+      },
+      {
+        "phase": "engine-parallelFailure",
+        "ms": 0,
+        "at": 1795974818298,
+        "revision": 1
+      },
+      {
+        "phase": "engine-integrityModel",
+        "ms": 3111,
+        "at": 1795974818298,
+        "revision": 1
+      },
+      {
+        "phase": "engine-references",
+        "ms": 0,
+        "at": 1795974818298,
+        "revision": 1
+      },
+      {
+        "phase": "finish",
+        "ms": 1471,
+        "at": 1795974819769,
+        "revision": 1
+      },
+      {
+        "phase": "integrity",
+        "ms": 1608,
+        "at": 1795974821536,
+        "revision": 1
+      },
+      {
+        "phase": "compose",
+        "ms": 1034,
+        "at": 1795974822602,
+        "revision": 1
+      },
+      {
+        "phase": "reports",
+        "ms": 2,
+        "at": 1795974822782,
+        "revision": 1
+      },
+      {
+        "phase": "outline",
+        "ms": 14,
+        "at": 1795974822797,
+        "revision": 1
+      },
+      {
+        "phase": "checks",
+        "ms": 1,
+        "at": 1795974822797,
+        "revision": 1
+      },
+      {
+        "phase": "ui",
+        "ms": 0,
+        "at": 1795974822798,
+        "revision": 1
+      },
+      {
+        "phase": "refresh",
+        "ms": 12175,
+        "at": 1795974822798,
+        "revision": 1
+      }
+    ]
+  }
+]

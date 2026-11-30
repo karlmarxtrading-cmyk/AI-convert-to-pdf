@@ -1,0 +1,67 @@
+{
+  "runId": "30df96fd-bd8e-4612-b816-2a3ae5de08bd",
+  "candidateSha256": "f53de3a16f0444e73d991940bc1f9d9bea118c8e3a34e79b348ff1b2b51d7d88",
+  "distTreeSha256": "9d85b9964b6277df4d34c8a670a13297c7b3ece939ac4f07924af4708ea9c8c1",
+  "firstFreezeSimultaneous": {
+    "cancel-stages": {
+      "targetStages": 11,
+      "maximumEventLoopGapMs": 1446.1,
+      "maximumCancelToIdleMs": 59.1,
+      "maxFirstProgressMs": 1620
+    },
+    "large-cancel": {
+      "targetStages": 11,
+      "maximumEventLoopGapMs": 3109.7,
+      "maximumCancelToIdleMs": 442.2,
+      "maxFirstProgressMs": 1655.1
+    }
+  },
+  "firstFreezeReserved": {
+    "cancel-stages": {
+      "targetStages": 11,
+      "maximumEventLoopGapMs": 523.7,
+      "maximumCancelToIdleMs": 46.2,
+      "maxFirstProgressMs": 479.6
+    },
+    "large-cancel": {
+      "targetStages": 11,
+      "maximumEventLoopGapMs": 1127.1,
+      "maximumCancelToIdleMs": 160,
+      "maxFirstProgressMs": 1539.8
+    }
+  },
+  "secondFreezeReserved": {
+    "cancel-stages": {
+      "targetStages": 11,
+      "maximumEventLoopGapMs": 543.2,
+      "maximumCancelToIdleMs": 33.4,
+      "maxFirstProgressMs": 604.7
+    },
+    "large-cancel": {
+      "targetStages": 11,
+      "maximumEventLoopGapMs": 327.7,
+      "maximumCancelToIdleMs": 182.6,
+      "maxFirstProgressMs": 1481.3
+    }
+  },
+  "finalReserved": {
+    "cancel-stages": {
+      "targetStages": 11,
+      "maximumEventLoopGapMs": 594.7,
+      "maximumCancelToIdleMs": 41,
+      "maxFirstProgressMs": 692.7
+    },
+    "large-cancel": {
+      "targetStages": 11,
+      "maximumEventLoopGapMs": 388.1,
+      "maximumCancelToIdleMs": 158.9,
+      "maxFirstProgressMs": 1949.9
+    }
+  },
+  "limitsMs": {
+    "maximumEventLoopGapMs": 1000,
+    "maximumCancelToIdleMs": 2000,
+    "maxFirstProgressMs": 2000
+  },
+  "finalDecision": "PASS"
+}

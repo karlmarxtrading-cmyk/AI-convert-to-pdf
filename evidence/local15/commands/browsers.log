@@ -1,0 +1,9 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> paperforma@3.0.0-rc.15 test:browsers
+> node tests/e2e/cross-browser.mjs
+
+✓ Chromium HeadlessChrome/156.0.8078.108: preview worker, layout 12p pass (2689 ms), 50 bagian 86p pass (5141 ms) 
+✓ Firefox firefox/161.0: preview worker, layout 11p pass (7039 ms), 50 bagian 86p pass (6609 ms) 
+✗ webkit: TypeError: fetch failed
+{"engines":["chromium:pass","firefox:pass","webkit:fail"],"pass":false,"missing":[],"failed":["webkit"],"renderedHtmlIdenticalAcrossEngines":null,"exitCode":1}

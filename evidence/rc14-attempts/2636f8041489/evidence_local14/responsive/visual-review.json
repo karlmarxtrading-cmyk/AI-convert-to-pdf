@@ -1,0 +1,19 @@
+{
+  "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+  "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+  "engine": "HeadlessChrome/156.0.8078.108",
+  "review": [
+    {
+      "capture": "doc-390.png",
+      "viewport": "390 × 844",
+      "observed": "Tombol Ekspor dan tab Pratinjau terlihat di atas daftar isi, rumus, tabel dan judul penutup. Bilah langkah dapat digeser di dalam areanya sendiri.",
+      "sha256": "bc6ba48643ec0063732948083325a9bf83d6176e9c107305e2638afe329359d0"
+    },
+    {
+      "capture": "pages-1366.png",
+      "viewport": "1366 × 900",
+      "observed": "Editor sumber, pratinjau kertas dan panel format tampil dalam tiga kolom. Nomor halaman pada daftar isi dan tombol ekspor dapat dibaca.",
+      "sha256": "c3ab4ea57b31be0fd11b408b0ec699121e94a16c911604f115347123b5056962"
+    }
+  ]
+}

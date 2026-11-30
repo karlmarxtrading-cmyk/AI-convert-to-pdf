@@ -1,0 +1,772 @@
+{
+  "kind": "Diagnostic instrumented same-studio repetition, independent of formal release qualification",
+  "fixedFixture": "generateStress",
+  "timeUnit": "milliseconds",
+  "evidence": [
+    {
+      "variant": "boundedEditor",
+      "manifestSha256": "95f6146002ed62e8e73435a879c44b41cf8ca54f08f43319954a8afece11fbfb",
+      "cases": [
+        {
+          "sourceSha256": "2a299dcddfe4aa0c2103c25c86acefae697c96d9d7be20dfd798267049a2d210",
+          "sourceBytes": 1426411,
+          "rep": 1,
+          "sections": 295,
+          "pages": 501,
+          "previewMs": 4026,
+          "printReadyMs": 18154,
+          "layoutWallMs": 14128,
+          "pdfBytes": 4223229,
+          "pdfSha256": "99c546c22764b33657c4719f6d916a409fb77c60bffae248adde7a7fd71d0f73",
+          "verification": "pass",
+          "paginatePassesMs": 6424,
+          "contentVerifyMs": 2894,
+          "flattenMs": 133,
+          "layoutTotalMs": 12092,
+          "firstProgressMs": 104,
+          "maxProgressGapMs": 1302,
+          "longTasks": {
+            "preview": {
+              "count": 4,
+              "maxMs": 213
+            },
+            "layout": {
+              "count": 33,
+              "maxMs": 212
+            }
+          },
+          "maxEventLoopGapMs": {
+            "preview": 562,
+            "layout": 286,
+            "pdf": 187,
+            "reedit": 383,
+            "cancel": 800
+          },
+          "cancelToIdleMs": 698,
+          "cancelPreservedSource": true,
+          "reeditPreviewMs": 4410,
+          "closedProjectHeapAfterGcBytes": 23995968,
+          "SLA": {
+            "sourceAfterCancel": true,
+            "preview": true,
+            "reedit": true,
+            "print": true,
+            "firstProgress": true,
+            "progressGap": true,
+            "cancel": true,
+            "responsiveness": true,
+            "observedHeap": true
+          },
+          "rawManifest": "diagnostic.json",
+          "firstPassPhysicalBatchCount": 25,
+          "firstPassPhysicalPages": 501,
+          "rendererWorkMs": 4347.4,
+          "scheduleToCallbackMs": 639.7,
+          "engineWallMs": 5486.1,
+          "cssPrepareMs": 268.3,
+          "rendererMsPerPageBy10Batches": [
+            7.64,
+            7.96,
+            10.33
+          ],
+          "queueDelayMsPerCallbackBy10Batches": [
+            1.21,
+            1.11,
+            1.17
+          ],
+          "maxPerPageRendererMs": 34.4,
+          "maxPerPageScheduleDelayMs": 16.2,
+          "milestonePreview": [
+            {
+              "text": "Pemeriksaan revisi 1 (2952 blok) · Temuan naskah sudah diperiksa",
+              "ms": 104
+            },
+            {
+              "text": "Pemeriksaan revisi 1 (2952 blok) · Naskah sudah dikirim ke pemeriksa sumber",
+              "ms": 217
+            },
+            {
+              "text": "Pemeriksaan revisi 1 (2952 blok) · Sumber sudah diperiksa",
+              "ms": 1519
+            },
+            {
+              "text": "Pemeriksaan revisi 1 (2952 blok) · Artikel sudah disiapkan",
+              "ms": 1629
+            }
+          ],
+          "visibility": [
+            [
+              "visible",
+              "visible",
+              false
+            ]
+          ],
+          "simultaneousFrameCounts": [
+            1
+          ],
+          "handlerCounts": [
+            [
+              20,
+              32,
+              19
+            ]
+          ],
+          "startingStyles": {
+            "sheets": 2,
+            "rules": 6,
+            "unmarked": 2,
+            "unmarkedRules": 6
+          },
+          "endingStyles": {
+            "sheets": 31,
+            "rules": 764,
+            "unmarked": 27,
+            "unmarkedRules": 106
+          },
+          "priorObservedFrames": [],
+          "closedObservedFrames": [
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": true
+            },
+            {
+              "elAlive": true,
+              "observerAlive": true,
+              "connected": true,
+              "disconnected": false
+            }
+          ]
+        },
+        {
+          "sourceSha256": "2a299dcddfe4aa0c2103c25c86acefae697c96d9d7be20dfd798267049a2d210",
+          "sourceBytes": 1426411,
+          "rep": 2,
+          "sections": 295,
+          "pages": 501,
+          "previewMs": 3158,
+          "printReadyMs": 18531,
+          "layoutWallMs": 15373,
+          "pdfBytes": 4223229,
+          "pdfSha256": "730aeae922aab70f09b17722a11b582f2fb6cf05e3b1169e66898ff5111d627c",
+          "verification": "pass",
+          "paginatePassesMs": 7709,
+          "contentVerifyMs": 3212,
+          "flattenMs": 78,
+          "layoutTotalMs": 13807,
+          "firstProgressMs": 94,
+          "maxProgressGapMs": 1123,
+          "longTasks": {
+            "preview": {
+              "count": 4,
+              "maxMs": 181
+            },
+            "layout": {
+              "count": 39,
+              "maxMs": 204
+            }
+          },
+          "maxEventLoopGapMs": {
+            "preview": 341,
+            "layout": 440,
+            "pdf": 175,
+            "reedit": 745,
+            "cancel": 711
+          },
+          "cancelToIdleMs": 594,
+          "cancelPreservedSource": true,
+          "reeditPreviewMs": 4290,
+          "closedProjectHeapAfterGcBytes": 28169340,
+          "SLA": {
+            "sourceAfterCancel": true,
+            "preview": true,
+            "reedit": true,
+            "print": true,
+            "firstProgress": true,
+            "progressGap": true,
+            "cancel": true,
+            "responsiveness": true,
+            "observedHeap": true
+          },
+          "rawManifest": "diagnostic.json",
+          "firstPassPhysicalBatchCount": 25,
+          "firstPassPhysicalPages": 501,
+          "rendererWorkMs": 3955.1,
+          "scheduleToCallbackMs": 1871.3,
+          "engineWallMs": 6333.2,
+          "cssPrepareMs": 279.4,
+          "rendererMsPerPageBy10Batches": [
+            7.85,
+            7.59,
+            6.61
+          ],
+          "queueDelayMsPerCallbackBy10Batches": [
+            3.29,
+            3.42,
+            3.62
+          ],
+          "maxPerPageRendererMs": 184.8,
+          "maxPerPageScheduleDelayMs": 137.1,
+          "milestonePreview": [
+            {
+              "text": "Naskah sudah dikirim ke pemeriksa sumber",
+              "ms": 94
+            },
+            {
+              "text": "Pemeriksaan revisi 1 (2952 blok) · Naskah sudah dikirim ke pemeriksa sumber",
+              "ms": 131
+            },
+            {
+              "text": "Pemeriksaan revisi 1 (2952 blok) · Sumber sudah diperiksa",
+              "ms": 1254
+            },
+            {
+              "text": "Pemeriksaan revisi 1 (2952 blok) · Artikel sudah disiapkan",
+              "ms": 1348
+            }
+          ],
+          "visibility": [
+            [
+              "visible",
+              "visible",
+              false
+            ]
+          ],
+          "simultaneousFrameCounts": [
+            1
+          ],
+          "handlerCounts": [
+            [
+              20,
+              32,
+              19
+            ]
+          ],
+          "startingStyles": {
+            "sheets": 2,
+            "rules": 6,
+            "unmarked": 2,
+            "unmarkedRules": 6
+          },
+          "endingStyles": {
+            "sheets": 31,
+            "rules": 764,
+            "unmarked": 27,
+            "unmarkedRules": 106
+          },
+          "priorObservedFrames": [
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": true
+            },
+            {
+              "elAlive": true,
+              "observerAlive": true,
+              "connected": true,
+              "disconnected": false
+            }
+          ],
+          "closedObservedFrames": [
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": true
+            },
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": true
+            },
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": true
+            },
+            {
+              "elAlive": true,
+              "observerAlive": true,
+              "connected": true,
+              "disconnected": false
+            }
+          ]
+        },
+        {
+          "sourceSha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+          "sourceBytes": 2852736,
+          "rep": 1,
+          "sections": 590,
+          "pages": 1000,
+          "previewMs": 5961,
+          "printReadyMs": 36429,
+          "layoutWallMs": 30468,
+          "pdfBytes": 8471391,
+          "pdfSha256": "ea3c09144d3f169574112650e27447746653923503c554b5fb4709fc82941ad6",
+          "verification": "pass",
+          "paginatePassesMs": 14545,
+          "contentVerifyMs": 6934,
+          "flattenMs": 259,
+          "layoutTotalMs": 27070,
+          "firstProgressMs": 327,
+          "maxProgressGapMs": 2307,
+          "longTasks": {
+            "preview": {
+              "count": 6,
+              "maxMs": 366
+            },
+            "layout": {
+              "count": 70,
+              "maxMs": 349
+            }
+          },
+          "maxEventLoopGapMs": {
+            "preview": 606,
+            "layout": 634,
+            "pdf": 307,
+            "reedit": 1865,
+            "cancel": 4125
+          },
+          "cancelToIdleMs": 4465,
+          "cancelPreservedSource": true,
+          "reeditPreviewMs": 10719,
+          "closedProjectHeapAfterGcBytes": 17586120,
+          "SLA": {
+            "sourceAfterCancel": true,
+            "preview": true,
+            "reedit": false,
+            "print": true,
+            "firstProgress": true,
+            "progressGap": true,
+            "cancel": false,
+            "responsiveness": false,
+            "observedHeap": true
+          },
+          "rawManifest": "diagnostic.json",
+          "firstPassPhysicalBatchCount": 50,
+          "firstPassPhysicalPages": 1000,
+          "rendererWorkMs": 9769.5,
+          "scheduleToCallbackMs": 1867.4,
+          "engineWallMs": 12593.8,
+          "cssPrepareMs": 501.8,
+          "rendererMsPerPageBy10Batches": [
+            9.78,
+            8.71,
+            9.03,
+            10.8,
+            8.06
+          ],
+          "queueDelayMsPerCallbackBy10Batches": [
+            1.53,
+            1.9,
+            1.39,
+            1.51,
+            2.24
+          ],
+          "maxPerPageRendererMs": 86.9,
+          "maxPerPageScheduleDelayMs": 33.4,
+          "milestonePreview": [
+            {
+              "text": "Pemeriksaan revisi 1 (5902 blok) · Temuan naskah sudah diperiksa",
+              "ms": 327
+            },
+            {
+              "text": "Pemeriksaan revisi 1 (5902 blok) · Naskah sudah dikirim ke pemeriksa sumber",
+              "ms": 431
+            },
+            {
+              "text": "Pemeriksaan revisi 1 (5902 blok) · Sumber sudah diperiksa",
+              "ms": 2738
+            },
+            {
+              "text": "Pemeriksaan revisi 1 (5902 blok) · Artikel sudah disiapkan",
+              "ms": 2892
+            }
+          ],
+          "visibility": [
+            [
+              "visible",
+              "visible",
+              false
+            ]
+          ],
+          "simultaneousFrameCounts": [
+            1
+          ],
+          "handlerCounts": [
+            [
+              20,
+              32,
+              19
+            ]
+          ],
+          "startingStyles": {
+            "sheets": 2,
+            "rules": 6,
+            "unmarked": 2,
+            "unmarkedRules": 6
+          },
+          "endingStyles": {
+            "sheets": 56,
+            "rules": 864,
+            "unmarked": 52,
+            "unmarkedRules": 206
+          },
+          "priorObservedFrames": [],
+          "closedObservedFrames": [
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": true
+            },
+            {
+              "elAlive": true,
+              "observerAlive": true,
+              "connected": true,
+              "disconnected": false
+            }
+          ]
+        },
+        {
+          "sourceSha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+          "sourceBytes": 2852736,
+          "rep": 2,
+          "sections": 590,
+          "pages": 1000,
+          "previewMs": 12730,
+          "printReadyMs": 81089,
+          "layoutWallMs": 68359,
+          "pdfBytes": 8471391,
+          "pdfSha256": "d624e0e2158eceedd60799ce27b2a14fb3216d365404cc1359de5b495bb766f0",
+          "verification": "pass",
+          "paginatePassesMs": 32139,
+          "contentVerifyMs": 13814,
+          "flattenMs": 512,
+          "layoutTotalMs": 61830,
+          "firstProgressMs": 146,
+          "maxProgressGapMs": 4193,
+          "longTasks": {
+            "preview": {
+              "count": 13,
+              "maxMs": 622
+            },
+            "layout": {
+              "count": 213,
+              "maxMs": 710
+            }
+          },
+          "maxEventLoopGapMs": {
+            "preview": 1383,
+            "layout": 1173,
+            "pdf": 996,
+            "reedit": 1286,
+            "cancel": 1666
+          },
+          "cancelToIdleMs": 3027,
+          "cancelPreservedSource": true,
+          "reeditPreviewMs": 14196,
+          "closedProjectHeapAfterGcBytes": 13518000,
+          "SLA": {
+            "sourceAfterCancel": true,
+            "preview": false,
+            "reedit": false,
+            "print": false,
+            "firstProgress": true,
+            "progressGap": true,
+            "cancel": false,
+            "responsiveness": false,
+            "observedHeap": true
+          },
+          "rawManifest": "diagnostic.json",
+          "firstPassPhysicalBatchCount": 50,
+          "firstPassPhysicalPages": 1000,
+          "rendererWorkMs": 12613.4,
+          "scheduleToCallbackMs": 12819.8,
+          "engineWallMs": 26918.8,
+          "cssPrepareMs": 771.0,
+          "rendererMsPerPageBy10Batches": [
+            14.42,
+            9.2,
+            10.37,
+            12.79,
+            13.19
+          ],
+          "queueDelayMsPerCallbackBy10Batches": [
+            16.14,
+            6.84,
+            11.17,
+            12.2,
+            11.75
+          ],
+          "maxPerPageRendererMs": 248.8,
+          "maxPerPageScheduleDelayMs": 514.9,
+          "milestonePreview": [
+            {
+              "text": "Naskah sudah dikirim ke pemeriksa sumber",
+              "ms": 146
+            },
+            {
+              "text": "Pemeriksaan revisi 1 (5902 blok) · Naskah sudah dikirim ke pemeriksa sumber",
+              "ms": 683
+            },
+            {
+              "text": "Pemeriksaan revisi 1 (5902 blok) · Sumber sudah diperiksa",
+              "ms": 4876
+            },
+            {
+              "text": "Pemeriksaan revisi 1 (5902 blok) · Artikel sudah disiapkan",
+              "ms": 5175
+            }
+          ],
+          "visibility": [
+            [
+              "visible",
+              "visible",
+              false
+            ]
+          ],
+          "simultaneousFrameCounts": [
+            1
+          ],
+          "handlerCounts": [
+            [
+              20,
+              32,
+              19
+            ]
+          ],
+          "startingStyles": {
+            "sheets": 2,
+            "rules": 6,
+            "unmarked": 2,
+            "unmarkedRules": 6
+          },
+          "endingStyles": {
+            "sheets": 56,
+            "rules": 864,
+            "unmarked": 52,
+            "unmarkedRules": 206
+          },
+          "priorObservedFrames": [
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": true
+            },
+            {
+              "elAlive": true,
+              "observerAlive": true,
+              "connected": true,
+              "disconnected": false
+            }
+          ],
+          "closedObservedFrames": [
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": true
+            },
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": true
+            },
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": true
+            }
+          ]
+        },
+        {
+          "sourceSha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+          "sourceBytes": 2852736,
+          "rep": 3,
+          "sections": 590,
+          "pages": 1000,
+          "previewMs": 10427,
+          "printReadyMs": 78742,
+          "layoutWallMs": 68315,
+          "pdfBytes": 8471391,
+          "pdfSha256": "9b30fdd9a03871234356b298f02dc6e69f7e25b81e25ab557b057e3bbe4b6d1c",
+          "verification": "pass",
+          "paginatePassesMs": 31360,
+          "contentVerifyMs": 18172,
+          "flattenMs": 287,
+          "layoutTotalMs": 62857,
+          "firstProgressMs": 170,
+          "maxProgressGapMs": 3988,
+          "longTasks": {
+            "preview": {
+              "count": 11,
+              "maxMs": 784
+            },
+            "layout": {
+              "count": 231,
+              "maxMs": 1029
+            }
+          },
+          "maxEventLoopGapMs": {
+            "preview": 1956,
+            "layout": 1726,
+            "pdf": 769,
+            "reedit": 1827,
+            "cancel": 4416
+          },
+          "cancelToIdleMs": 7611,
+          "cancelPreservedSource": true,
+          "reeditPreviewMs": 12402,
+          "closedProjectHeapAfterGcBytes": 13695616,
+          "SLA": {
+            "sourceAfterCancel": true,
+            "preview": false,
+            "reedit": false,
+            "print": false,
+            "firstProgress": true,
+            "progressGap": true,
+            "cancel": false,
+            "responsiveness": false,
+            "observedHeap": true
+          },
+          "rawManifest": "diagnostic.json",
+          "firstPassPhysicalBatchCount": 50,
+          "firstPassPhysicalPages": 1000,
+          "rendererWorkMs": 13024.7,
+          "scheduleToCallbackMs": 13125.5,
+          "engineWallMs": 27664.4,
+          "cssPrepareMs": 740.3,
+          "rendererMsPerPageBy10Batches": [
+            11.35,
+            9.49,
+            13.06,
+            15.89,
+            12.31
+          ],
+          "queueDelayMsPerCallbackBy10Batches": [
+            9.82,
+            7.31,
+            11.01,
+            20.52,
+            11.37
+          ],
+          "maxPerPageRendererMs": 316.9,
+          "maxPerPageScheduleDelayMs": 170.7,
+          "milestonePreview": [
+            {
+              "text": "Naskah sudah dikirim ke pemeriksa sumber",
+              "ms": 170
+            },
+            {
+              "text": "Pemeriksaan revisi 1 (5902 blok) · Naskah sudah dikirim ke pemeriksa sumber",
+              "ms": 343
+            },
+            {
+              "text": "Pemeriksaan revisi 1 (5902 blok) · Sumber sudah diperiksa",
+              "ms": 4331
+            },
+            {
+              "text": "Pemeriksaan revisi 1 (5902 blok) · Artikel sudah disiapkan",
+              "ms": 4564
+            }
+          ],
+          "visibility": [
+            [
+              "visible",
+              "visible",
+              false
+            ]
+          ],
+          "simultaneousFrameCounts": [
+            1
+          ],
+          "handlerCounts": [
+            [
+              20,
+              32,
+              19
+            ]
+          ],
+          "startingStyles": {
+            "sheets": 2,
+            "rules": 6,
+            "unmarked": 2,
+            "unmarkedRules": 6
+          },
+          "endingStyles": {
+            "sheets": 56,
+            "rules": 864,
+            "unmarked": 52,
+            "unmarkedRules": 206
+          },
+          "priorObservedFrames": [
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": true
+            },
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": true
+            },
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": true
+            },
+            {
+              "elAlive": true,
+              "observerAlive": true,
+              "connected": true,
+              "disconnected": false
+            }
+          ],
+          "closedObservedFrames": [
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": true
+            },
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": true
+            },
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": true
+            },
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": true
+            },
+            {
+              "elAlive": false,
+              "observerAlive": false,
+              "connected": false,
+              "disconnected": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "kind": "Historical offline digest reconstruction, Chromium cohort 1, third candidate",
+  "cohortRunId": "0c646d7f-206e-49dc-94c8-81f6d9af04c8",
+  "candidateSha256": "03f3fa8c1d633ed9c69aaab6abe33e71ce47cb1687d5f786a7e7a470bf5cd2bd",
+  "cohort": 1,
+  "round": 5,
+  "label": "candidate",
+  "flow": "trig",
+  "warmup": false,
+  "expectedSha256": "18e95cfc86746f088967c37ad7172a09b448fd0fc367220711d6006294ec87a3",
+  "actualSha256": "e2e75dcc301b15294bc7a37efc395fe43ec5fac1908a3f5207d0348ae30d3363",
+  "canonicalBytes": 607526,
+  "completeFormulas": 230,
+  "lastMathmlComplete": true,
+  "lastVisualFullElements": 394,
+  "matchedLastVisualElements": 275,
+  "prefixEvent": 404,
+  "lastAcceptedNode": [
+    "span",
+    [
+      [
+        "class",
+        "mspace"
+      ],
+      [
+        "style",
+        "margin-right:0.2778em;"
+      ]
+    ]
+  ],
+  "capturedFailedHtml": false,
+  "capturedFailedDom": false,
+  "measuredTimesOnFailedRow": {}
+}

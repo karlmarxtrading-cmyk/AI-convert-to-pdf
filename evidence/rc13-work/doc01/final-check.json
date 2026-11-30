@@ -1,0 +1,27 @@
+{
+  "command": [
+    "node_modules/.bin/vitest",
+    "run",
+    "--config",
+    "evidence/rc13-work/doc01/review/vitest.config.mts",
+    "evidence/rc13-work/doc01/review/edge.test.ts",
+    "--reporter=verbose"
+  ],
+  "started": "2026-11-29T14:42:34.178276+00:00",
+  "finished": "2026-11-29T14:42:42.560891+00:00",
+  "seconds": 8.383,
+  "exitCode": 0,
+  "log": "evidence/rc13-work/doc01/final-check.log",
+  "manifestAtExit": {
+    "app": "paperforma",
+    "version": "3.0.0-rc.13",
+    "profile": "production",
+    "candidateSha256": "60c73f8b68110e4270009fb5007caa4afa7c22abff34c32c8862f79b642fe8b2",
+    "distTreeSha256": "d8f75198693dbaa0afd7713f3fb0f6f1a9f091306f730bfdaec3282c275b05d3",
+    "node": "v24.22.3",
+    "engines": {
+      "node": "24.22.3",
+      "npm": ">=11.6.0 <12"
+    }
+  }
+}

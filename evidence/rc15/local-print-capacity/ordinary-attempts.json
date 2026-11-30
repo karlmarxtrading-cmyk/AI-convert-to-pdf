@@ -1,0 +1,35 @@
+{
+  "runId": "d3714e2d-2ec0-4892-aa95-63ec203b0d08",
+  "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+  "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+  "attempts": [
+    {
+      "name": "ordinary-large-print-1",
+      "path": "evidence/rc15/acceptance/observations/ordinary-large-print-1.json",
+      "sha256": "431da486da1b7e6dd648a3e7005db25d73c9d025df62694e7d1dd7f75553a047",
+      "exitCode": 1,
+      "artifacts": {},
+      "log": "evidence/rc15/acceptance/observations/ordinary-large-print-1.log",
+      "logSha256": "fafdc179ff46015ea5d08a6203f26020941979f385bce74e8c5442cc7dadd9c6"
+    },
+    {
+      "name": "ordinary-large-print-2",
+      "path": "evidence/rc15/acceptance/observations/ordinary-large-print-2.json",
+      "sha256": "9e86f3f38e6e812037ec01c189b2b82a15bb090cc4257eda1cc9382ee63f5c6b",
+      "exitCode": 0,
+      "artifacts": {
+        "evidence/rc15/lifecycle/ordinary-large-print.json": "a6f7aa0fbeeaca0e16a66044c181af974bb1ec3eb3fb10fc1b6258e969ae7f06"
+      },
+      "log": "evidence/rc15/acceptance/observations/ordinary-large-print-2.log",
+      "logSha256": "c6c9edc1c38ffbf67f7efbe5eeb3b5ee77c67c3f65d62570fa927fe9954c52c7"
+    }
+  ],
+  "environmentalComparison": "The same unmodified native operation first failed in the shared functional window, then succeeded when run alone. The first failure happened inside Chromium Page.printToPDF; the six-source book batch and the standalone lifecycle tests remain separate. A single passing retry does not identify the cause of the first failure.",
+  "selectedPhysicalProof": {
+    "path": "evidence/rc15/lifecycle/ordinary-large-print.json",
+    "sha256": "a6f7aa0fbeeaca0e16a66044c181af974bb1ec3eb3fb10fc1b6258e969ae7f06",
+    "pdfSha256": "b28054f02d9283db01cde4df50b0f56f8caa8813920230f698d4f7fbf6a0eeaa",
+    "pages": 628,
+    "confirmedTokens": 217844
+  }
+}

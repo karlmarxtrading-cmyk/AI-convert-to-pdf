@@ -1,0 +1,37 @@
+{
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "sourceChars": 145136,
+  "checks": [
+    {
+      "mode": "worker",
+      "action": "cancel",
+      "status": "PASS",
+      "requests": 1,
+      "frames": 0
+    },
+    {
+      "mode": "worker",
+      "action": "stale",
+      "status": "PASS",
+      "requests": 2,
+      "frames": 0
+    },
+    {
+      "mode": "worker",
+      "action": "validate",
+      "status": "PASS",
+      "pages": 52,
+      "blocks": 351,
+      "hash": "eac808b9d7205917889486b3fdf2629d253ac9af1a341f8847e369c78b10e800"
+    },
+    {
+      "mode": "fallback",
+      "action": "validate",
+      "status": "PASS",
+      "pages": 52,
+      "blocks": 351,
+      "hash": "eac808b9d7205917889486b3fdf2629d253ac9af1a341f8847e369c78b10e800"
+    }
+  ],
+  "status": "PASS"
+}

@@ -1,0 +1,1 @@
+{"version": "3.0.0-rc.15", "documents": 15, "relativeLinks": 87, "npmScripts": ["build:pages", "build:qa", "lint", "scan:secrets", "test:e2e", "test:gate", "test:smoke", "typecheck", "verify:deployment", "verify:http", "verify:legacy", "verify:release", "verify:static"], "problems": [], "status": "PASS"}

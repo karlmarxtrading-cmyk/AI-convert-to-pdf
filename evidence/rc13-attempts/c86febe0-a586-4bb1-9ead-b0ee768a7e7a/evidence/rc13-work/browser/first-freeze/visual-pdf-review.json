@@ -1,0 +1,45 @@
+{
+  "candidateSha256": "bea3e293336978ad6f8aebe9d6de79e2de50cfed6fd33ef428c8b1e4d664c1b8",
+  "visualPages": {
+    "chrome": {
+      "small-mixed-A4": [
+        1,
+        5,
+        10
+      ],
+      "trigonometry-A4": [
+        2
+      ],
+      "einstein-A4": [
+        1
+      ],
+      "small-mixed-Letter-landscape": [
+        7
+      ],
+      "large-115": [
+        1,
+        98,
+        195
+      ]
+    },
+    "firefox": {
+      "trigonometry-A4": [
+        2
+      ],
+      "small-mixed-A4": [
+        5
+      ],
+      "large-115": [
+        195
+      ]
+    }
+  },
+  "notes": [
+    "Mixed A4 shows a TOC, large image above a 12-column table, continuation of a long code excerpt and final text and notes.",
+    "Formula sample trigonometry p2 visually displays fraction bars and degrees. Its visible equals glyph is incorrectly encoded in the Firefox ESR PDF text layer.",
+    "Einstein p1 shows a full matrix, integral, two-column table, code and final token.",
+    "The landscape sample shows table continuation; the three samples of the 195-page large document show ordered TOC, a page break in a table and the final END_SECTION_0115 marker.",
+    "Firefox ESR small A4 p5 and final large page visually preserve the sample table boundaries; Firefox ESR text search/extraction is nevertheless defective."
+  ],
+  "scope": "Twelve pages reviewed as images, from 608 produced sample PDF pages. This is distinct from all-page automated structure/text inspections and from native OS print."
+}

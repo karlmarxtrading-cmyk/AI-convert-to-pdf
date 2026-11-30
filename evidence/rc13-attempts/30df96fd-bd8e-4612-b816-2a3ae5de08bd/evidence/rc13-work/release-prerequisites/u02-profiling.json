@@ -1,0 +1,99 @@
+{
+  "before": {
+    "method": "Public paragraphs-217850 input, Chromium HeadlessShell 156.0.8078.108. Production workspace; cancel at verified-pages. CDP trace and Long Animation Frame observer on the current document and same-origin subframes. Optimization stage uses a pilot print-only bundle. Timing is diagnostic, not candidate qualification.",
+    "phases": "verified-pages",
+    "maxMainWindowTimerGapMs": 2001.5,
+    "largestLongFrames": [
+      {
+        "durationMs": 1769.8000000002794,
+        "scripting": [
+          {
+            "source": "print-C0h1qbn7.js",
+            "forcedStyleAndLayoutDurationMs": 1110.7
+          }
+        ]
+      },
+      {
+        "durationMs": 906.7999999998137,
+        "scripting": [
+          {
+            "source": "src-DAW3wOpX.js",
+            "forcedStyleAndLayoutDurationMs": 0
+          },
+          {
+            "source": "src-DAW3wOpX.js",
+            "forcedStyleAndLayoutDurationMs": 688.6
+          }
+        ]
+      },
+      {
+        "durationMs": 790.1999999997206,
+        "scripting": [
+          {
+            "source": "print-C0h1qbn7.js",
+            "forcedStyleAndLayoutDurationMs": 717.2
+          }
+        ]
+      },
+      {
+        "durationMs": 346.60000000009313,
+        "scripting": [
+          {
+            "source": "main-DZ7LCMVV.js",
+            "forcedStyleAndLayoutDurationMs": 0
+          }
+        ]
+      }
+    ]
+  },
+  "optimized": {
+    "method": "Public paragraphs-217850 input, Chromium HeadlessShell 156.0.8078.108. Production workspace; cancel at verified-pages. CDP trace and Long Animation Frame observer on the current document and same-origin subframes. Optimization stage uses a pilot print-only bundle. Timing is diagnostic, not candidate qualification.",
+    "phases": "verified-pages",
+    "maxMainWindowTimerGapMs": 251.60000000009313,
+    "largestLongFrames": [
+      {
+        "durationMs": 400.29999999981374,
+        "scripting": [
+          {
+            "source": "main-DHm8ixD4.js",
+            "forcedStyleAndLayoutDurationMs": 0
+          }
+        ]
+      },
+      {
+        "durationMs": 251.10000000009313,
+        "scripting": [
+          {
+            "source": "",
+            "forcedStyleAndLayoutDurationMs": 0
+          }
+        ]
+      },
+      {
+        "durationMs": 248,
+        "scripting": [
+          {
+            "source": "",
+            "forcedStyleAndLayoutDurationMs": 230.9
+          }
+        ]
+      },
+      {
+        "durationMs": 204.3000000002794,
+        "scripting": [
+          {
+            "source": "",
+            "forcedStyleAndLayoutDurationMs": 0
+          }
+        ]
+      }
+    ]
+  },
+  "changes": [
+    "Skip text shaping of direct, plain-text paragraphs while measuring nontext boxes in a temporary prelayout DOM.",
+    "Scope the Paged.js page-count variable to its owning element. The pages counter still uses the total for the document.",
+    "Release completed engine observers and apply page labels in bounded groups. Select pages containing headings before reading candidate orphan geometry.",
+    "Reopen the full serialized HTML, incrementally lay out groups of physical pages, remove the temporary screen CSS, and apply the same whole-document content and geometry guards."
+  ],
+  "contract": "Maximum 1,000 ms measured main-window gap and all existing U02 criteria unchanged. Normal print physical footer/content regression in tests/e2e/rc13-large-print.mjs."
+}

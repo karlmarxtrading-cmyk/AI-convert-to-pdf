@@ -1,0 +1,56 @@
+{
+  "candidateSha256": "82f3112c37af51895d143d2906f697b7e2d44a1d696af61edfcfd2813b3bf70a",
+  "distTreeSha256": "a5a1b51743ed74706d0837749be4d81b94629c36d09a5dbb32076eba3064f54f",
+  "historicalVisualReference": "60c73f8b68110e4270009fb5007caa4afa7c22abff34c32c8862f79b642fe8b2",
+  "method": "Each freshly produced PDF page is rasterized and checked for searchable text and word bounds. Prior page raster digests supply a separate visual comparison.",
+  "pages": [
+    {
+      "mode": "print",
+      "page": 1,
+      "words": 2,
+      "allWordBoundsInside": true,
+      "rgbSha256": "92e8d99030eb43e740bc6f66523793e2db4e4c8943e41c47f8d9e69c1e16b381",
+      "matchesHistoricalPageRaster": true
+    },
+    {
+      "mode": "print",
+      "page": 2,
+      "words": 8,
+      "allWordBoundsInside": true,
+      "rgbSha256": "e02626261fc266cba2652e50f6e7e795d2f3749ce6b77489f1147937a5302a27",
+      "matchesHistoricalPageRaster": true
+    },
+    {
+      "mode": "print",
+      "page": 3,
+      "words": 34,
+      "allWordBoundsInside": true,
+      "rgbSha256": "abc649647c80e8cc8250aef20e8098f7b2034e2ac15c14df7cb0a956ed2748cf",
+      "matchesHistoricalPageRaster": true
+    },
+    {
+      "mode": "print-book",
+      "page": 1,
+      "words": 2,
+      "allWordBoundsInside": true,
+      "rgbSha256": "92e8d99030eb43e740bc6f66523793e2db4e4c8943e41c47f8d9e69c1e16b381",
+      "matchesHistoricalPageRaster": true
+    },
+    {
+      "mode": "print-book",
+      "page": 2,
+      "words": 8,
+      "allWordBoundsInside": true,
+      "rgbSha256": "fbce918839a01bc3ca16b71a7b4c9cdd69c9a1d899d776e69c8876b75d6acc44",
+      "matchesHistoricalPageRaster": true
+    },
+    {
+      "mode": "print-book",
+      "page": 3,
+      "words": 34,
+      "allWordBoundsInside": true,
+      "rgbSha256": "190e229dc61c967331269f5be584f331e1d98b06b5713566bf33f76d50ea3e78",
+      "matchesHistoricalPageRaster": true
+    }
+  ]
+}

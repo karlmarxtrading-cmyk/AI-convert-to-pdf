@@ -1,0 +1,6 @@
+Get:1 https://packages.mozilla.org/apt mozilla InRelease [1357 B]
+Get:2 https://packages.mozilla.org/apt mozilla/main amd64 Packages [121 kB]
+Get:3 https://packages.mozilla.org/apt mozilla/main all Packages [5748 kB]
+Fetched 5870 kB in 8s (701 kB/s)
+Reading package lists...
+W: Unable to read /etc/apt/apt.conf.d/80-applied-apt-retries - open (13: Permission denied)

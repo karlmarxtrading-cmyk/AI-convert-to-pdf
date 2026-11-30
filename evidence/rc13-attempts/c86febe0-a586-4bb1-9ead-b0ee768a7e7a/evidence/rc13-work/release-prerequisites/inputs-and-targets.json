@@ -1,0 +1,24 @@
+{
+  "atUtc": "2026-11-29T12:12:26Z",
+  "host": "Linux 6.18.57",
+  "privateAndBaselineInputs": [
+    {
+      "role": "baseline G09",
+      "size": 7409784,
+      "sha256": "82e6d021c1b042a498440c0ce8957c035eb011f4c1b1fe8c16a450697a52be53"
+    },
+    {
+      "role": "source U01/U04/U05, bytes held outside distribution",
+      "size": 1659854,
+      "sha256": "88901d44a592ead82c757b65f57ce26e5f0003598a7a74064d6921439dbd0454"
+    }
+  ],
+  "githubRepository": "karlmarxtrading-cmyk/performa",
+  "githubDefaultBranch": "main",
+  "githubApiReadSucceeded": true,
+  "externalActionsPerformed": [],
+  "availableWindowsTarget": false,
+  "pagesDeploymentForCandidate": null,
+  "authorizedSourceTargetProductionRollbackPair": null,
+  "promotionAuthorization": null
+}

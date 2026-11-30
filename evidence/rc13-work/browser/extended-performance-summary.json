@@ -1,0 +1,442 @@
+{
+  "candidateSha256": "60c73f8b68110e4270009fb5007caa4afa7c22abff34c32c8862f79b642fe8b2",
+  "distQaTreeSha256": "637af4e545642234b50769c6d3c8542d14c364a1753516dd3743961535fb1c0c",
+  "command": "npm run test:perf",
+  "status": "FAIL",
+  "groupResults": [
+    {
+      "sections": 6,
+      "reportedPages": 12,
+      "repeats": 5,
+      "verificationCount": 5,
+      "exportCount": 5,
+      "allVerified": true,
+      "rangeMs": {
+        "previewMs": {
+          "min": 470,
+          "max": 661
+        },
+        "layoutWallMs": {
+          "min": 929,
+          "max": 1222
+        },
+        "reeditPreviewMs": {
+          "min": 466,
+          "max": 493
+        },
+        "cancelToIdleMs": {
+          "min": 17,
+          "max": 42
+        },
+        "printReadyMs": {
+          "min": 1399,
+          "max": 1883
+        }
+      },
+      "sampledTargetHeapBytes": {
+        "min": 20230612,
+        "max": 28775128
+      },
+      "closedProjectHeapDriftBytes": 700456,
+      "closedProjectHeapDriftPass": true,
+      "failuresByRep": []
+    },
+    {
+      "sections": 30,
+      "reportedPages": 52,
+      "repeats": 5,
+      "verificationCount": 5,
+      "exportCount": 5,
+      "allVerified": true,
+      "rangeMs": {
+        "previewMs": {
+          "min": 968,
+          "max": 1250
+        },
+        "layoutWallMs": {
+          "min": 3036,
+          "max": 3583
+        },
+        "reeditPreviewMs": {
+          "min": 964,
+          "max": 1079
+        },
+        "cancelToIdleMs": {
+          "min": 46,
+          "max": 187
+        },
+        "printReadyMs": {
+          "min": 4004,
+          "max": 4819
+        }
+      },
+      "sampledTargetHeapBytes": {
+        "min": 22894916,
+        "max": 35846888
+      },
+      "closedProjectHeapDriftBytes": 4070660,
+      "closedProjectHeapDriftPass": true,
+      "failuresByRep": []
+    },
+    {
+      "sections": 59,
+      "reportedPages": 101,
+      "repeats": 5,
+      "verificationCount": 5,
+      "exportCount": 5,
+      "allVerified": true,
+      "rangeMs": {
+        "previewMs": {
+          "min": 1617,
+          "max": 1908
+        },
+        "layoutWallMs": {
+          "min": 5551,
+          "max": 6196
+        },
+        "reeditPreviewMs": {
+          "min": 1713,
+          "max": 2104
+        },
+        "cancelToIdleMs": {
+          "min": 50,
+          "max": 259
+        },
+        "printReadyMs": {
+          "min": 7168,
+          "max": 7983
+        }
+      },
+      "sampledTargetHeapBytes": {
+        "min": 33027584,
+        "max": 37719292
+      },
+      "closedProjectHeapDriftBytes": 4518208,
+      "closedProjectHeapDriftPass": true,
+      "failuresByRep": []
+    },
+    {
+      "sections": 118,
+      "reportedPages": 201,
+      "repeats": 5,
+      "verificationCount": 5,
+      "exportCount": 5,
+      "allVerified": true,
+      "rangeMs": {
+        "previewMs": {
+          "min": 2364,
+          "max": 2986
+        },
+        "layoutWallMs": {
+          "min": 15616,
+          "max": 18073
+        },
+        "reeditPreviewMs": {
+          "min": 2550,
+          "max": 3381
+        },
+        "cancelToIdleMs": {
+          "min": 91,
+          "max": 497
+        },
+        "printReadyMs": {
+          "min": 18602,
+          "max": 20540
+        }
+      },
+      "sampledTargetHeapBytes": {
+        "min": 39123456,
+        "max": 70628128
+      },
+      "closedProjectHeapDriftBytes": 2593920,
+      "closedProjectHeapDriftPass": true,
+      "failuresByRep": []
+    },
+    {
+      "sections": 295,
+      "reportedPages": 500,
+      "repeats": 5,
+      "verificationCount": 5,
+      "exportCount": 5,
+      "allVerified": true,
+      "rangeMs": {
+        "previewMs": {
+          "min": 4129,
+          "max": 4535
+        },
+        "layoutWallMs": {
+          "min": 34190,
+          "max": 54949
+        },
+        "reeditPreviewMs": {
+          "min": 4431,
+          "max": 5558
+        },
+        "cancelToIdleMs": {
+          "min": 102,
+          "max": 486
+        },
+        "printReadyMs": {
+          "min": 38319,
+          "max": 59484
+        }
+      },
+      "sampledTargetHeapBytes": {
+        "min": 74984824,
+        "max": 92689804
+      },
+      "closedProjectHeapDriftBytes": 5629136,
+      "closedProjectHeapDriftPass": true,
+      "failuresByRep": [
+        {
+          "rep": 3,
+          "error": null,
+          "blocking": [],
+          "failedChecks": [
+            "firstProgress"
+          ]
+        }
+      ]
+    },
+    {
+      "sections": 590,
+      "reportedPages": 999,
+      "repeats": 5,
+      "verificationCount": 4,
+      "exportCount": 4,
+      "allVerified": false,
+      "rangeMs": {
+        "previewMs": {
+          "min": 1857,
+          "max": 9094
+        },
+        "layoutWallMs": {
+          "min": 118593,
+          "max": 178345
+        },
+        "reeditPreviewMs": {
+          "min": 7834,
+          "max": 9380
+        },
+        "cancelToIdleMs": {
+          "min": 297,
+          "max": 808
+        },
+        "printReadyMs": {
+          "min": 127009,
+          "max": 187439
+        }
+      },
+      "sampledTargetHeapBytes": {
+        "min": 106213204,
+        "max": 186516644
+      },
+      "closedProjectHeapDriftBytes": null,
+      "closedProjectHeapDriftPass": false,
+      "failuresByRep": [
+        {
+          "rep": 1,
+          "error": null,
+          "blocking": [],
+          "failedChecks": [
+            "print",
+            "progressGap",
+            "responsiveness"
+          ]
+        },
+        {
+          "rep": 2,
+          "error": "Waiting failed",
+          "blocking": [],
+          "failedChecks": [
+            "reedit",
+            "print",
+            "firstProgress",
+            "progressGap",
+            "cancel",
+            "responsiveness",
+            "observedHeap"
+          ]
+        },
+        {
+          "rep": 3,
+          "error": null,
+          "blocking": [],
+          "failedChecks": [
+            "print",
+            "progressGap",
+            "responsiveness"
+          ]
+        },
+        {
+          "rep": 4,
+          "error": null,
+          "blocking": [],
+          "failedChecks": [
+            "print",
+            "firstProgress",
+            "progressGap",
+            "responsiveness"
+          ]
+        },
+        {
+          "rep": 5,
+          "error": null,
+          "blocking": [],
+          "failedChecks": [
+            "print",
+            "firstProgress",
+            "progressGap",
+            "responsiveness"
+          ]
+        }
+      ]
+    }
+  ],
+  "observedFailureRanges": {
+    "295": {
+      "firstProgress": {
+        "measurements": [
+          {
+            "rep": 3,
+            "value": 2368
+          }
+        ],
+        "min": 2368,
+        "max": 2368
+      }
+    },
+    "590": {
+      "print": {
+        "measurements": [
+          {
+            "rep": 1,
+            "value": 127009
+          },
+          {
+            "rep": 3,
+            "value": 176854
+          },
+          {
+            "rep": 4,
+            "value": 187439
+          },
+          {
+            "rep": 5,
+            "value": 152496
+          }
+        ],
+        "min": 127009,
+        "max": 187439
+      },
+      "progressGap": {
+        "measurements": [
+          {
+            "rep": 1,
+            "value": 6529
+          },
+          {
+            "rep": 3,
+            "value": 6055
+          },
+          {
+            "rep": 4,
+            "value": 6906
+          },
+          {
+            "rep": 5,
+            "value": 5374
+          }
+        ],
+        "min": 5374,
+        "max": 6906
+      },
+      "responsiveness.preview": {
+        "measurements": [
+          {
+            "rep": 1,
+            "value": 1539
+          },
+          {
+            "rep": 5,
+            "value": 1404
+          }
+        ],
+        "min": 1404,
+        "max": 1539
+      },
+      "responsiveness.reedit": {
+        "measurements": [
+          {
+            "rep": 1,
+            "value": 1173
+          },
+          {
+            "rep": 3,
+            "value": 1063
+          },
+          {
+            "rep": 5,
+            "value": 1136
+          }
+        ],
+        "min": 1063,
+        "max": 1173
+      },
+      "responsiveness.layout": {
+        "measurements": [
+          {
+            "rep": 3,
+            "value": 1230
+          },
+          {
+            "rep": 4,
+            "value": 1031
+          }
+        ],
+        "min": 1031,
+        "max": 1230
+      },
+      "firstProgress": {
+        "measurements": [
+          {
+            "rep": 4,
+            "value": 3724
+          },
+          {
+            "rep": 5,
+            "value": 3629
+          }
+        ],
+        "min": 3629,
+        "max": 3724
+      }
+    }
+  },
+  "incompleteRuns": [
+    {
+      "sections": 590,
+      "rep": 2,
+      "error": "Waiting failed",
+      "measured": {
+        "previewMs": 8549,
+        "maximumSampledTargetHeapBytes": 106213204
+      },
+      "missing": [
+        "layoutWallMs",
+        "printReadyMs",
+        "pages",
+        "verification",
+        "pdfBytes",
+        "reeditPreviewMs",
+        "cancelToIdleMs",
+        "firstProgressMs",
+        "maxProgressGapMs",
+        "maxEventLoopGapMs",
+        "heapAfterGcBytes",
+        "closedProjectHeapAfterGcBytes"
+      ]
+    }
+  ],
+  "interpretation": "Thirty scheduled runs across six sizes. The independently recorded frozen acceptance G10 covers its own first-attempt measurements at six, thirty and 118 sections. This extended command includes larger characterization workloads and does not grant a percentile or 500/1000-page SLA."
+}

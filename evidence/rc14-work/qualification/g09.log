@@ -1,0 +1,14 @@
+Measuring g09-node-1; command log: evidence/rc14/acceptance/observations/g09-node-1.log
+g09-node-1 0 PASS 328
+Measuring g09-node-2; command log: evidence/rc14/acceptance/observations/g09-node-2.log
+g09-node-2 0 PASS 328
+Measuring g09-browser-1; command log: evidence/rc14/acceptance/observations/g09-browser-1.log
+g09-browser-1 0 PASS 300
+Measuring g09-browser-2; command log: evidence/rc14/acceptance/observations/g09-browser-2.log
+g09-browser-2 0 PASS 300
+PASS
+node-1.json PASS []
+node-2.json PASS []
+recovery-cohort-1.json PASS []
+recovery-cohort-2.json PASS []
+{"id":"G09","status":"PASS","facts":"evidence/rc14/acceptance/facts/G09.json","observations":["g09-node-1","g09-node-2","g09-browser-1","g09-browser-2"]}

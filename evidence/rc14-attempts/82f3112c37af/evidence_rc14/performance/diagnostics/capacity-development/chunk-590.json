@@ -1,0 +1,816 @@
+{
+  "layout": {
+    "status": "done",
+    "jobId": 1,
+    "hash": "5c37c3783e02185b6d1d98141b11fe59f4cd8df8b225924b65cc0b4695fc87d1",
+    "pages": 1000,
+    "verification": {
+      "status": "pass",
+      "pages": 1000,
+      "inventory": [],
+      "structure": [],
+      "lostBlocks": 0
+    }
+  },
+  "stats": {
+    "fonts": 35,
+    "images": 2,
+    "prelayout": 2135,
+    "enginePreviewCalls": 51,
+    "reusedPages": 964,
+    "flatten": 681,
+    "verify": 15029,
+    "globalPasses": 2,
+    "totalPreviewCalls": 51,
+    "finalAttemptPasses": 2,
+    "forcedBreaks": 0,
+    "phaseMs.fonts": 35,
+    "phaseMs.images": 2,
+    "phaseMs.parse-source": 98,
+    "phaseMs.fragment-text": 57,
+    "phaseMs.measure-layout": 1683,
+    "phaseMs.serialize-source": 122,
+    "phaseMs.prelayout": 2135,
+    "phaseMs.load-engine": 521,
+    "phaseMs.split-batches": 382,
+    "phaseMs.engine": 23659,
+    "phaseMs.assemble": 2399,
+    "phaseMs.page-map": 38,
+    "phaseMs.pass": 27800,
+    "phaseMs.heading-check": 9491,
+    "phaseMs.diagnostics": 5468,
+    "phaseMs.flatten": 681,
+    "phaseMs.inventory": 232,
+    "phaseMs.reopen-load": 869,
+    "phaseMs.reopen-fonts": 10573,
+    "phaseMs.inventory-reopen": 2591,
+    "phaseMs.verify-structure": 18,
+    "phaseMs.geometry": 585,
+    "phaseMs.verify-reopen": 14796,
+    "phaseMs.measure-bytes": 76,
+    "phaseMs.attempt": 58646,
+    "phaseMs.job": 61339,
+    "paginatePasses": 27800,
+    "total": 61339
+  },
+  "observed": {
+    "last": "Revision 1 · 1000 pages · 2 passes",
+    "phases": [
+      [
+        447,
+        "Preparing pages…"
+      ],
+      [
+        3269,
+        "Pages: fonts"
+      ],
+      [
+        3394,
+        "Pages: images"
+      ],
+      [
+        3412,
+        "Pages: fragment-work"
+      ],
+      [
+        6595,
+        "Pages: paginate"
+      ],
+      [
+        6595,
+        "Pages: paginate · 1"
+      ],
+      [
+        6953,
+        "Pages: paginate · 17"
+      ],
+      [
+        7326,
+        "Pages: paginate · 35"
+      ],
+      [
+        7363,
+        "Pages: batch-pages"
+      ],
+      [
+        7686,
+        "Pages: paginate · 52"
+      ],
+      [
+        7786,
+        "Pages: batch-pages"
+      ],
+      [
+        8043,
+        "Pages: paginate · 68"
+      ],
+      [
+        8190,
+        "Pages: batch-pages"
+      ],
+      [
+        8412,
+        "Pages: paginate · 87"
+      ],
+      [
+        8574,
+        "Pages: batch-pages"
+      ],
+      [
+        8775,
+        "Pages: paginate · 104"
+      ],
+      [
+        8998,
+        "Pages: batch-pages"
+      ],
+      [
+        9269,
+        "Pages: paginate · 117"
+      ],
+      [
+        9608,
+        "Pages: paginate · 127"
+      ],
+      [
+        9871,
+        "Pages: batch-pages"
+      ],
+      [
+        9959,
+        "Pages: paginate · 138"
+      ],
+      [
+        10337,
+        "Pages: batch-pages"
+      ],
+      [
+        10389,
+        "Pages: paginate · 157"
+      ],
+      [
+        10734,
+        "Pages: paginate · 176"
+      ],
+      [
+        10755,
+        "Pages: batch-pages"
+      ],
+      [
+        11090,
+        "Pages: paginate · 191"
+      ],
+      [
+        11297,
+        "Pages: batch-pages"
+      ],
+      [
+        11468,
+        "Pages: paginate · 197"
+      ],
+      [
+        11823,
+        "Pages: batch-pages"
+      ],
+      [
+        11882,
+        "Pages: paginate · 217"
+      ],
+      [
+        12233,
+        "Pages: batch-pages"
+      ],
+      [
+        12272,
+        "Pages: paginate · 237"
+      ],
+      [
+        12625,
+        "Pages: paginate · 256"
+      ],
+      [
+        12649,
+        "Pages: batch-pages"
+      ],
+      [
+        12976,
+        "Pages: paginate · 275"
+      ],
+      [
+        13015,
+        "Pages: batch-pages"
+      ],
+      [
+        13346,
+        "Pages: paginate · 295"
+      ],
+      [
+        13380,
+        "Pages: batch-pages"
+      ],
+      [
+        13713,
+        "Pages: paginate · 313"
+      ],
+      [
+        13782,
+        "Pages: batch-pages"
+      ],
+      [
+        14082,
+        "Pages: paginate · 330"
+      ],
+      [
+        14202,
+        "Pages: batch-pages"
+      ],
+      [
+        14451,
+        "Pages: paginate · 346"
+      ],
+      [
+        14662,
+        "Pages: batch-pages"
+      ],
+      [
+        14806,
+        "Pages: paginate · 361"
+      ],
+      [
+        15126,
+        "Pages: batch-pages"
+      ],
+      [
+        15170,
+        "Pages: paginate · 377"
+      ],
+      [
+        15530,
+        "Pages: batch-pages"
+      ],
+      [
+        15573,
+        "Pages: paginate · 397"
+      ],
+      [
+        15924,
+        "Pages: batch-pages"
+      ],
+      [
+        15978,
+        "Pages: paginate · 417"
+      ],
+      [
+        16349,
+        "Pages: paginate · 432"
+      ],
+      [
+        16455,
+        "Pages: batch-pages"
+      ],
+      [
+        16706,
+        "Pages: paginate · 447"
+      ],
+      [
+        16893,
+        "Pages: batch-pages"
+      ],
+      [
+        17065,
+        "Pages: paginate · 464"
+      ],
+      [
+        17303,
+        "Pages: batch-pages"
+      ],
+      [
+        17422,
+        "Pages: paginate · 481"
+      ],
+      [
+        17724,
+        "Pages: batch-pages"
+      ],
+      [
+        17794,
+        "Pages: paginate · 497"
+      ],
+      [
+        18167,
+        "Pages: paginate · 515"
+      ],
+      [
+        18209,
+        "Pages: batch-pages"
+      ],
+      [
+        18540,
+        "Pages: paginate · 531"
+      ],
+      [
+        18668,
+        "Pages: batch-pages"
+      ],
+      [
+        18913,
+        "Pages: paginate · 544"
+      ],
+      [
+        19214,
+        "Pages: batch-pages"
+      ],
+      [
+        19262,
+        "Pages: paginate · 557"
+      ],
+      [
+        19617,
+        "Pages: paginate · 575"
+      ],
+      [
+        19657,
+        "Pages: batch-pages"
+      ],
+      [
+        19985,
+        "Pages: paginate · 591"
+      ],
+      [
+        20112,
+        "Pages: batch-pages"
+      ],
+      [
+        20339,
+        "Pages: paginate · 606"
+      ],
+      [
+        20579,
+        "Pages: batch-pages"
+      ],
+      [
+        20698,
+        "Pages: paginate · 619"
+      ],
+      [
+        21063,
+        "Pages: paginate · 634"
+      ],
+      [
+        21131,
+        "Pages: batch-pages"
+      ],
+      [
+        21422,
+        "Pages: paginate · 647"
+      ],
+      [
+        21672,
+        "Pages: batch-pages"
+      ],
+      [
+        21792,
+        "Pages: paginate · 661"
+      ],
+      [
+        22094,
+        "Pages: batch-pages"
+      ],
+      [
+        22152,
+        "Pages: paginate · 678"
+      ],
+      [
+        22523,
+        "Pages: paginate · 696"
+      ],
+      [
+        22561,
+        "Pages: batch-pages"
+      ],
+      [
+        22875,
+        "Pages: paginate · 711"
+      ],
+      [
+        23005,
+        "Pages: batch-pages"
+      ],
+      [
+        23236,
+        "Pages: paginate · 727"
+      ],
+      [
+        23440,
+        "Pages: batch-pages"
+      ],
+      [
+        23592,
+        "Pages: paginate · 742"
+      ],
+      [
+        23880,
+        "Pages: batch-pages"
+      ],
+      [
+        23942,
+        "Pages: paginate · 758"
+      ],
+      [
+        24303,
+        "Pages: paginate · 774"
+      ],
+      [
+        24381,
+        "Pages: batch-pages"
+      ],
+      [
+        24693,
+        "Pages: paginate · 786"
+      ],
+      [
+        25053,
+        "Pages: paginate · 796"
+      ],
+      [
+        25080,
+        "Pages: batch-pages"
+      ],
+      [
+        25421,
+        "Pages: paginate · 809"
+      ],
+      [
+        25635,
+        "Pages: batch-pages"
+      ],
+      [
+        25825,
+        "Pages: paginate · 819"
+      ],
+      [
+        26140,
+        "Pages: batch-pages"
+      ],
+      [
+        26186,
+        "Pages: paginate · 837"
+      ],
+      [
+        26535,
+        "Pages: paginate · 855"
+      ],
+      [
+        26579,
+        "Pages: batch-pages"
+      ],
+      [
+        26902,
+        "Pages: paginate · 870"
+      ],
+      [
+        27069,
+        "Pages: batch-pages"
+      ],
+      [
+        27243,
+        "Pages: paginate · 885"
+      ],
+      [
+        27462,
+        "Pages: batch-pages"
+      ],
+      [
+        27603,
+        "Pages: paginate · 903"
+      ],
+      [
+        27911,
+        "Pages: batch-pages"
+      ],
+      [
+        27974,
+        "Pages: paginate · 918"
+      ],
+      [
+        28293,
+        "Pages: batch-pages"
+      ],
+      [
+        28329,
+        "Pages: paginate · 937"
+      ],
+      [
+        28679,
+        "Pages: batch-pages"
+      ],
+      [
+        28713,
+        "Pages: paginate · 957"
+      ],
+      [
+        29072,
+        "Pages: paginate · 976"
+      ],
+      [
+        29093,
+        "Pages: batch-pages"
+      ],
+      [
+        29432,
+        "Pages: paginate · 993"
+      ],
+      [
+        29510,
+        "Pages: batch-pages"
+      ],
+      [
+        29655,
+        "Pages: assemble"
+      ],
+      [
+        30988,
+        "Pages: paginate · 1000"
+      ],
+      [
+        30988,
+        "Pages: paginate"
+      ],
+      [
+        31247,
+        "Pages: paginate · 12"
+      ],
+      [
+        31602,
+        "Pages: paginate · 27"
+      ],
+      [
+        31913,
+        "Pages: batch-pages"
+      ],
+      [
+        32464,
+        "Pages: assemble"
+      ],
+      [
+        38342,
+        "Pages: paginate · 1000"
+      ],
+      [
+        38365,
+        "Pages: number-pages"
+      ],
+      [
+        43284,
+        "Pages: heading-check"
+      ],
+      [
+        43369,
+        "Pages: diagnostics"
+      ],
+      [
+        43417,
+        "Pages: diagnostic-pages"
+      ],
+      [
+        45339,
+        "Pages: widow-pages"
+      ],
+      [
+        47167,
+        "Pages: font-pages"
+      ],
+      [
+        48808,
+        "Pages: flatten"
+      ],
+      [
+        49492,
+        "Pages: inventory"
+      ],
+      [
+        49678,
+        "Pages: inventory-source-ready"
+      ],
+      [
+        50748,
+        "Pages: reopen-pages"
+      ],
+      [
+        61197,
+        "Pages: inventory-reopen"
+      ],
+      [
+        61226,
+        "Pages: inventory-pages"
+      ],
+      [
+        63804,
+        "Pages: geometry"
+      ],
+      [
+        64373,
+        "Pages: verified-pages"
+      ],
+      [
+        64704,
+        "Revision 1 · 1000 pages · 2 passes"
+      ]
+    ],
+    "t0": 9124.900000002235
+  },
+  "metrics": [
+    {
+      "phase": "snapshot",
+      "ms": 4,
+      "at": 1795973768594,
+      "revision": 0
+    },
+    {
+      "phase": "analyze-worker",
+      "ms": 135,
+      "at": 1795973768729,
+      "revision": 0
+    },
+    {
+      "phase": "engine-chars",
+      "ms": 0,
+      "at": 1795973768729,
+      "revision": 0
+    },
+    {
+      "phase": "engine-render",
+      "ms": 10,
+      "at": 1795973768729,
+      "revision": 0
+    },
+    {
+      "phase": "engine-integrityModel",
+      "ms": 1,
+      "at": 1795973768729,
+      "revision": 0
+    },
+    {
+      "phase": "engine-references",
+      "ms": 0,
+      "at": 1795973768729,
+      "revision": 0
+    },
+    {
+      "phase": "finish",
+      "ms": 5,
+      "at": 1795973768734,
+      "revision": 0
+    },
+    {
+      "phase": "integrity",
+      "ms": 2,
+      "at": 1795973768737,
+      "revision": 0
+    },
+    {
+      "phase": "compose",
+      "ms": 29,
+      "at": 1795973768766,
+      "revision": 0
+    },
+    {
+      "phase": "reports",
+      "ms": 1,
+      "at": 1795973768768,
+      "revision": 0
+    },
+    {
+      "phase": "outline",
+      "ms": 0,
+      "at": 1795973768768,
+      "revision": 0
+    },
+    {
+      "phase": "checks",
+      "ms": 1,
+      "at": 1795973768768,
+      "revision": 0
+    },
+    {
+      "phase": "ui",
+      "ms": 1,
+      "at": 1795973768769,
+      "revision": 0
+    },
+    {
+      "phase": "refresh",
+      "ms": 179,
+      "at": 1795973768769,
+      "revision": 0
+    },
+    {
+      "phase": "snapshot",
+      "ms": 90,
+      "at": 1795973770336,
+      "revision": 1
+    },
+    {
+      "phase": "analyze-worker",
+      "ms": 5768,
+      "at": 1795973776104,
+      "revision": 1
+    },
+    {
+      "phase": "engine-chars",
+      "ms": 21,
+      "at": 1795973776104,
+      "revision": 1
+    },
+    {
+      "phase": "engine-render",
+      "ms": 3108,
+      "at": 1795973776104,
+      "revision": 1
+    },
+    {
+      "phase": "engine-integrityModel",
+      "ms": 2426,
+      "at": 1795973776104,
+      "revision": 1
+    },
+    {
+      "phase": "engine-references",
+      "ms": 9,
+      "at": 1795973776104,
+      "revision": 1
+    },
+    {
+      "phase": "finish",
+      "ms": 377,
+      "at": 1795973776481,
+      "revision": 1
+    },
+    {
+      "phase": "integrity",
+      "ms": 256,
+      "at": 1795973776766,
+      "revision": 1
+    },
+    {
+      "phase": "compose",
+      "ms": 313,
+      "at": 1795973777080,
+      "revision": 1
+    },
+    {
+      "phase": "reports",
+      "ms": 0,
+      "at": 1795973777109,
+      "revision": 1
+    },
+    {
+      "phase": "outline",
+      "ms": 3,
+      "at": 1795973777112,
+      "revision": 1
+    },
+    {
+      "phase": "checks",
+      "ms": 1,
+      "at": 1795973777113,
+      "revision": 1
+    },
+    {
+      "phase": "ui",
+      "ms": 0,
+      "at": 1795973777113,
+      "revision": 1
+    },
+    {
+      "phase": "refresh",
+      "ms": 6867,
+      "at": 1795973777113,
+      "revision": 1
+    },
+    {
+      "phase": "print-payload",
+      "ms": 2704,
+      "at": 1795973780447,
+      "revision": 1
+    },
+    {
+      "phase": "layout",
+      "ms": 64230,
+      "at": 1795973841973,
+      "revision": 1
+    }
+  ],
+  "issues": [],
+  "verification": {
+    "status": "pass",
+    "pages": 1000,
+    "inventory": [],
+    "structure": [],
+    "lostBlocks": 0
+  },
+  "previewMs": 8401,
+  "wallMs": 64906,
+  "n": 590,
+  "errors": []
+}

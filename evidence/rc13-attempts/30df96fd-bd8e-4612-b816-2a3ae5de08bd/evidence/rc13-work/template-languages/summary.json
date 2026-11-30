@@ -1,0 +1,21 @@
+{
+  "candidateSha256": "f53de3a16f0444e73d991940bc1f9d9bea118c8e3a34e79b348ff1b2b51d7d88",
+  "distTreeSha256": "9d85b9964b6277df4d34c8a670a13297c7b3ece939ac4f07924af4708ea9c8c1",
+  "command": "node evidence/rc13-work/template-languages/run.mjs",
+  "environment": "Set PF_CHROME to a working Chromium headless executable. This run used Debian HeadlessChrome/156.0.8078.108 on Linux.",
+  "started": "2026-11-29T13:20:35.486Z",
+  "finished": "2026-11-29T13:21:07.379Z",
+  "exitCode": 0,
+  "pass": 8,
+  "fail": 0,
+  "skip": 0,
+  "offlineHttpRequests": 0,
+  "pageErrors": 0,
+  "storedOutputs": {
+    "originalMarkdown": 8,
+    "reopenedProjectBundles": 8,
+    "downloadedStandaloneHtml": 8
+  },
+  "method": "Native production studio on local HTTP. New browser storage context per case. Import .md, select template and UI/content language, edit final character by keyboard, validate live frame, save .pfproj, export standalone HTML, reopen project in a fresh context, then open the actual downloaded HTML in Chromium offline. Expected contents established from public input.",
+  "diagnostics": "Earlier harness diagnostics and their results are historical. The final run used the resolved Debian executable, individual keyboard events, a bounded iframe wait and a separate offline tab."
+}

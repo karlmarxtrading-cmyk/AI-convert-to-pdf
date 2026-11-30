@@ -1,0 +1,158 @@
+--- a/src/core/limits.ts
++++ b/src/core/limits.ts
+@@ -95,6 +95,20 @@
+   return bytes;
+ }
+ 
++/** Size of a compact UTF-8 JSON string, including quotes. Count in bounded
++ * chunks so a large quoted body never needs a second escaped copy. */
++export function jsonStringBytes(value: string): number {
++  if (!/[^\x20-\x21\x23-\x5b\x5d-\x7e]/.test(value)) return value.length + 2;
++  let bytes = 2;
++  for (let start = 0; start < value.length;) {
++    let end = Math.min(start + 32_768, value.length);
++    if (end < value.length && /[\uD800-\uDBFF]/.test(value.charAt(end - 1))) end--;
++    bytes += utf8Length(JSON.stringify(value.slice(start, end))) - 2;
++    start = end;
++  }
++  return bytes;
++}
++
+ export function utf8Encode(s: string): Uint8Array { return enc.encode(s); }
+ 
+ const numberFormat = new Intl.NumberFormat('en-US');
+--- a/src/core/projects.ts
++++ b/src/core/projects.ts
+@@ -8,7 +8,7 @@
+ import { zipSync, type Zippable } from 'fflate';
+ import { APP_VERSION, SCHEMA_VERSION, type AssetRecord, type BrandKit, type HistoryState, type InputRecord, type Limits, type Project, type Settings, type TemplateId } from './contracts';
+ import { canonicalJson, computeContentSnapshotHash, computeRawSourceHash, inputRawHash, sha256Hex, sha256HexSync } from './hash';
+-import { LIMITS, assertBudget, BudgetError, checkBudget, utf8Length, type BudgetResult } from './limits';
++import { LIMITS, assertBudget, BudgetError, checkBudget, utf8Length, jsonStringBytes, type BudgetResult } from './limits';
+ import { extractZipFiles, importZip, readCentralDirectory } from './zip';
+ import { createAssetRecord, IMAGE_BUDGET, pixelsOf } from './assets';
+ import { TEMPLATES, templateDefaultSettings } from '../render/templates';
+@@ -147,7 +147,11 @@
+   const stateChanged = p.settings.allowExternalImages || !prevState || STATE_KEYS.some((k) => k in changes && (changes as Record<string, unknown>)[k] !== (p as unknown as Record<string, unknown>)[k]);
+   history.push({ revision: next.revision, at: now, label, source: next.source, stateJson: stateChanged ? historyStateJson(next) : prevState });
+   next.history = history;
+-  const upper = history.reduce((sum, entry) => sum + jsonUpperBound(entry) + 1, 0);
++  // The current source often occurs again in history and portable metadata.
++  // Retain sizes only for this commit, including when exact admission is needed.
++  const largeStrings = new Map<string, number>();
++  const upperFor = (value: unknown) => jsonUpperBound(value, largeStrings);
++  const upper = history.reduce((sum, entry) => sum + upperFor(entry) + 1, 0);
+   let sizes: number[] | undefined;
+   let remove = 0;
+   function measure() {
+@@ -159,7 +163,7 @@
+     if (remove) next.history = history.slice(remove);
+   }
+   try {
+-    checkAdmission(next, limits);
++    checkAdmission(next, limits, upperFor);
+   } catch (error) {
+     if (!(error instanceof BudgetError) || !['zip','totalProject','zipUnpacked'].includes(error.result.kind)) throw error;
+     const deficit = error.result.actual - error.result.limit;
+@@ -337,9 +341,16 @@
+ /** Upper bound for the byte length of canonical JSON. Six bytes covers any
+  * UTF-16 unit, including a control character written as a Unicode escape.
+  * Unsupported values return Infinity so admission uses the exact serializer. */
+-function jsonUpperBound(value: unknown, seen = new Set<object>()): number {
++function jsonUpperBound(value: unknown, largeStrings: Map<string, number>, seen = new Set<object>()): number {
+   if (value === null || value === undefined) return 4;
+-  if (typeof value === 'string') return 2 + 6 * value.length;
++  if (typeof value === 'string') {
++    if (value.length < 32_768) return 2 + 6 * value.length;
++    const known = largeStrings.get(value);
++    if (known !== undefined) return known;
++    const bytes = jsonStringBytes(value);
++    largeStrings.set(value, bytes);
++    return bytes;
++  }
+   if (typeof value === 'boolean') return 5;
+   if (typeof value === 'number') return Number.isFinite(value) ? 25 : Infinity;
+   if (typeof value !== 'object' || seen.has(value)) return Infinity;
+@@ -349,18 +360,18 @@
+   let size = 2;
+   if (array) {
+     // Count holes as null and reserve one comma per item.
+-    for (const item of value) size += 1 + jsonUpperBound(item, seen);
++    for (const item of value) size += 1 + jsonUpperBound(item, largeStrings, seen);
+   } else {
+     for (const [key, item] of Object.entries(value)) {
+-      size += 4 + 6 * key.length + jsonUpperBound(item, seen);
++      size += 4 + 6 * key.length + jsonUpperBound(item, largeStrings, seen);
+     }
+   }
+   seen.delete(value);
+   return size;
+ }
+ 
+-function checkAdmission(p: Project, limits: Limits): void {
+-  const size = portableSize(p, portableFiles(p, jsonUpperBound));
++function checkAdmission(p: Project, limits: Limits, upperFor: (value: unknown) => number): void {
++  const size = portableSize(p, portableFiles(p, upperFor));
+   if (size.zip <= limits.zipBytes && size.unpacked <= limits.zipUnpackedBytes &&
+       size.total <= limits.totalProjectBytes && size.count <= limits.zipEntries) {
+     assertBudget('markdown', utf8Length(p.source), limits);
+--- a/src/render/print-budget.ts
++++ b/src/render/print-budget.ts
+@@ -1,4 +1,4 @@
+-import { assertBudget, BudgetError, checkBudget, LIMITS, utf8Length } from '../core/limits';
++import { assertBudget, BudgetError, checkBudget, LIMITS, jsonStringBytes } from '../core/limits';
+ import type { PrintPayload } from './print-types';
+ 
+ /** A proven partial sum is enough for an early refusal; the displayed count
+@@ -11,20 +11,6 @@
+   throw new BudgetError(result);
+ }
+ 
+-/** Size of a compact UTF-8 JSON string, including quotes. Count in bounded
+- * chunks so a large quoted body never needs a second escaped copy. */
+-function quotedBytes(value: string): number {
+-  if (!/[^\x20-\x21\x23-\x5b\x5d-\x7e]/.test(value)) return value.length + 2;
+-  let bytes = 2;
+-  for (let start = 0; start < value.length;) {
+-    let end = Math.min(start + 32_768, value.length);
+-    if (end < value.length && /[\uD800-\uDBFF]/.test(value.charAt(end - 1))) end--;
+-    bytes += utf8Length(JSON.stringify(value.slice(start, end))) - 2;
+-    start = end;
+-  }
+-  return bytes;
+-}
+-
+ /** The wire budget is defined by compact UTF-8 JSON of this plain DTO.
+  * The actual transport remains structured clone. A cheap, proven upper bound
+  * on each string avoids scanning typical font sheets and small documents.
+@@ -32,7 +18,7 @@
+ export function assertPrintPayload(payload: PrintPayload, pendingBase64Bytes = 0): void {
+   function check(exact: boolean): number {
+     let total = pendingBase64Bytes;
+-    const string = (s: string) => exact ? quotedBytes(s) : 2 + 6 * s.length;
++    const string = (s: string) => exact ? jsonStringBytes(s) : 2 + 6 * s.length;
+     function visit(value: unknown): void {
+       if (exact) assertPrintLowerBound(total);
+       if (typeof value === 'string') {
+--- a/tests/unit/core/storage-boundary.test.ts
++++ b/tests/unit/core/storage-boundary.test.ts
+@@ -99,11 +99,17 @@
+ },60000);
+ 
+ it('F-04/OPS-02 fast admission and exact export agree at UTF-8, JSON escape and ZIP accounting boundaries', async () => {
+-  const { LIMITS, utf8Length, assertBudget, checkBudget } = await import('../../../src/core/limits');
++  const { LIMITS, utf8Length, jsonStringBytes, assertBudget, checkBudget } = await import('../../../src/core/limits');
+   const now = '2026-11-20T00:00:00.000Z';
+-  const text = ('Catatan 🌏\\\n\u0000\u0001 "A"\r\té\n').repeat(800);
++  const text = ('Catatan 🌏\\\n\u0000\u0001 "A"\r\té\n').repeat(1800);
+   for (const s of [text, text.repeat(9), 'Q'.repeat(131071)+'🌏', '\ud800a\udc00']) {
+     expect(utf8Length(s)).toBe(new TextEncoder().encode(s).length);
++    expect(jsonStringBytes(s)).toBe(new TextEncoder().encode(JSON.stringify(s)).length);
++  }
++  const allCodeUnits = Array.from({ length: 65_536 }, (_, i) => String.fromCharCode(i)).join('');
++  const atChunkBoundary = 'x'.repeat(32_767);
++  for (const edge of [allCodeUnits, atChunkBoundary + '🌏', atChunkBoundary + '\uD800x', atChunkBoundary + '\uDC00x']) {
++    expect(jsonStringBytes(edge)).toBe(new TextEncoder().encode(JSON.stringify(edge)).length);
+   }
+   const asset = await createAssetRecord(fxBytes('assets/chart.png'),'assets/chart.png','zip');
+   if (!asset.ok) throw Error(asset.message);

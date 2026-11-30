@@ -1,0 +1,15 @@
+{
+  "status": "FAIL",
+  "runId": "3ed3d63c-76a1-4851-b07c-357408cbab04",
+  "version": "3.0.0-rc.14",
+  "candidateSha256": "03f3fa8c1d633ed9c69aaab6abe33e71ce47cb1687d5f786a7e7a470bf5cd2bd",
+  "distTreeSha256": "b56a9c0e40cc3788fb5ff24f7e9289328c409f502f70117ca483703654068df0",
+  "qaDistTreeSha256": "058c3afc373b8c75f3923b476b4072171a0e2052cd1b9130f14868d998f20954",
+  "started": "2026-11-29T19:26:27.820Z",
+  "results": [],
+  "errors": [
+    "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert(file)\n\n    at file:///workspace/scratch/a43bde8b2f56/local14/candidate/evidence/local14/responsive/large-source-editing.mjs:50:6"
+  ],
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "finished": "2026-11-29T19:26:43.899Z"
+}

@@ -1,0 +1,25 @@
+{
+  "app": "paperforma",
+  "version": "3.0.0-rc.15",
+  "profile": "production",
+  "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+  "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+  "node": "v24.22.3",
+  "engines": {
+    "node": "24.22.3",
+    "npm": ">=11.6.0 <12"
+  },
+  "job": "active-docs",
+  "started": "2026-11-30T08:54:56.619822+00:00",
+  "finished": "2026-11-30T08:54:56.897024+00:00",
+  "command": [
+    "/workspace/scratch/79c8b3d73462/audit_rc14_20261130/toolchain_locked/env/bin/python",
+    "docs/verification-tools/verify-active-docs.py"
+  ],
+  "exitCode": 0,
+  "log": "evidence/local15/commands/active-docs.log",
+  "logSha256": "622244d83754339f1bd4d0c26b87eca7f6c674dbf87a4c6e9794fb6ea50d40d9",
+  "identityUnchanged": true,
+  "environment": "Linux-6.18.57-x86_64-with-glibc2.41 · Node v24.22.3",
+  "runId": "d3714e2d-2ec0-4892-aa95-63ec203b0d08"
+}

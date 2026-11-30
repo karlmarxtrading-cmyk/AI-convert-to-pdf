@@ -1,0 +1,587 @@
+{
+  "version": "3.0.0-rc.13",
+  "runId": "30df96fd-bd8e-4612-b816-2a3ae5de08bd",
+  "workPath": ".",
+  "candidateSha256": "f53de3a16f0444e73d991940bc1f9d9bea118c8e3a34e79b348ff1b2b51d7d88",
+  "distTreeSha256": "9d85b9964b6277df4d34c8a670a13297c7b3ece939ac4f07924af4708ea9c8c1",
+  "checkedAt": "2026-11-29T13:26:22.797162+00:00",
+  "phase": "Putaran ketiga tertutup. Perbaikan routing pemeriksaan sumber untuk dokumen menengah siap diterapkan.",
+  "evidencePaths": [
+    "evidence/rc13/acceptance",
+    "evidence/rc13-work",
+    "examples/rc13"
+  ],
+  "receipts": {
+    "G01": {
+      "status": "PASS",
+      "facts": "evidence/rc13/acceptance/facts/G01.json"
+    },
+    "G02": {
+      "status": "PASS",
+      "facts": "evidence/rc13/acceptance/facts/G02.json"
+    },
+    "G03": {
+      "status": "PASS",
+      "facts": "evidence/rc13/acceptance/facts/G03.json"
+    },
+    "G04": {
+      "status": "PASS",
+      "facts": "evidence/rc13/acceptance/facts/G04.json"
+    },
+    "G05": {
+      "status": "PASS",
+      "facts": "evidence/rc13/acceptance/facts/G05.json"
+    },
+    "G06": {
+      "status": "PASS",
+      "facts": "evidence/rc13/acceptance/facts/G06.json"
+    },
+    "G07": {
+      "status": "PASS",
+      "facts": "evidence/rc13/acceptance/facts/G07.json"
+    },
+    "G08": {
+      "status": "PASS",
+      "facts": "evidence/rc13/acceptance/facts/G08.json"
+    },
+    "G09": {
+      "status": "NOT_RUN",
+      "reason": "Tunda empat cohort sampai putaran berikutnya. G10 memperlihatkan jeda penyuntingan ulang 1090 ms dan penelusuran mengonfirmasi penyebab pada pemeriksaan sumber sinkron untuk dokumen menengah."
+    },
+    "G10": {
+      "status": "FAIL",
+      "reason": "Inspect current observation capacity-1 for exit code, transcript and fresh outputs."
+    },
+    "G11": {
+      "status": "PASS",
+      "facts": "evidence/rc13/acceptance/facts/G11.json"
+    },
+    "G12": {
+      "status": "BLOCKED",
+      "reason": "Windows dan clipboard asli provider terpilih belum tersedia. Diperlukan HTML Format dan UnicodeText dari tindakan salin pengguna, oracle serta HTML hasil ekspor."
+    },
+    "G13": {
+      "status": "BLOCKED",
+      "reason": "Dialog cetak Windows belum dioperasikan untuk Save A, Cancel, Retry dan Save B. Diperlukan PDF A/B dan rekaman tindakan dari perangkat target."
+    },
+    "G14": {
+      "status": "BLOCKED",
+      "reason": "Belum ada sesi Windows dengan keyboard serta screen reader aktif untuk mencatat ucapan, fokus, recovery dan roundtrip proyek."
+    },
+    "G15": {
+      "status": "BLOCKED",
+      "reason": "Belum ada otorisasi push ke branch preview tertentu dan deployment Cloudflare Pages RC13 dalam mode preview biasa beserta URL tetap, ID, commit serta log build."
+    },
+    "G16": {
+      "status": "BLOCKED",
+      "reason": "Belum tersedia pasangan ID deployment produksi asal/tujuan yang diketahui baik, otorisasi rollback aktual dan otorisasi promotion terpisah. Perlu pemeriksaan index serta ekspor sesudah rollback."
+    },
+    "U01": {
+      "status": "PASS",
+      "facts": "evidence/rc13/u-facts/U01.json"
+    },
+    "U02": {
+      "status": "PASS",
+      "facts": "evidence/rc13/u-facts/U02.json"
+    },
+    "U03": {
+      "status": "PASS",
+      "facts": "evidence/rc13/u-facts/U03.json"
+    },
+    "U04": {
+      "status": "PASS",
+      "facts": "evidence/rc13/u-facts/U04.json"
+    },
+    "U05": {
+      "status": "PASS",
+      "facts": "evidence/rc13/u-facts/U05.json"
+    },
+    "U06": {
+      "status": "PASS",
+      "facts": "evidence/rc13/u-facts/U06.json"
+    },
+    "U07": {
+      "status": "PASS",
+      "facts": "evidence/rc13/u-facts/U07.json"
+    },
+    "U08": {
+      "status": "PASS",
+      "facts": "evidence/rc13/u-facts/U08.json"
+    }
+  },
+  "commands": [
+    {
+      "file": "evidence/rc13-work/sec01/admission.json",
+      "exitCode": 0,
+      "command": [
+        "node_modules/.bin/vitest",
+        "run",
+        "--config",
+        "evidence/rc13-work/sec01/vitest.config.mts"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/sec01/production-limit.json",
+      "exitCode": 0,
+      "command": [
+        "node_modules/.bin/vitest",
+        "run",
+        "--config",
+        "evidence/rc13-work/sec01/vitest.config.mts",
+        "evidence/rc13-work/sec01/admission.test.ts",
+        "--reporter=verbose"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/final/audit-production.json",
+      "exitCode": 0,
+      "command": [
+        "npm",
+        "audit",
+        "--omit=dev",
+        "--json"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/final/acceptance.json",
+      "exitCode": 0,
+      "command": [
+        "npm",
+        "run",
+        "test:acceptance"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/final/verify-http.json",
+      "exitCode": 0,
+      "command": [
+        "npm",
+        "run",
+        "verify:http",
+        "--",
+        "--local",
+        "dist",
+        "evidence/rc13-work/final/http-all-assets.json"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/final/typecheck.json",
+      "exitCode": 0,
+      "command": [
+        "npm",
+        "run",
+        "typecheck"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/final/sbom.json",
+      "exitCode": 0,
+      "command": [
+        "npm",
+        "run",
+        "sbom"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/final/verify-release-first.json",
+      "exitCode": 1,
+      "command": [
+        "npm",
+        "run",
+        "verify:release"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/final/lint.json",
+      "exitCode": 0,
+      "command": [
+        "npm",
+        "run",
+        "lint"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/final/audit-all.json",
+      "exitCode": 0,
+      "command": [
+        "npm",
+        "audit",
+        "--json"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/final/verify-release-third.json",
+      "exitCode": 1,
+      "command": [
+        "npm",
+        "run",
+        "verify:release"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/final/build-qa.json",
+      "exitCode": 0,
+      "command": [
+        "npm",
+        "run",
+        "build:qa"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/final/verify-release-second.json",
+      "exitCode": 1,
+      "command": [
+        "npm",
+        "run",
+        "verify:release"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/final/verify-static.json",
+      "exitCode": 0,
+      "command": [
+        "npm",
+        "run",
+        "verify:static"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/final/build-pages.json",
+      "exitCode": 0,
+      "command": [
+        "npm",
+        "run",
+        "build:pages"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/final/http-full.json",
+      "exitCode": 0,
+      "command": [
+        "npm",
+        "run",
+        "verify:http",
+        "--",
+        "--local",
+        "dist",
+        "evidence/rc13-work/final/http-all-assets.json"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/doc01/final-check.json",
+      "exitCode": 0,
+      "command": [
+        "node_modules/.bin/vitest",
+        "run",
+        "--config",
+        "evidence/rc13-work/doc01/review/vitest.config.mts",
+        "evidence/rc13-work/doc01/review/edge.test.ts",
+        "--reporter=verbose"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/template-languages/summary.json",
+      "exitCode": 0,
+      "command": "node evidence/rc13-work/template-languages/run.mjs"
+    },
+    {
+      "file": "evidence/rc13-work/logs/audit-production.json",
+      "exitCode": 0,
+      "command": [
+        "npm",
+        "audit",
+        "--omit=dev",
+        "--json"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/logs/audit-all.json",
+      "exitCode": 0,
+      "command": [
+        "npm",
+        "audit",
+        "--json"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/doc02/final-check.json",
+      "exitCode": 0,
+      "command": [
+        "node_modules/.bin/vitest",
+        "run",
+        "--config",
+        "evidence/rc13-work/doc02/vitest.config.mts",
+        "evidence/rc13-work/doc02/probe.test.ts",
+        "--reporter=verbose"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/browser/e2e.run.json",
+      "exitCode": 0,
+      "command": [
+        "npm",
+        "run",
+        "test:e2e"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/browser/template-language.run.json",
+      "exitCode": 0,
+      "command": [
+        "node",
+        "evidence/rc13-work/browser/template-language.mjs"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/browser/pdf.run.json",
+      "exitCode": 0,
+      "command": [
+        "npm",
+        "run",
+        "test:pdf"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/browser/smoke.run.json",
+      "exitCode": 0,
+      "command": [
+        "npm",
+        "run",
+        "test:smoke"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/browser/browsers.run.json",
+      "exitCode": 1,
+      "command": [
+        "npm",
+        "run",
+        "test:browsers"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/browser/initial-template-diagnostic.run.json",
+      "exitCode": 1,
+      "command": [
+        "node",
+        "evidence/rc13-work/browser/template-language.mjs"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/browser/responsive.run.json",
+      "exitCode": 0,
+      "command": [
+        "node",
+        "evidence/rc13-work/browser/responsive-preview.mjs"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/browser/G10.run.json",
+      "exitCode": 1,
+      "command": [
+        "/workspace/scratch/a43bde8b2f56/work/qualification-inputs/locked/env/bin/python",
+        "docs/verification-tools/measure-local-gates.py",
+        "capacity",
+        "--attempt",
+        "1"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/browser/second-template-diagnostic.run.json",
+      "exitCode": 1,
+      "command": [
+        "node",
+        "evidence/rc13-work/browser/template-language.mjs"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/preflight/typecheck.json",
+      "exitCode": 0,
+      "command": [
+        "npm",
+        "run",
+        "typecheck"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/preflight/lint.json",
+      "exitCode": 0,
+      "command": [
+        "npm",
+        "run",
+        "lint"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/doc01/native-final/pdf-visual-review.json",
+      "exitCode": 0,
+      "command": "node tests/e2e/rc12-clipboard-semantics.mjs evidence/rc13-work/doc01/native-final"
+    },
+    {
+      "file": "evidence/rc13-work/browser/third-freeze/e2e.run.json",
+      "exitCode": 0,
+      "command": [
+        "npm",
+        "run",
+        "test:e2e"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/browser/third-freeze/template-language.run.json",
+      "exitCode": 0,
+      "command": [
+        "node",
+        "evidence/rc13-work/browser/template-language.mjs"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/browser/third-freeze/pdf.run.json",
+      "exitCode": 0,
+      "command": [
+        "npm",
+        "run",
+        "test:pdf"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/browser/third-freeze/smoke.run.json",
+      "exitCode": 0,
+      "command": [
+        "npm",
+        "run",
+        "test:smoke"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/browser/third-freeze/browsers.run.json",
+      "exitCode": 1,
+      "command": [
+        "npm",
+        "run",
+        "test:browsers"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/browser/third-freeze/responsive.run.json",
+      "exitCode": 0,
+      "command": [
+        "node",
+        "evidence/rc13-work/browser/responsive-preview.mjs"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/browser/third-freeze/G10.run.json",
+      "exitCode": 1,
+      "command": [
+        "/workspace/scratch/a43bde8b2f56/work/qualification-inputs/locked/env/bin/python",
+        "docs/verification-tools/measure-local-gates.py",
+        "capacity",
+        "--attempt",
+        "1"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/browser/second-freeze/e2e.run.json",
+      "exitCode": 1,
+      "command": [
+        "npm",
+        "run",
+        "test:e2e"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/browser/second-freeze/template-language.run.json",
+      "exitCode": 0,
+      "command": [
+        "node",
+        "evidence/rc13-work/browser/template-language.mjs"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/browser/second-freeze/pdf.run.json",
+      "exitCode": 0,
+      "command": [
+        "npm",
+        "run",
+        "test:pdf"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/browser/second-freeze/smoke.run.json",
+      "exitCode": 0,
+      "command": [
+        "npm",
+        "run",
+        "test:smoke"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/browser/second-freeze/browsers.run.json",
+      "exitCode": 1,
+      "command": [
+        "npm",
+        "run",
+        "test:browsers"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/browser/second-freeze/G10.run.json",
+      "exitCode": 1,
+      "command": [
+        "/workspace/scratch/a43bde8b2f56/work/qualification-inputs/locked/env/bin/python",
+        "docs/verification-tools/measure-local-gates.py",
+        "capacity",
+        "--attempt",
+        "1"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/browser/first-freeze/e2e.run.json",
+      "exitCode": 0,
+      "command": [
+        "npm",
+        "run",
+        "test:e2e"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/browser/first-freeze/template-language.run.json",
+      "exitCode": 0,
+      "command": [
+        "node",
+        "evidence/rc13-work/browser/template-language.mjs"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/browser/first-freeze/pdf.run.json",
+      "exitCode": 1,
+      "command": [
+        "npm",
+        "run",
+        "test:pdf"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/browser/first-freeze/smoke.run.json",
+      "exitCode": 0,
+      "command": [
+        "npm",
+        "run",
+        "test:smoke"
+      ]
+    },
+    {
+      "file": "evidence/rc13-work/browser/first-freeze/browsers.run.json",
+      "exitCode": 1,
+      "command": [
+        "npm",
+        "run",
+        "test:browsers"
+      ]
+    }
+  ],
+  "external": [
+    "Windows + provider clipboard, native print and screen reader",
+    "Authorized ordinary Cloudflare preview + explicit production rollback target IDs and approvals; A07/A08 after complete acceptance"
+  ]
+}

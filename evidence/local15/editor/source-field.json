@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "runId": "d3714e2d-2ec0-4892-aa95-63ec203b0d08",
+  "checkpointSha256": "0e7ea61b7ffa1107ba311aff08e416bc78ea3eec9558e63c5b630d1e99deba7f",
+  "before": {
+    "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+    "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+    "distQaTreeSha256": "deddf51e06534024f58456e7b4efc07471a7bd6e04df95cc9fbd0f6facfe9dd2"
+  },
+  "after": {
+    "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+    "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+    "distQaTreeSha256": "deddf51e06534024f58456e7b4efc07471a7bd6e04df95cc9fbd0f6facfe9dd2"
+  },
+  "command": "PF_FIELD_DIST=dist-qa PF_FIELD_PORT=4529 node tests/local15/source-field.mjs",
+  "testSha256": "d67c966be82cef501f3e1092d8c028db6117162cb88cd8da20655aab882a5707",
+  "node": "v24.22.3",
+  "browser": "Chromium 156.0.8078.108",
+  "browserSha256": "cda5016f3e446906cb5d109602e63659aa8ab0e8f3fc48723cb134e0986d340e",
+  "started": "2026-11-30T07:31:26.037Z",
+  "finished": "2026-11-30T07:31:40.547Z",
+  "log": "evidence/local15/editor/source-field.log",
+  "logSha256": "23916e56526b4698253cd361b835fc2be0367d5c8a69c8e97c299f4cb9b60242",
+  "exitCode": 0,
+  "checks": {
+    "pass": true,
+    "geometry": {
+      "groups": 66,
+      "lineCount": 4201,
+      "scrollHeight": 87905,
+      "expectedHeight": 87910.96620000001,
+      "horizontal": true,
+      "visible": [
+        true,
+        true,
+        true
+      ]
+    },
+    "sourceSha256": "8cf8a0bbc60097e2d231462bf4c4eb57b8256d5a6985ccce3c4456e7d6281c70",
+    "exactCrossBlockCopyCutPaste": true,
+    "completeNativeCopy": true,
+    "compositionCrossing": true,
+    "smallFocusRetained": true,
+    "accessibilityTextbox": true
+  }
+}

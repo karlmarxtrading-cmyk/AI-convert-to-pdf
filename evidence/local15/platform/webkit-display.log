@@ -1,0 +1,66 @@
+{
+  "command": [
+    "/workspace/scratch/a43bde8b2f56/rc15/tools/webkit-debs/root/usr/bin/WebKitWebDriver",
+    "--help"
+  ],
+  "started": "2026-11-30T07:31:28.584533+00:00",
+  "exitCode": 0,
+  "aliveAtTimeout": false,
+  "output": "Usage: /workspace/scratch/a43bde8b2f56/rc15/tools/webkit-debs/root/usr/bin/WebKitWebDriver options\n  -h,          --help             Prints this help message\n  -p <port>,   --port=<port>      Port number the driver will use\n               --host=<host>      Host IP the driver will use, or either 'local' or 'all' (default: 'local')\n               --allow-hosts=<host>[,<host>...]       Additional hostnames, without port, to accept in the Host header (localhost and IP addresses are always accepted)\n               --allow-origins=<origin>[,<origin>...] Origins, as <scheme>://<host>[:<port>], to accept in the Origin header (requests with any other Origin are rejected)\n  -t <ip:port> --target=<ip:port> Target IP and port\n               --replace-on-new-session  Replace the existing session on new session request\n\nEnvironment variables:\n  WEBKIT_DEBUG=<channel>[,<channel>...]    Enable verbose logging for the given channels.\n                                           Useful channels include: SessionHost, WebDriverClassic, and WebDriverBiDi (when enabled).\n"
+}
+{
+  "command": [
+    "/workspace/scratch/a43bde8b2f56/rc15/tools/webkit-debs/root/usr/bin/weston",
+    "--version"
+  ],
+  "started": "2026-11-30T07:31:28.608022+00:00",
+  "exitCode": 0,
+  "aliveAtTimeout": false,
+  "output": "weston 14.0.2\n"
+}
+{
+  "command": [
+    "/workspace/scratch/a43bde8b2f56/rc15/tools/webkit-debs/root/usr/bin/weston",
+    "--backend=headless",
+    "--renderer=pixman",
+    "--shell=kiosk",
+    "--socket=pf-display",
+    "--no-config",
+    "--width=1366",
+    "--height=900"
+  ],
+  "started": "2026-11-30T07:31:28.612841+00:00",
+  "exitCode": 1,
+  "aliveAtTimeout": false,
+  "output": "Date: 2026-11-30 +07\n[14:31:28.637] weston 14.0.2\n               https://wayland.freedesktop.org\n               Bug reports to: https://gitlab.freedesktop.org/wayland/weston/issues/\n               Build: 14.0.2\n[14:31:28.637] Command line: /workspace/scratch/a43bde8b2f56/rc15/tools/webkit-debs/root/usr/bin/weston --backend=headless --renderer=pixman --shell=kiosk --socket=pf-display --no-config --width=1366 --height=900\n[14:31:28.637] OS: Linux, 6.18.57, #1 SMP Tue Oct 20 21:56:04 UTC 2026, x86_64\n[14:31:28.637] Flight recorder: enabled\n[14:31:28.637] Starting with no config file.\n[14:31:28.637] Output repaint window is 7 ms maximum.\n[14:31:28.639] Loading module '/workspace/scratch/a43bde8b2f56/rc15/tools/webkit-debs/root/usr/lib/x86_64-linux-gnu/libweston-14/headless-backend.so'\n[14:31:28.646] Using Pixman renderer\n[14:31:28.646] Registered plugin API 'weston_windowed_output_api_headless_v2' of size 16\n[14:31:28.646] Color manager: no-op\n                 protocol support: no\n[14:31:28.646] Output 'headless' attempts EOTF mode SDR and colorimetry mode default.\n[14:31:28.646] Output 'headless' using color profile: stock sRGB color profile\n[14:31:28.647] Output 'headless' enabled with head(s) headless\n[14:31:28.647] Compositor capabilities:\n               arbitrary surface rotation: yes\n               screen capture uses y-flip: no\n               cursor planes: no\n               arbitrary resolutions: no\n               view mask clipping: yes\n               explicit sync: no\n               color operations: no\n               presentation clock: CLOCK_MONOTONIC_RAW, id 4\n               presentation clock resolution: 0.000000001 s\n[14:31:28.647] fatal: failed to add socket: No such file or directory\n"
+}
+{
+  "command": [
+    "/workspace/scratch/a43bde8b2f56/rc15/tools/webkit-debs/root/usr/bin/Xvfb",
+    ":96",
+    "-screen",
+    "0",
+    "1366x900x24",
+    "-nolisten",
+    "tcp"
+  ],
+  "started": "2026-11-30T07:31:28.649114+00:00",
+  "exitCode": 1,
+  "aliveAtTimeout": false,
+  "output": "_XSERVTransSocketOpenCOTSServer: Unable to open socket for local\n_XSERVTransOpen: transport open failed for local/1bee8f993f58:96\n_XSERVTransMakeAllCOTSServerListeners: failed to open listener for local\n_XSERVTransSocketOpenCOTSServer: Unable to open socket for unix\n_XSERVTransOpen: transport open failed for unix/1bee8f993f58:96\n_XSERVTransMakeAllCOTSServerListeners: failed to open listener for unix\n(EE) \nFatal server error:\n(EE) Cannot establish any listening sockets - Make sure an X server isn't already running(EE) \n"
+}
+{
+  "command": [
+    "/workspace/scratch/a43bde8b2f56/rc15/tools/webkit-debs/root/usr/lib/x86_64-linux-gnu/webkit2gtk-4.1/MiniBrowser",
+    "--version"
+  ],
+  "started": "2026-11-30T07:31:28.658917+00:00",
+  "exitCode": 1,
+  "aliveAtTimeout": false,
+  "output": "\n(MiniBrowser:23): Gtk-WARNING **: 14:31:28.730: cannot open display: \n"
+}
+{
+  "created": false,
+  "errno": 1,
+  "message": "Operation not permitted"
+}

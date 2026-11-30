@@ -1,0 +1,160 @@
+{
+  "candidateSha256": "7d6a041fb3e7260e7bbee39d3b2c7c3f2194ec99441f9fc8031cb90b484445c5",
+  "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+  "runId": "b3a13466-2653-418e-b241-c6327784616d",
+  "profile": "PF-LOCAL-1.0",
+  "checks": {
+    "activeDocs": true,
+    "commands": true,
+    "linkedEvidence": true,
+    "honestScope": true,
+    "historicalSeparated": true
+  },
+  "support": [
+    {
+      "path": "evidence/local14/commands/active-docs.json",
+      "sha256": "4154fa9ef33395c4d2fcc905b837c9a08e1ff19c398179cb903d344877d18792"
+    },
+    {
+      "path": "evidence/local14/commands/active-docs.log",
+      "sha256": "9e6713c6984f5edbe55e0ed6cef4e43f9fe609bdc0c5e18f34bc53ff72127414"
+    },
+    {
+      "path": "evidence/local14/contract-before-testing.json",
+      "sha256": "d25ff623bdd74f110deaddf95bb3bafc729f47e52cf529a08c79935b7f374d00"
+    },
+    {
+      "path": "evidence/local14/baseline.json",
+      "sha256": "bb1ad3e723bad836a39633d4519b9f16adfab1662d31af2fbc715dd17c8f084c"
+    },
+    {
+      "path": "evidence/local14/changes.json",
+      "sha256": "f1cf10ff19a58536cb9a50bff73dc2b05c5749a8193770bbdb4029d532b4eca3"
+    },
+    {
+      "path": "evidence/local14/claims-scope.json",
+      "sha256": "58dfe83098566d1ffc8244893b63aa8cc22dac7d33b29afd28e55ba3e8b33dd9"
+    },
+    {
+      "path": "evidence/rc14/acceptance/receipts/G01.json",
+      "sha256": "fb85ac884c964b25fd945573b46fc450b15556fec389c9aac822f9b8772261f8"
+    },
+    {
+      "path": "evidence/rc14/acceptance/receipts/G02.json",
+      "sha256": "824af14e52157ceeb882dda19f6b210211ca99f499ef4fdd64ff5ec146063dd7"
+    },
+    {
+      "path": "evidence/rc14/acceptance/receipts/G03.json",
+      "sha256": "218c2cae592b98430760cc4ea36d3274fa42c90984e39863b15306f34b63b468"
+    },
+    {
+      "path": "evidence/rc14/acceptance/receipts/G04.json",
+      "sha256": "7f6bcbe65de9fb25c283e673ff4832905cb68984a0787d829a3b240421e736a4"
+    },
+    {
+      "path": "evidence/rc14/acceptance/receipts/G05.json",
+      "sha256": "1f45c9ba7e7327d68d8914aa2242e093b3d166bf1c96eb2ea57cb4a47eeb4b4a"
+    },
+    {
+      "path": "evidence/rc14/acceptance/receipts/G06.json",
+      "sha256": "cf60fcef144404e30eb3f8327719d8067a99bbaf9dbc8ca523959db7691c77c3"
+    },
+    {
+      "path": "evidence/rc14/acceptance/receipts/G07.json",
+      "sha256": "fa7e27110a1914d7e3f10c433a455d13fd9a3a1de3a9daf503a249b0024a4059"
+    },
+    {
+      "path": "evidence/rc14/acceptance/receipts/G08.json",
+      "sha256": "621d8f3a6b76b4bda696f86c739917406278899a9769618835facbca92f93699"
+    },
+    {
+      "path": "evidence/rc14/acceptance/receipts/G09.json",
+      "sha256": "6c2e45cd265e9b563f4f3810006d06316bc198174ea9aba65030cfc178d7b40e"
+    },
+    {
+      "path": "evidence/rc14/acceptance/receipts/G10.json",
+      "sha256": "a02e47e1ecb8c0b42c1f4f1df9501e95e414391362fdb3e3f9f8658e44c3541d"
+    },
+    {
+      "path": "evidence/rc14/acceptance/receipts/G11.json",
+      "sha256": "40aeaadefe6fbdb3123d4f166b53221582858a9fd4214e97000029969efc29c3"
+    },
+    {
+      "path": "evidence/rc14/acceptance/receipts/G12.json",
+      "sha256": "9eb580eccddc5d2c1daab44a8783672cee54731cf033dc1051c86fe2118c9d36"
+    },
+    {
+      "path": "evidence/rc14/acceptance/receipts/G13.json",
+      "sha256": "317f6bebfb1ff8c228ae2682e9c4b60ea857555b246aec06c83f15a2eff99dc5"
+    },
+    {
+      "path": "evidence/rc14/acceptance/receipts/G14.json",
+      "sha256": "230b9cb6bea8c5ba5827c28a1d9d831b91138f0d33d6945340e24173ad8a6b54"
+    },
+    {
+      "path": "evidence/rc14/acceptance/receipts/G15.json",
+      "sha256": "ce7f99054a4c3dff6a01b552d7d79a48decf0e52d4ddb951fbb2ef1368e474b0"
+    },
+    {
+      "path": "evidence/rc14/acceptance/receipts/G16.json",
+      "sha256": "40f9670e0a23b6856b0701403fdce0a94e8a332eb512c345048e0af128797aec"
+    },
+    {
+      "path": "evidence/rc14/acceptance/receipts/U01.json",
+      "sha256": "5a3fd1f8478905825c9418e61dec736884ea389b541878043065391f5137d434"
+    },
+    {
+      "path": "evidence/rc14/acceptance/receipts/U02.json",
+      "sha256": "acdf9e8c0c0c84aa19ae44f6a24a906497b0231e584d228a3ba7126979c89ca1"
+    },
+    {
+      "path": "evidence/rc14/acceptance/receipts/U03.json",
+      "sha256": "6cf627bafd0a35a013f7ce9adaad170219bb15e4b58d20f554c82c80f97006c6"
+    },
+    {
+      "path": "evidence/rc14/acceptance/receipts/U04.json",
+      "sha256": "3a63599a30cf90b4c3354f8b8142129679e8e770413ef02696c52d7196c48bf8"
+    },
+    {
+      "path": "evidence/rc14/acceptance/receipts/U05.json",
+      "sha256": "cedd6e66b5a408794a55653af165f1ae4ee36d8899885616e5a1dcdf36f0e294"
+    },
+    {
+      "path": "evidence/rc14/acceptance/receipts/U06.json",
+      "sha256": "bb8a434c4a7b597ad10c9ceb6a25819629936849b07b065180e9d2b0830d6bb6"
+    },
+    {
+      "path": "evidence/rc14/acceptance/receipts/U07.json",
+      "sha256": "3818034cc67f70a84296d7416048b24ad30a813f10cfba5ec12caf8d99079e25"
+    },
+    {
+      "path": "evidence/rc14/acceptance/receipts/U08.json",
+      "sha256": "d3c27e6fb20d7e44fdb6094038149e60997c75782807c2e55cf44690dd4815ee"
+    },
+    {
+      "path": "evidence/local14/storage/results.json",
+      "sha256": "5a8eacd7500bcf5128ea0cbcb6b00d70406ddf7822f2f6570ba0d087482ad47d"
+    },
+    {
+      "path": "evidence/local14/resources/results.json",
+      "sha256": "1d1d29140584ca7b73a0217ee5b6657ac8549d18727326f63aceb6bd6f54fbf8"
+    },
+    {
+      "path": "evidence/local14/offline/results.json",
+      "sha256": "6e550f5596e5913f1f7a4016ec7194931c62812e28a1cfa309dee6ddd18ca36e"
+    },
+    {
+      "path": "evidence/local14/offline-large/results.json",
+      "sha256": "98c0c572222cc44644447d52b6329f34d589d1ac47ffb86f0ed8d544e47d6807"
+    },
+    {
+      "path": "evidence/local14/integrity/results.json",
+      "sha256": "2e79eb8b8810e300118cc248ccab623d40dfdaa17878809821a5402a1e335494"
+    },
+    {
+      "path": "evidence/local14/interaction/results.json",
+      "sha256": "ea470f66afdaf2a20aeca839f527440f9ef4958ac4388502f29f119b4971e576"
+    }
+  ],
+  "command": "python3 evidence/local14/recount.py claims"
+}

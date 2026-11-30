@@ -1,0 +1,19 @@
+{
+  "job": "editor-native",
+  "version": "3.0.0-rc.14",
+  "profile": "production",
+  "candidateSha256": "7d6a041fb3e7260e7bbee39d3b2c7c3f2194ec99441f9fc8031cb90b484445c5",
+  "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+  "identityUnchanged": true,
+  "started": "2026-11-29T21:19:39.995020+00:00",
+  "finished": "2026-11-29T21:20:14.986050+00:00",
+  "seconds": 34.991,
+  "command": [
+    "node",
+    "evidence/local14/responsive/large-source-editing.mjs"
+  ],
+  "exitCode": 0,
+  "log": "evidence/local14/commands/editor-native.log",
+  "logSha256": "4e0ad0bf43c095d178103eff92a19bea11eba2a1bfc17fe339a0a838e203558e",
+  "environment": "Linux \u00b7 Node v24.22.3"
+}

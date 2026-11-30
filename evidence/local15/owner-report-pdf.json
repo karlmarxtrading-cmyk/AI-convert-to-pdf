@@ -1,0 +1,36 @@
+{
+  "title": "Kualifikasi PaperForma Lokal RC15",
+  "sha256": "2d684ec5d790a3bf4049726d351827c745551a84d99d79484c5774a276962d99",
+  "pages": [
+    {
+      "page": 1,
+      "words": 131,
+      "title": "Keputusan rilis"
+    },
+    {
+      "page": 2,
+      "words": 306,
+      "title": "Dua prioritas P1"
+    },
+    {
+      "page": 3,
+      "words": 220,
+      "title": "Kapasitas, cetak dan pembanding RC6"
+    },
+    {
+      "page": 4,
+      "words": 310,
+      "title": "Instalasi luring dan pemulihan"
+    },
+    {
+      "page": 5,
+      "words": 272,
+      "title": "Naskah, browser dan interaksi"
+    },
+    {
+      "page": 6,
+      "words": 217,
+      "title": "Gerbang terbuka dan kelanjutan"
+    }
+  ]
+}

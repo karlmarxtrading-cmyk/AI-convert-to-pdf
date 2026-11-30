@@ -1,0 +1,12 @@
+firefox:
+  Installed: (none)
+  Candidate: 161.0~build1
+  Version table:
+     161.0~build1 500
+        500 https://packages.mozilla.org/apt mozilla/main amd64 Packages
+     160.0.1~build1 500
+        500 https://packages.mozilla.org/apt mozilla/main amd64 Packages
+     160.0~build1 500
+        500 https://packages.mozilla.org/apt mozilla/main amd64 Packages
+     159.0.1~build1 500
+        500 https://packages.mozilla.org/apt mozilla/main amd64 Packages

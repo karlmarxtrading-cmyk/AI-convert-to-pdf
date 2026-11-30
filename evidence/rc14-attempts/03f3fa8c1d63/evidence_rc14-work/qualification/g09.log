@@ -1,0 +1,14 @@
+Measuring g09-node-1; command log: evidence/rc14/acceptance/observations/g09-node-1.log
+g09-node-1 0 PASS 328
+Measuring g09-node-2; command log: evidence/rc14/acceptance/observations/g09-node-2.log
+g09-node-2 0 PASS 328
+Measuring g09-browser-1; command log: evidence/rc14/acceptance/observations/g09-browser-1.log
+g09-browser-1 1 FAIL 306
+Measuring g09-browser-2; command log: evidence/rc14/acceptance/observations/g09-browser-2.log
+g09-browser-2 0 PASS 300
+FAIL
+node-1.json PASS []
+node-2.json PASS []
+recovery-cohort-1.json FAIL ["trig raw order/count differs","trig round 5 oracle differs","trig round -701 oracle differs","trig round 30 oracle differs","trig/previewMs candidate observations incomplete","trig/htmlExportMs candidate observations incomplete","trig/pageReadyMs candidate observations incomplete","trig/pageReadyMs exceeds a frozen threshold"]
+recovery-cohort-2.json PASS []
+{"id":"G09","status":"FAIL","reason":"The recorded cohorts did not pass every frozen check. See performance/execution.json and cohort-recount.json."}

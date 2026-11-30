@@ -1,0 +1,53 @@
+{
+  "firstFreezeRunId": "56b8ddd5-d0e2-4b0e-923c-d404ddee8b02",
+  "firstFreezeSimultaneous": {
+    "cancel-stages": {
+      "targetStages": 11,
+      "maximumEventLoopGapMs": 1446.1,
+      "maximumCancelToIdleMs": 59.1,
+      "maxFirstProgressMs": 1620
+    },
+    "large-cancel": {
+      "targetStages": 11,
+      "maximumEventLoopGapMs": 3109.7,
+      "maximumCancelToIdleMs": 442.2,
+      "maxFirstProgressMs": 1655.1
+    }
+  },
+  "firstFreezeReservedRerun": {
+    "cancel-stages": {
+      "targetStages": 11,
+      "maximumEventLoopGapMs": 523.7,
+      "maximumCancelToIdleMs": 46.2,
+      "maxFirstProgressMs": 479.6
+    },
+    "large-cancel": {
+      "targetStages": 11,
+      "maximumEventLoopGapMs": 1127.1,
+      "maximumCancelToIdleMs": 160,
+      "maxFirstProgressMs": 1539.8
+    }
+  },
+  "finalRunId": "c86febe0-a586-4bb1-9ead-b0ee768a7e7a",
+  "finalReserved": {
+    "cancel-stages": {
+      "targetStages": 11,
+      "maximumEventLoopGapMs": 543.2,
+      "maximumCancelToIdleMs": 33.4,
+      "maxFirstProgressMs": 604.7
+    },
+    "large-cancel": {
+      "targetStages": 11,
+      "maximumEventLoopGapMs": 327.7,
+      "maximumCancelToIdleMs": 182.6,
+      "maxFirstProgressMs": 1481.3
+    }
+  },
+  "limitsMs": {
+    "maximumEventLoopGapMs": 1000,
+    "maximumCancelToIdleMs": 2000,
+    "maxFirstProgressMs": 2000
+  },
+  "finalReceipt": "evidence/rc13/acceptance/receipts/U02.json",
+  "finalDecision": "PASS"
+}

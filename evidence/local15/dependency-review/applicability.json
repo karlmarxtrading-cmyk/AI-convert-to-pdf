@@ -1,0 +1,28 @@
+{
+  "dependencyPlacements": 439,
+  "lockPathsAndMetadataIdenticalExcludingRootVersion": true,
+  "rc14Root": "3.0.0-rc.14",
+  "rc15Root": "3.0.0-rc.15",
+  "audit": {
+    "vulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    },
+    "dependencies": {
+      "prod": 256,
+      "dev": 183,
+      "optional": 93,
+      "peer": 0,
+      "peerOptional": 0,
+      "total": 439
+    }
+  },
+  "auditStartedUTC": "2026-11-30T05:15:14Z",
+  "auditEvidence": "evidence/local15/dependency-review/npm-audit-all-results.json",
+  "auditInputZipSha256": "be261f67cfcb77392a8db6f43a1389051c4c26292a5c92d4e46be785f96a306c",
+  "currentLockfileSha256": "e62446a98c83f1c014d78e47489c754215a9981560d58edcb7814ba58ea7197c"
+}

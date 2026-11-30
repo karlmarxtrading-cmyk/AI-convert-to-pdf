@@ -1,0 +1,92 @@
+{
+  "scope": "Defensive verifier regression. Historical and synthetic results only. No RC15 runtime or release qualification is claimed.",
+  "producer": "node --test tests/scripts/local-capacity.test.mjs",
+  "testedSources": [
+    {
+      "path": "scripts/local-capacity.mjs",
+      "sha256": "b22a23716d0cefbf0f297bcb15fd370c9f3bb5451b89ef1609fedbe705cb9407"
+    },
+    {
+      "path": "scripts/local-native-proofs.mjs",
+      "sha256": "62ffe92fa921318cefb94527c60c53515e66e8a0ddd3e70d082b51f393e731e5"
+    },
+    {
+      "path": "scripts/verify-local-release.mjs",
+      "sha256": "bbc961c81c959e4576b6a34f56a9f7f0cbb7302353b949186198b331c25ead46"
+    },
+    {
+      "path": "tests/scripts/local-capacity.test.mjs",
+      "sha256": "26d047631c3271b554f00eccf1dd5634eec0ecdcc1791f225628915d734910c4"
+    },
+    {
+      "path": "evidence/local15/recount.py",
+      "sha256": "a89de7ab569d2d235a501316c26d5338ffb276ea475bf13bec1b5e3eb4476c30"
+    }
+  ],
+  "unit": {
+    "total": 35,
+    "passed": 35,
+    "failed": 0,
+    "log": "evidence/local15/verifier-controls/unit.log",
+    "sha256": "bb8d718b73308d781b65d8481f9708c2c51ab0b138bb43a49e093ad59ddb5ca9"
+  },
+  "before": {
+    "suppliedAuditPath": "reviews/release_evidence/local_verifier_negative_control.json",
+    "suppliedAuditSha256": "f4b5e4aede6e036493609e9126303e498e6b7bdcae85a8cb48a54714e616159e",
+    "scope": "localRelease module called with the unchanged bundled legacy result; not a fresh legacy verifier execution",
+    "originalLoc07": "FAIL",
+    "summaryOnlyEditLoc07": "PASS",
+    "releaseDecisionAfterEdit": "NO_GO",
+    "supportHashesMatched": true
+  },
+  "historical": {
+    "version": "3.0.0-rc.14",
+    "runId": "b3a13466-2653-418e-b241-c6327784616d",
+    "candidateSha256": "7d6a041fb3e7260e7bbee39d3b2c7c3f2194ec99441f9fc8031cb90b484445c5",
+    "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+    "raw": [
+      {
+        "series": "formal",
+        "path": "evidence/rc14/performance/capacity.json",
+        "sha256": "3e66c657decaf75efe31bcc0474a864f1287b26e777c6b41f7fbb5d5ada83801"
+      },
+      {
+        "series": "extended",
+        "path": "evidence/rc14/performance/capacity-extended.json",
+        "sha256": "db9f934cf620e74ddef286fa28b0b2b4e23050d67c70911d401c77a77cc4e291"
+      }
+    ],
+    "formalPassed": 15,
+    "formalScheduled": 15,
+    "extendedPassed": 27,
+    "extendedScheduled": 30,
+    "status": "FAIL",
+    "outsideLimits": [
+      {
+        "sections": 590,
+        "actualPages": 1000,
+        "repetition": 3,
+        "phase": "preview",
+        "maximumEventLoopGapMs": 1097,
+        "limitMs": 1000
+      },
+      {
+        "sections": 590,
+        "actualPages": 1000,
+        "repetition": 4,
+        "phase": "preview",
+        "maximumEventLoopGapMs": 1044,
+        "limitMs": 1000
+      },
+      {
+        "sections": 590,
+        "actualPages": 1000,
+        "repetition": 5,
+        "phase": "preview",
+        "maximumEventLoopGapMs": 1047,
+        "limitMs": 1000
+      }
+    ],
+    "historicalRetention": "Only two extended physical sample PDFs were in RC14. Its package lacked the complete newly required replay."
+  }
+}

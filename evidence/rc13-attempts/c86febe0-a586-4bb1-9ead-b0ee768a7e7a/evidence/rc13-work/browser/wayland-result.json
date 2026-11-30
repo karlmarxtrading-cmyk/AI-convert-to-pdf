@@ -1,0 +1,18 @@
+{
+  "utc": "2026-11-29T12:32:36.915440+00:00",
+  "weston": "14.0.2-1 Debian trixie",
+  "webkitgtk": "2.54.3",
+  "backend": "headless",
+  "renderer": "pixman",
+  "runtime": "/workspace/scratch/a43bde8b2f56/work/wayland-check/runtime",
+  "runtimeMode": "0o700",
+  "pathBytes": 77,
+  "nativeBrowserTest": "BLOCKED",
+  "portOpened": false,
+  "unixSocket": {
+    "step": "socket(AF_UNIX, SOCK_STREAM)",
+    "errno": 1,
+    "message": "Operation not permitted"
+  },
+  "westonLogTail": "[19:32:27.063] fatal: failed to add socket: No such file or directory"
+}

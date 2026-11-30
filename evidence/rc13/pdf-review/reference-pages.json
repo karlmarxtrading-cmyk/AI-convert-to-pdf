@@ -1,0 +1,337 @@
+{
+  "method": "Raster of each entire page at 86.4 DPI (72 \u00d7 1.2), PyMuPDF grayscale, including headers, TOC, numbers, equations and labels. Separate from physical-verification per-formula crops.",
+  "rows": [
+    {
+      "file": "examples/rc13/pdf/trigonometry-BUS-01-A4-portrait.pdf",
+      "sha256": "4e8ab3c3105fe03e5a8ee9689f2b7d56384b1fb45d714f50d05455c3985c3f7d",
+      "reference": "examples/rc7/pdf/trigonometry-BUS-A4.pdf",
+      "referenceSha256": "494f3051f259de1e4fc8dab7a6b66eeb76fb82e19131511febfac33b7d62097f",
+      "samePageCount": true,
+      "pages": [
+        {
+          "page": 1,
+          "identical": true
+        },
+        {
+          "page": 2,
+          "identical": true
+        },
+        {
+          "page": 3,
+          "identical": true
+        },
+        {
+          "page": 4,
+          "identical": true
+        },
+        {
+          "page": 5,
+          "identical": true
+        },
+        {
+          "page": 6,
+          "identical": true
+        },
+        {
+          "page": 7,
+          "identical": true
+        },
+        {
+          "page": 8,
+          "identical": true
+        },
+        {
+          "page": 9,
+          "identical": true
+        },
+        {
+          "page": 10,
+          "identical": true
+        },
+        {
+          "page": 11,
+          "identical": true
+        },
+        {
+          "page": 12,
+          "identical": true
+        },
+        {
+          "page": 13,
+          "identical": true
+        },
+        {
+          "page": 14,
+          "identical": true
+        },
+        {
+          "page": 15,
+          "identical": true
+        },
+        {
+          "page": 16,
+          "identical": true
+        }
+      ]
+    },
+    {
+      "file": "examples/rc13/pdf/trigonometry-EDU-01-A4-portrait.pdf",
+      "sha256": "98b464b28252906605e0e0b4ab341f58924aa65ef1574475678bf2d7d19ed688",
+      "reference": "examples/rc7/pdf/trigonometry-EDU-A4.pdf",
+      "referenceSha256": "566e969471591d0de7a25e73a5f0917fac596e3e4837e303fd62b599bd48fc44",
+      "samePageCount": true,
+      "pages": [
+        {
+          "page": 1,
+          "identical": true
+        },
+        {
+          "page": 2,
+          "identical": true
+        },
+        {
+          "page": 3,
+          "identical": true
+        },
+        {
+          "page": 4,
+          "identical": true
+        },
+        {
+          "page": 5,
+          "identical": true
+        },
+        {
+          "page": 6,
+          "identical": true
+        },
+        {
+          "page": 7,
+          "identical": true
+        },
+        {
+          "page": 8,
+          "identical": true
+        },
+        {
+          "page": 9,
+          "identical": true
+        },
+        {
+          "page": 10,
+          "identical": true
+        },
+        {
+          "page": 11,
+          "identical": true
+        },
+        {
+          "page": 12,
+          "identical": true
+        },
+        {
+          "page": 13,
+          "identical": true
+        },
+        {
+          "page": 14,
+          "identical": true
+        },
+        {
+          "page": 15,
+          "identical": true
+        },
+        {
+          "page": 16,
+          "identical": true
+        },
+        {
+          "page": 17,
+          "identical": true
+        },
+        {
+          "page": 18,
+          "identical": true
+        },
+        {
+          "page": 19,
+          "identical": true
+        }
+      ]
+    },
+    {
+      "file": "examples/rc13/pdf/trigonometry-EDT-01-A5-portrait.pdf",
+      "sha256": "4ba99f93135ec8413cfb1b69722698f2fb8ce6249e16b97f50a2cb4ae6a91dae",
+      "reference": "examples/rc7/pdf/trigonometry-EDT-A5.pdf",
+      "referenceSha256": "a85eb01646b45de711c55903ab988b3a57e51840a325980a7145eb432eb915e7",
+      "samePageCount": true,
+      "pages": [
+        {
+          "page": 1,
+          "identical": true
+        },
+        {
+          "page": 2,
+          "identical": true
+        },
+        {
+          "page": 3,
+          "identical": true
+        },
+        {
+          "page": 4,
+          "identical": true
+        },
+        {
+          "page": 5,
+          "identical": true
+        },
+        {
+          "page": 6,
+          "identical": true
+        },
+        {
+          "page": 7,
+          "identical": true
+        },
+        {
+          "page": 8,
+          "identical": true
+        },
+        {
+          "page": 9,
+          "identical": true
+        },
+        {
+          "page": 10,
+          "identical": true
+        },
+        {
+          "page": 11,
+          "identical": true
+        },
+        {
+          "page": 12,
+          "identical": true
+        },
+        {
+          "page": 13,
+          "identical": true
+        },
+        {
+          "page": 14,
+          "identical": true
+        },
+        {
+          "page": 15,
+          "identical": true
+        },
+        {
+          "page": 16,
+          "identical": true
+        },
+        {
+          "page": 17,
+          "identical": true
+        },
+        {
+          "page": 18,
+          "identical": true
+        },
+        {
+          "page": 19,
+          "identical": true
+        },
+        {
+          "page": 20,
+          "identical": true
+        }
+      ]
+    },
+    {
+      "file": "examples/rc13/pdf/trigonometry-CON-01-Letter-landscape.pdf",
+      "sha256": "2689fa5cd302df2c1740b642d0290c10a2b07dd633fb6e277334353791af102f",
+      "reference": "examples/rc7/pdf/trigonometry-CON-Letter-landscape.pdf",
+      "referenceSha256": "b2329cac42625d21890d96d5f8303c7729d835e66b6cb67651b550c754977891",
+      "samePageCount": true,
+      "pages": [
+        {
+          "page": 1,
+          "identical": true
+        },
+        {
+          "page": 2,
+          "identical": true
+        },
+        {
+          "page": 3,
+          "identical": true
+        },
+        {
+          "page": 4,
+          "identical": true
+        },
+        {
+          "page": 5,
+          "identical": true
+        },
+        {
+          "page": 6,
+          "identical": true
+        },
+        {
+          "page": 7,
+          "identical": true
+        },
+        {
+          "page": 8,
+          "identical": true
+        },
+        {
+          "page": 9,
+          "identical": true
+        },
+        {
+          "page": 10,
+          "identical": true
+        },
+        {
+          "page": 11,
+          "identical": true
+        },
+        {
+          "page": 12,
+          "identical": true
+        },
+        {
+          "page": 13,
+          "identical": true
+        },
+        {
+          "page": 14,
+          "identical": true
+        },
+        {
+          "page": 15,
+          "identical": true
+        },
+        {
+          "page": 16,
+          "identical": true
+        },
+        {
+          "page": 17,
+          "identical": true
+        },
+        {
+          "page": 18,
+          "identical": true
+        },
+        {
+          "page": 19,
+          "identical": true
+        }
+      ]
+    }
+  ]
+}

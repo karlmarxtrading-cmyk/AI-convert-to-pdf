@@ -1,0 +1,12 @@
+{
+  "observations": [
+    "lifecycle-default-1",
+    "lifecycle-large-1",
+    "lifecycle-timing-1"
+  ],
+  "files": {
+    "browser": "evidence/rc14/lifecycle/cancel-stages.json",
+    "control": "evidence/rc14/lifecycle/client-timing.json",
+    "large": "evidence/rc14/lifecycle/large-cancel.json"
+  }
+}

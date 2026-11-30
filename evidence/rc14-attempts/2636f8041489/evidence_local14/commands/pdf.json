@@ -1,0 +1,20 @@
+{
+  "job": "pdf",
+  "version": "3.0.0-rc.14",
+  "profile": "production",
+  "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+  "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+  "identityUnchanged": true,
+  "started": "2026-11-29T18:17:30.980945+00:00",
+  "finished": "2026-11-29T18:23:56.360508+00:00",
+  "seconds": 385.38,
+  "command": [
+    "npm",
+    "run",
+    "test:pdf"
+  ],
+  "exitCode": 0,
+  "log": "evidence/local14/commands/pdf.log",
+  "logSha256": "d706144082886ef88e7f59cc698dcc9c0dd368f039725507e13cac137207ddbd",
+  "environment": "Linux \u00b7 Node v24.22.3"
+}

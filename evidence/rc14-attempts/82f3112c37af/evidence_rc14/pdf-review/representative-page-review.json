@@ -1,0 +1,84 @@
+{
+  "runId": "24344e55-035d-4551-ab0d-cf349242bda8",
+  "identity": {
+    "candidateSha256": "82f3112c37af51895d143d2906f697b7e2d44a1d696af61edfcfd2813b3bf70a",
+    "distTreeSha256": "a5a1b51743ed74706d0837749be4d81b94629c36d09a5dbb32076eba3064f54f",
+    "version": "3.0.0-rc.14",
+    "browserDriverSha256": "ab5f5a9ea1d8bfb40da6267aaf7bd9d6ef00343f14e544822b0c2fa38a20fa01",
+    "browserProcedureSha256": "8bab7df86397ea5287c8a589603aa51da1c196f78ce1c1cce4a4db30f5161c7f",
+    "fixtureSha256": "c9752e18e0543e3cc18380bf6c08e1b3707974bd2b3649a5c22913cf5230370f",
+    "trigSourceSha256": "1f4b9345ef5a092c40e66290821f110cee2656a093a889c0f51800bdd54bb16f",
+    "attachedHarnessSha256": "08082400e3cabc11aed2c40debf0ce91d0d7b2a276c57b67400aa5e3502fcfbf",
+    "benchmarkHarnessSha256": "9148d2171ab0b47ecd5fa01971a61b2210da1e9de26f8dd92fe4d68561fb70a1",
+    "oracleSha256": "5fc50ac50f7514df26b99583cf709521e8df67917c6ef1dc7f52336e11783c4d",
+    "harnessSha256": "beae776d796bbdd9e1ec973f5940e5ddbb301b91a5e84185ab32dea001007d0a",
+    "settingsSha256": "abbe39f8b456fc9d2b8f95e16f08062e38864bae6e507ac20b1ba78be01b737e",
+    "referenceHtmlSha256": "a82ecec4f37617d9730b1aeaf427c446c1e0f1acaa3ea9ffa37372f0126108ff",
+    "lockfileSha256": "a480086af4d3d2b9947baf7e48a8bf2d70d68d6ed5770116d94e60f77975afaf"
+  },
+  "historicalRunId": "c667e9c0-8c41-438f-9e8d-dcc85541f2b9",
+  "at": "2026-11-29T18:03:06.341483+00:00",
+  "samples": [
+    {
+      "pdf": "examples/rc14/pdf/mixed-supported-BUS-01-A5-portrait.pdf",
+      "page": 14,
+      "pages": 21,
+      "pdfSha256": "4eca34de52fbcfe1a48ffd3e2de148b67b50d0437c4c0dc3a1098bc458cea2bd",
+      "historicalPdfSha256": "71202c1a20282a6af36f6ad444879ebdaf77d82487d04a3937ab3ce5172e656c",
+      "pixelsEqual": true,
+      "differenceBox": null,
+      "rasterSize": [
+        504,
+        714
+      ],
+      "sha256RgbAt1_2x": "f23970c13acf5953e5d1463c83d25fb1ac7f07c5f053bd0c968871b9163af162",
+      "observed": "Halaman 14 menampilkan judul blok kode, deklarasi Python dan baris_001 sampai baris_014. Komentar berpindah baris di dalam kotak."
+    },
+    {
+      "pdf": "examples/rc14/pdf/mixed-supported-BUS-01-A5-portrait.pdf",
+      "page": 15,
+      "pages": 21,
+      "pdfSha256": "4eca34de52fbcfe1a48ffd3e2de148b67b50d0437c4c0dc3a1098bc458cea2bd",
+      "historicalPdfSha256": "71202c1a20282a6af36f6ad444879ebdaf77d82487d04a3937ab3ce5172e656c",
+      "pixelsEqual": true,
+      "differenceBox": null,
+      "rasterSize": [
+        504,
+        714
+      ],
+      "sha256RgbAt1_2x": "e9374d0ac439f23ca62213ff33c2483b2344939b933f151074c1f8a345ddab97",
+      "observed": "Halaman 15 memulai blok lanjutan tepat pada baris_015 dan mempertahankan urutan sampai baris_030 dengan margin yang jelas."
+    },
+    {
+      "pdf": "examples/rc14/pdf/trigonometry-BUS-01-Letter-landscape.pdf",
+      "page": 4,
+      "pages": 21,
+      "pdfSha256": "853f81d65a8613c9ad4f6b66abbbe2571fdaf6ba1464d9e275873f513e99715b",
+      "historicalPdfSha256": "e597d8119a9f008a92d7107307193dc7375873a8588d369e58f4420fe1f6e6a0",
+      "pixelsEqual": true,
+      "differenceBox": null,
+      "rasterSize": [
+        951,
+        735
+      ],
+      "sha256RgbAt1_2x": "67797a7989d6dc8820e4c1191b727072f54af7717e07a5c31fe50b752ccc69fc",
+      "observed": "Tabel sudut terbaca sampai baris 360°, diikuti konversi derajat/radian dan tiga identitas Pythagoras."
+    },
+    {
+      "pdf": "examples/rc14/pdf/conversation-BUS-01-Letter-portrait.pdf",
+      "page": 2,
+      "pages": 2,
+      "pdfSha256": "63c373cf619dd935260ac06e40e84d70b1697e1d154e5ca3f056ae27200ffdb3",
+      "historicalPdfSha256": "7f98ac6de2898e0eb59ddb15eab138f9360d8f4e9e48c6bcd5903fa31c6af650",
+      "pixelsEqual": true,
+      "differenceBox": null,
+      "rasterSize": [
+        735,
+        951
+      ],
+      "sha256RgbAt1_2x": "7e41033ec6d4fa647cd3ed8ba1917cea8979efe39b4c7dce9dc4fd9732b50433",
+      "observed": "Dialog guru dan murid mempertahankan tanda minus, tabel, indentasi dan baris kosong dalam kode serta kalimat penutup."
+    }
+  ],
+  "scope": "Empat halaman PDF publik kandidat ini dirender dan diperiksa langsung, lalu piksel RGB pada skala 1,2 dibandingkan dengan halaman sumber RC13."
+}

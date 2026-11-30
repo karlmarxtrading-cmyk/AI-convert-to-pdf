@@ -1,0 +1,37 @@
+{"argv": ["npm", "run", "test:perf"], "started": "2026-11-29T14:51:01.034217+00:00", "identity": {"candidateSha256": "60c73f8b68110e4270009fb5007caa4afa7c22abff34c32c8862f79b642fe8b2", "distTreeSha256": "d8f75198693dbaa0afd7713f3fb0f6f1a9f091306f730bfdaec3282c275b05d3"}}
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> paperforma@3.0.0-rc.13 test:perf
+> node tests/e2e/perf-matrix.mjs
+
+sections=6 rep=1: pages=12 preview=661 layout=1222 verify=127 pdf=420 sampledHeapBytes=20912980 pass 
+sections=6 rep=2: pages=12 preview=639 layout=984 verify=76 pdf=296 sampledHeapBytes=23640480 pass 
+sections=6 rep=3: pages=12 preview=481 layout=1069 verify=158 pdf=316 sampledHeapBytes=28775128 pass 
+sections=6 rep=4: pages=12 preview=470 layout=929 verify=86 pdf=360 sampledHeapBytes=22764564 pass 
+sections=6 rep=5: pages=12 preview=480 layout=1138 verify=77 pdf=247 sampledHeapBytes=20230612 pass 
+sections=30 rep=1: pages=52 preview=1250 layout=3569 verify=236 pdf=1566 sampledHeapBytes=23159600 pass 
+sections=30 rep=2: pages=52 preview=1072 layout=3561 verify=312 pdf=1688 sampledHeapBytes=22894916 pass 
+sections=30 rep=3: pages=52 preview=1062 layout=3583 verify=500 pdf=1887 sampledHeapBytes=29041296 pass 
+sections=30 rep=4: pages=52 preview=968 layout=3036 verify=345 pdf=1506 sampledHeapBytes=35846888 pass 
+sections=30 rep=5: pages=52 preview=984 layout=3046 verify=351 pdf=1629 sampledHeapBytes=31849112 pass 
+sections=59 rep=1: pages=101 preview=1879 layout=5553 verify=414 pdf=3241 sampledHeapBytes=33027584 pass 
+sections=59 rep=2: pages=101 preview=1617 layout=5551 verify=496 pdf=3040 sampledHeapBytes=37507488 pass 
+sections=59 rep=3: pages=101 preview=1712 layout=5575 verify=487 pdf=3145 sampledHeapBytes=36070192 pass 
+sections=59 rep=4: pages=101 preview=1908 layout=6074 verify=594 pdf=3042 sampledHeapBytes=35567312 pass 
+sections=59 rep=5: pages=101 preview=1787 layout=6196 verify=714 pdf=3127 sampledHeapBytes=37719292 pass 
+sections=118 rep=1: pages=201 preview=2986 layout=15616 verify=1597 pdf=6714 sampledHeapBytes=41700216 pass 
+sections=118 rep=2: pages=201 preview=2467 layout=18073 verify=1483 pdf=6429 sampledHeapBytes=42482752 pass 
+sections=118 rep=3: pages=201 preview=2713 layout=17598 verify=1633 pdf=6231 sampledHeapBytes=70628128 pass 
+sections=118 rep=4: pages=201 preview=2408 layout=17126 verify=1412 pdf=7453 sampledHeapBytes=44274512 pass 
+sections=118 rep=5: pages=201 preview=2364 layout=16557 verify=1297 pdf=6990 sampledHeapBytes=39123456 pass 
+sections=295 rep=1: pages=500 preview=4129 layout=34190 verify=3256 pdf=16391 sampledHeapBytes=77852812 pass 
+sections=295 rep=2: pages=500 preview=4312 layout=46342 verify=4713 pdf=16000 sampledHeapBytes=85756156 pass 
+sections=295 rep=3: pages=500 preview=4410 layout=49901 verify=4252 pdf=16813 sampledHeapBytes=86019580 pass 
+sections=295 rep=4: pages=500 preview=4535 layout=54949 verify=5629 pdf=18710 sampledHeapBytes=92689804 pass 
+sections=295 rep=5: pages=500 preview=4504 layout=47278 verify=4067 pdf=17714 sampledHeapBytes=74984824 pass 
+sections=590 rep=1: pages=999 preview=8416 layout=118593 verify=11995 pdf=35228 sampledHeapBytes=174054128 pass 
+sections=590 rep=2: pages=undefined preview=8549 layout=undefined verify=undefined pdf=undefined sampledHeapBytes=106213204  Waiting failed
+sections=590 rep=3: pages=999 preview=1857 layout=174997 verify=13527 pdf=34773 sampledHeapBytes=170360632 pass 
+sections=590 rep=4: pages=999 preview=9094 layout=178345 verify=11745 pdf=34938 sampledHeapBytes=177591072 pass 
+sections=590 rep=5: pages=999 preview=8198 layout=144298 verify=9939 pdf=33959 sampledHeapBytes=186516644 pass 
+[{"sections":6,"pages":12,"reps":5,"verified":true,"closedProjectHeapDriftBytes":700456,"failingSLA":[]},{"sections":30,"pages":52,"reps":5,"verified":true,"closedProjectHeapDriftBytes":4070660,"failingSLA":[]},{"sections":59,"pages":101,"reps":5,"verified":true,"closedProjectHeapDriftBytes":4518208,"failingSLA":[]},{"sections":118,"pages":201,"reps":5,"verified":true,"closedProjectHeapDriftBytes":2593920,"failingSLA":[]},{"sections":295,"pages":500,"reps":5,"verified":true,"closedProjectHeapDriftBytes":5629136,"failingSLA":["firstProgress"]},{"sections":590,"pages":999,"reps":5,"verified":false,"closedProjectHeapDriftBytes":null,"failingSLA":["print","progressGap","responsiveness","reedit","print","firstProgress","progressGap","cancel","responsiveness","observedHeap","print","progressGap","responsiveness","print","firstProgress","progressGap","responsiveness","print","firstProgress","progressGap","responsiveness"]}]

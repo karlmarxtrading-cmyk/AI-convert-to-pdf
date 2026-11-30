@@ -1,0 +1,19 @@
+{
+  "observations": [
+    "input-2"
+  ],
+  "checks": {
+    "archivePaths": {
+      "evidence": "evidence/rc13/input/identity.json",
+      "pass": true
+    },
+    "archiveChecksums": {
+      "evidence": "evidence/rc13/input/identity.json",
+      "pass": true
+    },
+    "inputIdentity": {
+      "evidence": "evidence/rc13/input/identity.json",
+      "pass": true
+    }
+  }
+}

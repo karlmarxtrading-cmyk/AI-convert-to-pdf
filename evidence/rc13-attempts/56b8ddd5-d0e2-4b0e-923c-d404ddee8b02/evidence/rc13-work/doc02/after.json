@@ -1,0 +1,92 @@
+[
+  {
+    "name": "plain",
+    "html": "<p>Before</p><pre><code>x</code></pre><p>After</p>",
+    "expected": "x",
+    "markdown": "Before\n\n```\nx\n```\n\nAfter\n",
+    "conversionIssues": [],
+    "actual": {
+      "ast": "x",
+      "preview": "x",
+      "standalone": "x",
+      "print": "x",
+      "book": "x"
+    },
+    "exportStatus": "pass"
+  },
+  {
+    "name": "one-trailing",
+    "html": "<p>Before</p><pre><code>x\n</code></pre><p>After</p>",
+    "expected": "x\n",
+    "markdown": "Before\n\n```\nx\n\n```\n\nAfter\n",
+    "conversionIssues": [],
+    "actual": {
+      "ast": "x\n",
+      "preview": "x\n",
+      "standalone": "x\n",
+      "print": "x\n",
+      "book": "x\n"
+    },
+    "exportStatus": "pass"
+  },
+  {
+    "name": "two-trailing",
+    "html": "<p>Before</p><pre><code>x\n\n</code></pre><p>After</p>",
+    "expected": "x\n\n",
+    "markdown": "Before\n\n```\nx\n\n\n```\n\nAfter\n",
+    "conversionIssues": [],
+    "actual": {
+      "ast": "x\n\n",
+      "preview": "x\n\n",
+      "standalone": "x\n\n",
+      "print": "x\n\n",
+      "book": "x\n\n"
+    },
+    "exportStatus": "pass"
+  },
+  {
+    "name": "one-leading",
+    "html": "<p>Before</p><pre><code>\nx</code></pre><p>After</p>",
+    "expected": "\nx",
+    "markdown": "Before\n\n```\n\nx\n```\n\nAfter\n",
+    "conversionIssues": [],
+    "actual": {
+      "ast": "\nx",
+      "preview": "\nx",
+      "standalone": "\nx",
+      "print": "\nx",
+      "book": "\nx"
+    },
+    "exportStatus": "pass"
+  },
+  {
+    "name": "two-leading",
+    "html": "<p>Before</p><pre><code>\n\nx</code></pre><p>After</p>",
+    "expected": "\n\nx",
+    "markdown": "Before\n\n```\n\n\nx\n```\n\nAfter\n",
+    "conversionIssues": [],
+    "actual": {
+      "ast": "\n\nx",
+      "preview": "\n\nx",
+      "standalone": "\n\nx",
+      "print": "\n\nx",
+      "book": "\n\nx"
+    },
+    "exportStatus": "pass"
+  },
+  {
+    "name": "inside",
+    "html": "<p>Before</p><pre><code>x\n\n  y</code></pre><p>After</p>",
+    "expected": "x\n\n  y",
+    "markdown": "Before\n\n```\nx\n\n  y\n```\n\nAfter\n",
+    "conversionIssues": [],
+    "actual": {
+      "ast": "x\n\n  y",
+      "preview": "x\n\n  y",
+      "standalone": "x\n\n  y",
+      "print": "x\n\n  y",
+      "book": "x\n\n  y"
+    },
+    "exportStatus": "pass"
+  }
+]

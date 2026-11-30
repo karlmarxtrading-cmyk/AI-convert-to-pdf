@@ -1,0 +1,19 @@
+{
+  "job": "local-integrity",
+  "version": "3.0.0-rc.14",
+  "profile": "production",
+  "candidateSha256": "03f3fa8c1d633ed9c69aaab6abe33e71ce47cb1687d5f786a7e7a470bf5cd2bd",
+  "distTreeSha256": "b56a9c0e40cc3788fb5ff24f7e9289328c409f502f70117ca483703654068df0",
+  "identityUnchanged": true,
+  "started": "2026-11-29T19:25:39.328517+00:00",
+  "finished": "2026-11-29T19:26:33.142234+00:00",
+  "seconds": 53.814,
+  "command": [
+    "bash",
+    "evidence/local14/integrity/probes/run.sh"
+  ],
+  "exitCode": 0,
+  "log": "evidence/local14/commands/local-integrity.log",
+  "logSha256": "4e53efb82d7abe4e0643218acad162247e3c434ff44f77f9b04c9267864ab4d8",
+  "environment": "Linux \u00b7 Node v24.22.3"
+}

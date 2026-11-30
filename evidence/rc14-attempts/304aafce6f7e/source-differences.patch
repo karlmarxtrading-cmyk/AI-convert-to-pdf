@@ -1,0 +1,11 @@
+--- a/tests/local14/preview-ready.mjs
++++ b/tests/local14/preview-ready.mjs
+@@ -1,7 +1,7 @@
+ import assert from 'node:assert/strict';
+ import {createHash} from 'node:crypto';
+ import {readFileSync} from 'node:fs';
+-import {launch,openStudio,page,setSource,waitReady} from '../e2e/lib.mjs';
++import {launch,openStudio,page,setSource} from '../e2e/lib.mjs';
+ 
+ const digest=text=>createHash('sha256').update(text).digest('hex');
+ const trig=readFileSync('fixtures/rc6/user-trigonometry.md','utf8'), trigHash=digest(trig).slice(0,10);

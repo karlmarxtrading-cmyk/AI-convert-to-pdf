@@ -1,0 +1,27 @@
+{
+  "job": "pdf",
+  "version": "3.0.0-rc.14",
+  "profile": "production",
+  "testedProfile": "qa",
+  "candidateSha256": "ec9b5bb2a41f6001d5bb4d88c2f60c27754b9f1fd5f7195f46c5b8aa8158b34b",
+  "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+  "distQaTreeSha256": "17845af1a7a900f97150a63a068db9526347be64fc6a935227bc4bcbc939cae7",
+  "identityUnchanged": true,
+  "started": "2026-11-29T21:00:44.660187+00:00",
+  "finished": "2026-11-29T21:06:04.793655+00:00",
+  "seconds": 320.134,
+  "command": [
+    "npm",
+    "run",
+    "test:pdf"
+  ],
+  "exitCode": 0,
+  "log": "evidence/local14/commands/pdf.log",
+  "logSha256": "8078c353dea5802825f28191dad3ae580978a0a75f3d2fb0d3eb9c2907fdf54c",
+  "environment": "Linux \u00b7 Node v24.22.3",
+  "rawSuiteResult": "evidence/pdf-verification.json",
+  "rawSha256": "522f85dc63a57c241ba729462c1b636427675224b5946d0f176153f80ac4fb54",
+  "rawBoundToCandidate": true,
+  "localOnlyEvidence": "evidence/local14/platform/pdf-local-only.json",
+  "localOnlySha256": "ac32a0ab99ec1c0b99bd5ca34be2dd57695b5cdf9fc4b124237223d506b2cffd"
+}

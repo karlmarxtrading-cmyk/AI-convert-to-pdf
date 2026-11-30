@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "runId": "d3714e2d-2ec0-4892-aa95-63ec203b0d08",
+  "name": "ui-e2e-1",
+  "before": {
+    "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+    "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+    "version": "3.0.0-rc.15",
+    "browserDriverSha256": "ab5f5a9ea1d8bfb40da6267aaf7bd9d6ef00343f14e544822b0c2fa38a20fa01",
+    "browserProcedureSha256": "8bab7df86397ea5287c8a589603aa51da1c196f78ce1c1cce4a4db30f5161c7f",
+    "fixtureSha256": "c9752e18e0543e3cc18380bf6c08e1b3707974bd2b3649a5c22913cf5230370f",
+    "trigSourceSha256": "1f4b9345ef5a092c40e66290821f110cee2656a093a889c0f51800bdd54bb16f",
+    "attachedHarnessSha256": "e58bfdd5d9b629a2f333952592a78e0ff0337ff5ebb06a127042745006656162",
+    "benchmarkHarnessSha256": "8e88f3aaf76017e3abd8a05a4fc7d96a81cfff7f2e81a249b6b2aaf2fc773e1e",
+    "oracleSha256": "5fc50ac50f7514df26b99583cf709521e8df67917c6ef1dc7f52336e11783c4d",
+    "harnessSha256": "6b369ee3104e1fc4ede3f259ddc4b3bc3b5c2c55bb38093c3a9d6a8a2cfefbea",
+    "settingsSha256": "abbe39f8b456fc9d2b8f95e16f08062e38864bae6e507ac20b1ba78be01b737e",
+    "referenceHtmlSha256": "a82ecec4f37617d9730b1aeaf427c446c1e0f1acaa3ea9ffa37372f0126108ff",
+    "lockfileSha256": "e62446a98c83f1c014d78e47489c754215a9981560d58edcb7814ba58ea7197c"
+  },
+  "after": {
+    "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+    "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+    "version": "3.0.0-rc.15",
+    "browserDriverSha256": "ab5f5a9ea1d8bfb40da6267aaf7bd9d6ef00343f14e544822b0c2fa38a20fa01",
+    "browserProcedureSha256": "8bab7df86397ea5287c8a589603aa51da1c196f78ce1c1cce4a4db30f5161c7f",
+    "fixtureSha256": "c9752e18e0543e3cc18380bf6c08e1b3707974bd2b3649a5c22913cf5230370f",
+    "trigSourceSha256": "1f4b9345ef5a092c40e66290821f110cee2656a093a889c0f51800bdd54bb16f",
+    "attachedHarnessSha256": "e58bfdd5d9b629a2f333952592a78e0ff0337ff5ebb06a127042745006656162",
+    "benchmarkHarnessSha256": "8e88f3aaf76017e3abd8a05a4fc7d96a81cfff7f2e81a249b6b2aaf2fc773e1e",
+    "oracleSha256": "5fc50ac50f7514df26b99583cf709521e8df67917c6ef1dc7f52336e11783c4d",
+    "harnessSha256": "6b369ee3104e1fc4ede3f259ddc4b3bc3b5c2c55bb38093c3a9d6a8a2cfefbea",
+    "settingsSha256": "abbe39f8b456fc9d2b8f95e16f08062e38864bae6e507ac20b1ba78be01b737e",
+    "referenceHtmlSha256": "a82ecec4f37617d9730b1aeaf427c446c1e0f1acaa3ea9ffa37372f0126108ff",
+    "lockfileSha256": "e62446a98c83f1c014d78e47489c754215a9981560d58edcb7814ba58ea7197c"
+  },
+  "started": "2026-11-30T07:39:00.453Z",
+  "ended": "2026-11-30T07:40:38.532Z",
+  "environment": {
+    "platform": "linux",
+    "osRelease": "6.18.57",
+    "arch": "x64",
+    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "logicalCpuCount": 9,
+    "node": "v24.22.3",
+    "nodeExecutableSha256": "acbe4b8d9153b841ed0697cbfc4f93e767386620edb745ab9358306c0a6f31aa"
+  },
+  "command": [
+    "/workspace/scratch/79c8b3d73462/audit_rc14_20261130/toolchain_locked/env/bin/python",
+    "docs/verification-tools/capture-npm-result.py",
+    "ui-e2e",
+    "evidence/rc15/user-suite/ui-e2e.json"
+  ],
+  "executable": {
+    "name": "python3.12",
+    "sha256": "71e32a11f3bb0128f3c524956854e7707d948b1ab8a2a171d392f4fecc9e6886"
+  },
+  "commandFiles": {
+    "docs/verification-tools/capture-npm-result.py": "8d9d1d9a60637f63bccc1f2c1e0cde1a58e339d2e2b2fbe8656387bcef216f59"
+  },
+  "projectInputs": {
+    "docs/verification-tools/capture-npm-result.py": "8d9d1d9a60637f63bccc1f2c1e0cde1a58e339d2e2b2fbe8656387bcef216f59"
+  },
+  "log": "evidence/rc15/acceptance/observations/ui-e2e-1.log",
+  "logSha256": "734576fcdce99d2048135ef95c59bc32cb840e51a44bc231158845acb85363d1",
+  "exitCode": 0,
+  "signal": null,
+  "failures": [],
+  "artifacts": {
+    "evidence/rc15/user-suite/ui-e2e.json": "01d2b79d0ce5292d64c89ee53ac627a65a391d2ff514d6df8506c96ae13ed567",
+    "evidence/rc15/user-suite/math/conversation-import.png": "9712de4d9c9bf4fb3ba61d2095888a35ab12f253c77a7354a17f4e81de257571",
+    "evidence/rc15/user-suite/math/dialog-html-katex.png": "8a91c142dc914b65fbaf5637aab501697bb66347a801c59b6a7796fa650f3446",
+    "evidence/rc15/user-suite/math/dialog-html-literal.png": "8a91c142dc914b65fbaf5637aab501697bb66347a801c59b6a7796fa650f3446",
+    "evidence/rc15/user-suite/math/editor-html-convert.png": "d3b902e9bf0f95ce749f0d76a2a5f7ddf1917af31408c8cc990a349e59ec95ca",
+    "evidence/rc15/user-suite/math/editor-plain.png": "28e113466ac676cf79039f7738308deb096acd0ad885658fda7f3ac845cf71c4",
+    "evidence/rc15/user-suite/math/einstein.chrome.pdf": "83f9707b154a2e5cfc8f7f3d8bae57ef057d0172d767b98e602bd3203a464826",
+    "evidence/rc15/user-suite/math/export-html.png": "47042123e22be899f3a3a70ee8bfbc39f66591946d3436938a3a925df170da1f",
+    "evidence/rc15/user-suite/math/pdf-page-1.png": "501a39df12b96e494423e58dd419f7f0cac7028b18b8165e4e6f43c9a9d35aea"
+  }
+}

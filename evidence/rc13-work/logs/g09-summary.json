@@ -1,0 +1,37 @@
+{
+  "results": [
+    {
+      "cohort": "g09-node-1",
+      "affinity": "4-5",
+      "code": 0,
+      "report": "evidence/rc13/performance/node-1.json",
+      "status": "PASS",
+      "rows": 328
+    },
+    {
+      "cohort": "g09-node-2",
+      "affinity": "6-7",
+      "code": 0,
+      "report": "evidence/rc13/performance/node-2.json",
+      "status": "PASS",
+      "rows": 328
+    },
+    {
+      "cohort": "g09-browser-1",
+      "affinity": "0-1",
+      "code": 0,
+      "report": "evidence/rc13/performance/recovery-cohort-1.json",
+      "status": "PASS",
+      "rows": 300
+    },
+    {
+      "cohort": "g09-browser-2",
+      "affinity": "0-1",
+      "code": 1,
+      "report": "evidence/rc13/performance/recovery-cohort-2.json",
+      "status": "FAIL",
+      "rows": 300
+    }
+  ],
+  "recountExit": 1
+}

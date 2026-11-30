@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/a43bde8b2f56/rc15/release-core.py", line 71, in <module>
+    actions[sys.argv[1]]()
+  File "/workspace/scratch/a43bde8b2f56/rc15/release-core.py", line 35, in snapshot
+    m=record(key,['npm','run',script],build=manifest)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/a43bde8b2f56/rc15/release-core.py", line 21, in record
+    after=fp();assert before['candidateSha256']==after['candidateSha256'],'source changed during '+job
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: source changed during build-prod

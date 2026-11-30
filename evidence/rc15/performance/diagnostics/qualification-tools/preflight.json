@@ -1,0 +1,92 @@
+{
+  "label": "Toolchain and immutable RC6 inputs checked before release measurement",
+  "packages": [
+    {
+      "package": [
+        "Package: chromium-common",
+        "Version: 156.0.8078.108-1~deb13u1",
+        "Architecture: amd64"
+      ],
+      "bytes": 31706952,
+      "sha256": "f829dd3e11eca4b9163af4fd134003a056ba37ee9dccd282bdd480a9a83040dc"
+    },
+    {
+      "package": [
+        "Package: chromium-headless-shell",
+        "Version: 156.0.8078.108-1~deb13u1",
+        "Architecture: amd64"
+      ],
+      "bytes": 69342228,
+      "sha256": "7e062463d4db328a3d543445451fc18cf5a1555486caa5fb8f80f550873232cd"
+    },
+    {
+      "package": [
+        "Package: firefox-esr",
+        "Version: 153.7.0esr-1~deb13u1",
+        "Architecture: amd64"
+      ],
+      "bytes": 79738784,
+      "sha256": "2d5086d360294ada3f323bdd701f0572811747db5207cc6e6d5826f59390a4eb"
+    }
+  ],
+  "chromiumVersion": "Chromium 156.0.8078.108",
+  "chromiumSha256": "cda5016f3e446906cb5d109602e63659aa8ab0e8f3fc48723cb134e0986d340e",
+  "firefoxVersion": "Mozilla Firefox 153.7.0esr",
+  "firefoxLauncherSha256": "6b587f6a2324722fbc1cc1162b651aeeec47fd8b22aa88afba8e7db87fbf641d",
+  "packageSource": [
+    "deb [signed-by=/usr/share/keyrings/debian-archive-keyring.gpg check-valid-until=no] https://snapshot.debian.org/archive/debian/20261123T173250Z/ trixie main",
+    "deb [signed-by=/usr/share/keyrings/debian-archive-keyring.gpg check-valid-until=no] https://snapshot.debian.org/archive/debian/20261123T173250Z/ trixie-updates main",
+    "deb [signed-by=/usr/share/keyrings/debian-archive-keyring.gpg check-valid-until=no] https://snapshot.debian.org/archive/debian-security/20261123T173250Z/ trixie-security main"
+  ],
+  "pythonPreflight": {
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "versions": {
+      "pymupdf": "1.26.6",
+      "lxml": "6.1.1",
+      "pypdf": "6.21.4",
+      "pillow": "13.0.0",
+      "python": "3.12.14",
+      "pandoc": "3.1.11.1",
+      "pdfinfo": "26.05.0",
+      "pdftotext": "26.05.0",
+      "pdffonts": "26.05.0"
+    },
+    "pdfHtmlProbesPassed": true,
+    "isolatedOriginsChecked": true,
+    "lockSha256": "c610f60e2df1cbda8de4a39e853e6249507e0ec7ccd08d88f8c619c279535382",
+    "versionMismatches": {}
+  },
+  "rc6ArchiveSha256": "82e6d021c1b042a498440c0ce8957c035eb011f4c1b1fe8c16a450697a52be53",
+  "rc6Build": {
+    "app": "paperforma",
+    "version": "3.0.0-rc.6",
+    "profile": "production",
+    "candidateSha256": "4e96aabbce9771cbedd945068a8ad3d8526fbb717200df11a60c96714ddcc497",
+    "distTreeSha256": "60be475033374b68db3cb1a39efab318ad303d642a652a231564ea302a7770d9",
+    "node": "v24.22.3",
+    "engines": {
+      "node": "24.22.3",
+      "npm": ">=11.6.0 <12"
+    }
+  },
+  "nodeVersion": "v24.22.3",
+  "npmVersion": "11.19.1",
+  "historicalPublicReplay": {
+    "scope": "Regression using the only two retained RC14 public PDFs, before acceptance. Eight unavailable files were intentionally left absent.",
+    "retained": [
+      {
+        "sections": 295,
+        "pages": 501,
+        "exactPhysicalMatch": true,
+        "sha256": "f5ee11e090671689b3896676b045c65d9b642ddd4bcc1d6375c473bc4adea457"
+      },
+      {
+        "sections": 590,
+        "pages": 1000,
+        "exactPhysicalMatch": true,
+        "sha256": "ccf3718c8f73c569f031e04985678a793218e44a84fb9bcfac910cdcee76dec8"
+      }
+    ],
+    "missingRejected": 8
+  }
+}

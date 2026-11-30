@@ -1,0 +1,600 @@
+{
+  "layout": {
+    "status": "done",
+    "jobId": 1,
+    "hash": "bdf412d511a0faa89f76f36322ae017dbdd6140e53cb0309e8389515220f26fd",
+    "pages": 501,
+    "verification": {
+      "status": "pass",
+      "pages": 501,
+      "inventory": [],
+      "structure": [],
+      "lostBlocks": 0
+    }
+  },
+  "stats": {
+    "fonts": 16,
+    "images": 1,
+    "prelayout": 286,
+    "enginePreviewCalls": 26,
+    "reusedPages": 472,
+    "flatten": 93,
+    "verify": 3801,
+    "globalPasses": 2,
+    "totalPreviewCalls": 26,
+    "finalAttemptPasses": 2,
+    "forcedBreaks": 0,
+    "phaseMs.fonts": 16,
+    "phaseMs.images": 1,
+    "phaseMs.parse-source": 28,
+    "phaseMs.fragment-text": 18,
+    "phaseMs.measure-layout": 196,
+    "phaseMs.serialize-source": 31,
+    "phaseMs.prelayout": 287,
+    "phaseMs.load-engine": 54,
+    "phaseMs.split-batches": 103,
+    "phaseMs.engine": 13484,
+    "phaseMs.assemble": 618,
+    "phaseMs.page-map": 23,
+    "phaseMs.pass": 14873,
+    "phaseMs.heading-check": 2541,
+    "phaseMs.diagnostics": 2744,
+    "phaseMs.flatten": 93,
+    "phaseMs.inventory": 97,
+    "phaseMs.reopen-load": 871,
+    "phaseMs.reopen-fonts": 2047,
+    "phaseMs.inventory-reopen": 519,
+    "phaseMs.verify-structure": 8,
+    "phaseMs.geometry": 188,
+    "phaseMs.verify-reopen": 3704,
+    "phaseMs.measure-bytes": 41,
+    "phaseMs.attempt": 24128,
+    "phaseMs.job": 24487,
+    "paginatePasses": 14873,
+    "total": 24487
+  },
+  "observed": {
+    "last": "Revision 1 · 501 pages · 2 passes",
+    "phases": [
+      [
+        208,
+        "Preparing pages…"
+      ],
+      [
+        2221,
+        "Pages: fonts"
+      ],
+      [
+        2260,
+        "Pages: images"
+      ],
+      [
+        2268,
+        "Pages: fragment-work"
+      ],
+      [
+        2780,
+        "Pages: paginate"
+      ],
+      [
+        2993,
+        "Pages: paginate · 12"
+      ],
+      [
+        3351,
+        "Pages: paginate · 28"
+      ],
+      [
+        3379,
+        "Pages: batch-pages"
+      ],
+      [
+        3738,
+        "Pages: paginate · 45"
+      ],
+      [
+        3822,
+        "Pages: batch-pages"
+      ],
+      [
+        4080,
+        "Pages: paginate · 61"
+      ],
+      [
+        4230,
+        "Pages: batch-pages"
+      ],
+      [
+        4440,
+        "Pages: paginate · 80"
+      ],
+      [
+        4606,
+        "Pages: batch-pages"
+      ],
+      [
+        4794,
+        "Pages: paginate · 96"
+      ],
+      [
+        5024,
+        "Pages: batch-pages"
+      ],
+      [
+        5160,
+        "Pages: paginate · 116"
+      ],
+      [
+        5390,
+        "Pages: batch-pages"
+      ],
+      [
+        5519,
+        "Pages: paginate · 135"
+      ],
+      [
+        5781,
+        "Pages: batch-pages"
+      ],
+      [
+        5880,
+        "Pages: paginate · 151"
+      ],
+      [
+        6191,
+        "Pages: batch-pages"
+      ],
+      [
+        6250,
+        "Pages: paginate · 170"
+      ],
+      [
+        6591,
+        "Pages: batch-pages"
+      ],
+      [
+        6629,
+        "Pages: paginate · 190"
+      ],
+      [
+        6961,
+        "Pages: batch-pages"
+      ],
+      [
+        7001,
+        "Pages: paginate · 210"
+      ],
+      [
+        7325,
+        "Pages: batch-pages"
+      ],
+      [
+        7358,
+        "Pages: paginate · 230"
+      ],
+      [
+        7691,
+        "Pages: batch-pages"
+      ],
+      [
+        7735,
+        "Pages: paginate · 250"
+      ],
+      [
+        8091,
+        "Pages: paginate · 261"
+      ],
+      [
+        8224,
+        "Pages: batch-pages"
+      ],
+      [
+        8530,
+        "Pages: paginate · 281"
+      ],
+      [
+        8685,
+        "Pages: batch-pages"
+      ],
+      [
+        8865,
+        "Pages: paginate · 298"
+      ],
+      [
+        9068,
+        "Pages: batch-pages"
+      ],
+      [
+        9224,
+        "Pages: paginate · 317"
+      ],
+      [
+        9455,
+        "Pages: batch-pages"
+      ],
+      [
+        9592,
+        "Pages: paginate · 334"
+      ],
+      [
+        9850,
+        "Pages: batch-pages"
+      ],
+      [
+        9968,
+        "Pages: paginate · 353"
+      ],
+      [
+        10339,
+        "Pages: paginate · 366"
+      ],
+      [
+        10438,
+        "Pages: batch-pages"
+      ],
+      [
+        10690,
+        "Pages: paginate · 382"
+      ],
+      [
+        10840,
+        "Pages: batch-pages"
+      ],
+      [
+        11065,
+        "Pages: paginate · 398"
+      ],
+      [
+        11406,
+        "Pages: batch-pages"
+      ],
+      [
+        11472,
+        "Pages: paginate · 410"
+      ],
+      [
+        11838,
+        "Pages: paginate · 422"
+      ],
+      [
+        12316,
+        "Pages: paginate · 429"
+      ],
+      [
+        12342,
+        "Pages: batch-pages"
+      ],
+      [
+        12806,
+        "Pages: paginate · 431"
+      ],
+      [
+        13174,
+        "Pages: paginate · 440"
+      ],
+      [
+        13447,
+        "Pages: batch-pages"
+      ],
+      [
+        13525,
+        "Pages: paginate · 452"
+      ],
+      [
+        13904,
+        "Pages: paginate · 464"
+      ],
+      [
+        14172,
+        "Pages: batch-pages"
+      ],
+      [
+        14560,
+        "Pages: paginate · 470"
+      ],
+      [
+        14878,
+        "Pages: paginate · 474"
+      ],
+      [
+        15288,
+        "Pages: paginate · 481"
+      ],
+      [
+        15628,
+        "Pages: batch-pages"
+      ],
+      [
+        15666,
+        "Pages: paginate · 490"
+      ],
+      [
+        15888,
+        "Pages: batch-pages"
+      ],
+      [
+        15906,
+        "Pages: assemble"
+      ],
+      [
+        16380,
+        "Pages: paginate · 501"
+      ],
+      [
+        16380,
+        "Pages: paginate"
+      ],
+      [
+        16660,
+        "Pages: paginate · 10"
+      ],
+      [
+        17022,
+        "Pages: batch-pages"
+      ],
+      [
+        17180,
+        "Pages: assemble"
+      ],
+      [
+        18971,
+        "Pages: paginate · 501"
+      ],
+      [
+        18972,
+        "Pages: number-pages"
+      ],
+      [
+        19974,
+        "Pages: heading-check"
+      ],
+      [
+        20039,
+        "Pages: diagnostics"
+      ],
+      [
+        20097,
+        "Pages: diagnostic-pages"
+      ],
+      [
+        21768,
+        "Pages: widow-pages"
+      ],
+      [
+        22290,
+        "Pages: font-pages"
+      ],
+      [
+        22768,
+        "Pages: flatten"
+      ],
+      [
+        22864,
+        "Pages: inventory"
+      ],
+      [
+        22952,
+        "Pages: inventory-source-ready"
+      ],
+      [
+        23933,
+        "Pages: reopen-pages"
+      ],
+      [
+        25883,
+        "Pages: inventory-reopen"
+      ],
+      [
+        25893,
+        "Pages: inventory-pages"
+      ],
+      [
+        26403,
+        "Pages: geometry"
+      ],
+      [
+        26590,
+        "Pages: verified-pages"
+      ],
+      [
+        26753,
+        "Revision 1 · 501 pages · 2 passes"
+      ]
+    ],
+    "t0": 6622.099999997765
+  },
+  "metrics": [
+    {
+      "phase": "snapshot",
+      "ms": 3,
+      "at": 1795973698185,
+      "revision": 0
+    },
+    {
+      "phase": "analyze-worker",
+      "ms": 218,
+      "at": 1795973698403,
+      "revision": 0
+    },
+    {
+      "phase": "engine-chars",
+      "ms": 0,
+      "at": 1795973698403,
+      "revision": 0
+    },
+    {
+      "phase": "engine-render",
+      "ms": 10,
+      "at": 1795973698403,
+      "revision": 0
+    },
+    {
+      "phase": "engine-integrityModel",
+      "ms": 1,
+      "at": 1795973698403,
+      "revision": 0
+    },
+    {
+      "phase": "engine-references",
+      "ms": 1,
+      "at": 1795973698403,
+      "revision": 0
+    },
+    {
+      "phase": "finish",
+      "ms": 4,
+      "at": 1795973698407,
+      "revision": 0
+    },
+    {
+      "phase": "integrity",
+      "ms": 2,
+      "at": 1795973698409,
+      "revision": 0
+    },
+    {
+      "phase": "compose",
+      "ms": 37,
+      "at": 1795973698446,
+      "revision": 0
+    },
+    {
+      "phase": "reports",
+      "ms": 1,
+      "at": 1795973698448,
+      "revision": 0
+    },
+    {
+      "phase": "outline",
+      "ms": 0,
+      "at": 1795973698448,
+      "revision": 0
+    },
+    {
+      "phase": "checks",
+      "ms": 1,
+      "at": 1795973698449,
+      "revision": 0
+    },
+    {
+      "phase": "ui",
+      "ms": 1,
+      "at": 1795973698449,
+      "revision": 0
+    },
+    {
+      "phase": "refresh",
+      "ms": 268,
+      "at": 1795973698449,
+      "revision": 0
+    },
+    {
+      "phase": "snapshot",
+      "ms": 37,
+      "at": 1795973700068,
+      "revision": 1
+    },
+    {
+      "phase": "analyze-worker",
+      "ms": 3400,
+      "at": 1795973703468,
+      "revision": 1
+    },
+    {
+      "phase": "engine-chars",
+      "ms": 13,
+      "at": 1795973703468,
+      "revision": 1
+    },
+    {
+      "phase": "engine-render",
+      "ms": 2122,
+      "at": 1795973703468,
+      "revision": 1
+    },
+    {
+      "phase": "engine-integrityModel",
+      "ms": 1130,
+      "at": 1795973703468,
+      "revision": 1
+    },
+    {
+      "phase": "engine-references",
+      "ms": 4,
+      "at": 1795973703468,
+      "revision": 1
+    },
+    {
+      "phase": "finish",
+      "ms": 196,
+      "at": 1795973703664,
+      "revision": 1
+    },
+    {
+      "phase": "integrity",
+      "ms": 245,
+      "at": 1795973703924,
+      "revision": 1
+    },
+    {
+      "phase": "compose",
+      "ms": 105,
+      "at": 1795973704030,
+      "revision": 1
+    },
+    {
+      "phase": "reports",
+      "ms": 0,
+      "at": 1795973704045,
+      "revision": 1
+    },
+    {
+      "phase": "outline",
+      "ms": 2,
+      "at": 1795973704046,
+      "revision": 1
+    },
+    {
+      "phase": "checks",
+      "ms": 1,
+      "at": 1795973704047,
+      "revision": 1
+    },
+    {
+      "phase": "ui",
+      "ms": 1,
+      "at": 1795973704052,
+      "revision": 1
+    },
+    {
+      "phase": "refresh",
+      "ms": 4021,
+      "at": 1795973704052,
+      "revision": 1
+    },
+    {
+      "phase": "print-payload",
+      "ms": 1923,
+      "at": 1795973706413,
+      "revision": 1
+    },
+    {
+      "phase": "layout",
+      "ms": 26528,
+      "at": 1795973731018,
+      "revision": 1
+    }
+  ],
+  "issues": [],
+  "verification": {
+    "status": "pass",
+    "pages": 501,
+    "inventory": [],
+    "structure": [],
+    "lostBlocks": 0
+  },
+  "previewMs": 5742,
+  "wallMs": 26856,
+  "n": 295,
+  "errors": []
+}

@@ -1,0 +1,528 @@
+{
+  "runId": "24344e55-035d-4551-ab0d-cf349242bda8",
+  "identity": {
+    "candidateSha256": "82f3112c37af51895d143d2906f697b7e2d44a1d696af61edfcfd2813b3bf70a",
+    "distTreeSha256": "a5a1b51743ed74706d0837749be4d81b94629c36d09a5dbb32076eba3064f54f",
+    "version": "3.0.0-rc.14",
+    "browserDriverSha256": "ab5f5a9ea1d8bfb40da6267aaf7bd9d6ef00343f14e544822b0c2fa38a20fa01",
+    "browserProcedureSha256": "8bab7df86397ea5287c8a589603aa51da1c196f78ce1c1cce4a4db30f5161c7f",
+    "fixtureSha256": "c9752e18e0543e3cc18380bf6c08e1b3707974bd2b3649a5c22913cf5230370f",
+    "trigSourceSha256": "1f4b9345ef5a092c40e66290821f110cee2656a093a889c0f51800bdd54bb16f",
+    "attachedHarnessSha256": "08082400e3cabc11aed2c40debf0ce91d0d7b2a276c57b67400aa5e3502fcfbf",
+    "benchmarkHarnessSha256": "9148d2171ab0b47ecd5fa01971a61b2210da1e9de26f8dd92fe4d68561fb70a1",
+    "oracleSha256": "5fc50ac50f7514df26b99583cf709521e8df67917c6ef1dc7f52336e11783c4d",
+    "harnessSha256": "beae776d796bbdd9e1ec973f5940e5ddbb301b91a5e84185ab32dea001007d0a",
+    "settingsSha256": "abbe39f8b456fc9d2b8f95e16f08062e38864bae6e507ac20b1ba78be01b737e",
+    "referenceHtmlSha256": "a82ecec4f37617d9730b1aeaf427c446c1e0f1acaa3ea9ffa37372f0126108ff",
+    "lockfileSha256": "a480086af4d3d2b9947baf7e48a8bf2d70d68d6ed5770116d94e60f77975afaf"
+  },
+  "matrixPdfs": 26,
+  "bookPdfs": 5,
+  "sampledPages": 56,
+  "samples": [
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/conversation-BUS-01-A5-landscape.pdf",
+      "pdfSha256": "1a03bdabc0a8776bfada0bbfbafd3fac3103dbc3d5a64d9e62eae99d9f4c9b6e",
+      "page": 3,
+      "pages": 3,
+      "title": "conversation-BUS-01-A5-landscape",
+      "sheet": "matrix-01.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/conversation-BUS-01-Letter-portrait.pdf",
+      "pdfSha256": "63c373cf619dd935260ac06e40e84d70b1697e1d154e5ca3f056ae27200ffdb3",
+      "page": 2,
+      "pages": 2,
+      "title": "conversation-BUS-01-Letter-portrait",
+      "sheet": "matrix-01.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/conversation-CON-01-A5-landscape.pdf",
+      "pdfSha256": "c81d771386176c652933c9043cd93cd4c6c08eb6bd3c1f4f1b9d2ed21bb25b83",
+      "page": 1,
+      "pages": 1,
+      "title": "conversation-CON-01-A5-landscape",
+      "sheet": "matrix-01.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/conversation-CON-01-Letter-portrait.pdf",
+      "pdfSha256": "38fdd5681145a2c430bce35f0e711e73383e31e66d26694f7017e19a2d73b83c",
+      "page": 1,
+      "pages": 1,
+      "title": "conversation-CON-01-Letter-portrait",
+      "sheet": "matrix-01.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/conversation-EDT-01-A4-portrait.pdf",
+      "pdfSha256": "64913202be49826f59b000cff5ee9280040b6aeccf2d439d5dc206b41499dd8f",
+      "page": 1,
+      "pages": 1,
+      "title": "conversation-EDT-01-A4-portrait",
+      "sheet": "matrix-02.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/conversation-EDT-01-Letter-landscape.pdf",
+      "pdfSha256": "6bbad63f5580f07a626875ecc9b23479142c3cf18904bc934ebfe35fed0d7bd8",
+      "page": 1,
+      "pages": 1,
+      "title": "conversation-EDT-01-Letter-landscape",
+      "sheet": "matrix-02.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/conversation-EDU-01-A4-landscape.pdf",
+      "pdfSha256": "fca809de2f8102fda42433bcb15c35dca7e51aed550d38e07e11911c4fd65d2f",
+      "page": 1,
+      "pages": 1,
+      "title": "conversation-EDU-01-A4-landscape",
+      "sheet": "matrix-02.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/conversation-EDU-01-A5-portrait.pdf",
+      "pdfSha256": "d6a90c283d10e5abaa9d932bfef5922da4647a31b202aa28f96c58ecf5d7a2d7",
+      "page": 1,
+      "pages": 1,
+      "title": "conversation-EDU-01-A5-portrait",
+      "sheet": "matrix-02.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/mixed-supported-BUS-01-A4-landscape.pdf",
+      "pdfSha256": "0db1bd9aa904f17d4f6992c06d4b103e7c0b2fe7f85190a3e1ddda8874da241b",
+      "page": 14,
+      "pages": 14,
+      "title": "mixed-supported-BUS-01-A4-landscape",
+      "sheet": "matrix-03.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/mixed-supported-BUS-01-A5-portrait.pdf",
+      "pdfSha256": "4eca34de52fbcfe1a48ffd3e2de148b67b50d0437c4c0dc3a1098bc458cea2bd",
+      "page": 21,
+      "pages": 21,
+      "title": "mixed-supported-BUS-01-A5-portrait",
+      "sheet": "matrix-03.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/mixed-supported-CON-01-A4-landscape.pdf",
+      "pdfSha256": "8792814c90ada3ea97cefc20284a727324993c3c405028d7e721f0d93b52d105",
+      "page": 12,
+      "pages": 12,
+      "title": "mixed-supported-CON-01-A4-landscape",
+      "sheet": "matrix-03.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/mixed-supported-CON-01-A5-portrait.pdf",
+      "pdfSha256": "e2b06f6a83c036ad8278cb2d19cdd2795e23d0a0c04109eeb8e496e83fa55434",
+      "page": 18,
+      "pages": 18,
+      "title": "mixed-supported-CON-01-A5-portrait",
+      "sheet": "matrix-03.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/mixed-supported-EDT-01-A5-landscape.pdf",
+      "pdfSha256": "177b4a2296f5f76793c27f8eaf5fac808fd577adc41f5e12accf9fa48100b897",
+      "page": 1,
+      "pages": 21,
+      "title": "mixed-supported-EDT-01-A5-landscape",
+      "sheet": "matrix-04.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/mixed-supported-EDT-01-A5-landscape.pdf",
+      "pdfSha256": "177b4a2296f5f76793c27f8eaf5fac808fd577adc41f5e12accf9fa48100b897",
+      "page": 2,
+      "pages": 21,
+      "title": "mixed-supported-EDT-01-A5-landscape",
+      "sheet": "matrix-04.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/mixed-supported-EDT-01-A5-landscape.pdf",
+      "pdfSha256": "177b4a2296f5f76793c27f8eaf5fac808fd577adc41f5e12accf9fa48100b897",
+      "page": 11,
+      "pages": 21,
+      "title": "mixed-supported-EDT-01-A5-landscape",
+      "sheet": "matrix-04.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/mixed-supported-EDT-01-A5-landscape.pdf",
+      "pdfSha256": "177b4a2296f5f76793c27f8eaf5fac808fd577adc41f5e12accf9fa48100b897",
+      "page": 21,
+      "pages": 21,
+      "title": "mixed-supported-EDT-01-A5-landscape",
+      "sheet": "matrix-04.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/mixed-supported-EDT-01-A5-portrait.pdf",
+      "pdfSha256": "0d37ab5131d1a0c0f03c2ddfbaa639413729a8696145fb9e50c8e1bea455a5fd",
+      "page": 1,
+      "pages": 19,
+      "title": "mixed-supported-EDT-01-A5-portrait",
+      "sheet": "matrix-05.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/mixed-supported-EDT-01-A5-portrait.pdf",
+      "pdfSha256": "0d37ab5131d1a0c0f03c2ddfbaa639413729a8696145fb9e50c8e1bea455a5fd",
+      "page": 2,
+      "pages": 19,
+      "title": "mixed-supported-EDT-01-A5-portrait",
+      "sheet": "matrix-05.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/mixed-supported-EDT-01-A5-portrait.pdf",
+      "pdfSha256": "0d37ab5131d1a0c0f03c2ddfbaa639413729a8696145fb9e50c8e1bea455a5fd",
+      "page": 10,
+      "pages": 19,
+      "title": "mixed-supported-EDT-01-A5-portrait",
+      "sheet": "matrix-05.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/mixed-supported-EDT-01-A5-portrait.pdf",
+      "pdfSha256": "0d37ab5131d1a0c0f03c2ddfbaa639413729a8696145fb9e50c8e1bea455a5fd",
+      "page": 19,
+      "pages": 19,
+      "title": "mixed-supported-EDT-01-A5-portrait",
+      "sheet": "matrix-05.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/mixed-supported-EDT-01-Letter-portrait.pdf",
+      "pdfSha256": "897e2a2df1a347a5b99e06137bdfd1f0858ad8c59ccc6a7d045c01141f66cfef",
+      "page": 1,
+      "pages": 10,
+      "title": "mixed-supported-EDT-01-Letter-portrait",
+      "sheet": "matrix-06.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/mixed-supported-EDT-01-Letter-portrait.pdf",
+      "pdfSha256": "897e2a2df1a347a5b99e06137bdfd1f0858ad8c59ccc6a7d045c01141f66cfef",
+      "page": 2,
+      "pages": 10,
+      "title": "mixed-supported-EDT-01-Letter-portrait",
+      "sheet": "matrix-06.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/mixed-supported-EDT-01-Letter-portrait.pdf",
+      "pdfSha256": "897e2a2df1a347a5b99e06137bdfd1f0858ad8c59ccc6a7d045c01141f66cfef",
+      "page": 6,
+      "pages": 10,
+      "title": "mixed-supported-EDT-01-Letter-portrait",
+      "sheet": "matrix-06.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/mixed-supported-EDT-01-Letter-portrait.pdf",
+      "pdfSha256": "897e2a2df1a347a5b99e06137bdfd1f0858ad8c59ccc6a7d045c01141f66cfef",
+      "page": 10,
+      "pages": 10,
+      "title": "mixed-supported-EDT-01-Letter-portrait",
+      "sheet": "matrix-06.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/mixed-supported-EDU-01-A4-portrait.pdf",
+      "pdfSha256": "701572cda10108f8b2b0b5ce72d336f894d018dc56388933429988dd3a40a80e",
+      "page": 11,
+      "pages": 11,
+      "title": "mixed-supported-EDU-01-A4-portrait",
+      "sheet": "matrix-07.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/mixed-supported-EDU-01-Letter-landscape.pdf",
+      "pdfSha256": "2dd1d564a74e2ce242c597433b39b53663f9e27267025d94968bac59660032d8",
+      "page": 14,
+      "pages": 14,
+      "title": "mixed-supported-EDU-01-Letter-landscape",
+      "sheet": "matrix-07.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/trigonometry-BUS-01-A4-portrait.pdf",
+      "pdfSha256": "850a3725cc2f1092d2f0c2caf316a9936acef3afab7b8bf3d2d2a4e2251ae957",
+      "page": 16,
+      "pages": 16,
+      "title": "trigonometry-BUS-01-A4-portrait",
+      "sheet": "matrix-07.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/trigonometry-BUS-01-Letter-landscape.pdf",
+      "pdfSha256": "853f81d65a8613c9ad4f6b66abbbe2571fdaf6ba1464d9e275873f513e99715b",
+      "page": 21,
+      "pages": 21,
+      "title": "trigonometry-BUS-01-Letter-landscape",
+      "sheet": "matrix-07.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/trigonometry-CON-01-A4-portrait.pdf",
+      "pdfSha256": "48c04f00ff047ef7b1e38da0cbb8fcd272b09e653585ab6d93061659ebf04bf0",
+      "page": 14,
+      "pages": 14,
+      "title": "trigonometry-CON-01-A4-portrait",
+      "sheet": "matrix-08.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/trigonometry-CON-01-Letter-landscape.pdf",
+      "pdfSha256": "e660ba7909dbcdc07e4ae5a638455972637b8ab112029d69bc62dd687cfd5510",
+      "page": 19,
+      "pages": 19,
+      "title": "trigonometry-CON-01-Letter-landscape",
+      "sheet": "matrix-08.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/trigonometry-EDT-01-A4-landscape.pdf",
+      "pdfSha256": "31b4e433446793ba1a4560e7623eadbd6824d23f9d68f0bcc8568320aba1682f",
+      "page": 1,
+      "pages": 20,
+      "title": "trigonometry-EDT-01-A4-landscape",
+      "sheet": "matrix-08.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/trigonometry-EDT-01-A4-landscape.pdf",
+      "pdfSha256": "31b4e433446793ba1a4560e7623eadbd6824d23f9d68f0bcc8568320aba1682f",
+      "page": 2,
+      "pages": 20,
+      "title": "trigonometry-EDT-01-A4-landscape",
+      "sheet": "matrix-08.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/trigonometry-EDT-01-A4-landscape.pdf",
+      "pdfSha256": "31b4e433446793ba1a4560e7623eadbd6824d23f9d68f0bcc8568320aba1682f",
+      "page": 11,
+      "pages": 20,
+      "title": "trigonometry-EDT-01-A4-landscape",
+      "sheet": "matrix-09.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/trigonometry-EDT-01-A4-landscape.pdf",
+      "pdfSha256": "31b4e433446793ba1a4560e7623eadbd6824d23f9d68f0bcc8568320aba1682f",
+      "page": 20,
+      "pages": 20,
+      "title": "trigonometry-EDT-01-A4-landscape",
+      "sheet": "matrix-09.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/trigonometry-EDT-01-A5-portrait.pdf",
+      "pdfSha256": "fc427a50243ff45f93f84c21094dccab17cdab453a34d867a928d6ce96b5a89c",
+      "page": 1,
+      "pages": 20,
+      "title": "trigonometry-EDT-01-A5-portrait",
+      "sheet": "matrix-09.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/trigonometry-EDT-01-A5-portrait.pdf",
+      "pdfSha256": "fc427a50243ff45f93f84c21094dccab17cdab453a34d867a928d6ce96b5a89c",
+      "page": 2,
+      "pages": 20,
+      "title": "trigonometry-EDT-01-A5-portrait",
+      "sheet": "matrix-09.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/trigonometry-EDT-01-A5-portrait.pdf",
+      "pdfSha256": "fc427a50243ff45f93f84c21094dccab17cdab453a34d867a928d6ce96b5a89c",
+      "page": 11,
+      "pages": 20,
+      "title": "trigonometry-EDT-01-A5-portrait",
+      "sheet": "matrix-10.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/trigonometry-EDT-01-A5-portrait.pdf",
+      "pdfSha256": "fc427a50243ff45f93f84c21094dccab17cdab453a34d867a928d6ce96b5a89c",
+      "page": 20,
+      "pages": 20,
+      "title": "trigonometry-EDT-01-A5-portrait",
+      "sheet": "matrix-10.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/trigonometry-EDU-01-A4-portrait.pdf",
+      "pdfSha256": "47fcb0f9ecab41244c356b52d94063dab9938e9ec15929b024dfa88f54c9a41e",
+      "page": 19,
+      "pages": 19,
+      "title": "trigonometry-EDU-01-A4-portrait",
+      "sheet": "matrix-10.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/trigonometry-EDU-01-A5-landscape.pdf",
+      "pdfSha256": "95173168d04d5e06f202ae13d0edf217f71b998e89de11c36ecaf68f9a42e0a1",
+      "page": 46,
+      "pages": 46,
+      "title": "trigonometry-EDU-01-A5-landscape",
+      "sheet": "matrix-10.jpg"
+    },
+    {
+      "group": "matrix",
+      "pdf": "examples/rc14/pdf/trigonometry-EDU-01-Letter-portrait.pdf",
+      "pdfSha256": "43bbb57908cc478b29cfec7922b35d8109a1e1e01a53464f9bcfb2307825ec19",
+      "page": 20,
+      "pages": 20,
+      "title": "trigonometry-EDU-01-Letter-portrait",
+      "sheet": "matrix-11.jpg"
+    },
+    {
+      "group": "book",
+      "pdf": "examples/rc14/book/headings-on/dokumen.pdf",
+      "pdfSha256": "1928d814edbe473d9879facd915abdd41ebb066eb0050ad8f284ea2fc9e3c842",
+      "page": 1,
+      "pages": 621,
+      "title": "headings-on",
+      "sheet": "book-01.jpg"
+    },
+    {
+      "group": "book",
+      "pdf": "examples/rc14/book/headings-on/dokumen.pdf",
+      "pdfSha256": "1928d814edbe473d9879facd915abdd41ebb066eb0050ad8f284ea2fc9e3c842",
+      "page": 311,
+      "pages": 621,
+      "title": "headings-on",
+      "sheet": "book-01.jpg"
+    },
+    {
+      "group": "book",
+      "pdf": "examples/rc14/book/headings-on/dokumen.pdf",
+      "pdfSha256": "1928d814edbe473d9879facd915abdd41ebb066eb0050ad8f284ea2fc9e3c842",
+      "page": 621,
+      "pages": 621,
+      "title": "headings-on",
+      "sheet": "book-01.jpg"
+    },
+    {
+      "group": "book",
+      "pdf": "examples/rc14/book/long-table-off/dokumen.pdf",
+      "pdfSha256": "213a32b53c9571325955d2e2dad0804ee1e4cb011c4ea1eca465a32d53b51e21",
+      "page": 1,
+      "pages": 590,
+      "title": "long-table-off",
+      "sheet": "book-01.jpg"
+    },
+    {
+      "group": "book",
+      "pdf": "examples/rc14/book/long-table-off/dokumen.pdf",
+      "pdfSha256": "213a32b53c9571325955d2e2dad0804ee1e4cb011c4ea1eca465a32d53b51e21",
+      "page": 296,
+      "pages": 590,
+      "title": "long-table-off",
+      "sheet": "book-02.jpg"
+    },
+    {
+      "group": "book",
+      "pdf": "examples/rc14/book/long-table-off/dokumen.pdf",
+      "pdfSha256": "213a32b53c9571325955d2e2dad0804ee1e4cb011c4ea1eca465a32d53b51e21",
+      "page": 590,
+      "pages": 590,
+      "title": "long-table-off",
+      "sheet": "book-02.jpg"
+    },
+    {
+      "group": "book",
+      "pdf": "examples/rc14/book/paragraphs-off/dokumen.pdf",
+      "pdfSha256": "80202dc92c183282c757bdfb3d96be9c2e5aac43e1a2c611a55c54e83617eb82",
+      "page": 1,
+      "pages": 628,
+      "title": "paragraphs-off",
+      "sheet": "book-02.jpg"
+    },
+    {
+      "group": "book",
+      "pdf": "examples/rc14/book/paragraphs-off/dokumen.pdf",
+      "pdfSha256": "80202dc92c183282c757bdfb3d96be9c2e5aac43e1a2c611a55c54e83617eb82",
+      "page": 315,
+      "pages": 628,
+      "title": "paragraphs-off",
+      "sheet": "book-02.jpg"
+    },
+    {
+      "group": "book",
+      "pdf": "examples/rc14/book/paragraphs-off/dokumen.pdf",
+      "pdfSha256": "80202dc92c183282c757bdfb3d96be9c2e5aac43e1a2c611a55c54e83617eb82",
+      "page": 628,
+      "pages": 628,
+      "title": "paragraphs-off",
+      "sheet": "book-03.jpg"
+    },
+    {
+      "group": "book",
+      "pdf": "examples/rc14/book/paragraphs-on/dokumen.pdf",
+      "pdfSha256": "a99f998b35279183ef4b039152c36e5d3b004033aa951be1574a551dca72c7cd",
+      "page": 1,
+      "pages": 628,
+      "title": "paragraphs-on",
+      "sheet": "book-03.jpg"
+    },
+    {
+      "group": "book",
+      "pdf": "examples/rc14/book/paragraphs-on/dokumen.pdf",
+      "pdfSha256": "a99f998b35279183ef4b039152c36e5d3b004033aa951be1574a551dca72c7cd",
+      "page": 315,
+      "pages": 628,
+      "title": "paragraphs-on",
+      "sheet": "book-03.jpg"
+    },
+    {
+      "group": "book",
+      "pdf": "examples/rc14/book/paragraphs-on/dokumen.pdf",
+      "pdfSha256": "a99f998b35279183ef4b039152c36e5d3b004033aa951be1574a551dca72c7cd",
+      "page": 628,
+      "pages": 628,
+      "title": "paragraphs-on",
+      "sheet": "book-03.jpg"
+    },
+    {
+      "group": "book",
+      "pdf": "examples/rc14/book/single-paragraph-off/dokumen.pdf",
+      "pdfSha256": "74e124960844e590572dd3e02a298e1513ee6e2786d069e57555233ac273c45c",
+      "page": 1,
+      "pages": 600,
+      "title": "single-paragraph-off",
+      "sheet": "book-04.jpg"
+    },
+    {
+      "group": "book",
+      "pdf": "examples/rc14/book/single-paragraph-off/dokumen.pdf",
+      "pdfSha256": "74e124960844e590572dd3e02a298e1513ee6e2786d069e57555233ac273c45c",
+      "page": 301,
+      "pages": 600,
+      "title": "single-paragraph-off",
+      "sheet": "book-04.jpg"
+    },
+    {
+      "group": "book",
+      "pdf": "examples/rc14/book/single-paragraph-off/dokumen.pdf",
+      "pdfSha256": "74e124960844e590572dd3e02a298e1513ee6e2786d069e57555233ac273c45c",
+      "page": 600,
+      "pages": 600,
+      "title": "single-paragraph-off",
+      "sheet": "book-04.jpg"
+    }
+  ]
+}

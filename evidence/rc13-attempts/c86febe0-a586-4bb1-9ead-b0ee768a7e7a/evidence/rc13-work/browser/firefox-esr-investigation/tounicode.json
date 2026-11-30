@@ -1,0 +1,16 @@
+{
+  "sourceSha256": "c5b3230dc5d2c7db3131946933e1f48b989157f7a7b0e0146e9c4acf561fefc4",
+  "page": 5,
+  "matches": [
+    {
+      "face": "/QJFEOM+Inter-SemiBold",
+      "subset": "/f-2-1",
+      "mappings": "beginbfchar\n<0001> <fffd>\n<0002> <fffd>\n<0003> <fffd>\n<0004> <fffd>\n<0005> <fffd>\n<0006> <fffd>\n<0007> <fffd>\n<0008> <fffd>\n<0009> <fffd>\n<000a> <fffd>\n<000b> <fffd>\n<000c> <fffd>\n<000d> <fffd>\n"
+    },
+    {
+      "face": "/TWSOYI+Inter-Regular",
+      "subset": "/f-0-1",
+      "mappings": "beginbfchar\n<0001> <fffd>\n<0002> <fffd>\n<0003> <fffd>\n<0004> <fffd>\n<0005> <fffd>\n<0006> <fffd>\n<0007> <fffd>\n<0008> <fffd>\n<0009> <fffd>\n<000a> <fffd>\n<000b> <fffd>\n<000c> <fffd>\n<000d> <fffd>\n<000e> <fffd>\n"
+    }
+  ]
+}

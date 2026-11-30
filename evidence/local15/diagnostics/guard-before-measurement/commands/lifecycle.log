@@ -1,0 +1,7 @@
++ ["node", "scripts/acceptance.mjs", "observe", "lifecycle-timing-1", "--out", "evidence/rc15/lifecycle/client-timing.json", "--", "node", "docs/verification-tools/client-timing.mjs"]
+NO_GO: Missing/stale acceptance run
++ ["node", "scripts/acceptance.mjs", "observe", "lifecycle-default-1", "--out", "evidence/rc15/lifecycle/cancel-stages.json", "--", "node", "docs/verification-tools/cancel-stages.mjs"]
+NO_GO: Missing/stale acceptance run
++ ["node", "scripts/acceptance.mjs", "observe", "lifecycle-large-1", "--out", "evidence/rc15/lifecycle/large-cancel.json", "--", "node", "docs/verification-tools/cancel-stages.mjs"]
+NO_GO: Missing/stale acceptance run
+{"section": "lifecycle", "unsuccessfulCommands": ["lifecycle-timing-1", "lifecycle-default-1", "lifecycle-large-1"]}

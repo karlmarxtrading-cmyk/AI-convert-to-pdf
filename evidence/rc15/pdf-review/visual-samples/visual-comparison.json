@@ -1,0 +1,31 @@
+{
+  "runId": "d3714e2d-2ec0-4892-aa95-63ec203b0d08",
+  "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+  "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+  "sheets": [
+    {
+      "name": "book-01.jpg",
+      "currentSha256": "9b15eb4eb03d55e9e76ae9d79d73db32bcf9709388204abaf725e027e99c137a",
+      "reviewedSha256": "9b15eb4eb03d55e9e76ae9d79d73db32bcf9709388204abaf725e027e99c137a",
+      "equal": true
+    },
+    {
+      "name": "book-02.jpg",
+      "currentSha256": "dae974726296bc04a36ee7a0a18c22bf32316f2a8cad1431a5c0829edf59dd9a",
+      "reviewedSha256": "dae974726296bc04a36ee7a0a18c22bf32316f2a8cad1431a5c0829edf59dd9a",
+      "equal": true
+    },
+    {
+      "name": "book-03.jpg",
+      "currentSha256": "cb4be0a00edf01b357992f63b2d93f997cc14a482caf0a22fa632fdb26d3e0da",
+      "reviewedSha256": "cb4be0a00edf01b357992f63b2d93f997cc14a482caf0a22fa632fdb26d3e0da",
+      "equal": true
+    },
+    {
+      "name": "book-04.jpg",
+      "currentSha256": "b1ac862eb53220c66aa4752b6bc699362a07f80c6036cf635d363e865c33dd4c",
+      "reviewedSha256": "b1ac862eb53220c66aa4752b6bc699362a07f80c6036cf635d363e865c33dd4c",
+      "equal": true
+    }
+  ]
+}

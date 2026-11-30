@@ -1,0 +1,23 @@
+{
+  "job": "build-prod",
+  "started": "2026-11-29T21:16:28.096713+00:00",
+  "finished": "2026-11-29T21:17:11.342198+00:00",
+  "command": [
+    "npm",
+    "run",
+    "build:pages"
+  ],
+  "exitCode": 0,
+  "log": "evidence/local14/commands/build-prod.log",
+  "logSha256": "55521905a23b31cffdbccd391117450215e569ec56dd31057ab776b2f9499254",
+  "app": "paperforma",
+  "version": "3.0.0-rc.14",
+  "profile": "production",
+  "candidateSha256": "7d6a041fb3e7260e7bbee39d3b2c7c3f2194ec99441f9fc8031cb90b484445c5",
+  "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+  "node": "v24.22.3",
+  "engines": {
+    "node": "24.22.3",
+    "npm": ">=11.6.0 <12"
+  }
+}

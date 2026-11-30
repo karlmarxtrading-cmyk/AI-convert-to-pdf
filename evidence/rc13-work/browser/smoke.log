@@ -1,0 +1,18 @@
+{"argv": ["npm", "run", "test:smoke"], "started": "2026-11-29T14:40:21.127235+00:00", "identity": {"candidateSha256": "60c73f8b68110e4270009fb5007caa4afa7c22abff34c32c8862f79b642fe8b2", "distTreeSha256": "d8f75198693dbaa0afd7713f3fb0f6f1a9f091306f730bfdaec3282c275b05d3"}}
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> paperforma@3.0.0-rc.13 test:smoke
+> node tests/e2e/static-smoke.mjs
+
+✓ beranda tampil
+✓ tidak ada kait QA (window.__pf) di produksi
+✓ studio merender pratinjau
+✓ print.html tanpa kait QA — {"pfPaginate":"undefined","result":"undefined"}
+✓ tanpa permintaan eksternal — []
+✓ tanpa error konsol — []
+✓ /api/pdf → 404 — 404
+✓ /api/account → 404 — 404
+✓ /api/v1/ready → 404 — 404
+✓ /api/checkout → 404 — 404
+✓ / CSP connect-src 'self' & frame-ancestors — "default-src 'self'; script-src 'self'; style-src 'self' 'uns"
+✓ /print.html CSP connect-src 'self' & frame-ancestors — "default-src 'self'; script-src 'self'; style-src 'self' 'uns"

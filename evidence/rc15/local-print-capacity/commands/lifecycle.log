@@ -1,0 +1,7 @@
++ ["node", "scripts/acceptance.mjs", "observe", "lifecycle-timing-1", "--out", "evidence/rc15/lifecycle/client-timing.json", "--", "node", "docs/verification-tools/client-timing.mjs"]
+Measuring lifecycle-timing-1; command log: evidence/rc15/acceptance/observations/lifecycle-timing-1.log
++ ["node", "scripts/acceptance.mjs", "observe", "lifecycle-default-1", "--out", "evidence/rc15/lifecycle/cancel-stages.json", "--", "node", "docs/verification-tools/cancel-stages.mjs"]
+Measuring lifecycle-default-1; command log: evidence/rc15/acceptance/observations/lifecycle-default-1.log
++ ["node", "scripts/acceptance.mjs", "observe", "lifecycle-large-1", "--out", "evidence/rc15/lifecycle/large-cancel.json", "--", "node", "docs/verification-tools/cancel-stages.mjs"]
+Measuring lifecycle-large-1; command log: evidence/rc15/acceptance/observations/lifecycle-large-1.log
+{"section": "lifecycle", "unsuccessfulCommands": []}

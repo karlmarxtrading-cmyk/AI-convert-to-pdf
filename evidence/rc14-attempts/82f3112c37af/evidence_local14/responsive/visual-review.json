@@ -1,0 +1,19 @@
+{
+  "candidateSha256": "82f3112c37af51895d143d2906f697b7e2d44a1d696af61edfcfd2813b3bf70a",
+  "distTreeSha256": "a5a1b51743ed74706d0837749be4d81b94629c36d09a5dbb32076eba3064f54f",
+  "engine": "HeadlessChrome/156.0.8078.108",
+  "review": [
+    {
+      "capture": "doc-390.png",
+      "viewport": "390 × 844",
+      "observed": "Tombol ekspor, tab pratinjau, daftar isi, rumus, tabel dan judul akhir terlihat. Bilah langkah melampaui lebar layarnya sendiri; badan halaman tetap pas pada 390 piksel.",
+      "sha256": "bc6ba48643ec0063732948083325a9bf83d6176e9c107305e2638afe329359d0"
+    },
+    {
+      "capture": "pages-1366.png",
+      "viewport": "1366 × 900",
+      "observed": "Sumber, kertas pratinjau dan panel format tersaji dalam tiga kolom. Daftar isi serta nomor halaman tampak dalam kertas; kontrol templat dan tombol ekspor terlihat.",
+      "sha256": "307e71d6e088b231971d8ac10e6d7facb526efd940b63c6a1f3e27725bb49bc0"
+    }
+  ]
+}

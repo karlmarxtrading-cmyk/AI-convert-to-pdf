@@ -1,0 +1,15 @@
+sans-serif normal "UPPER�CASE 0123456789 | 123 -123 -- = 0.819 cos θ = 0.819 | PENUTUP�EINSTEIN"
+sans-serif tabular-nums "UPPER�CASE ���������� | ��� -��� -- � �.��� cos θ � �.��� | PENUTUP�EINSTEIN"
+sans-serif proportional-nums "UPPER�CASE 0123456789 | 123 -123 -- = 0.819 cos θ = 0.819 | PENUTUP�EINSTEIN"
+Inter normal "UPPER�CASE 0123456789 | 123 �123 -- = 0.819 cos θ = 0.819 | PENUTUP�EINSTEIN"
+Inter tabular-nums "UPPER�CASE������������|���������������������cos�θ���������|�PENUTUP�EINSTEIN"
+Inter proportional-nums "UPPER�CASE 0123456789 | 123 �123 -- = 0.819 cos θ = 0.819 | PENUTUP�EINSTEIN"
+einstein-A4 base 2 3 [{"pass":false,"missing":1,"first":"kodesebaris$pathdan\\[a\\]tidakdiubah.penutup-einstein."},{"pass":false,"missing":2,"first":"energidiam"}]
+einstein-A4 neutral 0 0 []
+einstein-A4 normal 0 0 []
+trigonometry-A4 base 2 7 [{"pass":false,"missing":6,"first":"θ=35°|cosθ|=0.819|sinθ|=0.574"},{"pass":false,"missing":1,"first":"penutup-trigonometri"}]
+trigonometry-A4 neutral 0 0 []
+trigonometry-A4 normal 0 0 []
+small-mixed-A4 base 6 363 [{"pass":false,"missing":6,"first":"bahasaindonesia,tiếngviệtcódấu,ελληνικάκείμενο,русскийтекст,"},{"pass":false,"missing":72,"first":"kolom1"}]
+small-mixed-A4 neutral 1 6 [{"pass":false,"missing":6,"first":"bahasaindonesia,tiếngviệtcódấu,ελληνικάκείμενο,русскийтекст,"}]
+small-mixed-A4 normal 1 6 [{"pass":false,"missing":6,"first":"bahasaindonesia,tiếngviệtcódấu,ελληνικάκείμενο,русскийтекст,"}]

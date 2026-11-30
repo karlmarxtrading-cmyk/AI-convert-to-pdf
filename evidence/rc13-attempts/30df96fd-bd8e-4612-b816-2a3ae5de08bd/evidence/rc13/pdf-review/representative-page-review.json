@@ -1,0 +1,36 @@
+{
+  "scope": "Peninjauan visual empat halaman publik yang dirender ulang pada putaran ini.",
+  "runId": "30df96fd-bd8e-4612-b816-2a3ae5de08bd",
+  "distTreeSha256": "9d85b9964b6277df4d34c8a670a13297c7b3ece939ac4f07924af4708ea9c8c1",
+  "at": "2026-11-29T13:21:42.108234+00:00",
+  "samples": [
+    {
+      "pdf": "examples/rc13/pdf/mixed-supported-BUS-01-A5-portrait.pdf",
+      "page": 14,
+      "pages": 21,
+      "pdfSha256": "0e2a0f065a4fc9c8bea5facb336d96a5da78f6385d1bbc024fbfddb64bb8493c",
+      "observed": "Judul dan label PYTHON, fungsi dan variabel baris_001–014 tampil. Komentar membungkus ke baris berikut, teks berada di dalam kotak kode."
+    },
+    {
+      "pdf": "examples/rc13/pdf/mixed-supported-BUS-01-A5-portrait.pdf",
+      "page": 15,
+      "pages": 21,
+      "pdfSha256": "0e2a0f065a4fc9c8bea5facb336d96a5da78f6385d1bbc024fbfddb64bb8493c",
+      "observed": "PYTHON · LANJUTAN berada di atas baris_015, diikuti baris_016 dan seterusnya. Nomor halaman memiliki ruang sendiri."
+    },
+    {
+      "pdf": "examples/rc13/pdf/trigonometry-BUS-01-Letter-landscape.pdf",
+      "page": 4,
+      "pages": 21,
+      "pdfSha256": "deeb253b39343180e6bc48ba585176f1aee9898343e84a3c059637b45bc9732e",
+      "observed": "Tabel sudut, kolom radian/sin/cos/tan, konversi derajat-radian dan identitas berbingkai tampil utuh."
+    },
+    {
+      "pdf": "examples/rc13/pdf/conversation-BUS-01-Letter-portrait.pdf",
+      "page": 2,
+      "pages": 2,
+      "pdfSha256": "f8071d0ca6fb0576018c3934d4c4b59f31f099fa6cd78f202087c2e75f79ad66",
+      "observed": "Tanda minus pada ekspresi, tabel dua kolom, indentasi/ruang kosong dalam kode dan penutup dialog terlihat."
+    }
+  ]
+}

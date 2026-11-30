@@ -1,0 +1,66 @@
+{
+  "baseSha256": "f53de3a16f0444e73d991940bc1f9d9bea118c8e3a34e79b348ff1b2b51d7d88",
+  "baseQaSha256": "f1da31c200f16e57da8c86575886aa8b1c7082a0226ec9eaf166be2887d66f8b",
+  "scope": "Diagnostic native Debian Chromium on a shared host. The scratch pilot is built from a copy of the bound candidate distributions by changing only the length cutoff for worker dispatch and canceled projection release. Its trace harness preserves the base source binding separately. Single trials are not release receipts.",
+  "formal118SectionReeditGapsMs": [
+    541,
+    1090,
+    591,
+    534,
+    735
+  ],
+  "rawTrace": {
+    "bytes": 22816992,
+    "sha256": "d3cbf37b8d360bd4e73fb1cdeecf47e3cdf0069670a68027d90a74cdd07b926b"
+  },
+  "baselineSetter": {
+    "method": "setter",
+    "sourceChars": 570616,
+    "priorPages": 201,
+    "activeTabs": [
+      "t-src",
+      "t-pages",
+      "t-checks"
+    ],
+    "observedReadyMs": 6247,
+    "maxGapMs": 1205,
+    "inputHandlerMs": 60,
+    "nativeFrame": "ui"
+  },
+  "baselineRealTyping": {
+    "method": "typed",
+    "sourceChars": 570616,
+    "priorPages": 201,
+    "activeTabs": [
+      "t-src",
+      "t-pages",
+      "t-checks"
+    ],
+    "observedReadyMs": 5000,
+    "maxGapMs": 1388,
+    "inputHandlerMs": 74,
+    "nativeFrame": "ui"
+  },
+  "pilotRealTyping": {
+    "method": "typed",
+    "sourceChars": 570616,
+    "priorPages": 201,
+    "activeTabs": [
+      "t-src",
+      "t-pages",
+      "t-checks"
+    ],
+    "observedReadyMs": 4128,
+    "maxGapMs": 267,
+    "inputHandlerMs": 70,
+    "nativeFrame": "ui"
+  },
+  "validation": "Native production control and worker pilot both produced 52 verified pages for 145,136 characters (351 ordered block IDs+texts). Independent original-input sentinels and reliability cases in the supplemental regression.",
+  "comparison": "Baseline source models were generated on the UI thread between completing live preview composition and starting an automatic new Pages layout. The pilot uses the existing 100,000-character handling for this independent projection; no integrity guard or limit was relaxed.",
+  "inputsStaged": [
+    "src/core/limits.ts",
+    "src/render/print-payload.ts",
+    "src/ui/main.ts",
+    "tests/e2e/medium-print-projection.mjs"
+  ]
+}

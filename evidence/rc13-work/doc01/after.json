@@ -1,0 +1,101 @@
+{
+  "environment": "Vitest / jsdom",
+  "observations": {
+    "minimal": {
+      "source": "```text\n\nx\n```",
+      "expected": [
+        "\nx"
+      ],
+      "ast": [
+        "\nx"
+      ],
+      "stage": [
+        "\nx"
+      ],
+      "render": [
+        "\nx"
+      ],
+      "issues": [],
+      "html": [
+        "\nx"
+      ],
+      "print": [
+        "\nx"
+      ],
+      "book": [
+        "\nx"
+      ]
+    },
+    "matrix": {
+      "blocks": 60,
+      "passed": true,
+      "expected": [
+        "\tconst n = 1;  \n\n  return n;\t",
+        "\tconst n = 1;  \n\n  return n;\t",
+        "\tconst n = 1;  \n\n  return n;\t",
+        "\tconst n = 1;  \n\n  return n;\t",
+        "\tconst n = 1;  \n\n  return n;\t",
+        "\tconst n = 1;  \n\n  return n;\t",
+        "\tconst n = 1;  \n\n  return n;\t\n",
+        "\tconst n = 1;  \n\n  return n;\t\n",
+        "\tconst n = 1;  \n\n  return n;\t\n",
+        "\tconst n = 1;  \n\n  return n;\t\n",
+        "\tconst n = 1;  \n\n  return n;\t\n",
+        "\tconst n = 1;  \n\n  return n;\t\n",
+        "\tconst n = 1;  \n\n  return n;\t\n\n",
+        "\tconst n = 1;  \n\n  return n;\t\n\n",
+        "\tconst n = 1;  \n\n  return n;\t\n\n",
+        "\tconst n = 1;  \n\n  return n;\t\n\n",
+        "\tconst n = 1;  \n\n  return n;\t\n\n",
+        "\tconst n = 1;  \n\n  return n;\t\n\n",
+        "\n\tconst n = 1;  \n\n  return n;\t",
+        "\n\tconst n = 1;  \n\n  return n;\t",
+        "\n\tconst n = 1;  \n\n  return n;\t",
+        "\n\tconst n = 1;  \n\n  return n;\t",
+        "\tconst n = 1;  \n\n  return n;\t",
+        "\n\tconst n = 1;  \n\n  return n;\t",
+        "\n\tconst n = 1;  \n\n  return n;\t\n",
+        "\n\tconst n = 1;  \n\n  return n;\t\n",
+        "\n\tconst n = 1;  \n\n  return n;\t\n",
+        "\n\tconst n = 1;  \n\n  return n;\t\n",
+        "\tconst n = 1;  \n\n  return n;\t\n",
+        "\n\tconst n = 1;  \n\n  return n;\t\n",
+        "\n\tconst n = 1;  \n\n  return n;\t\n\n",
+        "\n\tconst n = 1;  \n\n  return n;\t\n\n",
+        "\n\tconst n = 1;  \n\n  return n;\t\n\n",
+        "\n\tconst n = 1;  \n\n  return n;\t\n\n",
+        "\tconst n = 1;  \n\n  return n;\t\n\n",
+        "\n\tconst n = 1;  \n\n  return n;\t\n\n",
+        "\n\n\tconst n = 1;  \n\n  return n;\t",
+        "\n\n\tconst n = 1;  \n\n  return n;\t",
+        "\n\n\tconst n = 1;  \n\n  return n;\t",
+        "\n\n\tconst n = 1;  \n\n  return n;\t",
+        "\n\tconst n = 1;  \n\n  return n;\t",
+        "\n\n\tconst n = 1;  \n\n  return n;\t",
+        "\n\n\tconst n = 1;  \n\n  return n;\t\n",
+        "\n\n\tconst n = 1;  \n\n  return n;\t\n",
+        "\n\n\tconst n = 1;  \n\n  return n;\t\n",
+        "\n\n\tconst n = 1;  \n\n  return n;\t\n",
+        "\n\tconst n = 1;  \n\n  return n;\t\n",
+        "\n\n\tconst n = 1;  \n\n  return n;\t\n",
+        "\n\n\tconst n = 1;  \n\n  return n;\t\n\n",
+        "\n\n\tconst n = 1;  \n\n  return n;\t\n\n",
+        "\n\n\tconst n = 1;  \n\n  return n;\t\n\n",
+        "\n\n\tconst n = 1;  \n\n  return n;\t\n\n",
+        "\n\tconst n = 1;  \n\n  return n;\t\n\n",
+        "\n\n\tconst n = 1;  \n\n  return n;\t\n\n",
+        "",
+        "\n",
+        "\n\n",
+        "  ",
+        "\t",
+        "<tag>&\""
+      ]
+    },
+    "mutation": {
+      "expected": "x\n\ny",
+      "changed": "x\ny",
+      "blocked": true
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "app": "paperforma",
+  "version": "3.0.0-rc.15",
+  "profile": "production",
+  "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+  "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+  "node": "v24.22.3",
+  "engines": {
+    "node": "24.22.3",
+    "npm": ">=11.6.0 <12"
+  },
+  "job": "form-g15",
+  "started": "2026-11-30T07:31:41.785794+00:00",
+  "finished": "2026-11-30T07:31:45.909141+00:00",
+  "command": [
+    "node",
+    "scripts/external-acceptance.mjs",
+    "init",
+    "G15",
+    "/workspace/scratch/a43bde8b2f56/rc15/candidate/evidence/rc15/external-forms/G15"
+  ],
+  "exitCode": 0,
+  "log": "evidence/local15/commands/form-g15.log",
+  "logSha256": "43a9e1f970c3000764230b78851b44bd4ff5eb3a7f63493f8b1de63bf10d0bc0",
+  "identityUnchanged": true,
+  "environment": "Linux-6.18.57-x86_64-with-glibc2.41 · Node v24.22.3",
+  "runId": "d3714e2d-2ec0-4892-aa95-63ec203b0d08"
+}

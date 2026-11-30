@@ -1,0 +1,785 @@
+--- a/index.html
++++ b/index.html
+@@ -197,7 +197,7 @@
+           <p class="hint" data-i18n="open.formats"></p>
+         </div>
+       </div>
+-      <div role="tabpanel" id="p-pages" aria-labelledby="t-pages" class="preview-stage pages-stage" hidden>
++      <div role="tabpanel" id="p-pages" aria-labelledby="t-pages" aria-describedby="render-state" class="preview-stage pages-stage" hidden>
+         <div id="pages-empty" class="empty-state">
+           <p data-i18n="pages.hint"></p>
+           <button class="btn btn-primary" type="button" data-action="run-layout-check" data-i18n="checks.layout"></button>
+@@ -256,7 +256,7 @@
+           <div id="brand-editor"></div>
+         </details>
+       </div>
+-      <div role="tabpanel" id="p-checks" aria-labelledby="t-checks" class="tabpanel" hidden>
++      <div role="tabpanel" id="p-checks" aria-labelledby="t-checks" aria-describedby="render-state" class="tabpanel" hidden>
+         <div id="readiness-box" class="readiness-box" aria-live="polite"></div>
+         <div id="check-summary" class="check-summary"></div>
+         <p class="hint" data-i18n="checks.scope"></p>
+--- a/scripts/package-release.py
++++ b/scripts/package-release.py
+@@ -22,7 +22,7 @@
+             if file.suffix in ('.pyc','.tmp','.crdownload'): continue
+             # Runtime raster previews are local QA aids. Source PDF and machine
+             # checks are part of the deliverable. Preserve original RC5 references.
+-            if rel.parts[0]=='evidence' and rel.parts[1] not in ('rc5','rc9','rc10','rc11','rc12','rc13','rc14','local14') and file.suffix.lower() in ('.png','.jpg','.jpeg'): continue
++            if rel.parts[0]=='evidence' and rel.parts[1] not in ('rc5','rc9','rc10','rc11','rc12','rc13','rc14','rc14-attempts','local14') and file.suffix.lower() in ('.png','.jpg','.jpeg'): continue
+             result[rel.as_posix()]=file
+     return result
+ def main():
+--- a/src/core/limits.ts
++++ b/src/core/limits.ts
+@@ -95,6 +95,20 @@
+   return bytes;
+ }
+ 
++/** Size of a compact UTF-8 JSON string, including quotes. Count in bounded
++ * chunks so a large quoted body never needs a second escaped copy. */
++export function jsonStringBytes(value: string): number {
++  if (!/[^\x20-\x21\x23-\x5b\x5d-\x7e]/.test(value)) return value.length + 2;
++  let bytes = 2;
++  for (let start = 0; start < value.length;) {
++    let end = Math.min(start + 32_768, value.length);
++    if (end < value.length && /[\uD800-\uDBFF]/.test(value.charAt(end - 1))) end--;
++    bytes += utf8Length(JSON.stringify(value.slice(start, end))) - 2;
++    start = end;
++  }
++  return bytes;
++}
++
+ export function utf8Encode(s: string): Uint8Array { return enc.encode(s); }
+ 
+ const numberFormat = new Intl.NumberFormat('en-US');
+--- a/src/core/projects.ts
++++ b/src/core/projects.ts
+@@ -8,7 +8,7 @@
+ import { zipSync, type Zippable } from 'fflate';
+ import { APP_VERSION, SCHEMA_VERSION, type AssetRecord, type BrandKit, type HistoryState, type InputRecord, type Limits, type Project, type Settings, type TemplateId } from './contracts';
+ import { canonicalJson, computeContentSnapshotHash, computeRawSourceHash, inputRawHash, sha256Hex, sha256HexSync } from './hash';
+-import { LIMITS, assertBudget, BudgetError, checkBudget, utf8Length, type BudgetResult } from './limits';
++import { LIMITS, assertBudget, BudgetError, checkBudget, utf8Length, jsonStringBytes, type BudgetResult } from './limits';
+ import { extractZipFiles, importZip, readCentralDirectory } from './zip';
+ import { createAssetRecord, IMAGE_BUDGET, pixelsOf } from './assets';
+ import { TEMPLATES, templateDefaultSettings } from '../render/templates';
+@@ -147,7 +147,11 @@
+   const stateChanged = p.settings.allowExternalImages || !prevState || STATE_KEYS.some((k) => k in changes && (changes as Record<string, unknown>)[k] !== (p as unknown as Record<string, unknown>)[k]);
+   history.push({ revision: next.revision, at: now, label, source: next.source, stateJson: stateChanged ? historyStateJson(next) : prevState });
+   next.history = history;
+-  const upper = history.reduce((sum, entry) => sum + jsonUpperBound(entry) + 1, 0);
++  // The current source often occurs again in history and portable metadata.
++  // Retain sizes only for this commit, including when exact admission is needed.
++  const largeStrings = new Map<string, number>();
++  const upperFor = (value: unknown) => jsonUpperBound(value, largeStrings);
++  const upper = history.reduce((sum, entry) => sum + upperFor(entry) + 1, 0);
+   let sizes: number[] | undefined;
+   let remove = 0;
+   function measure() {
+@@ -159,7 +163,7 @@
+     if (remove) next.history = history.slice(remove);
+   }
+   try {
+-    checkAdmission(next, limits);
++    checkAdmission(next, limits, upperFor);
+   } catch (error) {
+     if (!(error instanceof BudgetError) || !['zip','totalProject','zipUnpacked'].includes(error.result.kind)) throw error;
+     const deficit = error.result.actual - error.result.limit;
+@@ -337,9 +341,16 @@
+ /** Upper bound for the byte length of canonical JSON. Six bytes covers any
+  * UTF-16 unit, including a control character written as a Unicode escape.
+  * Unsupported values return Infinity so admission uses the exact serializer. */
+-function jsonUpperBound(value: unknown, seen = new Set<object>()): number {
++function jsonUpperBound(value: unknown, largeStrings: Map<string, number>, seen = new Set<object>()): number {
+   if (value === null || value === undefined) return 4;
+-  if (typeof value === 'string') return 2 + 6 * value.length;
++  if (typeof value === 'string') {
++    if (value.length < 32_768) return 2 + 6 * value.length;
++    const known = largeStrings.get(value);
++    if (known !== undefined) return known;
++    const bytes = jsonStringBytes(value);
++    largeStrings.set(value, bytes);
++    return bytes;
++  }
+   if (typeof value === 'boolean') return 5;
+   if (typeof value === 'number') return Number.isFinite(value) ? 25 : Infinity;
+   if (typeof value !== 'object' || seen.has(value)) return Infinity;
+@@ -349,18 +360,18 @@
+   let size = 2;
+   if (array) {
+     // Count holes as null and reserve one comma per item.
+-    for (const item of value) size += 1 + jsonUpperBound(item, seen);
++    for (const item of value) size += 1 + jsonUpperBound(item, largeStrings, seen);
+   } else {
+     for (const [key, item] of Object.entries(value)) {
+-      size += 4 + 6 * key.length + jsonUpperBound(item, seen);
++      size += 4 + 6 * key.length + jsonUpperBound(item, largeStrings, seen);
+     }
+   }
+   seen.delete(value);
+   return size;
+ }
+ 
+-function checkAdmission(p: Project, limits: Limits): void {
+-  const size = portableSize(p, portableFiles(p, jsonUpperBound));
++function checkAdmission(p: Project, limits: Limits, upperFor: (value: unknown) => number): void {
++  const size = portableSize(p, portableFiles(p, upperFor));
+   if (size.zip <= limits.zipBytes && size.unpacked <= limits.zipUnpackedBytes &&
+       size.total <= limits.totalProjectBytes && size.count <= limits.zipEntries) {
+     assertBudget('markdown', utf8Length(p.source), limits);
+--- a/src/render/final-integrity.ts
++++ b/src/render/final-integrity.ts
+@@ -13,12 +13,12 @@
+   sourceModels.delete(body);
+ }
+ 
+-export async function sourceCheck(snapshot: Snapshot, body: RenderedBody, largePrint?: {signal?:AbortSignal}) {
++export async function sourceCheck(snapshot: Snapshot, body: RenderedBody, largePrint?: {signal?:AbortSignal; onDispatched?:()=>void}) {
+   const conversationKey = JSON.stringify(snapshot.conversation ?? null);
+   let saved = sourceModels.get(body);
+   if (!saved || saved.source !== snapshot.source || saved.conversationKey !== conversationKey) {
+     let projection: {model:IntegrityExpectation; modelKey:string; fallback?:true};
+-    if (largePrint) projection = await loadPrintProjection(snapshot,largePrint.signal);
++    if (largePrint) projection = await loadPrintProjection(snapshot, largePrint.signal, largePrint.onDispatched);
+     else {
+       const model=integrityExpectation(snapshot.source,{conversation:snapshot.conversation});
+       projection={model,modelKey:JSON.stringify(model)};
+--- a/src/render/paginate.ts
++++ b/src/render/paginate.ts
+@@ -18,6 +18,29 @@
+ interface PagedModule {
+   Previewer: new (opts?: object) => { preview(content: string, styles: object[], renderTo: HTMLElement): Promise<{ total: number }>; hooks: Record<string, Hookable>; chunker: { q?: { tick: (next: () => void) => unknown }; stop?(): void; pages?: { removeListeners(): void }[]; on(event: 'renderedPage', cb: () => void): void } };
+   Handler: PagedHandlerCtor; registerHandlers(...h: PagedHandlerCtor[]): void;
++}
++
++// Each Paged.js queue item computes one physical page. After four pages or
++// 32 ms, schedule a fresh browser task for input, paint and cancellation.
++export function bookPageTick(): (next: () => void) => void {
++  const scheduler = (window as Window & {
++    scheduler?: { postTask(task: () => void): Promise<unknown> };
++  }).scheduler;
++  let sliceStart = 0, pagesInSlice = 0;
++  return next => {
++    if (pagesInSlice > 0 && pagesInSlice < 4 && performance.now() - sliceStart < 32) {
++      pagesInSlice++;
++      queueMicrotask(next);
++      return;
++    }
++    const resume = () => {
++      sliceStart = performance.now();
++      pagesInSlice = 1;
++      next();
++    };
++    if (scheduler?.postTask) void scheduler.postTask(resume);
++    else window.setTimeout(resume, 0);
++  };
+ }
+ 
+ let pagedPromise: Promise<PagedModule> | null = null;
+@@ -1200,13 +1223,7 @@
+           continue;
+         }
+         const previewer = new Previewer();
+-        // Each Paged.js queue item computes a single physical page. In the
+-        // offscreen print engine, waiting for a display refresh per page adds
+-        // seconds to large books. Queue a separate browser task per page so
+-        // input/cancel still run between measured layouts.
+-        if (batches.length > 1 && previewer.chunker.q) {
+-          previewer.chunker.q.tick = next => window.setTimeout(next, 0);
+-        }
++        if (batches.length > 1 && previewer.chunker.q) previewer.chunker.q.tick = bookPageTick();
+         const stop = () => previewer.chunker.stop?.();
+         o.signal?.addEventListener('abort',stop,{once:true});
+         previewer.chunker.on('renderedPage', () => {
+--- a/src/render/print-budget.ts
++++ b/src/render/print-budget.ts
+@@ -1,4 +1,4 @@
+-import { assertBudget, BudgetError, checkBudget, LIMITS, utf8Length } from '../core/limits';
++import { assertBudget, BudgetError, checkBudget, LIMITS, jsonStringBytes } from '../core/limits';
+ import type { PrintPayload } from './print-types';
+ 
+ /** A proven partial sum is enough for an early refusal; the displayed count
+@@ -11,20 +11,6 @@
+   throw new BudgetError(result);
+ }
+ 
+-/** Size of a compact UTF-8 JSON string, including quotes. Count in bounded
+- * chunks so a large quoted body never needs a second escaped copy. */
+-function quotedBytes(value: string): number {
+-  if (!/[^\x20-\x21\x23-\x5b\x5d-\x7e]/.test(value)) return value.length + 2;
+-  let bytes = 2;
+-  for (let start = 0; start < value.length;) {
+-    let end = Math.min(start + 32_768, value.length);
+-    if (end < value.length && /[\uD800-\uDBFF]/.test(value.charAt(end - 1))) end--;
+-    bytes += utf8Length(JSON.stringify(value.slice(start, end))) - 2;
+-    start = end;
+-  }
+-  return bytes;
+-}
+-
+ /** The wire budget is defined by compact UTF-8 JSON of this plain DTO.
+  * The actual transport remains structured clone. A cheap, proven upper bound
+  * on each string avoids scanning typical font sheets and small documents.
+@@ -32,7 +18,7 @@
+ export function assertPrintPayload(payload: PrintPayload, pendingBase64Bytes = 0): void {
+   function check(exact: boolean): number {
+     let total = pendingBase64Bytes;
+-    const string = (s: string) => exact ? quotedBytes(s) : 2 + 6 * s.length;
++    const string = (s: string) => exact ? jsonStringBytes(s) : 2 + 6 * s.length;
+     function visit(value: unknown): void {
+       if (exact) assertPrintLowerBound(total);
+       if (typeof value === 'string') {
+--- a/src/render/print-payload.ts
++++ b/src/render/print-payload.ts
+@@ -21,7 +21,7 @@
+ 
+ export interface PrintPayloadOptions {
+   fontSource?: FontSource; renderMermaid?: boolean; signal?: AbortSignal;
+-  onProgress?: (phase: 'source' | 'article' | 'fonts' | 'document') => void;
++  onProgress?: (phase: 'preflight' | 'dispatched' | 'source' | 'article' | 'fonts' | 'document') => void;
+   fontTimeoutMs?: number; imageTimeoutMs?: number; maxPasses?: number;
+ }
+ 
+@@ -30,6 +30,7 @@
+   const s = snapshot.settings;
+   const early = verdictOf(body.issues);
+   if (early.status === 'blocked') throw new PrintBlockedError(dedupeIssues(body.issues), early);
++  o.onProgress?.('preflight');
+   const hasDom = typeof window !== 'undefined' && typeof document !== 'undefined' && !(globalThis as { process?: unknown }).process;
+   // Preparing a large input includes several independent DOM and source
+   // projections. Release the event loop between completed stages so input,
+@@ -40,7 +41,7 @@
+     o.signal?.throwIfAborted();
+   };
+   if (large) await yieldLarge();
+-  const model = await sourceCheck(snapshot,body,large && hasDom ? o : undefined);
++  const model = await sourceCheck(snapshot,body,large && hasDom ? {signal:o.signal, onDispatched:() => o.onProgress?.('dispatched')} : undefined);
+   o.onProgress?.('source');
+   if (large) await yieldLarge();
+   const fallbackIssues: Issue[] = model.fallback ? [{id:'print-projection-fallback',code:'PRINT_PROJECTION_FALLBACK',scope:'layout',severity:'info',
+--- a/src/render/print-projection.ts
++++ b/src/render/print-projection.ts
+@@ -37,7 +37,7 @@
+ /** A dedicated instance of the same bundled analysis worker. No Node or DOM
+  * service is required. Transfer its canonical JSON once; it is both the
+  * comparison key and a lossless representation of the independent block model. */
+-export async function loadPrintProjection(snapshot: Snapshot, signal?: AbortSignal): Promise<Projection> {
++export async function loadPrintProjection(snapshot: Snapshot, signal?: AbortSignal, onDispatched?: () => void): Promise<Projection> {
+   if(typeof Worker!=='function')return localProjection(snapshot,signal);
+   signal?.throwIfAborted();
+   let worker:Worker;
+@@ -59,7 +59,10 @@
+         if(reply.type==='ready'&&!started){
+           started=true;clearTimeout(timer);
+           timer=setTimeout(()=>reject(new Error('Pemeriksaan sumber cetak tidak selesai dalam 90 detik.')),90_000);
+-          try { worker.postMessage({type:'print-projection',source:snapshot.source,conversation:snapshot.conversation} satisfies ProjectionRequest); }
++          try {
++            worker.postMessage({type:'print-projection',source:snapshot.source,conversation:snapshot.conversation} satisfies ProjectionRequest);
++            if (!signal?.aborted) onDispatched?.();
++          }
+           catch(error){reject(error);}
+         }else if(started&&reply.type==='print-projection-result')resolve(reply.key);
+         else if(started&&reply.type==='print-projection-error')reject(reply.budget ? new BudgetError(reply.budget) : new Error(reply.message));
+--- a/src/ui/main.ts
++++ b/src/ui/main.ts
+@@ -80,7 +80,7 @@
+   layout: {
+     hash: '', jobId: 0, status: 'none' as 'none' | 'running' | 'done' | 'failed',
+     issues: [] as Issue[], result: null as R.PaginationResult | null, abort: null as AbortController | null,
+-    promise: null as Promise<void> | null,
++    promise: null as Promise<void> | null, phaseText: '', showDetails: false,
+   },
+   payloadCache: null as R.PrintPayload | null,
+   reports: { html: null as C.PreflightReport | null, print: null as C.PreflightReport | null, book: null as C.PreflightReport | null },
+@@ -129,7 +129,12 @@
+   initTabs($('.panel-left .tabs'));
+   // UI-03: memilih tab Halaman hanya meminta pekerjaan dari pengelola paginasi (dedupe per snapshot)
+   initTabs($('.preview-bar .seg'), (id) => { if (id === 't-pages') void requestLayout('tab'); });
+-  initTabs($('.panel-right .tabs'));
++  initTabs($('.panel-right .tabs'), id => {
++    if (id === 't-checks' && S.layout.status === 'running') {
++      S.layout.showDetails = true;
++      displayLayoutProgress();
++    }
++  });
+   initFlow(); renderCompat(); initOfflineInstallation();
+   initMenu($<HTMLButtonElement>('#src-menu-btn'), $('#src-menu'));
+   buildGoalCards();
+@@ -921,7 +926,7 @@
+     tu = performance.now(); renderChecks(); metric('checks', tu);
+     tu = performance.now(); renderAssets(); updateReadiness(); updateRenderState(); metric('ui', tu);
+     metric('refresh', t0);
+-    if (!$('#p-pages').hidden) void requestLayout('tab');
++    if (!$('#p-pages').hidden) void requestLayout('refresh');
+   } catch (e) {
+     if (!S.revGuard.isCurrent(tok)) return;
+     if (e instanceof EngineError && (e.code === 'ENGINE_STALE' || e.code === 'ENGINE_ABORTED')) return; // digantikan revisi lebih baru
+@@ -982,10 +987,16 @@
+ }
+ 
+ /* =============================== pengelola paginasi (UI-03, EN-010) =============================== */
++let pageFitObserver: ResizeObserver | undefined;
++let automaticPageCheck = false;
++let resumePagesAfterPublish = false;
+ function abortLayout(): void {
++  automaticPageCheck = false;
++  pageFitObserver?.disconnect();
++  pageFitObserver = undefined;
+   if (S.layout.abort) S.layout.abort.abort();
+-  S.layout.abort = null; S.layout.promise = null;
+-  if (S.layout.status === 'running') S.layout.status = 'none';
++  S.layout.abort = null; S.layout.promise = null; S.layout.phaseText = ''; S.layout.showDetails = false;
++  Object.assign(S.layout, { status: 'none', hash: '', result: null, issues: [] });
+   const stage = $('#p-pages');
+   stage.querySelectorAll('iframe').forEach((f) => f.remove());
+   $('#pages-empty').hidden = false;
+@@ -996,33 +1007,65 @@
+   return `${pick('Halaman', 'Pages')}: ${progress.phase}${count ? ` · ${count}` : ''}`;
+ }
+ 
++function displayLayoutProgress(): void {
++  const { snapshot, rendered, hash } = S.view;
++  if (!snapshot || !rendered || S.layout.status !== 'running' || S.layout.hash !== hash || !S.layout.phaseText) return;
++  const count = rendered.blocks.length;
++  const text = S.layout.showDetails
++    ? pick(`Pemeriksaan revisi ${snapshot.revision} (${count} blok) · ${S.layout.phaseText}`,
++           `Page check for revision ${snapshot.revision} (${count} ${count === 1 ? 'block' : 'blocks'}) · ${S.layout.phaseText}`)
++    : S.layout.phaseText;
++  const status = $('#render-state');
++  if (status.textContent !== text) status.textContent = text;
++}
++
+ /** Meminta paginasi snapshot aktif. Permintaan untuk hash yang sama berbagi satu pekerjaan. */
+-function requestLayout(why: 'tab' | 'button' | 'publish'): Promise<void> {
++function requestLayout(why: 'refresh' | 'tab' | 'button' | 'publish'): Promise<void> {
+   const v = S.view;
+   if (v.status !== 'ready' || !v.snapshot || !v.rendered) return Promise.resolve();
++  if (why === 'refresh') {
++    if (!hasContent()) return Promise.resolve();
++    if ($<HTMLDialogElement>('#dlg-publish').open) {
++      resumePagesAfterPublish = true;
++      return Promise.resolve();
++    }
++  }
+   const shown = !!$('#p-pages').querySelector('iframe');
+   // Hasil untuk hash yang sama dipakai ulang; bila hasil berasal dari persiapan cetak (frame tersembunyi milik sesi cetak),
+   // tampilan halaman dibuat sekali saat diminta.
+   if (S.layout.hash === v.hash && ((S.layout.status === 'failed' && why !== 'button') || (S.layout.status === 'done' && (shown || why === 'publish')))) return Promise.resolve();
+-  if (S.layout.hash === v.hash && S.layout.status === 'running' && S.layout.promise) return S.layout.promise;
++  if (S.layout.hash === v.hash && S.layout.status === 'running' && S.layout.promise) {
++    // An explicit visit joins the existing job and shows its current snapshot and phase.
++    if (why === 'button' || why === 'tab') {
++      automaticPageCheck = false;
++      S.layout.showDetails = true;
++      displayLayoutProgress();
++    }
++    return S.layout.promise;
++  }
+   abortLayout();
++  automaticPageCheck = why === 'refresh';
+   const jobId = ++S.layout.jobId;
+   const ctrl = new AbortController();
+   const snapshot = v.snapshot, rendered = v.rendered, hash = v.hash;
+-  Object.assign(S.layout, { hash, status: 'running', issues: [], result: null, abort: ctrl });
++  Object.assign(S.layout, { hash, status: 'running', issues: [], result: null, abort: ctrl,
++    showDetails: why === 'button' || why === 'tab', phaseText: pick('Menyiapkan halaman…', 'Preparing pages…') });
++  const report = (text: string) => {
++    if (ctrl.signal.aborted || jobId !== S.layout.jobId) return;
++    S.layout.phaseText = text;
++    displayLayoutProgress();
++  };
+   const stage = $('#p-pages');
+   $('#pages-empty').hidden = true;
+-  $('#render-state').textContent = pick('Menyiapkan halaman…', 'Preparing pages…');
++  displayLayoutProgress();
+   const t0 = performance.now();
+   const run = (async () => {
+     try {
+-      const payload = await getPayload(snapshot, rendered, ctrl.signal, text => {
+-        if (jobId === S.layout.jobId) $('#render-state').textContent = text;
+-      });
++      const payload = await getPayload(snapshot, rendered, ctrl.signal, report);
+       if (ctrl.signal.aborted || jobId !== S.layout.jobId) return;
+       const { result, frame } = await R.paginateInFrame(payload, {
+         mount: stage, keepFrame: true, signal: ctrl.signal,
+-        onProgress: (pr) => { if (jobId === S.layout.jobId) $('#render-state').textContent = printProgressText(pr); },
++        onProgress: pr => report(printProgressText(pr)),
+       });
+       if (ctrl.signal.aborted || jobId !== S.layout.jobId) { frame?.remove(); return; }
+       metric('layout', t0);
+@@ -1083,7 +1126,8 @@
+     pages.transform = 'scale(' + scale + ')';
+   };
+   apply();
+-  new ResizeObserver(apply).observe(fr);
++  pageFitObserver = new ResizeObserver(apply);
++  pageFitObserver.observe(fr);
+ }
+ 
+ async function getPayload(snapshot: Snapshot, rendered: RenderedBody, signal?: AbortSignal, report?: (text: string) => void): Promise<R.PrintPayload> {
+@@ -1096,6 +1140,8 @@
+   const payload = await R.buildPrintPayload(snapshot, rendered, { signal, onProgress: phase => {
+     if (signal?.aborted || !report) return;
+     const labels = {
++      preflight: pick('Temuan naskah sudah diperiksa', 'Document findings checked'),
++      dispatched: pick('Naskah sudah dikirim ke pemeriksa sumber', 'Document sent for source verification'),
+       source: pick('Sumber sudah diperiksa', 'Source checked'),
+       article: pick('Artikel sudah disiapkan', 'Article prepared'),
+       fonts: pick('Fon sudah dimuat', 'Fonts loaded'),
+@@ -1112,12 +1158,19 @@
+   return payload;
+ }
+ 
++let checkWithNotice: Promise<void> | null = null;
+ async function runLayoutCheck(): Promise<void> {
+   const owner = S.project;
+   if (S.view.status !== 'ready') { await refresh(); }
+   if (owner !== S.project || S.view.status !== 'ready') return;
+-  ($('#t-pages') as HTMLButtonElement).click(); // memanggil requestLayout yang sama (dedupe)
+-  await requestLayout('button');
++  const check = requestLayout('button');
++  setMobilePanel('center');
++  ($('#t-pages') as HTMLButtonElement).click();
++  if (checkWithNotice === check) return;
++  checkWithNotice = check;
++  await check;
++  if (checkWithNotice !== check) return;
++  checkWithNotice = null;
+   if (owner !== S.project) return;
+   const n = issueCount(S.reports.print);
+   notify(S.layout.status === 'failed' ? 'error' : 'info', S.layout.status === 'done'
+@@ -1909,6 +1962,12 @@
+   setPublishPhase('idle');
+   refreshPublishDialog();
+   void openDialog($<HTMLDialogElement>('#dlg-publish'), src);
++  if (automaticPageCheck && S.layout.status === 'running') {
++    // The modal obscures Pages. Its selected output owns the foreground work.
++    resumePagesAfterPublish = true;
++    abortLayout();
++    updateRenderState();
++  }
+ }
+ 
+ type PubPhase = 'idle' | 'running' | 'done' | 'failed' | 'blocked' | 'cancelled' | 'print-ready';
+@@ -2012,6 +2071,10 @@
+   const s = S.publish.session;
+   if (s && s.state !== 'dialog-requested') { s.dispose(); S.publish.session = null; }
+   pubPhase = 'idle';
++  if (resumePagesAfterPublish) {
++    resumePagesAfterPublish = false;
++    if (!$('#p-pages').hidden) void requestLayout('refresh');
++  }
+ }
+ 
+ function showResult(kind: 'ok' | 'error' | 'warn', title: string, body: (Node | string)[], actions: HTMLElement[] = []): void {
+--- a/src/ui/styles.css
++++ b/src/ui/styles.css
+@@ -127,7 +127,8 @@
+ .tabpanel{flex:1;overflow:auto;padding:12px;min-height:0}
+ .tabpanel-editor{display:flex;flex-direction:column;gap:8px}
+ #editor{flex:1;min-height:240px;resize:none;white-space:pre;tab-size:4;color:var(--code-ink);background:var(--code-bg)}
+-/* Reserve both scrollbar tracks before laying out a large native text control. */
++/* Prepare the empty source field for a bulk paste. Existing short manuscripts keep their source style. */
++:is(#main-ws:has(#empty-state:not([hidden])) #editor),
+ #editor.long-source{font-family:monospace;font-kerning:none;font-variant-ligatures:none;text-rendering:optimizeSpeed;overflow:scroll;scrollbar-gutter:stable;contain:size layout paint}
+ .editor-foot{display:flex;justify-content:space-between;gap:8px;font-size:0.7812rem;color:var(--ink-3);margin:0}
+ .banner{padding:10px 12px;border-radius:8px;border:1px solid var(--line);background:var(--info-bg);font-size:0.8438rem}
+--- /dev/null
++++ b/tests/local14/foreground-pages.mjs
+@@ -0,0 +1,91 @@
++import assert from 'node:assert/strict';
++import { launch, page, openStudio, setSource, waitReady } from '../e2e/lib.mjs';
++import { generateStress } from '../../scripts/generate-stress.mjs';
++
++const env = await launch({ port: Number(process.env.PF_FOREGROUND_TEST_PORT || 4429) });
++try {
++  const p = await page(env,{lang:'en'});
++  await p.evaluateOnNewDocument(() => {
++    const Original = window.Worker, live = new Set();
++    window.projectionWorkers = [];
++    window.Worker = class extends Original {
++      constructor(url, options) {
++        super(url, options);
++        if (options?.name === 'paperforma-print-projection') {
++          live.add(this);
++          window.projectionWorkers.push({event:'started', live:live.size, modal:document.querySelector('#dlg-publish')?.open});
++        }
++      }
++      postMessage(message, ...args) {
++        if (live.has(this) && message.type === 'print-projection') window.projectionWorkers.push({event:'source',live:live.size});
++        return super.postMessage(message,...args);
++      }
++      terminate() {
++        if (live.delete(this)) window.projectionWorkers.push({event:'released',live:live.size});
++        return super.terminate();
++      }
++    };
++  });
++  await openStudio(p,env.base);
++  await setSource(p,'# First\n\nOne.'); await waitReady(p);
++  await p.click('#t-pages'); await p.waitForFunction(() => window.__pf.state().layout.status === 'done');
++
++  // Open Publish as soon as the automatic Pages job for the next revision starts.
++  await p.evaluate(() => {
++    const revision=window.__pf.state().revision;
++    const events=new MutationObserver(() => {
++      const s=window.__pf.state();
++      if (s.revision === revision || s.view.revision !== s.revision || s.layout.status !== 'running') return;
++      events.disconnect(); window.autoJob=s.layout.jobId;
++      document.querySelector('.ws-actions [data-action=publish]').click();
++      document.querySelector('input[name=pub-kind][value=print]').click();
++      document.querySelector('#pub-go').click();
++    });
++    events.observe(document.querySelector('#render-state'),{childList:true,subtree:true,characterData:true});
++  });
++  const source=generateStress(30);
++  await setSource(p,source);
++  await p.waitForFunction(() => window.projectionWorkers.some(e => e.event === 'source'));
++  const behindModal=await p.evaluate(() => ({state:window.__pf.state().layout.status,frames:document.querySelectorAll('#p-pages iframe').length}));
++  assert.deepEqual(behindModal,{state:'none',frames:0});
++  await p.keyboard.press('Escape');
++  await p.waitForFunction(() => /cancelled/i.test(document.querySelector('#publish-result').textContent));
++  assert.equal(await p.$eval('#editor',e => e.value),source);
++  const events=await p.evaluate(() => window.projectionWorkers);
++  assert.equal(Math.max(...events.map(e => e.live)),1);
++  assert.equal(events.filter(e => e.event === 'source').length,1);
++  assert.equal(events.at(-1).live,0);
++  await p.evaluate(() => document.querySelector('#dlg-publish').close());
++  await p.waitForFunction(() => window.__pf.state().layout.status === 'done');
++  const resumed=await p.evaluate(() => ({pages:window.__pf.state().layout.pages,proof:window.__pf.state().layout.verification?.status,
++    previous:window.autoJob, current:window.__pf.state().layout.jobId, frames:document.querySelectorAll('#p-pages iframe').length}));
++  assert.ok(resumed.current>resumed.previous && resumed.pages>1); assert.equal(resumed.proof,'pass'); assert.equal(resumed.frames,1);
++
++  // Preserve an explicit Pages job when opening and closing the dialog.
++  await p.click('#t-live'); await setSource(p,'# Separate revision\n\nManual pages.'); await waitReady(p);
++  const explicit=await p.evaluate(() => {
++    document.querySelector('#t-pages').click();
++    const started=window.__pf.state().layout;
++    document.querySelector('.ws-actions [data-action=publish]').click();
++    const during=window.__pf.state().layout; document.querySelector('#dlg-publish').close();
++    return {id:started.jobId,observed:during.jobId,status:during.status};
++  });
++  assert.equal(explicit.id,explicit.observed); assert.equal(explicit.status,'running');
++  await p.waitForFunction(() => window.__pf.state().layout.status === 'done');
++
++  const completed=await p.evaluate(() => {
++    document.querySelector('.ws-actions [data-action=publish]').click();
++    const s=window.__pf.state().layout; document.querySelector('#dlg-publish').close();
++    return {status:s.status,id:s.jobId,verified:s.verification?.status,frames:document.querySelectorAll('#p-pages iframe').length};
++  });
++  assert.deepEqual(completed,{status:'done',id:explicit.id,verified:'pass',frames:1});
++
++  await p.evaluate(() => document.querySelector('[data-action=new]').click());
++  await p.waitForSelector('#dlg-choice[open] button[value=discard]'); await p.click('#dlg-choice button[value=discard]');
++  await p.waitForFunction(() => window.__pf.state().revision === 0 && document.querySelector('#editor').value === ''); await waitReady(p);
++  const empty=await p.evaluate(() => ({source:document.querySelector('#editor').value,status:window.__pf.state().layout.status,
++    frames:document.querySelectorAll('#p-pages iframe').length}));
++  assert.deepEqual(empty,{source:'',status:'none',frames:0});
++  assert.deepEqual(p.log.errors,[]);
++  console.log(JSON.stringify({pass:true,behindModal,events,resumed,explicit,completed,empty}));
++} finally { await env.close(); }
+--- /dev/null
++++ b/tests/local14/layout-lifecycle.mjs
+@@ -0,0 +1,45 @@
++import assert from 'node:assert/strict';
++import { launch, openStudio, page, setSource, waitReady } from '../e2e/lib.mjs';
++
++const env = await launch({port: Number(process.env.PF_LAYOUT_LIFECYCLE_PORT || 4397)});
++try {
++  const p = await page(env);
++  await p.evaluateOnNewDocument(() => {
++    const Base = window.ResizeObserver;
++    const watched = new WeakSet();
++    window.viewerObservers = { installed: 0, released: 0 };
++    window.ResizeObserver = class extends Base {
++      observe(element, options) {
++        if (element.matches?.('#p-pages iframe') && !watched.has(this)) { watched.add(this); window.viewerObservers.installed++; }
++        return super.observe(element, options);
++      }
++      disconnect() {
++        if (watched.delete(this)) window.viewerObservers.released++;
++        return super.disconnect();
++      }
++    };
++  });
++  await openStudio(p,env.base);
++  await setSource(p, '# First\n\nBefore the edit.');
++  await waitReady(p);
++  await p.click('#t-pages');
++  await p.waitForFunction(() => window.__pf.state().layout.status === 'done');
++  const old = await p.evaluate(() => ({ id:window.__pf.state().layout.jobId, proof:window.__pf.flattened().verification.status, ...window.viewerObservers }));
++  assert.equal(old.proof, 'pass');
++  assert.ok(old.installed > old.released);
++  await p.click('#t-live');
++  await setSource(p, '# Second\n\nAfter the edit.');
++  const afterEdit = await p.evaluate(() => ({ proof:window.__pf.flattened(), frames:document.querySelectorAll('#p-pages iframe').length, ...window.viewerObservers }));
++  assert.equal(afterEdit.proof, null);
++  assert.equal(afterEdit.frames, 0);
++  assert.equal(afterEdit.installed, afterEdit.released);
++  await waitReady(p);
++  await p.click('#t-pages');
++  await p.waitForFunction(() => window.__pf.state().layout.status === 'done');
++  const next = await p.evaluate(() => ({ id:window.__pf.state().layout.jobId, html:window.__pf.flattened().html, proof:window.__pf.flattened().verification.status }));
++  assert.ok(next.id > old.id);
++  assert.equal(next.proof, 'pass');
++  assert.ok(next.html.includes('After the edit'));
++  assert.ok(!next.html.includes('Before the edit'));
++  console.log(JSON.stringify({pass:true,oldId:old.id,newId:next.id,afterEdit}));
++} finally {await env.close();}
+--- /dev/null
++++ b/tests/local14/layout-progress.mjs
+@@ -0,0 +1,64 @@
++// Exercise the user action after Pages has started a job for a newer revision.
++import assert from 'node:assert/strict';
++import { launch, openStudio, page, setSource, waitReady } from '../e2e/lib.mjs';
++import { generateStress } from '../../scripts/generate-stress.mjs';
++
++const env = await launch({ port: Number(process.env.PF_PROGRESS_TEST_PORT || 4399) });
++try {
++  const p = await page(env, { width: 400, height: 800, lang: 'en' });
++  await openStudio(p, env.base);
++  await setSource(p, '# Warmup');
++  await waitReady(p);
++  await p.evaluate(() => document.querySelector('#t-pages').click());
++  await p.waitForFunction(() => window.__pf.state().layout.status === 'done');
++
++  await p.evaluate(() => {
++    const startRevision = window.__pf.state().revision;
++    const status = document.querySelector('#render-state');
++    const check = document.querySelector('#p-checks .layout-btn');
++    const observer = new MutationObserver(() => {
++      const before = window.__pf.state();
++      if (before.revision === startRevision || before.view.revision !== before.revision || before.layout.status !== 'running') return;
++      observer.disconnect();
++      const prior = status.textContent;
++      const writes = new MutationObserver(() => {});
++      writes.observe(status, { childList: true, subtree: true, characterData: true });
++      document.querySelector('#t-checks').click();
++      const fromChecks = status.textContent;
++      check.click();
++      const joined = status.textContent;
++      const firstWrites = writes.takeRecords().length;
++      check.click();
++      const repeatedWrites = writes.takeRecords().length;
++      writes.disconnect();
++      window.observedJoin = { revision: before.revision, id: before.layout.jobId, joinedId: window.__pf.state().layout.jobId,
++        prior, fromChecks, joined, firstWrites, repeatedWrites, screen: document.querySelector('#main-ws').dataset.mobile,
++        description: document.querySelector('#p-pages').getAttribute('aria-describedby') };
++    });
++    observer.observe(status, { childList: true, subtree: true, characterData: true });
++  });
++  await setSource(p, generateStress(30));
++  await p.waitForFunction(() => !!window.observedJoin);
++  const join = await p.evaluate(() => window.observedJoin);
++  assert.equal(join.id, join.joinedId);
++  assert.equal(join.screen, 'center');
++  assert.equal(join.description, 'render-state');
++  assert.equal(join.joined, `Page check for revision ${join.revision} (302 blocks) · ${join.prior}`);
++  assert.equal(join.fromChecks, join.joined);
++  assert.equal(join.firstWrites, 1);
++  assert.equal(join.repeatedWrites, 0);
++
++  // Replacing an in-flight revision must clear its detailed status and old job.
++  await setSource(p, '# Replacement\n\nA short current revision.');
++  await waitReady(p);
++  await p.waitForFunction(() => {
++    const s = window.__pf.state();
++    return s.layout.status === 'done' && s.layout.hash === s.view.hash;
++  });
++  const final = await p.evaluate(() => ({ state: window.__pf.state(), text: document.querySelector('#render-state').textContent }));
++  assert.ok(final.state.layout.jobId > join.id);
++  assert.equal(final.state.layout.verification.status, 'pass');
++  assert.match(final.text, new RegExp('Revision ' + final.state.revision));
++  assert.deepEqual(p.log.errors, []);
++  console.log(JSON.stringify({ pass: true, join, finalRevision: final.state.revision, finalJob: final.state.layout.jobId }));
++} finally { await env.close(); }
+--- a/tests/unit/core/storage-boundary.test.ts
++++ b/tests/unit/core/storage-boundary.test.ts
+@@ -99,11 +99,17 @@
+ },60000);
+ 
+ it('F-04/OPS-02 fast admission and exact export agree at UTF-8, JSON escape and ZIP accounting boundaries', async () => {
+-  const { LIMITS, utf8Length, assertBudget, checkBudget } = await import('../../../src/core/limits');
++  const { LIMITS, utf8Length, jsonStringBytes, assertBudget, checkBudget } = await import('../../../src/core/limits');
+   const now = '2026-11-20T00:00:00.000Z';
+-  const text = ('Catatan 🌏\\\n\u0000\u0001 "A"\r\té\n').repeat(800);
++  const text = ('Catatan 🌏\\\n\u0000\u0001 "A"\r\té\n').repeat(1800);
+   for (const s of [text, text.repeat(9), 'Q'.repeat(131071)+'🌏', '\ud800a\udc00']) {
+     expect(utf8Length(s)).toBe(new TextEncoder().encode(s).length);
++    expect(jsonStringBytes(s)).toBe(new TextEncoder().encode(JSON.stringify(s)).length);
++  }
++  const allCodeUnits = Array.from({ length: 65_536 }, (_, i) => String.fromCharCode(i)).join('');
++  const atChunkBoundary = 'x'.repeat(32_767);
++  for (const edge of [allCodeUnits, atChunkBoundary + '🌏', atChunkBoundary + '\uD800x', atChunkBoundary + '\uDC00x']) {
++    expect(jsonStringBytes(edge)).toBe(new TextEncoder().encode(JSON.stringify(edge)).length);
+   }
+   const asset = await createAssetRecord(fxBytes('assets/chart.png'),'assets/chart.png','zip');
+   if (!asset.ok) throw Error(asset.message);
+--- /dev/null
++++ b/tests/unit/render/book-page-tick.test.ts
+@@ -0,0 +1,33 @@
++import { afterEach, expect, it, vi } from 'vitest';
++import { bookPageTick } from '../../../src/render/paginate';
++
++afterEach(() => {
++  vi.restoreAllMocks();
++  vi.unstubAllGlobals();
++});
++
++it.each([true, false])('yields between ordered groups and after a slow page (scheduler %s)', native => {
++  const ticks: string[] = [], completed: number[] = [];
++  const browserTasks: (() => void)[] = [];
++  let now = 0;
++  vi.spyOn(performance, 'now').mockImplementation(() => now);
++  const post = (next: () => void) => { ticks.push('task'); browserTasks.push(next); };
++  vi.stubGlobal('window', native ? { scheduler: { postTask: post } } : { setTimeout: post });
++  vi.stubGlobal('queueMicrotask', (next: () => void) => { ticks.push('microtask'); next(); });
++  const tick = bookPageTick();
++  const nextPage = (page: number) => tick(() => {
++    completed.push(page);
++    now += page === 5 ? 32 : 1;
++    if (page < 6) nextPage(page + 1);
++  });
++  nextPage(1);
++  expect(completed).toEqual([]);
++  browserTasks.shift()!();
++  expect(completed).toEqual([1, 2, 3, 4]);
++  browserTasks.shift()!();
++  expect(completed).toEqual([1, 2, 3, 4, 5]);
++  browserTasks.shift()!();
++  expect(completed).toEqual([1, 2, 3, 4, 5, 6]);
++  expect(ticks).toEqual(['task', 'microtask', 'microtask', 'microtask', 'task', 'task']);
++  expect(browserTasks).toHaveLength(0);
++});
+--- a/tests/unit/render/print-projection.test.ts
++++ b/tests/unit/render/print-projection.test.ts
+@@ -7,7 +7,7 @@
+ afterEach(()=>{vi.unstubAllGlobals();vi.useRealTimers();});
+ it('reconstructs the exact canonical worker projection and releases the worker',async()=>{
+   const key=JSON.stringify(integrityExpectation(snapshot.source));
+-  const terminate=vi.fn();
++  const terminate=vi.fn(), dispatched=vi.fn();
+   class Worker {
+     onmessage?: (message:{data:unknown})=>void;
+     terminate=terminate;
+@@ -18,7 +18,8 @@
+     }
+   }
+   vi.stubGlobal('Worker',Worker);
+-  expect(await loadPrintProjection(snapshot)).toEqual({model:JSON.parse(key),modelKey:key});
++  expect(await loadPrintProjection(snapshot, undefined, dispatched)).toEqual({model:JSON.parse(key),modelKey:key});
++  expect(dispatched).toHaveBeenCalledOnce();
+   expect(terminate).toHaveBeenCalledOnce();
+ });
+ it('aborts an active projection immediately and releases the worker and deadline',async()=>{
+@@ -31,7 +32,9 @@
+     postMessage(){abort.abort();}
+   }
+   vi.stubGlobal('Worker',Worker);
+-  await expect(loadPrintProjection(snapshot,abort.signal)).rejects.toMatchObject({name:'AbortError'});
++  const dispatched=vi.fn();
++  await expect(loadPrintProjection(snapshot,abort.signal,dispatched)).rejects.toMatchObject({name:'AbortError'});
++  expect(dispatched).not.toHaveBeenCalled();
+   expect(terminate).toHaveBeenCalledOnce();expect(vi.getTimerCount()).toBe(0);
+ });
+ it('rejects an installed worker that stops processing after readiness',async()=>{

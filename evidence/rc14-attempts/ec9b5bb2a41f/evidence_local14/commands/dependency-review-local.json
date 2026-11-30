@@ -1,0 +1,19 @@
+{
+  "job": "dependency-review-local",
+  "version": "3.0.0-rc.14",
+  "profile": "production",
+  "candidateSha256": "ec9b5bb2a41f6001d5bb4d88c2f60c27754b9f1fd5f7195f46c5b8aa8158b34b",
+  "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+  "identityUnchanged": true,
+  "started": "2026-11-29T20:57:37.877474+00:00",
+  "finished": "2026-11-29T20:57:39.228014+00:00",
+  "seconds": 1.351,
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "evidence/local14/dependency-review/review.py"
+  ],
+  "exitCode": 0,
+  "log": "evidence/local14/commands/dependency-review-local.log",
+  "logSha256": "2036218447b685b62b99da1d0a902ab8533cf420eac6ae0b8f8f66e162ceaac4",
+  "environment": "Linux \u00b7 Node v24.22.3"
+}

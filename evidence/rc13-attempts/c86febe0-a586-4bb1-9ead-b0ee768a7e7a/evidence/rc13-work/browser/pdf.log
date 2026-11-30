@@ -1,0 +1,15 @@
+{"argv": ["npm", "run", "test:pdf"], "started": "2026-11-29T12:51:07.806771+00:00", "identity": {"candidateSha256": "e3123530e0ad6dd0112e5585fd444030777cb2cddd38b9662714af03d06aeced", "distTreeSha256": "8867a1317bff93a913536c90c12da76afc01aad179a44a5976b5a14eed3b5988"}}
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> paperforma@3.0.0-rc.13 test:pdf
+> node tests/e2e/pdf-verify.mjs
+
+✓ small-mixed-A4 pages=10 Chrome:pass Firefox:pass
+✓ trigonometry-A4 pages=3 Chrome:pass Firefox:pass
+✓ einstein-A4 pages=1 Chrome:pass Firefox:pass
+✓ small-mixed-Letter-landscape pages=13 Chrome:pass Firefox:pass
+✓ small-mixed-A5 pages=20 Chrome:pass Firefox:pass
+✓ medium-30 pages=62 Chrome:pass Firefox:pass
+✓ large-115 pages=195 Chrome:pass Firefox:pass
+✓ memory growth 1 MiB, iframes 3/3/3/3/3/3
+{"total":8,"pass":8,"fail":0}

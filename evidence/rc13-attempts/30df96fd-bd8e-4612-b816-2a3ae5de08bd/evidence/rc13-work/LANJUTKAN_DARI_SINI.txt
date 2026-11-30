@@ -1,0 +1,8 @@
+Mulai dari root yang berisi package.json dan dist.build-manifest.json.
+1. Baca STATUS_PEKERJAAN.json di folder ini, evidence/rc13/acceptance/start.json, lalu receipt aktual pada evidence/rc13/acceptance/receipts/. Cocokkan dengan node scripts/fingerprint.mjs sebelum meneruskan.
+2. Pertahankan log dan receipt setiap percobaan. Bila input berubah, simpan putaran terdahulu di evidence/rc13-attempts/ dan ikuti docs/RECOVERY.md. Ukur lagi pada identitas yang baru.
+3. Temuan DOC-01, DOC-02 dan SEC-01 memiliki pengujian permanen dan bukti tambahan di folder ini. Status resmi tiap gerbang berasal dari npm run verify:release.
+4. Saat melanjutkan kualifikasi lokal, lihat kontrak performa, dokumen besar dan toolchain di docs/. Naskah asli serta keluaran privat ditempatkan di luar repositori.
+5. Untuk perangkat Windows, preview biasa dan rollback sesuai target, gunakan docs/ACCEPTANCE_PERANGKAT_HOSTING.md. Setelah 24 PASS, catat A07 dan jalankan A08 sebelum promosi yang telah diotorisasi.
+
+Putaran aktif 30df96fd-bd8e-4612-b816-2a3ae5de08bd. Satu pengulangan G10 mendapati jeda sunting ulang 1.090 ms. Lihat sampel mentah, pertahankan hasil pengukuran itu dan lanjutkan pengujian lain serta penelusuran penyebab.

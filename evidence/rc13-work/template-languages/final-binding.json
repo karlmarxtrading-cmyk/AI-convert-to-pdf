@@ -1,0 +1,21 @@
+{
+  "app": "paperforma",
+  "version": "3.0.0-rc.13",
+  "profile": "production",
+  "candidateSha256": "60c73f8b68110e4270009fb5007caa4afa7c22abff34c32c8862f79b642fe8b2",
+  "distTreeSha256": "d8f75198693dbaa0afd7713f3fb0f6f1a9f091306f730bfdaec3282c275b05d3",
+  "node": "v24.22.3",
+  "engines": {
+    "node": "24.22.3",
+    "npm": ">=11.6.0 <12"
+  },
+  "started": "2026-11-29T14:41:13.187851Z",
+  "finished": "2026-11-29T14:41:48.111818Z",
+  "command": "node evidence/rc13-work/template-languages/run.mjs",
+  "exitCode": 0,
+  "resultPath": "evidence/rc13-work/template-languages/results.json",
+  "logPath": "evidence/rc13-work/template-languages/run.log",
+  "resultSha256": "1dc7fbe379aa3c249886945727a7cfd3720abe6de853674798a5cf1e7c862664",
+  "matrixCases": 8,
+  "verifiedFileHashes": 24
+}

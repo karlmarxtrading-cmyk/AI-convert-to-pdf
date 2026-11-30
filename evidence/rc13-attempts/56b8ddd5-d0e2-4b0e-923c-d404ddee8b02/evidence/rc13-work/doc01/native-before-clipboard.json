@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-29T12:17:03.880Z",
+  "baseline": "original RC12 production dist",
+  "dist": {
+    "sha256": "1aede97a9168d8d2e4e703afc1d3f1272e3575d2eb8535f60a4ab3dfdad01e39",
+    "files": 184
+  },
+  "version": "HeadlessChrome/158.0.8127.0",
+  "method": "Public HTML file import, conversion accepted in diff dialog, live iframe document. Synthetic input rather than a Windows clipboard provider.",
+  "html": "<p>Before</p><pre><code>x\n\n</code></pre><p>After</p>",
+  "expected": "x\n\n",
+  "converted": "Before\n\n```\nx\n```\n\nAfter\n",
+  "actual": "x"
+}

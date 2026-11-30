@@ -1,0 +1,12 @@
+/* Studio-only stylesheet. No selector or guard code is emitted in document exports. */
+@media screen {
+  :is(.view,dialog,#notices,.skip-link,.drop-overlay) { -webkit-user-select:none; user-select:none; }
+  :is(input,textarea,select,[contenteditable=""],[contenteditable="true"],[contenteditable="plaintext-only"],[data-pf-copyable],#src-hash,#raw-view,#diff-view,#history-list .hint,#publish-result,#storage-state,#paste-error,.banner-error,[role="alert"]) { -webkit-user-select:text; user-select:text; }
+}
+@media print {
+  body > * { display:none !important; }
+  body { display:block !important; background:white; color:black; }
+  body::after { display:block; content:"To print your document or save a PDF, use the export and print controls in PaperForma."; font:12pt sans-serif; }
+  html:lang(id) body::after { content:"Untuk mencetak dokumen atau menyimpan PDF, gunakan tombol ekspor dan cetak di PaperForma."; }
+  dialog::backdrop { display:none; }
+}

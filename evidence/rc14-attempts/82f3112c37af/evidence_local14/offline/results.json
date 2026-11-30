@@ -1,0 +1,324 @@
+{
+  "candidateSha256": "82f3112c37af51895d143d2906f697b7e2d44a1d696af61edfcfd2813b3bf70a",
+  "distTreeSha256": "a5a1b51743ed74706d0837749be4d81b94629c36d09a5dbb32076eba3064f54f",
+  "profile": "production",
+  "releaseId": "515181dae7bad10585845c4b32e77eabe2516c97cf8187482a9869600a832ffc",
+  "version": "3.0.0-rc.14",
+  "inventory": {
+    "files": 183,
+    "bytes": 10262820
+  },
+  "checks": {
+    "inventoryHashes": true,
+    "installVerified": true,
+    "offlineReload": true,
+    "coldRestart": true,
+    "firstVisitOffline": true,
+    "localImport": true,
+    "edit": true,
+    "templateAndFonts": true,
+    "math": true,
+    "mermaid": true,
+    "pagination": true,
+    "htmlExport": true,
+    "zipExport": true,
+    "publicationExport": true,
+    "enhancedPublication": true,
+    "book": true,
+    "projectSaveRestore": true,
+    "pdfOutput": true,
+    "networkAllowlist": true,
+    "noProjectEgress": true,
+    "allTargetsObserved": true,
+    "failedInstallAtomic": true,
+    "updateWaits": true,
+    "rollback": true,
+    "cacheRepair": true,
+    "quota": true,
+    "storageDenied": true
+  },
+  "details": {
+    "legacyNetwork": {
+      "originalConsent": true,
+      "sourceUrlPreserved": true,
+      "liveRemoteImageSrcs": [],
+      "registeredWorker": false
+    },
+    "firstVisit": {
+      "originServerStopped": true,
+      "error": "net::ERR_INTERNET_DISCONNECTED at http://127.0.0.1:4582"
+    },
+    "restart": {
+      "priorPid": 49,
+      "newPid": 263,
+      "sameProfile": true,
+      "clearedHttpCacheBeforeShutdown": true,
+      "originServerStopped": true,
+      "networkEmulation": "Offline where the target supports emulation; per-target results are in network.json. Origin listener stopped for every target.",
+      "proxy": "unavailable loopback proxy for nonlocal hosts"
+    },
+    "document": {
+      "sourceSha256": "1562b93254bc0dc76c220aa60936363e53cb3a05a9597d754beefc6e951e5ffe",
+      "formula": "x2+1x^2+1",
+      "diagram": "#pf4xaipf3w-mmd-1{font-family:Inter,Arial,sans-serif;font-size:16px;fill:#000000;}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#pf4xaipf3w-mmd-1 .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#pf4xaipf3w-mmd-1 .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#pf4xaipf3w-mmd-1 .error-icon{fill:#552222;}#pf4xaipf3w-mmd-1 .error-text{fill:#552222;stroke:#552222;}#pf4xaipf3w-mmd-1 .edge-thickness-normal{stroke-width:1px;}#pf4xaipf3w-mmd-1 .edge-thickness-thick{stroke-width:3.5px;}#pf4xaipf3w-mmd-1 .edge-pattern-solid{stroke-dasharray:0;}#pf4xaipf3w-mmd-1 .edge-thickness-invisible{stroke-width:0;fill:none;}#pf4xaipf3w-mmd-1 .edge-pattern-dashed{stroke-dasharray:3;}#pf4xaipf3w-mmd-1 .edge-pattern-dotted{stroke-dasharray:2;}#pf4xaipf3w-mmd-1 .marker{fill:#666;stroke:#666;}#pf4xaipf3w-mmd-1 .marker.cross{stroke:#666;}#pf4xaipf3w-mmd-1 svg{font-family:Inter,Arial,sans-serif;font-size:16px;}#pf4xaipf3w-mmd-1 p{margin:0;}#pf4xaipf3w-mmd-1 .label{font-family:Inter,Arial,sans-serif;color:#000000;}#pf4xaipf3w-mmd-1 .cluster-label text{fill:#333;}#pf4xaipf3w-mmd-1 .cluster-label span{color:#333;}#pf4xaipf3w-mmd-1 .cluster-label span p{background-color:transparent;}#pf4xaipf3w-mmd-1 .label text,#pf4xaipf3w-mmd-1 span{fill:#000000;color:#000000;}#pf4xaipf3w-mmd-1 .node rect,#pf4xaipf3w-mmd-1 .node circle,#pf4xaipf3w-mmd-1 .node ellipse,#pf4xaipf3w-mmd-1 .node polygon,#pf4xaipf3w-mmd-1 .node path{fill:#eee;stroke:#999;stroke-width:1px;}#pf4xaipf3w-mmd-1 .rough-node .label text,#pf4xaipf3w-mmd-1 .node .label text,#pf4xaipf3w-mmd-1 .image-shape .label,#pf4xaipf3w-mmd-1 .icon-shape .label{text-anchor:middle;}#pf4xaipf3w-mmd-1 .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#pf4xaipf3w-mmd-1 .rough-node .label,#pf4xaipf3w-mmd-1 .node .label,#pf4xaipf3w-mmd-1 .image-shape .label,#pf4xaipf3w-mmd-1 .icon-shape .label{text-align:center;}#pf4xaipf3w-mmd-1 .node.clickable{cursor:pointer;}#pf4xaipf3w-mmd-1 .root .anchor path{fill:#666!important;stroke-width:0;stroke:#666;}#pf4xaipf3w-mmd-1 .arrowheadPath{fill:#333333;}#pf4xaipf3w-mmd-1 .edgePaths .path{stroke:#666;stroke-width:1px;}#pf4xaipf3w-mmd-1 .flowchart-link{stroke:#666;fill:none;}#pf4xaipf3w-mmd-1 .edgeLabel{background-color:white;text-align:center;}#pf4xaipf3w-mmd-1 .edgeLabel p{background-color:white;}#pf4xaipf3w-mmd-1 .edgeLabel rect{opacity:0.5;background-color:white;fill:white;}#pf4xaipf3w-mmd-1 .labelBkg{background-color:rgba(255, 255, 255, 0.5);}#pf4xaipf3w-mmd-1 .cluster rect{fill:hsl(0, 0%, 98.9215686275%);stroke:#707070;stroke-width:1px;}#pf4xaipf3w-mmd-1 .cluster text{fill:#333;}#pf4xaipf3w-mmd-1 .cluster span{color:#333;}#pf4xaipf3w-mmd-1 .node .collapsed-indicator{fill:#707070;stroke:none;opacity:0.6;}#pf4xaipf3w-mmd-1 .node .collapsed-separator{stroke:#707070;stroke-width:0.75px;}#pf4xaipf3w-mmd-1 div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:Inter,Arial,sans-serif;font-size:12px;background:hsl(-160, 0%, 93.3333333333%);border:1px solid #707070;border-radius:2px;pointer-events:none;z-index:100;}#pf4xaipf3w-mmd-1 .flowchartTitleText{text-anchor:middle;font-size:18px;fill:#000000;}#pf4xaipf3w-mmd-1 rect.text{fill:none;stroke-width:0;}#pf4xaipf3w-mmd-1 .icon-shape,#pf4xaipf3w-mmd-1 .image-shape{background-color:white;text-align:center;}#pf4xaipf3w-mmd-1 .icon-shape p,#pf4xaipf3w-mmd-1 .image-shape p{background-color:white;padding:2px;}#pf4xaipf3w-mmd-1 .icon-shape .label rect,#pf4xaipf3w-mmd-1 .image-shape .label rect{opacity:0.5;background-color:white;fill:white;}#pf4xaipf3w-mmd-1 .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#pf4xaipf3w-mmd-1 .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#pf4xaipf3w-mmd-1 .node .neo-node{stroke:#999;}#pf4xaipf3w-mmd-1 [data-look=\"neo\"].node rect,#pf4xaipf3w-mmd-1 [data-look=\"neo\"].cluster rect,#pf4xaipf3w-mmd-1 [data-look=\"neo\"].node polygon{stroke:url(#pf4xaipf3w-mmd-1-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#pf4xaipf3w-mmd-1 [data-look=\"neo\"].swimlane.cluster rect{filter:none;}#pf4xaipf3w-mmd-1 [data-look=\"neo\"].node path{stroke:url(#pf4xaipf3w-mmd-1-gradient);stroke-width:1px;}#pf4xaipf3w-mmd-1 [data-look=\"neo\"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#pf4xaipf3w-mmd-1 [data-look=\"neo\"].node .neo-line path{stroke:#999;filter:none;}#pf4xaipf3w-mmd-1 [data-look=\"neo\"].node circle{stroke:url(#pf4xaipf3w-mmd-1-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#pf4xaipf3w-mmd-1 [data-look=\"neo\"].node circle .state-start{fill:#000000;}#pf4xaipf3w-mmd-1 [data-look=\"neo\"].icon-shape .icon{fill:url(#pf4xaipf3w-mmd-1-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#pf4xaipf3w-mmd-1 [data-look=\"neo\"].icon-shape .icon-neo path{stroke:url(#pf4xaipf3w-mmd-1-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#pf4xaipf3w-mmd-1 :root{--mermaid-font-family:Inter,Arial,sans-serif;}StartFinish",
+      "fontFaces": [
+        "Inter",
+        "Source Serif 4",
+        "KaTeX_Main",
+        "KaTeX_Math",
+        "Source Serif 4",
+        "Source Serif 4",
+        "Source Serif 4"
+      ],
+      "imageWidth": 1,
+      "template": "EDT-01",
+      "text": true,
+      "pages": 1
+    },
+    "pdf": {
+      "bytes": 52679,
+      "sha256": "dcd3ff9dea31ec15ed931dbe333663c74a57055bb3aad00a5edd8aef2711d00a",
+      "flattenedSha256": "4092e10b3b743d2d2aaab112c83128d9bb9b3f2c35d4f6b0463a42d64f3327ec",
+      "contentChecked": true,
+      "method": "Chromium PDF from application-produced verified flattened print document"
+    },
+    "book": {
+      "htmlSha256": "42cda8161f2ebbe7d6ee4a87b09add75f52332c5a00b86efe432b8df27ad2f64",
+      "pdfSha256": "04aa288bf2b723aff420d4b4822d0d1a7a8fd45bf00829953b48cdb960c5c0c4",
+      "pdfBytes": 56752,
+      "contentChecked": true
+    },
+    "outputs": [
+      {
+        "mode": "html-standalone",
+        "enhancements": false,
+        "bytes": 349463,
+        "sha256": "40641a5b417cf5ca25b73d7033b910a7bf917d0bbb42df073e590f5e6fa4356c",
+        "htmlSha256": "40641a5b417cf5ca25b73d7033b910a7bf917d0bbb42df073e590f5e6fa4356c",
+        "files": 1
+      },
+      {
+        "mode": "html-zip",
+        "enhancements": false,
+        "bytes": 219511,
+        "sha256": "024aca39e2293e092b709f9bf6fcbc1eee70d7bf36c4e50c5a7bfe77ca057295",
+        "htmlSha256": "c7fc77d6680d4e7284f083f3e73ba386e66b5e9cccb883bd4683ca570524792b",
+        "files": 16
+      },
+      {
+        "mode": "html-publication",
+        "enhancements": false,
+        "bytes": 219543,
+        "sha256": "73b739416ba5407f2db69ba95dc07420cc50de7b58620d2f38e2171bc0996aea",
+        "htmlSha256": "7d76c12e6c4e1b379eee7a6a3b09753c77ddcb8044fce493b38ce08fe9064fa2",
+        "files": 16
+      },
+      {
+        "mode": "html-publication",
+        "enhancements": true,
+        "bytes": 220425,
+        "sha256": "7d6b268924934c971c8474c22e6fb62a60fc5448ab115eec66132f9b19159b7f",
+        "htmlSha256": "93e722916456a2892b129f70f463493dc527d535fc06f0f18324394fdae88521",
+        "files": 17
+      }
+    ],
+    "projectBundle": {
+      "bytes": 3458,
+      "sha256": "8c5de0dc05eeb7103212289d171cf9dc1d3b12fd5a7c676f006824cec3289063",
+      "sourceSha256": "1562b93254bc0dc76c220aa60936363e53cb3a05a9597d754beefc6e951e5ffe"
+    },
+    "onlineWithoutInstallation": {
+      "checks": {
+        "localImport": true,
+        "edit": true,
+        "templateAndFonts": true,
+        "math": true,
+        "mermaid": true,
+        "pagination": true,
+        "htmlExport": true,
+        "zipExport": true,
+        "publicationExport": true,
+        "enhancedPublication": true,
+        "pdfOutput": true,
+        "book": true,
+        "projectSaveRestore": true
+      },
+      "details": {
+        "document": {
+          "sourceSha256": "1562b93254bc0dc76c220aa60936363e53cb3a05a9597d754beefc6e951e5ffe",
+          "formula": "x2+1x^2+1",
+          "diagram": "#pf4xvvf7rs-mmd-1{font-family:Inter,Arial,sans-serif;font-size:16px;fill:#000000;}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#pf4xvvf7rs-mmd-1 .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#pf4xvvf7rs-mmd-1 .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#pf4xvvf7rs-mmd-1 .error-icon{fill:#552222;}#pf4xvvf7rs-mmd-1 .error-text{fill:#552222;stroke:#552222;}#pf4xvvf7rs-mmd-1 .edge-thickness-normal{stroke-width:1px;}#pf4xvvf7rs-mmd-1 .edge-thickness-thick{stroke-width:3.5px;}#pf4xvvf7rs-mmd-1 .edge-pattern-solid{stroke-dasharray:0;}#pf4xvvf7rs-mmd-1 .edge-thickness-invisible{stroke-width:0;fill:none;}#pf4xvvf7rs-mmd-1 .edge-pattern-dashed{stroke-dasharray:3;}#pf4xvvf7rs-mmd-1 .edge-pattern-dotted{stroke-dasharray:2;}#pf4xvvf7rs-mmd-1 .marker{fill:#666;stroke:#666;}#pf4xvvf7rs-mmd-1 .marker.cross{stroke:#666;}#pf4xvvf7rs-mmd-1 svg{font-family:Inter,Arial,sans-serif;font-size:16px;}#pf4xvvf7rs-mmd-1 p{margin:0;}#pf4xvvf7rs-mmd-1 .label{font-family:Inter,Arial,sans-serif;color:#000000;}#pf4xvvf7rs-mmd-1 .cluster-label text{fill:#333;}#pf4xvvf7rs-mmd-1 .cluster-label span{color:#333;}#pf4xvvf7rs-mmd-1 .cluster-label span p{background-color:transparent;}#pf4xvvf7rs-mmd-1 .label text,#pf4xvvf7rs-mmd-1 span{fill:#000000;color:#000000;}#pf4xvvf7rs-mmd-1 .node rect,#pf4xvvf7rs-mmd-1 .node circle,#pf4xvvf7rs-mmd-1 .node ellipse,#pf4xvvf7rs-mmd-1 .node polygon,#pf4xvvf7rs-mmd-1 .node path{fill:#eee;stroke:#999;stroke-width:1px;}#pf4xvvf7rs-mmd-1 .rough-node .label text,#pf4xvvf7rs-mmd-1 .node .label text,#pf4xvvf7rs-mmd-1 .image-shape .label,#pf4xvvf7rs-mmd-1 .icon-shape .label{text-anchor:middle;}#pf4xvvf7rs-mmd-1 .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#pf4xvvf7rs-mmd-1 .rough-node .label,#pf4xvvf7rs-mmd-1 .node .label,#pf4xvvf7rs-mmd-1 .image-shape .label,#pf4xvvf7rs-mmd-1 .icon-shape .label{text-align:center;}#pf4xvvf7rs-mmd-1 .node.clickable{cursor:pointer;}#pf4xvvf7rs-mmd-1 .root .anchor path{fill:#666!important;stroke-width:0;stroke:#666;}#pf4xvvf7rs-mmd-1 .arrowheadPath{fill:#333333;}#pf4xvvf7rs-mmd-1 .edgePaths .path{stroke:#666;stroke-width:1px;}#pf4xvvf7rs-mmd-1 .flowchart-link{stroke:#666;fill:none;}#pf4xvvf7rs-mmd-1 .edgeLabel{background-color:white;text-align:center;}#pf4xvvf7rs-mmd-1 .edgeLabel p{background-color:white;}#pf4xvvf7rs-mmd-1 .edgeLabel rect{opacity:0.5;background-color:white;fill:white;}#pf4xvvf7rs-mmd-1 .labelBkg{background-color:rgba(255, 255, 255, 0.5);}#pf4xvvf7rs-mmd-1 .cluster rect{fill:hsl(0, 0%, 98.9215686275%);stroke:#707070;stroke-width:1px;}#pf4xvvf7rs-mmd-1 .cluster text{fill:#333;}#pf4xvvf7rs-mmd-1 .cluster span{color:#333;}#pf4xvvf7rs-mmd-1 .node .collapsed-indicator{fill:#707070;stroke:none;opacity:0.6;}#pf4xvvf7rs-mmd-1 .node .collapsed-separator{stroke:#707070;stroke-width:0.75px;}#pf4xvvf7rs-mmd-1 div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:Inter,Arial,sans-serif;font-size:12px;background:hsl(-160, 0%, 93.3333333333%);border:1px solid #707070;border-radius:2px;pointer-events:none;z-index:100;}#pf4xvvf7rs-mmd-1 .flowchartTitleText{text-anchor:middle;font-size:18px;fill:#000000;}#pf4xvvf7rs-mmd-1 rect.text{fill:none;stroke-width:0;}#pf4xvvf7rs-mmd-1 .icon-shape,#pf4xvvf7rs-mmd-1 .image-shape{background-color:white;text-align:center;}#pf4xvvf7rs-mmd-1 .icon-shape p,#pf4xvvf7rs-mmd-1 .image-shape p{background-color:white;padding:2px;}#pf4xvvf7rs-mmd-1 .icon-shape .label rect,#pf4xvvf7rs-mmd-1 .image-shape .label rect{opacity:0.5;background-color:white;fill:white;}#pf4xvvf7rs-mmd-1 .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#pf4xvvf7rs-mmd-1 .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#pf4xvvf7rs-mmd-1 .node .neo-node{stroke:#999;}#pf4xvvf7rs-mmd-1 [data-look=\"neo\"].node rect,#pf4xvvf7rs-mmd-1 [data-look=\"neo\"].cluster rect,#pf4xvvf7rs-mmd-1 [data-look=\"neo\"].node polygon{stroke:url(#pf4xvvf7rs-mmd-1-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#pf4xvvf7rs-mmd-1 [data-look=\"neo\"].swimlane.cluster rect{filter:none;}#pf4xvvf7rs-mmd-1 [data-look=\"neo\"].node path{stroke:url(#pf4xvvf7rs-mmd-1-gradient);stroke-width:1px;}#pf4xvvf7rs-mmd-1 [data-look=\"neo\"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#pf4xvvf7rs-mmd-1 [data-look=\"neo\"].node .neo-line path{stroke:#999;filter:none;}#pf4xvvf7rs-mmd-1 [data-look=\"neo\"].node circle{stroke:url(#pf4xvvf7rs-mmd-1-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#pf4xvvf7rs-mmd-1 [data-look=\"neo\"].node circle .state-start{fill:#000000;}#pf4xvvf7rs-mmd-1 [data-look=\"neo\"].icon-shape .icon{fill:url(#pf4xvvf7rs-mmd-1-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#pf4xvvf7rs-mmd-1 [data-look=\"neo\"].icon-shape .icon-neo path{stroke:url(#pf4xvvf7rs-mmd-1-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#pf4xvvf7rs-mmd-1 :root{--mermaid-font-family:Inter,Arial,sans-serif;}StartFinish",
+          "fontFaces": [
+            "Source Serif 4",
+            "Source Serif 4",
+            "Source Serif 4",
+            "Source Serif 4",
+            "Inter",
+            "KaTeX_Main",
+            "KaTeX_Math"
+          ],
+          "imageWidth": 1,
+          "template": "EDT-01",
+          "text": true,
+          "pages": 1
+        },
+        "pdf": {
+          "bytes": 52679,
+          "sha256": "8affe730e880ace0f66013572d26d625f3d66e76794fac5d72e3b8ddd7b390bf",
+          "flattenedSha256": "3326a7cd47098f4c99f7bdf9b547659bfd26cf26f21d932731927ecd9ee731c3",
+          "contentChecked": true,
+          "method": "Chromium PDF from application-produced verified flattened print document"
+        },
+        "book": {
+          "htmlSha256": "00b7953f251e535160e9db9390502cd9af756b6b3286582b0e304f28ad93dcba",
+          "pdfSha256": "1b609c336efec81fabfdb312eddf35c7d102425afc10be8972d09ef91e7eb255",
+          "pdfBytes": 56752,
+          "contentChecked": true
+        },
+        "outputs": [
+          {
+            "mode": "html-standalone",
+            "enhancements": false,
+            "bytes": 349463,
+            "sha256": "890e23fdbbcbe774287a4fd49c4156241b06afed3eb7bef9c8b0bec99a05fb77",
+            "htmlSha256": "890e23fdbbcbe774287a4fd49c4156241b06afed3eb7bef9c8b0bec99a05fb77",
+            "files": 1
+          },
+          {
+            "mode": "html-zip",
+            "enhancements": false,
+            "bytes": 219511,
+            "sha256": "02b4accad79d53836be5131cde65ab58f2204ec69a53e5a371a60330f64fc1dc",
+            "htmlSha256": "780f3efc4c353cf3ebdf673f1ea120ef247582c957b6a6da986149bd8ebb5e37",
+            "files": 16
+          },
+          {
+            "mode": "html-publication",
+            "enhancements": false,
+            "bytes": 219546,
+            "sha256": "9c7c988754ffcae23dbc02ec64c7416478751ef9edd4be226ecf8bbde44732c7",
+            "htmlSha256": "bb4da03403f1fb9e80b3cf8af405a275cc1bdd2d700d3d49913d78067ed259f2",
+            "files": 16
+          },
+          {
+            "mode": "html-publication",
+            "enhancements": true,
+            "bytes": 220427,
+            "sha256": "d3cba23e57d65dac428000c9087561e349bd55601cea69c9d303d649b045794f",
+            "htmlSha256": "91a9197bd71b17622181b0c83513d72545cfe4c9bc2292987bbacd533c68d88a",
+            "files": 17
+          }
+        ],
+        "projectBundle": {
+          "bytes": 3459,
+          "sha256": "a736307932561ce5408a7a114a0d323037f0d3e72943a0593e2cc53718b87097",
+          "sourceSha256": "1562b93254bc0dc76c220aa60936363e53cb3a05a9597d754beefc6e951e5ffe"
+        }
+      }
+    },
+    "lifecycle": {
+      "original": "515181dae7bad10585845c4b32e77eabe2516c97cf8187482a9869600a832ffc",
+      "syntheticUpdate": "27df3a664d1d9321fe4835e1b9f58e830fda5927f85e21dd99fe8466b703ecfb",
+      "failedInstallState": "redundant",
+      "partialCacheSurvived": false,
+      "oldPrintProbe": null,
+      "printingAtStart": "Pages: images",
+      "printJob": {
+        "pages": 69,
+        "finalMarker": true,
+        "releaseB": false
+      },
+      "rollbackVerified": true,
+      "projectStoreSurvived": true,
+      "corruptAssetHttpStatus": 503
+    },
+    "quota": {
+      "limitBytes": 65536,
+      "state": "quota",
+      "ready": false,
+      "caches": []
+    },
+    "storageDenied": {
+      "source": "browser denies Cache Storage in a sandboxed opaque origin",
+      "error": "SecurityError"
+    },
+    "network": {
+      "observation": "All discovered CDP page/frame/worker targets and static origin server request log; separately classified browser-managed sw.js update checks. Server stopped during restart and all document operations.",
+      "raw": "network.json",
+      "requests": 1282,
+      "serverRequests": 711,
+      "unexpected": [],
+      "unexpectedTransports": [],
+      "unexpectedServer": [],
+      "types": [
+        "page",
+        "worker",
+        "service_worker"
+      ],
+      "uncoveredTargets": [],
+      "onlineUninstalledRequests": 162,
+      "offlineFromServiceWorker": 148,
+      "offlineFrames": [
+        "http://127.0.0.1:4582/src/render/mermaid-frame.html",
+        "http://127.0.0.1:4582/print.html",
+        "http://127.0.0.1:4582/"
+      ],
+      "coldFeatureFonts": [
+        "/assets/source-serif-4-latin-400-italic-0j97Jm6B.woff2",
+        "/assets/source-serif-4-latin-400-normal-DJ5YJwmz.woff2",
+        "/assets/source-serif-4-latin-600-italic-BYz3Th4E.woff2",
+        "/assets/source-serif-4-latin-600-normal-DouSKlru.woff2",
+        "/assets/source-serif-4-latin-700-normal-CGGdTIBe.woff2"
+      ],
+      "coldFeatureScripts": [
+        "/assets/chunk-5VM5RSS4-CHZHgLvH.js",
+        "/assets/chunk-HFQBQIA3-BfrEVAxN.js",
+        "/assets/chunk-KQLB2F66-BNWlkMfq.js",
+        "/assets/chunk-KS47KZWR-Ap402N4R.js",
+        "/assets/chunk-TU62E6Q5-CspRqxwg.js",
+        "/assets/chunk-XXDRQBXY-CCwux9BE.js",
+        "/assets/diagram-BQ7hzr1r.js",
+        "/assets/elk-XV6XMXQE-DYy6v5JF.js",
+        "/assets/engine.worker-CfneYhqG.js",
+        "/assets/flowDiagram-MALGAFMO-iCJ_ijSM.js",
+        "/assets/graph-D8UmR1vK.js",
+        "/assets/mermaid.core-ggnnQt6q.js",
+        "/assets/print-DjHyHoA9.js",
+        "/assets/src-DAW3wOpX.js",
+        "/assets/tex-renderer-CtNPxy1x.js"
+      ],
+      "staticWorkerUpdateRequests": 12
+    }
+  },
+  "errors": [],
+  "status": "PASS",
+  "started": "2026-11-29T17:53:35.215Z",
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "finished": "2026-11-29T17:55:12.428Z",
+  "support": [
+    {
+      "path": "evidence/local14/offline/network.json",
+      "sha256": "0390ef8ae694b7ecb423041a9a9fab96f961159664c98497e7d34307fd4a8a2f"
+    },
+    {
+      "path": "evidence/local14/offline/inventory.json",
+      "sha256": "2524980b7bbf4b123d4a8d9b7a31329041240bf0bc21237e4901698284e3b84a"
+    },
+    {
+      "path": "evidence/local14/offline/offline-synthetic.pdf",
+      "sha256": "dcd3ff9dea31ec15ed931dbe333663c74a57055bb3aad00a5edd8aef2711d00a"
+    },
+    {
+      "path": "evidence/local14/offline/synthetic-book.pdf",
+      "sha256": "04aa288bf2b723aff420d4b4822d0d1a7a8fd45bf00829953b48cdb960c5c0c4"
+    },
+    {
+      "path": "evidence/local14/offline/online-control/offline-synthetic.pdf",
+      "sha256": "8affe730e880ace0f66013572d26d625f3d66e76794fac5d72e3b8ddd7b390bf"
+    },
+    {
+      "path": "evidence/local14/offline/online-control/synthetic-book.pdf",
+      "sha256": "1b609c336efec81fabfdb312eddf35c7d102425afc10be8972d09ef91e7eb255"
+    }
+  ]
+}

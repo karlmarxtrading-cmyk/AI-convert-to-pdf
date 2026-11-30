@@ -1,0 +1,89 @@
+{
+  "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+  "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+  "runId": "d3714e2d-2ec0-4892-aa95-63ec203b0d08",
+  "profile": "PF-LOCAL-1.0",
+  "checks": {
+    "formalCapacity": true,
+    "fullExtended": true,
+    "pdfReadback": true,
+    "progress": true,
+    "cancel": true,
+    "recovery": true
+  },
+  "support": [
+    {
+      "path": "evidence/rc15/acceptance/start.json",
+      "sha256": "0e7ea61b7ffa1107ba311aff08e416bc78ea3eec9558e63c5b630d1e99deba7f"
+    },
+    {
+      "path": "evidence/rc15/local-print-capacity/LOC-07.json",
+      "sha256": "466067da7aa30a15ec2948ae3653944329d37071dc3fbcd46fa297c56a7f6ac5"
+    },
+    {
+      "path": "evidence/local15/commands/build-qa.json",
+      "sha256": "2abd675774ec9560a1c543045f44703e13a67c558b3bf17a287fce82a1998a2f"
+    },
+    {
+      "path": "tests/bench/performance-protocol.json",
+      "sha256": "abbe39f8b456fc9d2b8f95e16f08062e38864bae6e507ac20b1ba78be01b737e"
+    },
+    {
+      "path": "evidence/local15/commands/build-qa.log",
+      "sha256": "29ca88f03ae2bf094a52e28adb0b02daa4904ea20df77a1450c6465142126a55"
+    },
+    {
+      "path": "evidence/rc15/performance/capacity.json",
+      "sha256": "1738670fb0b53189744e4dd0affec318196f04482c6ed47ba78772b9e681bda9"
+    },
+    {
+      "path": "evidence/rc15/acceptance/observations/capacity-1.json",
+      "sha256": "b1e5a195fe76bf241abe1f261c762297f47bdb7522a038f837aa872443eb7e11"
+    },
+    {
+      "path": "evidence/rc15/acceptance/observations/capacity-1.log",
+      "sha256": "534070bee526c3f650c13047a0c96aad9cf49279faf499517b089a766e4d3fa1"
+    },
+    {
+      "path": "evidence/rc15/performance/capacity-extended.json",
+      "sha256": "eff40be44c6d2935a86aba261e2a069f577d47c929fbd88c09f5088c9dda48eb"
+    },
+    {
+      "path": "evidence/rc15/acceptance/observations/capacity-extended-1.json",
+      "sha256": "e210cd4df112b7f4dd40cca52c9b3278a0378735eaf4c38018a6eab3743901e1"
+    },
+    {
+      "path": "evidence/rc15/acceptance/observations/capacity-extended-1.log",
+      "sha256": "75584b8dc2f6b5fe8f597cd9cdb4a7bc2cbfd1d19bc5c93a6961e6adb14cd577"
+    },
+    {
+      "path": "evidence/rc15/acceptance/receipts/G09.json",
+      "sha256": "ec3a2f49a67655d1fb187f475b5e3ffa2602307c44d412a67bbf5b13338cc983"
+    },
+    {
+      "path": "evidence/rc15/acceptance/receipts/G10.json",
+      "sha256": "837f3f879e0b273f7ad870e6de9e045882238feba068bcb3f08c742504b7d87e"
+    },
+    {
+      "path": "evidence/rc15/acceptance/receipts/U02.json",
+      "sha256": "d0adbc86f2d863177367e4928517a237d0ee2bee3af7b9febc188e3fca8ff0de"
+    },
+    {
+      "path": "evidence/rc15/acceptance/receipts/U03.json",
+      "sha256": "2151a446ca413d7ef6139a4256545e05727b2ef1d7f48b33dd8b8c89863232f5"
+    },
+    {
+      "path": "evidence/rc15/acceptance/receipts/U04.json",
+      "sha256": "4e5cf1dc125717af161d07d5beb89ec0e2dc2ae0d35314045619d9d44813b6bd"
+    },
+    {
+      "path": "evidence/rc15/acceptance/receipts/U06.json",
+      "sha256": "21166ef3417344cf1326eb515f7c648eb7d8154416f076e39a29362bf7a8e2c1"
+    },
+    {
+      "path": "evidence/rc15/performance/capacity-replay.json",
+      "sha256": "1c3a93457f6cfbe6957299ace4296a09005627c5c1a1f9f3cc0dec8485e3e0c9"
+    }
+  ],
+  "command": "python3 evidence/local15/recount.py capacity"
+}

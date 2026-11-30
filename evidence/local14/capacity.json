@@ -1,0 +1,41 @@
+{
+  "candidateSha256": "7d6a041fb3e7260e7bbee39d3b2c7c3f2194ec99441f9fc8031cb90b484445c5",
+  "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+  "runId": "b3a13466-2653-418e-b241-c6327784616d",
+  "profile": "PF-LOCAL-1.0",
+  "checks": {
+    "formalCapacity": true,
+    "fullExtended": false,
+    "pdfReadback": true,
+    "progress": true,
+    "cancel": true,
+    "recovery": true
+  },
+  "support": [
+    {
+      "path": "evidence/rc14/local-print-capacity/LOC-07.json",
+      "sha256": "b1c8ebe2c8667bd9138b910cf102d9d88acdc797e93e63e2209cbb7f7c12c8af"
+    },
+    {
+      "path": "evidence/rc14/performance/capacity.json",
+      "sha256": "3e66c657decaf75efe31bcc0474a864f1287b26e777c6b41f7fbb5d5ada83801"
+    },
+    {
+      "path": "evidence/rc14/performance/capacity-extended.json",
+      "sha256": "db9f934cf620e74ddef286fa28b0b2b4e23050d67c70911d401c77a77cc4e291"
+    },
+    {
+      "path": "evidence/rc14/acceptance/receipts/U03.json",
+      "sha256": "6cf627bafd0a35a013f7ce9adaad170219bb15e4b58d20f554c82c80f97006c6"
+    },
+    {
+      "path": "evidence/rc14/acceptance/receipts/U04.json",
+      "sha256": "3a63599a30cf90b4c3354f8b8142129679e8e770413ef02696c52d7196c48bf8"
+    },
+    {
+      "path": "evidence/rc14/acceptance/receipts/U06.json",
+      "sha256": "bb8a434c4a7b597ad10c9ceb6a25819629936849b07b065180e9d2b0830d6bb6"
+    }
+  ],
+  "command": "python3 evidence/local14/recount.py capacity"
+}

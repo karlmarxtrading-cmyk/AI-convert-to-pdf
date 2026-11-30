@@ -1,0 +1,6 @@
+{"argv": ["/workspace/scratch/a43bde8b2f56/work/qualification-inputs/locked/env/bin/python", "docs/verification-tools/measure-local-gates.py", "capacity", "--attempt", "1"], "started": "2026-11-29T12:46:42.550282+00:00", "identity": {"candidateSha256": "e3123530e0ad6dd0112e5585fd444030777cb2cddd38b9662714af03d06aeced", "distTreeSha256": "8867a1317bff93a913536c90c12da76afc01aad179a44a5976b5a14eed3b5988"}}
++ ["node", "scripts/acceptance.mjs", "observe", "capacity-1", "--out", "evidence/rc13/performance/capacity.json", "--", "node", "tests/e2e/perf-matrix.mjs", "--acceptance", "--sizes", "6,30,118", "--reps", "5"]
+Measuring capacity-1; command log: evidence/rc13/acceptance/observations/capacity-1.log
++ ["node", "scripts/acceptance.mjs", "record", "G10", "FAIL", "--reason", "Inspect current observation capacity-1 for exit code, transcript and fresh outputs."]
+{"id":"G10","status":"FAIL","reason":"Inspect current observation capacity-1 for exit code, transcript and fresh outputs."}
+{"section": "capacity", "unsuccessfulCommands": ["capacity-1"]}

@@ -1,0 +1,269 @@
+[
+  {
+    "name": "annotated source",
+    "html": "<pre><code><span data-tex=\"x\">x</span>\n\n</code></pre>",
+    "expected": [
+      "x\n\n"
+    ],
+    "ok": false,
+    "reason": "CLIPBOARD_INTEGRITY"
+  },
+  {
+    "name": "dollar + backticks",
+    "html": "<pre><code>\n\t$$ $x$ `a`\n```\n~~~~\n\\(z\\)\n</code></pre>",
+    "expected": [
+      "\n\t$$ $x$ `a`\n```\n~~~~\n\\(z\\)\n"
+    ],
+    "ok": true,
+    "markdown": "````\n\n\t$$ $x$ `a`\n```\n~~~~\n\\(z\\)\n\n````\n",
+    "render": [
+      "\n\t$$ $x$ `a`\n```\n~~~~\n\\(z\\)\n"
+    ],
+    "integrity": true,
+    "published": [
+      [
+        "\n\t$$ $x$ `a`\n```\n~~~~\n\\(z\\)\n"
+      ],
+      [
+        "\n\t$$ $x$ `a`\n```\n~~~~\n\\(z\\)\n"
+      ],
+      [
+        "\n\t$$ $x$ `a`\n```\n~~~~\n\\(z\\)\n"
+      ]
+    ]
+  },
+  {
+    "name": "CRLF from source",
+    "html": "<pre><code>\r\n0\r\n</code></pre>",
+    "expected": [
+      "\n0\n"
+    ],
+    "ok": true,
+    "markdown": "```\n\n0\n\n```\n",
+    "render": [
+      "\n0\n"
+    ],
+    "integrity": true,
+    "published": [
+      [
+        "\n0\n"
+      ],
+      [
+        "\n0\n"
+      ],
+      [
+        "\n0\n"
+      ]
+    ]
+  },
+  {
+    "name": "literal CR reference",
+    "html": "<pre><code>0&#13;&#10;1</code></pre>",
+    "expected": [
+      "0\r\n1"
+    ],
+    "ok": false,
+    "reason": "CLIPBOARD_INTEGRITY"
+  },
+  {
+    "name": "line break",
+    "html": "<pre>A<br>B</pre>",
+    "expected": [
+      "AB"
+    ],
+    "ok": true,
+    "markdown": "<pre>A<br>B</pre>\n",
+    "render": [
+      "AB"
+    ],
+    "integrity": true,
+    "published": [
+      [
+        "AB"
+      ],
+      [
+        "AB"
+      ],
+      [
+        "AB"
+      ]
+    ]
+  },
+  {
+    "name": "nested block",
+    "html": "<blockquote><pre><code>\n\nx\n\n</code></pre></blockquote>",
+    "expected": [
+      "\n\nx\n\n"
+    ],
+    "ok": true,
+    "markdown": "> ```\n>\n>\n> x\n>\n>\n> ```\n",
+    "render": [
+      "\n\nx\n\n"
+    ],
+    "integrity": true,
+    "published": [
+      [
+        "\n\nx\n\n"
+      ],
+      [
+        "\n\nx\n\n"
+      ],
+      [
+        "\n\nx\n\n"
+      ]
+    ]
+  },
+  {
+    "name": "inside list",
+    "html": "<ol reversed><li><pre>\n\nx\n\n</pre></li></ol>",
+    "expected": [
+      "\nx\n\n"
+    ],
+    "ok": true,
+    "markdown": "<ol reversed><li><pre><span>&#10;x&#10;&#10;</span></pre></li></ol>\n",
+    "render": [
+      "\nx\n\n"
+    ],
+    "integrity": true,
+    "published": [
+      [
+        "\nx\n\n"
+      ],
+      [
+        "\nx\n\n"
+      ],
+      [
+        "\nx\n\n"
+      ]
+    ]
+  },
+  {
+    "name": "decorated raw",
+    "html": "<pre>\n\n<em>A</em>\n\n<span>B\t</span> <strong>C</strong>\n</pre>",
+    "expected": [
+      "\nA\n\nB\t C\n"
+    ],
+    "ok": true,
+    "markdown": "```\n\nA\n\nB\t C\n\n```\n",
+    "render": [
+      "\nA\n\nB\t C\n"
+    ],
+    "integrity": true,
+    "published": [
+      [
+        "\nA\n\nB\t C\n"
+      ],
+      [
+        "\nA\n\nB\t C\n"
+      ],
+      [
+        "\nA\n\nB\t C\n"
+      ]
+    ]
+  },
+  {
+    "name": "nested table",
+    "html": "<table><tr><td><pre><code>\n\na\n\n</code></pre></td></tr></table>",
+    "expected": [
+      "\n\na\n\n"
+    ],
+    "ok": true,
+    "markdown": "<table><tbody><tr><td><pre><code>&#10;&#10;a&#10;&#10;</code></pre></td></tr></tbody></table>\n",
+    "render": [
+      "\n\na\n\n"
+    ],
+    "integrity": true,
+    "published": [
+      [
+        "\n\na\n\n"
+      ],
+      [
+        "\n\na\n\n"
+      ],
+      [
+        "\n\na\n\n"
+      ]
+    ]
+  },
+  {
+    "name": "code literal html",
+    "html": "<pre><code>&lt;html&gt; &amp; &lt;pre&gt; &amp;amp; &lt;/pre&gt;\n\n</code></pre>",
+    "expected": [
+      "<html> & <pre> &amp; </pre>\n\n"
+    ],
+    "ok": true,
+    "markdown": "```\n<html> & <pre> &amp; </pre>\n\n\n```\n",
+    "render": [
+      "<html> & <pre> &amp; </pre>\n\n"
+    ],
+    "integrity": true,
+    "published": [
+      [
+        "<html> & <pre> &amp; </pre>\n\n"
+      ],
+      [
+        "<html> & <pre> &amp; </pre>\n\n"
+      ],
+      [
+        "<html> & <pre> &amp; </pre>\n\n"
+      ]
+    ]
+  },
+  {
+    "name": "nonbreaking and ZWJ",
+    "html": "<pre><code>x a 👩‍💻\n\n</code></pre>",
+    "expected": [
+      "x a 👩‍💻\n\n"
+    ],
+    "ok": true,
+    "markdown": "```\nx a 👩‍💻\n\n\n```\n",
+    "render": [
+      "x a 👩‍💻\n\n"
+    ],
+    "integrity": true,
+    "published": [
+      [
+        "x a 👩‍💻\n\n"
+      ],
+      [
+        "x a 👩‍💻\n\n"
+      ],
+      [
+        "x a 👩‍💻\n\n"
+      ]
+    ]
+  },
+  {
+    "name": "paragraph mixture",
+    "html": "<p>before</p><pre><code>\n\n</code></pre><p>after<br>next</p>",
+    "expected": [
+      "\n\n"
+    ],
+    "ok": true,
+    "markdown": "before\n\n```\n\n\n\n```\n\nafter\\\nnext\n",
+    "render": [
+      "\n\n"
+    ],
+    "integrity": true,
+    "published": [
+      [
+        "\n\n"
+      ],
+      [
+        "\n\n"
+      ],
+      [
+        "\n\n"
+      ]
+    ]
+  },
+  {
+    "name": "annotated literal",
+    "html": "<pre><code data-pf-formula=\"inline\">x+1\n\n</code></pre>",
+    "expected": [
+      "x+1\n\n"
+    ],
+    "ok": false,
+    "reason": "CLIPBOARD_INTEGRITY"
+  }
+]

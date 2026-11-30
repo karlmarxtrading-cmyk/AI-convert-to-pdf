@@ -1,0 +1,33 @@
+{
+  "candidateSha256": "bea3e293336978ad6f8aebe9d6de79e2de50cfed6fd33ef428c8b1e4d664c1b8",
+  "distTreeSha256": "bc066e9c3704b70ac3d8bfe500ab693007e9c3d6c7efa49a787d035ab9890380",
+  "browser": "Debian Chromium headless shell 156.0.8078.108",
+  "input": "Public, short artificial source with heading, paragraph, quadratic formula, table, and final heading.",
+  "screens": [
+    {
+      "width": 390,
+      "height": 844,
+      "interface": "id",
+      "documentLanguage": "id",
+      "scrollWidth": 390,
+      "observations": [
+        "Three panel tabs switch between input, preview and settings.",
+        "Preview screenshot shows the complete formula, both table columns and the final heading.",
+        "At this width the horizontally scrollable step list exposes its first few entries."
+      ]
+    },
+    {
+      "width": 1366,
+      "height": 900,
+      "interface": "en",
+      "documentLanguage": "id",
+      "scrollWidth": 1366,
+      "observations": [
+        "The three panes show source, document and four template selectors side by side.",
+        "The English UI leaves the Indonesian document language and content intact.",
+        "No overlap or crop of the evaluated formula and table."
+      ]
+    }
+  ],
+  "scope": "Two production UI screenshots visually inspected. Independent 320/390/768/1440-width workflow checks in evidence/e2e-results.json. This observation excludes native Windows assistive technology, native OS print and other devices."
+}

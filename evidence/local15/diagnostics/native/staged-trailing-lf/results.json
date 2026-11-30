@@ -1,0 +1,90 @@
+{
+  "candidateSha256": "1c660a2a43f9a1b1fa446ea45cb367566bb6d5a14ca2c47fb118eed87470cc92",
+  "distTreeSha256": "d6c0b7b602a467c3d9cdccf513c42b6b57dc399784bed7a455fcda7e401445ad",
+  "runId": null,
+  "sections": 590,
+  "fixtureSha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+  "fixtureBytes": 2852736,
+  "pilot": true,
+  "started": "2026-11-30T07:13:07.948Z",
+  "status": "FAIL",
+  "checks": {
+    "productionGuard": {
+      "status": "PASS",
+      "actual": {
+        "qa": false,
+        "event": {
+          "type": "keydown",
+          "trusted": true,
+          "prevented": true,
+          "cancelable": true,
+          "key": "F12",
+          "target": "editor",
+          "time": 469
+        }
+      }
+    },
+    "importExact": {
+      "status": "PASS",
+      "actual": {
+        "sha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+        "chars": 2852736,
+        "start": 0,
+        "end": 0,
+        "expectedSha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+        "trustedFileChange": true
+      }
+    },
+    "editStart": {
+      "status": "NOT_RUN"
+    },
+    "editMiddle": {
+      "status": "NOT_RUN"
+    },
+    "editEnd": {
+      "status": "NOT_RUN"
+    },
+    "selectionAndCopy": {
+      "status": "NOT_RUN"
+    },
+    "imeCommit": {
+      "status": "NOT_RUN"
+    },
+    "undoRedo": {
+      "status": "NOT_RUN"
+    },
+    "nativePaste": {
+      "status": "FAIL",
+      "actual": {
+        "sha256": "5e8e12edf25e93578891d24958d5bd1ffd2edce0ad353c7c1d9589c38a5302e6",
+        "chars": 2852753,
+        "start": 2852753,
+        "end": 2852753,
+        "originalSelection": {
+          "start": 0,
+          "end": 2852735
+        },
+        "trustedPaste": false,
+        "expectedSha256": "5e8e12edf25e93578891d24958d5bd1ffd2edce0ad353c7c1d9589c38a5302e6"
+      }
+    },
+    "previewComplete": {
+      "status": "NOT_RUN"
+    },
+    "progressAndCancel": {
+      "status": "NOT_RUN"
+    },
+    "bundleExact": {
+      "status": "NOT_RUN"
+    },
+    "freshReopen": {
+      "status": "NOT_RUN"
+    },
+    "noExternalRequests": {
+      "status": "NOT_RUN"
+    }
+  },
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "error": "AssertionError [ERR_ASSERTION]: nativePaste: {\"sha256\":\"5e8e12edf25e93578891d24958d5bd1ffd2edce0ad353c7c1d9589c38a5302e6\",\"chars\":2852753,\"start\":2852753,\"end\":2852753,\"originalSelection\":{\"start\":0,\"end\":2852735},\"trustedPaste\":false,\"expectedSha256\":\"5e8e12edf25e93578891d24958d5bd1ffd2edce0ad353c7c1d9589c38a5302e6\"}\n    at verify (file:///workspace/scratch/a43bde8b2f56/rc15/candidate/tests/local15/native-large-input.mjs:31:10)\n    at file:///workspace/scratch/a43bde8b2f56/rc15/candidate/tests/local15/native-large-input.mjs:140:3",
+  "finished": "2026-11-30T07:13:23.597Z"
+}

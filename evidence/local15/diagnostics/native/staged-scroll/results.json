@@ -1,0 +1,322 @@
+{
+  "candidateSha256": "d0cb0bf37417807f104b89001eee1918fda9516a65b8a1c852fa6905c8fdc0ce",
+  "distTreeSha256": "197ac824dfc53740abe67a48686bb07f5567552cf51b5aa4eee31dcdb866bdfe",
+  "runId": null,
+  "sections": 590,
+  "fixtureSha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+  "fixtureBytes": 2852736,
+  "pilot": true,
+  "started": "2026-11-30T07:22:15.114Z",
+  "status": "FAIL",
+  "checks": {
+    "productionGuard": {
+      "status": "PASS",
+      "actual": {
+        "qa": false,
+        "event": {
+          "type": "keydown",
+          "trusted": true,
+          "prevented": true,
+          "cancelable": true,
+          "key": "F12",
+          "target": "editor",
+          "inEditor": true,
+          "time": 443
+        },
+        "largeHost": {
+          "tag": "PF-SOURCE-TEXT",
+          "role": "textbox",
+          "editable": true,
+          "event": {
+            "type": "keydown",
+            "trusted": true,
+            "prevented": true,
+            "cancelable": true,
+            "key": "F12",
+            "target": "editor",
+            "inEditor": true,
+            "time": 8355
+          }
+        }
+      }
+    },
+    "importExact": {
+      "status": "PASS",
+      "actual": {
+        "sha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+        "chars": 2852736,
+        "start": 0,
+        "end": 0,
+        "expectedSha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+        "trustedFileChange": true
+      }
+    },
+    "editStart": {
+      "status": "PASS",
+      "actual": {
+        "sha256": "e6a2466b54f49956e21ac0bdb99eca5dcef7f86210dcf0c72505ae3b34c2ea19",
+        "chars": 2852754,
+        "start": 3,
+        "end": 3,
+        "navigation": {
+          "atEnd": {
+            "start": 2852753,
+            "end": 2852753,
+            "anchor": "#text",
+            "owner": "SPAN",
+            "anchorOffset": 8112,
+            "direction": "none"
+          },
+          "atHome": {
+            "start": 0,
+            "end": 0,
+            "anchor": "#text",
+            "owner": "SPAN",
+            "anchorOffset": 0,
+            "direction": "none"
+          },
+          "right": {
+            "start": 1,
+            "end": 1,
+            "anchor": "#text",
+            "owner": "SPAN",
+            "anchorOffset": 1,
+            "direction": "none"
+          },
+          "twice": {
+            "start": 2,
+            "end": 2,
+            "anchor": "#text",
+            "owner": "SPAN",
+            "anchorOffset": 2,
+            "direction": "none"
+          }
+        },
+        "expectedSha256": "e6a2466b54f49956e21ac0bdb99eca5dcef7f86210dcf0c72505ae3b34c2ea19"
+      }
+    },
+    "editMiddle": {
+      "status": "NOT_RUN"
+    },
+    "editEnd": {
+      "status": "NOT_RUN"
+    },
+    "selectionAndCopy": {
+      "status": "NOT_RUN"
+    },
+    "imeCommit": {
+      "status": "NOT_RUN"
+    },
+    "undoRedo": {
+      "status": "NOT_RUN"
+    },
+    "nativePaste": {
+      "status": "PASS",
+      "actual": {
+        "sha256": "5e8e12edf25e93578891d24958d5bd1ffd2edce0ad353c7c1d9589c38a5302e6",
+        "chars": 2852753,
+        "start": 2852753,
+        "end": 2852753,
+        "originalSelection": {
+          "start": 0,
+          "end": 2852736
+        },
+        "trustedPaste": true,
+        "pasteEvents": [
+          {
+            "type": "paste",
+            "trusted": true,
+            "prevented": false,
+            "cancelable": true,
+            "target": "",
+            "inEditor": true,
+            "time": 9103
+          }
+        ],
+        "expectedSha256": "5e8e12edf25e93578891d24958d5bd1ffd2edce0ad353c7c1d9589c38a5302e6",
+        "rich": {
+          "sha256": "998ce53e3d1bce7e269bd351a10bc5063d67b36bdc2c731507e34b3a6211e2da",
+          "expectedSha256": "998ce53e3d1bce7e269bd351a10bc5063d67b36bdc2c731507e34b3a6211e2da",
+          "offered": true,
+          "afterUndo": "5e8e12edf25e93578891d24958d5bd1ffd2edce0ad353c7c1d9589c38a5302e6"
+        }
+      }
+    },
+    "previewComplete": {
+      "status": "NOT_RUN"
+    },
+    "progressAndCancel": {
+      "status": "NOT_RUN"
+    },
+    "bundleExact": {
+      "status": "NOT_RUN"
+    },
+    "freshReopen": {
+      "status": "NOT_RUN"
+    },
+    "noExternalRequests": {
+      "status": "NOT_RUN"
+    }
+  },
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "error": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert.ok(mid > expected.length * .35 && mid < expected.length * .65)\n\n    at file:///workspace/scratch/a43bde8b2f56/rc15/candidate/tests/local15/native-large-input.mjs:200:10",
+  "uiAtFailure": {
+    "active": "editor",
+    "host": "PF-SOURCE-TEXT",
+    "render": "Processing revision 6…",
+    "publish": "",
+    "progress": " ",
+    "gate": "",
+    "journal": [
+      {
+        "type": "keydown",
+        "trusted": true,
+        "prevented": false,
+        "cancelable": true,
+        "key": "Control",
+        "target": "editor",
+        "inEditor": true,
+        "time": 14829
+      },
+      {
+        "type": "keydown",
+        "trusted": true,
+        "prevented": false,
+        "cancelable": true,
+        "key": "v",
+        "target": "editor",
+        "inEditor": true,
+        "time": 14831
+      },
+      {
+        "type": "paste",
+        "trusted": true,
+        "prevented": false,
+        "cancelable": true,
+        "target": "",
+        "inEditor": true,
+        "time": 14831
+      },
+      {
+        "type": "keydown",
+        "trusted": true,
+        "prevented": false,
+        "cancelable": true,
+        "key": "Control",
+        "target": "editor",
+        "inEditor": true,
+        "time": 15122
+      },
+      {
+        "type": "keydown",
+        "trusted": true,
+        "prevented": true,
+        "cancelable": true,
+        "key": "z",
+        "target": "editor",
+        "inEditor": true,
+        "time": 15185
+      },
+      {
+        "type": "keydown",
+        "trusted": true,
+        "prevented": false,
+        "cancelable": true,
+        "key": "Control",
+        "target": "editor",
+        "inEditor": true,
+        "time": 15395
+      },
+      {
+        "type": "keydown",
+        "trusted": true,
+        "prevented": true,
+        "cancelable": true,
+        "key": "End",
+        "target": "editor",
+        "inEditor": true,
+        "time": 15409
+      },
+      {
+        "type": "keydown",
+        "trusted": true,
+        "prevented": false,
+        "cancelable": true,
+        "key": "Control",
+        "target": "editor",
+        "inEditor": true,
+        "time": 15420
+      },
+      {
+        "type": "keydown",
+        "trusted": true,
+        "prevented": true,
+        "cancelable": true,
+        "key": "Home",
+        "target": "editor",
+        "inEditor": true,
+        "time": 15430
+      },
+      {
+        "type": "keydown",
+        "trusted": true,
+        "prevented": false,
+        "cancelable": true,
+        "key": "ArrowRight",
+        "target": "editor",
+        "inEditor": true,
+        "time": 15503
+      },
+      {
+        "type": "keydown",
+        "trusted": true,
+        "prevented": false,
+        "cancelable": true,
+        "key": "ArrowRight",
+        "target": "editor",
+        "inEditor": true,
+        "time": 15522
+      },
+      {
+        "type": "keydown",
+        "trusted": true,
+        "prevented": false,
+        "cancelable": true,
+        "key": "A",
+        "target": "editor",
+        "inEditor": true,
+        "time": 15527
+      },
+      {
+        "type": "input",
+        "trusted": true,
+        "prevented": false,
+        "cancelable": false,
+        "inputType": "insertText",
+        "target": "editor",
+        "inEditor": true,
+        "time": 15642
+      },
+      {
+        "type": "click",
+        "trusted": true,
+        "prevented": false,
+        "cancelable": true,
+        "target": "",
+        "inEditor": true,
+        "time": 15706
+      },
+      {
+        "type": "keydown",
+        "trusted": true,
+        "prevented": false,
+        "cancelable": true,
+        "key": "ArrowDown",
+        "target": "editor",
+        "inEditor": true,
+        "time": 15727
+      }
+    ]
+  },
+  "finished": "2026-11-30T07:22:31.393Z"
+}

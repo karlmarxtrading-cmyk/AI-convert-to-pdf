@@ -1,0 +1,26 @@
+{
+  "tool": "Terminal shell, pemantauan melalui write_stdin",
+  "actions": [
+    {
+      "action": "npm audit --omit=dev --json dan rencana audit semua dependensi",
+      "target": "registry.npmjs.org",
+      "status": "BLOCKED",
+      "reason": "Peninjauan otomatis menilai akses registri sebagai koneksi eksternal yang bertentangan dengan persyaratan luring.",
+      "alternative": "Mencocokkan hash lockfile dan semua entri inventaris dengan audit sebelumnya. Tidak ada permintaan pembaruan advisori."
+    },
+    {
+      "action": "npm run test:browsers serta npm run test:pdf dalam kelompok uji lokal",
+      "target": "Layanan pengaturan latar Firefox. Nama domain tidak tercantum dalam alasan peninjauan.",
+      "status": "BLOCKED_FOR_ORIGINAL_LAUNCH",
+      "reason": "Peninjauan otomatis menolak koneksi ke layanan pengaturan eksternal Firefox. Menjalankan npm dalam mode luring saja belum mencakup lalu lintas browser.",
+      "alternative": "Peluncuran Firefox lokal dengan Remote Settings dan telemetri dinonaktifkan serta pembatasan koneksi ke loopback. Bukti setiap pengujian dicatat tersendiri."
+    }
+  ],
+  "runIdSaatPenolakan": "3ed3d63c-76a1-4851-b07c-357408cbab04",
+  "sourceSaatPenolakan": "03f3fa8c1d633ed9c69aaab6abe33e71ce47cb1687d5f786a7e7a470bf5cd2bd",
+  "distSaatPenolakan": "b56a9c0e40cc3788fb5ff24f7e9289328c409f502f70117ca483703654068df0",
+  "runId": "b3a13466-2653-418e-b241-c6327784616d",
+  "candidateSha256": "7d6a041fb3e7260e7bbee39d3b2c7c3f2194ec99441f9fc8031cb90b484445c5",
+  "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+  "catatan": "Penolakan terjadi pada percobaan sebelumnya di ruang kerja yang sama. Pada putaran ini pemeriksaan dependensi menggunakan inventaris luring dan browser menggunakan kontrol koneksi lokal sejak peluncuran."
+}

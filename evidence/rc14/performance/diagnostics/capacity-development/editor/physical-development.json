@@ -1,0 +1,321 @@
+{
+  "scope": "Same-studio development test before the separate foreground/modal ownership fix; unwrapped selector, confirmation on final frozen sources is separate.",
+  "scratchTreeSha256": "502158f28f54011c7523e2b92251ddaa60384159a210075cc4bd918a4218f94b",
+  "rawDiagnosticSha256": "95f6146002ed62e8e73435a879c44b41cf8ca54f08f43319954a8afece11fbfb",
+  "physicalOracleSha256": "fd3a84b0e29f3232674ff600d227a99e584c6870b436c0398b0416a87777b701",
+  "physicalOracle": "PyMuPDF",
+  "physicalOracleVersion": "1.26.6",
+  "negativeControls": {
+    "alteredSection": true,
+    "alteredSignedCell": true,
+    "alteredInternalWord": true,
+    "incorrectPageCount": true
+  },
+  "runs": [
+    {
+      "sections": 295,
+      "rep": 1,
+      "pages": 501,
+      "sourceBytes": 1426411,
+      "sourceSha256": "2a299dcddfe4aa0c2103c25c86acefae697c96d9d7be20dfd798267049a2d210",
+      "previewMs": 4026,
+      "layoutWallMs": 14128,
+      "printReadyMs": 18154,
+      "pdfExportMs": 15271,
+      "pdfBytes": 4223229,
+      "pdfSha256": "99c546c22764b33657c4719f6d916a409fb77c60bffae248adde7a7fd71d0f73",
+      "reeditPreviewMs": 4410,
+      "cancelToIdleMs": 698,
+      "cancelPreservedSource": true,
+      "firstProgressMs": 104,
+      "maxProgressGapMs": 1302,
+      "maxEventLoopGapMs": {
+        "preview": 562,
+        "layout": 286,
+        "pdf": 187,
+        "reedit": 383,
+        "cancel": 800
+      },
+      "SLA": {
+        "sourceAfterCancel": true,
+        "preview": true,
+        "reedit": true,
+        "print": true,
+        "firstProgress": true,
+        "progressGap": true,
+        "cancel": true,
+        "responsiveness": true,
+        "observedHeap": true
+      },
+      "error": null,
+      "largestEditorStalls": {
+        "preview": {
+          "phase": "preview",
+          "start": 98.5,
+          "ms": 561.5
+        },
+        "reedit": {
+          "phase": "reedit",
+          "start": 34110.5,
+          "ms": 383.19999999925494
+        }
+      },
+      "physicalPass": true,
+      "physicalChecks": {
+        "pdfDigest": true,
+        "pdfBytes": true,
+        "sourceDigest": true,
+        "physicalPages": true,
+        "orderedMarkers": true,
+        "orderedTableValues": true,
+        "sentenceStartsAndEnds": true,
+        "completeOrderedProse": true,
+        "embeddedFonts": true
+      }
+    },
+    {
+      "sections": 295,
+      "rep": 2,
+      "pages": 501,
+      "sourceBytes": 1426411,
+      "sourceSha256": "2a299dcddfe4aa0c2103c25c86acefae697c96d9d7be20dfd798267049a2d210",
+      "previewMs": 3158,
+      "layoutWallMs": 15373,
+      "printReadyMs": 18531,
+      "pdfExportMs": 14450,
+      "pdfBytes": 4223229,
+      "pdfSha256": "730aeae922aab70f09b17722a11b582f2fb6cf05e3b1169e66898ff5111d627c",
+      "reeditPreviewMs": 4290,
+      "cancelToIdleMs": 594,
+      "cancelPreservedSource": true,
+      "firstProgressMs": 94,
+      "maxProgressGapMs": 1123,
+      "maxEventLoopGapMs": {
+        "preview": 341,
+        "layout": 440,
+        "pdf": 175,
+        "reedit": 745,
+        "cancel": 711
+      },
+      "SLA": {
+        "sourceAfterCancel": true,
+        "preview": true,
+        "reedit": true,
+        "print": true,
+        "firstProgress": true,
+        "progressGap": true,
+        "cancel": true,
+        "responsiveness": true,
+        "observedHeap": true
+      },
+      "error": null,
+      "largestEditorStalls": {
+        "preview": {
+          "phase": "preview",
+          "start": 32.399999998509884,
+          "ms": 340.5
+        },
+        "reedit": {
+          "phase": "reedit",
+          "start": 33886.60000000149,
+          "ms": 745.3999999985099
+        }
+      },
+      "physicalPass": true,
+      "physicalChecks": {
+        "pdfDigest": true,
+        "pdfBytes": true,
+        "sourceDigest": true,
+        "physicalPages": true,
+        "orderedMarkers": true,
+        "orderedTableValues": true,
+        "sentenceStartsAndEnds": true,
+        "completeOrderedProse": true,
+        "embeddedFonts": true
+      }
+    },
+    {
+      "sections": 590,
+      "rep": 1,
+      "pages": 1000,
+      "sourceBytes": 2852736,
+      "sourceSha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+      "previewMs": 5961,
+      "layoutWallMs": 30468,
+      "printReadyMs": 36429,
+      "pdfExportMs": 34992,
+      "pdfBytes": 8471391,
+      "pdfSha256": "ea3c09144d3f169574112650e27447746653923503c554b5fb4709fc82941ad6",
+      "reeditPreviewMs": 10719,
+      "cancelToIdleMs": 4465,
+      "cancelPreservedSource": true,
+      "firstProgressMs": 327,
+      "maxProgressGapMs": 2307,
+      "maxEventLoopGapMs": {
+        "preview": 606,
+        "layout": 634,
+        "pdf": 307,
+        "reedit": 1865,
+        "cancel": 4125
+      },
+      "SLA": {
+        "sourceAfterCancel": true,
+        "preview": true,
+        "reedit": false,
+        "print": true,
+        "firstProgress": true,
+        "progressGap": true,
+        "cancel": false,
+        "responsiveness": false,
+        "observedHeap": true
+      },
+      "error": null,
+      "largestEditorStalls": {
+        "preview": {
+          "phase": "preview",
+          "start": 65,
+          "ms": 606
+        },
+        "reedit": {
+          "phase": "reedit",
+          "start": 72755.39999999851,
+          "ms": 1864.6000000014901
+        }
+      },
+      "physicalPass": true,
+      "physicalChecks": {
+        "pdfDigest": true,
+        "pdfBytes": true,
+        "sourceDigest": true,
+        "physicalPages": true,
+        "orderedMarkers": true,
+        "orderedTableValues": true,
+        "sentenceStartsAndEnds": true,
+        "completeOrderedProse": true,
+        "embeddedFonts": true
+      }
+    },
+    {
+      "sections": 590,
+      "rep": 2,
+      "pages": 1000,
+      "sourceBytes": 2852736,
+      "sourceSha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+      "previewMs": 12730,
+      "layoutWallMs": 68359,
+      "printReadyMs": 81089,
+      "pdfExportMs": 48000,
+      "pdfBytes": 8471391,
+      "pdfSha256": "d624e0e2158eceedd60799ce27b2a14fb3216d365404cc1359de5b495bb766f0",
+      "reeditPreviewMs": 14196,
+      "cancelToIdleMs": 3027,
+      "cancelPreservedSource": true,
+      "firstProgressMs": 146,
+      "maxProgressGapMs": 4193,
+      "maxEventLoopGapMs": {
+        "preview": 1383,
+        "layout": 1173,
+        "pdf": 996,
+        "reedit": 1286,
+        "cancel": 1666
+      },
+      "SLA": {
+        "sourceAfterCancel": true,
+        "preview": false,
+        "reedit": false,
+        "print": false,
+        "firstProgress": true,
+        "progressGap": true,
+        "cancel": false,
+        "responsiveness": false,
+        "observedHeap": true
+      },
+      "error": null,
+      "largestEditorStalls": {
+        "preview": {
+          "phase": "preview",
+          "start": 99.60000000149012,
+          "ms": 1383
+        },
+        "reedit": {
+          "phase": "reedit",
+          "start": 131378.8999999985,
+          "ms": 1285.5
+        }
+      },
+      "physicalPass": true,
+      "physicalChecks": {
+        "pdfDigest": true,
+        "pdfBytes": true,
+        "sourceDigest": true,
+        "physicalPages": true,
+        "orderedMarkers": true,
+        "orderedTableValues": true,
+        "sentenceStartsAndEnds": true,
+        "completeOrderedProse": true,
+        "embeddedFonts": true
+      }
+    },
+    {
+      "sections": 590,
+      "rep": 3,
+      "pages": 1000,
+      "sourceBytes": 2852736,
+      "sourceSha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+      "previewMs": 10427,
+      "layoutWallMs": 68315,
+      "printReadyMs": 78742,
+      "pdfExportMs": 55931,
+      "pdfBytes": 8471391,
+      "pdfSha256": "9b30fdd9a03871234356b298f02dc6e69f7e25b81e25ab557b057e3bbe4b6d1c",
+      "reeditPreviewMs": 12402,
+      "cancelToIdleMs": 7611,
+      "cancelPreservedSource": true,
+      "firstProgressMs": 170,
+      "maxProgressGapMs": 3988,
+      "maxEventLoopGapMs": {
+        "preview": 1956,
+        "layout": 1726,
+        "pdf": 769,
+        "reedit": 1827,
+        "cancel": 4416
+      },
+      "SLA": {
+        "sourceAfterCancel": true,
+        "preview": false,
+        "reedit": false,
+        "print": false,
+        "firstProgress": true,
+        "progressGap": true,
+        "cancel": false,
+        "responsiveness": false,
+        "observedHeap": true
+      },
+      "error": null,
+      "largestEditorStalls": {
+        "preview": {
+          "phase": "preview",
+          "start": 120.5,
+          "ms": 1956.300000000745
+        },
+        "reedit": {
+          "phase": "reedit",
+          "start": 137877.5,
+          "ms": 1826.5
+        }
+      },
+      "physicalPass": true,
+      "physicalChecks": {
+        "pdfDigest": true,
+        "pdfBytes": true,
+        "sourceDigest": true,
+        "physicalPages": true,
+        "orderedMarkers": true,
+        "orderedTableValues": true,
+        "sentenceStartsAndEnds": true,
+        "completeOrderedProse": true,
+        "embeddedFonts": true
+      }
+    }
+  ]
+}

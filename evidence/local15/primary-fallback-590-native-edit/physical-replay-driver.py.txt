@@ -1,0 +1,20 @@
+from pathlib import Path
+import subprocess,json,hashlib,tempfile,shutil,datetime,re,sys
+b=Path(__file__).resolve().parent;c=b.parent/'candidate';out=c/'evidence/local15/primary-fallback-590-native-edit';d=json.loads((out/'results.json').read_text());q=json.loads((out/'network.json').read_text());artifact=out/'recovered.pdf';h=lambda content:hashlib.sha256(content).hexdigest()
+with tempfile.TemporaryDirectory(prefix='pf-readback-590-') as tmp:
+ root=Path(tmp);pdf=artifact.read_bytes()
+ src=subprocess.check_output(['node','--input-type=module','-e',"import {generateStress} from './scripts/generate-stress.mjs';process.stdout.write(generateStress(590)+'\\n\\nPF-FALLBACK-CURRENT-8216');"],cwd=c)
+ assert h(src)==d['tested']['sourceSha256']
+ textFile=root/'full.txt';subprocess.run(['pdftotext','-layout',str(artifact),str(textFile)],check=True);raw=textFile.read_bytes();text=raw.decode()
+ assert all(x in text for x in ('PF-FALLBACK-CURRENT-8216','START_SECTION_0001','END_SECTION_0590','S0590R08'))
+ perPage=[s for s in text.split('\f') if s.strip()];p=len(perPage);studioPages=int(re.search(r'(\d+) pages',d['lastBrowserState']['render']).group(1));assert studioPages==p==1000
+ (root/'590.md').write_bytes(src);shutil.copyfile(artifact,root/'590-r1.pdf');r={'sections':590,'rep':1,'sourceSha256':h(src),'pdfSha256':h(pdf),'pdfBytes':len(pdf),'pages':studioPages}
+ (root/'measurement.json').write_text(json.dumps({'rows':[{'runs':[r]}]}))
+ oracle=json.loads(subprocess.check_output([sys.executable,'tests/e2e/capacity-physical.py',str(root),str(root/'measurement.json')],cwd=c))
+ (out/'physical.json').write_text(json.dumps(oracle,indent=2)+'\n');proof=oracle['reports'][0]
+ assert proof['pass'] and all(oracle['negativeControls'].values()) and len(oracle['negativeControls'])==4
+ # This is the same expected supplemental network invariant as in the preserved native driver.
+ origin=d['origin'];attempts=[r for r in q['requests'] if r['url'].startswith(('https:','http:'))];local=bool(attempts) and all(r['url'].startswith(origin+'/') and r['method'] in ('GET','HEAD') and not r['hasBody'] and not (r['markerInHeaders'] or r['markerInBody'] or r['markerInHttpUrl']) for r in attempts) and not q['transports'] and all(r['method'] in ('GET','HEAD') and not any(t in r['path'] for t in q['markers']) for r in q['serverRequests'])
+ assert local and h((out/'network.json').read_bytes())==d['networkSha256']
+ readback={'status':'PASS','scope':'Independent post-read of the existing output from the failed supplemental driver; the original result and command exit are preserved. No browser rerun.','at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'runId':d['runId'],'candidateSha256':d['candidateSha256'],'distTreeSha256':d['distTreeSha256'],'originalResultSha256':h((out/'results.json').read_bytes()),'pdfSha256':h(pdf),'pdfBytes':len(pdf),'htmlSha256':h((out/'recovered.html').read_bytes()),'htmlBytes':len((out/'recovered.html').read_bytes()),'physicalSha256':h((out/'physical.json').read_bytes()),'sourceSha256':h(src),'sourceBytes':len(src),'nativeUiStatus':d['lastBrowserState']['render'],'independentTextBytes':len(raw),'independentTextSha256':h(raw),'actualPages':p,'orderedParagraphs':proof['physicalParagraphs'],'orderedSignedTableRows':proof['observedCells'],'orderedMarkers':proof['observedMarkers'],'negativeControls':oracle['negativeControls'],'maxPreviewEventLoopGapMs':d['preview']['maxGapMs'],'within1000ms':d['observedWithin1000Ms'],'pacingMeasuredScope':'Genuine primary Worker 404 with 590 sections, separate from the official normal-worker capacity matrix.','nativeReplacementMs':d['preview']['revisionEdit']['applied']-d['preview']['revisionEdit']['requested'],'cancelMs':d['cancel']['actualMs'],'sourcePreservedOnCancel':d['cancel']['sourceUnmodified'],'localOnly':local,'networkSha256':d['networkSha256'],'semanticHtmlStoredWithFullEqualityCheck':h((out/'recovered.html').read_bytes())==d['html']['sha256']}
+ (out/'physical-replay.json').write_text(json.dumps(readback,indent=2)+'\n');print(json.dumps(readback))

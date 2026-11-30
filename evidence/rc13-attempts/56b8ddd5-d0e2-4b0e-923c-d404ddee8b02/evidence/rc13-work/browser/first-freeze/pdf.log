@@ -1,0 +1,15 @@
+{"argv": ["npm", "run", "test:pdf"], "started": "2026-11-29T12:22:36.026195+00:00", "identity": {"candidateSha256": "bea3e293336978ad6f8aebe9d6de79e2de50cfed6fd33ef428c8b1e4d664c1b8", "distTreeSha256": "bc066e9c3704b70ac3d8bfe500ab693007e9c3d6c7efa49a787d035ab9890380"}}
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> paperforma@3.0.0-rc.13 test:pdf
+> node tests/e2e/pdf-verify.mjs
+
+✗ small-mixed-A4 pages=10 Chrome:pass Firefox:fail [2 blok tidak ditemukan di teks PDF (mis. {"page":4,"matched":1,"total":7,"firstMissing":"bahasaindonesia,tiếngviệtcódấu,ελληνικάκείμενο,русскийтекст,français«guillemets»,españolñ,deutschß,p"}); 354 sel tabel tidak ditemukan]
+✗ trigonometry-A4 pages=3 Chrome:pass Firefox:fail [2 blok tidak ditemukan di teks PDF (mis. {"page":2,"matched":4,"total":10,"firstMissing":"θ=35°|cosθ|=0.819|sinθ|=0.574"})]
+✗ einstein-A4 pages=1 Chrome:pass Firefox:fail [1 blok tidak ditemukan di teks PDF (mis. {"page":1,"matched":13,"total":14,"firstMissing":"kodesebaris$pathdan\\[a\\]tidakdiubah.penutup-einstein."}); 2 sel tabel tidak ditemukan]
+✗ small-mixed-Letter-landscape pages=13 Chrome:pass Firefox:fail [2 blok tidak ditemukan di teks PDF (mis. {"page":4,"matched":2,"total":8,"firstMissing":"bahasaindonesia,tiếngviệtcódấu,ελληνικάκείμενο,русскийтекст,français«guillemets»,españolñ,deutschß,p"}); 356 sel tabel tidak ditemukan]
+✗ small-mixed-A5 pages=20 Chrome:pass Firefox:fail [3 blok tidak ditemukan di teks PDF (mis. {"page":6,"matched":2,"total":7,"firstMissing":"bahasaindonesia,tiếngviệtcódấu,ελληνικάκείμενο,русскийтекст,français«guillemets»,españolñ,deutschß,p"}); 332 sel tabel tidak ditemukan]
+✗ medium-30 pages=62 Chrome:pass Firefox:fail [52 blok tidak ditemukan di teks PDF (mis. {"page":5,"matched":1,"total":7,"firstMissing":"bahasaindonesia,tiếngviệtcódấu,ελληνικάκείμενο,русскийтекст,français«guillemets»,españolñ,deutschß,p"}); 834 sel tabel tidak ditemukan]
+✗ large-115 pages=195 Chrome:pass Firefox:fail [192 blok tidak ditemukan di teks PDF (mis. {"page":4,"matched":4,"total":8,"firstMissing":"paragraf0001.1:kalimatcontohuntukmemeriksaurutan,keterbacaan,danpemecahanhalaman.kalimatcontohuntukm"}); 1840 sel tabel tidak ditemukan]
+✗ memory growth 1.4 MiB, iframes 3/3/3/3/3/3
+{"total":8,"pass":0,"fail":8}

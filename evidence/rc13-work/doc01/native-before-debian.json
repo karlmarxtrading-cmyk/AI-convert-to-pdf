@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-29T12:17:33.618Z",
+  "baseline": "original RC12 production dist",
+  "dist": {
+    "sha256": "1aede97a9168d8d2e4e703afc1d3f1272e3575d2eb8535f60a4ab3dfdad01e39",
+    "files": 184
+  },
+  "version": "HeadlessChrome/156.0.8078.108",
+  "method": "Headless Chromium, public #editor, real live iframe document",
+  "source": "```text\n\nx\n```",
+  "expected": "\nx",
+  "actual": "x"
+}

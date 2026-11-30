@@ -1,0 +1,44 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> paperforma@3.0.0-rc.14 test:acceptance
+> node --test tests/scripts/release-acceptance.test.mjs tests/scripts/large-acceptance.test.mjs tests/scripts/trace-acceptance.test.mjs tests/scripts/local-acceptance.test.mjs
+
+✔ U01 and U04 reject failed one-shot, external assembly, partial and stale production artifacts with coherent hashes (9.635274ms)
+✔ one failed JSON cannot satisfy any of eight claimed PASS rows; aggregate always reports 24 dispositions (23.322787ms)
+✔ U06 positive capacity control, repeated observation and altered heap after coherently rebinding (3.745447ms)
+✔ U07 independent A/B TeX, modes and eighteen same-count mutations (2.089921ms)
+✔ U08 reopens physical ordered markers and both HTML routes; rebound empty PDF label and native paste discrepancy reject (1405.400384ms)
+✔ U05 full offline control and same-digest rebound mutations of source text, requests and link counts (6079.334814ms)
+✔ fails closed for partial local evidence and honors real failures with external blockers (7.434887ms)
+✔ a reserved browser shortcut alone cannot qualify the interaction gate (0.844994ms)
+✔ promotion rejects wrong rehearsal mode, missing proof, stale identity and altered build log (5.618819ms)
+▶ one synthetic release, real files and processes, mutation rejection
+  ✔ all sixteen complete synthetic controls yield exit 0 (1419.405072ms)
+  ✔ three attached input mutations invalidate sealed receipts and recording (846.790489ms)
+  ✔ U06 positive, fully rebound invalid raw capacity, stale run and aggregate after G FAIL (6762.483491ms)
+  ✔ six capacity contradictions fail after receipt rebinding and at record time (10686.165241ms)
+  ✔ median mutation rejects promotion even with coherent byte hashes (1545.572252ms)
+  ✔ p95 mutation rejects, but one slow sample alone does not (2933.128921ms)
+  ✔ one modified production byte rejects before any receipt (130.799281ms)
+  ✔ operator mutation at constant formula count fails independent HTML oracle (850.813401ms)
+  ✔ missing receipt rejects promotion (1402.999819ms)
+  ✔ old run ID rejects otherwise identical receipt (1461.379216ms)
+  ✔ short cohort rejects promotion (1542.744406ms)
+  ✔ changed immutable browser driver or procedure rejects before any receipt (215.27772ms)
+  ✔ forged driver identity and dropped failed block reject even after rebinding evidence (8386.363121ms)
+  ✔ native-save BLOCKED blocks production (1646.779761ms)
+  ✔ failed check, altered evidence and missing observations each reject (1747.895317ms)
+✔ one synthetic release, real files and processes, mutation rejection (52522.04555ms)
+✔ wrong AB order, missing warmup, or mismatched same-count formula oracle cannot pass (2.956807ms)
+✔ each flow requires ten consecutive four-pair blocks with paired, equivalent warmups (15.660721ms)
+✔ reconstructs invocation, logical pass, repair and interrupted phase accounting (32.288865ms)
+✔ rejects lifecycle overruns and missing observations even when the caller reports success (2.172427ms)
+✔ retains historical full traces and rejects a failed or wrongly mounted positive cache control (18.86288ms)
+ℹ tests 30
+ℹ suites 0
+ℹ pass 30
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 52976.109298

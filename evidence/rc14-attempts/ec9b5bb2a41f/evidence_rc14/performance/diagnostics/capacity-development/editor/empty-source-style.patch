@@ -1,0 +1,12 @@
+--- a/src/ui/styles.css
++++ b/src/ui/styles.css
+@@ -127,7 +127,8 @@
+ .tabpanel{flex:1;overflow:auto;padding:12px;min-height:0}
+ .tabpanel-editor{display:flex;flex-direction:column;gap:8px}
+ #editor{flex:1;min-height:240px;resize:none;white-space:pre;tab-size:4;color:var(--code-ink);background:var(--code-bg)}
+-/* Reserve both scrollbar tracks before laying out a large native text control. */
++/* Prepare the empty source field for a bulk paste. Existing short manuscripts keep their source style. */
++:is(#main-ws:has(#empty-state:not([hidden])) #editor),
+ #editor.long-source{font-family:monospace;font-kerning:none;font-variant-ligatures:none;text-rendering:optimizeSpeed;overflow:scroll;scrollbar-gutter:stable;contain:size layout paint}
+ .editor-foot{display:flex;justify-content:space-between;gap:8px;font-size:0.7812rem;color:var(--ink-3);margin:0}
+ .banner{padding:10px 12px;border-radius:8px;border:1px solid var(--line);background:var(--info-bg);font-size:0.8438rem}

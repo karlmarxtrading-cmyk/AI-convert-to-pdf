@@ -1,0 +1,17 @@
+file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/@puppeteer/browsers/lib/launch.js:346
+                reject(new Error([
+                       ^
+
+Error: Failed to launch the browser process:  Code: 127
+
+stderr:
+/usr/bin/chromium: 9: [: 5225709568: unexpected operator
+/usr/bin/chromium: 153: exec: /usr/lib/chromium/chromium: not found
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+    at ChildProcess.onClose (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/@puppeteer/browsers/lib/launch.js:346:24)
+    at ChildProcess.emit (node:events:526:24)
+    at ChildProcess._handle.onexit (node:internal/child_process:324:12)
+
+Node.js v24.22.3

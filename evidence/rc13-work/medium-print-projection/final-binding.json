@@ -1,0 +1,23 @@
+{
+  "app": "paperforma",
+  "version": "3.0.0-rc.13",
+  "profile": "production",
+  "candidateSha256": "60c73f8b68110e4270009fb5007caa4afa7c22abff34c32c8862f79b642fe8b2",
+  "distTreeSha256": "d8f75198693dbaa0afd7713f3fb0f6f1a9f091306f730bfdaec3282c275b05d3",
+  "node": "v24.22.3",
+  "engines": {
+    "node": "24.22.3",
+    "npm": ">=11.6.0 <12"
+  },
+  "started": "2026-11-29T14:40:26.343052Z",
+  "finished": "2026-11-29T14:41:07.028759Z",
+  "command": "node tests/e2e/medium-print-projection.mjs",
+  "exitCode": 0,
+  "resultPath": "evidence/rc13-work/medium-print-projection/results.json",
+  "logPath": "evidence/rc13-work/final/medium-print-projection.log",
+  "resultSha256": "3f6bd08438cb2d384bca1d884ea82c26126ee9a1c93bf5b20fb881279422fbee",
+  "passed": 4,
+  "printedPages": 52,
+  "comparedBlocks": 351,
+  "sourceChars": 145136
+}

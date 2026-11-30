@@ -1,0 +1,196 @@
+{
+  "gaps": [
+    [
+      224,
+      1656
+    ],
+    [
+      1880,
+      133
+    ],
+    [
+      8498,
+      817
+    ],
+    [
+      9315,
+      190
+    ],
+    [
+      9682,
+      140
+    ],
+    [
+      9822,
+      228
+    ],
+    [
+      10115,
+      97
+    ],
+    [
+      10212,
+      90
+    ],
+    [
+      10302,
+      86
+    ]
+  ],
+  "tasks": [
+    {
+      "start": 241,
+      "duration": 463,
+      "attribution": ""
+    },
+    {
+      "start": 1880,
+      "duration": 80,
+      "attribution": ""
+    },
+    {
+      "start": 8501,
+      "duration": 464,
+      "attribution": ""
+    },
+    {
+      "start": 9000,
+      "duration": 315,
+      "attribution": ""
+    },
+    {
+      "start": 9316,
+      "duration": 187,
+      "attribution": ""
+    }
+  ],
+  "events": [
+    {
+      "label": "Processing revision 1…",
+      "t": 701
+    },
+    {
+      "label": "Processing revision 1…",
+      "t": 1957
+    },
+    {
+      "label": "Processing revision 1 — step 1/4: checking characters…",
+      "t": 2013
+    },
+    {
+      "label": "Processing revision 1 — step 2/4: parsing & building…",
+      "t": 2013
+    },
+    {
+      "label": "Processing revision 1 — step 3/4: building the integrity model…",
+      "t": 6140
+    },
+    {
+      "label": "Processing revision 1 — step 4/4: checking image references…",
+      "t": 8438
+    },
+    {
+      "label": "Processing revision 1 — step 5/5: sanitizing & previewing…",
+      "t": 8964
+    },
+    {
+      "label": "assign",
+      "t": 9514
+    },
+    {
+      "label": "Revision 1 · 344571 words",
+      "t": 9550
+    },
+    {
+      "label": "load",
+      "t": 10325
+    }
+  ],
+  "t": 1795974124054,
+  "metrics": [
+    {
+      "phase": "snapshot",
+      "ms": 70,
+      "at": 1958,
+      "revision": 1
+    },
+    {
+      "phase": "analyze-worker",
+      "ms": 6688,
+      "at": 8646,
+      "revision": 1
+    },
+    {
+      "phase": "engine-chars",
+      "ms": 37,
+      "at": 8646,
+      "revision": 1
+    },
+    {
+      "phase": "engine-render",
+      "ms": 4139,
+      "at": 8646,
+      "revision": 1
+    },
+    {
+      "phase": "engine-integrityModel",
+      "ms": 2295,
+      "at": 8646,
+      "revision": 1
+    },
+    {
+      "phase": "engine-references",
+      "ms": 6,
+      "at": 8646,
+      "revision": 1
+    },
+    {
+      "phase": "finish",
+      "ms": 317,
+      "at": 8964,
+      "revision": 1
+    },
+    {
+      "phase": "integrity",
+      "ms": 315,
+      "at": 9315,
+      "revision": 1
+    },
+    {
+      "phase": "compose",
+      "ms": 194,
+      "at": 9509,
+      "revision": 1
+    },
+    {
+      "phase": "reports",
+      "ms": 0,
+      "at": 9544,
+      "revision": 1
+    },
+    {
+      "phase": "outline",
+      "ms": 5,
+      "at": 9549,
+      "revision": 1
+    },
+    {
+      "phase": "checks",
+      "ms": 0,
+      "at": 9550,
+      "revision": 1
+    },
+    {
+      "phase": "ui",
+      "ms": 0,
+      "at": 9550,
+      "revision": 1
+    },
+    {
+      "phase": "refresh",
+      "ms": 7661,
+      "at": 9550,
+      "revision": 1
+    }
+  ]
+}

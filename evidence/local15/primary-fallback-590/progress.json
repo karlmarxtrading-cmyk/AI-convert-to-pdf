@@ -1,0 +1,45 @@
+{
+  "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+  "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+  "runId": "d3714e2d-2ec0-4892-aa95-63ec203b0d08",
+  "scope": "qualification",
+  "status": "RUNNING",
+  "origin": "http://127.0.0.1:4612",
+  "started": "2026-11-30T07:34:10.853Z",
+  "releaseId": "1ad38e0de216c3c22ba812977abf55ee60a77f7ae390c05b6101f79f8468c1b3",
+  "checks": {
+    "primaryWorkerFailed": true,
+    "fallbackVisible": true
+  },
+  "errors": [],
+  "tested": {
+    "sections": 590,
+    "characters": 2852762,
+    "bytes": 2852762,
+    "sourceSha256": "6277cf7c9f3f7f9c19d4d1916cf4f3631c7590cd5cecd23798d086c6f3e8b107",
+    "engine": {
+      "path": "/assets/engine.worker-Bg9flJ8E.js",
+      "bytes": 676559,
+      "sha256": "026d467b62656ce0ee623a4c2435c7ca24e5e924a87a4246b22e63aa2ad77d2e"
+    },
+    "maximumEventLoopGapMs": 1000,
+    "maximumCancelMs": 2000,
+    "scope": "Local primary module Worker load failure. Only the measured fixture and binary are covered."
+  },
+  "diagnostic": true,
+  "milestones": [
+    {
+      "phase": "production studio open",
+      "elapsedMs": 338
+    },
+    {
+      "phase": "fallback preview and supersession",
+      "elapsedMs": 1260
+    }
+  ],
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "mode": {
+    "visible": true,
+    "text": "Analysis runs on the main thread (Worker unavailable: worker-load-failed: worker error). Results are the same; large documents feel slower."
+  }
+}

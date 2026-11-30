@@ -1,0 +1,51 @@
+{
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "productionTree": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+  "sourceSha256": "4caf475efbdf38e6d1e82c88a82ee4dbdd88d1c0f1f74c3d883e087163026841",
+  "results": [
+    {
+      "route": "raw",
+      "status": "PASS",
+      "content": {
+        "note": true,
+        "details": "DefinitionRetained body",
+        "caption": "Weights",
+        "rowSpan": 2,
+        "colSpan": 2,
+        "emptyCells": 1,
+        "annotations": [
+          "x+1",
+          "x+1",
+          "x+1"
+        ],
+        "scripts": 0
+      },
+      "externalRequests": 0,
+      "bytes": 224490,
+      "sha256": "a5568024fa5488d88edfccf02d35eb5953d5bd136fc5842865d2dddfa9409b3f",
+      "artifact": "mixed-wrappers-raw.html"
+    },
+    {
+      "route": "clipboard",
+      "status": "PASS",
+      "content": {
+        "note": true,
+        "details": "DefinitionRetained body",
+        "caption": "Weights",
+        "rowSpan": 2,
+        "colSpan": 2,
+        "emptyCells": 1,
+        "annotations": [
+          "x+1",
+          "x+1",
+          "x+1"
+        ],
+        "scripts": 0
+      },
+      "externalRequests": 0,
+      "bytes": 224424,
+      "sha256": "b163124a80bcf89d3fcd7e3033bf30633e183ebd33f8b9bb42a8485026651f8b",
+      "artifact": "mixed-wrappers-clipboard.html"
+    }
+  ]
+}

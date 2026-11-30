@@ -1,0 +1,19 @@
+{
+  "archivedAt": "2026-11-29T19:05:10.534662+00:00",
+  "runId": "d4a5f2e0-056e-4b54-8f94-8801e02d653e",
+  "manifest": {
+    "app": "paperforma",
+    "version": "3.0.0-rc.14",
+    "profile": "production",
+    "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+    "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+    "node": "v24.22.3",
+    "engines": {
+      "node": "24.22.3",
+      "npm": ">=11.6.0 <12"
+    }
+  },
+  "detachedZip": "RC14-2636f8041489-detached-qualification.zip",
+  "detachedSha256": "a30658e8d5aec513902af1ae49dd804c7d53484a53cb723acb684aee9f4981c2",
+  "reason": "Semua 30 ekspor menghasilkan PDF yang lolos pemeriksaan isi. Pada 501 halaman satu pengukuran melampaui batas progres pertama. Pada 1.000 halaman kelima pengulangan melewati setidaknya satu batas waktu. Bukti disimpan sebelum perubahan penjadwalan halaman, pelepasan tampilan lama dan penanganan masukan besar."
+}

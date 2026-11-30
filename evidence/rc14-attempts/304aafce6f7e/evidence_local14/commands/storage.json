@@ -1,0 +1,19 @@
+{
+  "job": "storage",
+  "version": "3.0.0-rc.14",
+  "profile": "production",
+  "candidateSha256": "304aafce6f7ebafaaef2bd1dec18808fb74b096705f09ff8baefefde37d45626",
+  "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+  "identityUnchanged": true,
+  "started": "2026-11-29T20:54:22.568814+00:00",
+  "finished": "2026-11-29T20:54:45.336162+00:00",
+  "seconds": 22.767,
+  "command": [
+    "node",
+    "tests/local14/storage.mjs"
+  ],
+  "exitCode": 0,
+  "log": "evidence/local14/commands/storage.log",
+  "logSha256": "628aa0b5a7c5f78e2b5d8759de1cab26feafc6d5014b9ba92eb57c411fc4d937",
+  "environment": "Linux \u00b7 Node v24.22.3"
+}

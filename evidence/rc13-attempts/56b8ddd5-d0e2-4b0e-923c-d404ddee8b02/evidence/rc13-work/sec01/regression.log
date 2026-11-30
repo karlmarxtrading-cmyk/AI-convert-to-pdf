@@ -1,0 +1,46 @@
+
+ RUN  v5.1.0 /workspace/scratch/a43bde8b2f56/work/candidate
+
+ ✓ tests/unit/core/rc4-asset-integrity.test.ts > PF-AUD-2026 asset recovery and resource admission > PF-AUD-A03 undo replacement restores the original bytes at the same path without duplicate paths 17ms
+ ✓ tests/unit/core/rc4-asset-integrity.test.ts > PF-AUD-2026 asset recovery and resource admission > PF-AUD-A04 persistent history restores distinct filename aliases with identical image bytes 3ms
+ ✓ tests/unit/core/rc4-asset-integrity.test.ts > PF-AUD-2026 asset recovery and resource admission > PF-AUD-A04 legacy history with hash-only aliases must not introduce duplicate paths 3ms
+ ✓ tests/unit/core/rc4-asset-integrity.test.ts > PF-AUD-2026 asset recovery and resource admission > PF-AUD-A05 total image pixels are enforced at the project boundary 3ms
+ ✓ tests/unit/core/rc4-asset-integrity.test.ts > PF-AUD-2026 asset recovery and resource admission > PF-AUD-A05 ordinary ZIP rejects a cumulative pixel overload before returning accepted assets 5ms
+ ✓ tests/unit/core/rc4-asset-integrity.test.ts > PF-AUD-2026 asset recovery and resource admission > PF-AUD-A05 the storage boundary also rejects cumulative pixel overload 2ms
+ ✓ tests/unit/core/rc4-asset-integrity.test.ts > PF-AUD-2026 asset recovery and resource admission > PF-AUD-A06 malformed history state safely degrades to text-only recovery 2ms
+ ✓ tests/unit/core/rc4-asset-integrity.test.ts > PF-AUD-2026 asset recovery and resource admission > PF-AUD-A04 portable round-trip keeps asset aliases and full history restores validly 34ms
+ ✓ tests/unit/core/rc4-asset-integrity.test.ts > PF-AUD-2026 asset recovery and resource admission > PF-AUD-A03 undo can be committed conditionally without consuming the entry on admission failure 2ms
+ ✓ tests/unit/core/rc8-svg-assets.test.ts > embeds the safe local gradient and keeps an inspectable copy of the original SVG 44ms
+ ✓ tests/unit/render/rc12-diagram-raster.test.ts > raster admission for Mermaid > enforces each dimension, byte and pixel boundary using ordinary tiny PNGs 7ms
+ ✓ tests/unit/render/rc12-diagram-raster.test.ts > raster admission for Mermaid > rejects MIME mismatches, invalid base64 and unreadable headers on the detached SVG 18ms
+ ✓ tests/unit/render/rc12-diagram-raster.test.ts > raster admission for Mermaid > charges unique pixel and byte totals across diagrams, including ordinary document images 22ms
+ ✓ tests/unit/render/rc12-diagram-raster.test.ts > raster admission for Mermaid > discards reservations on failure and repeats a permitted image without another read 3ms
+ ✓ tests/unit/render/rc12-diagram-raster.test.ts > raster admission for Mermaid > bounds streaming responses, enforces type and checks cancellation 20ms
+ ✓ tests/unit/core/inline-image-budget.test.ts > RC4-R02 inline image decode admission > rejects an extreme inline PNG before any image reaches the DOM 70ms
+ ✓ tests/unit/core/inline-image-budget.test.ts > RC4-R02 inline image decode admission > rejects mismatched/unreadable header data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAAAAAAAA 11ms
+ ✓ tests/unit/core/inline-image-budget.test.ts > RC4-R02 inline image decode admission > rejects mismatched/unreadable header data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAAAAAABCAYAAAAAAAAA 7ms
+ ✓ tests/unit/core/inline-image-budget.test.ts > RC4-R02 inline image decode admission > rejects mismatched/unreadable header data:image/png;base64,AQID 6ms
+ ✓ tests/unit/core/inline-image-budget.test.ts > RC4-R02 inline image decode admission > retains ordinary inline PNG and exact original image reference 9ms
+ ✓ tests/unit/core/inline-image-budget.test.ts > RC4-R02 inline image decode admission > counts unique inline images across one render against the shared 200 MP limit 22ms
+ ✓ tests/unit/core/inline-image-budget.test.ts > RC4-R02 inline image decode admission > deduplicates identical bytes rather than charging every repeated reference 11ms
+ ✓ tests/unit/core/inline-image-budget.test.ts > RC4-R02 inline image decode admission > combines uploaded and inline pixels while deduplicating an identical uploaded image 15ms
+ ✓ tests/unit/core/inline-image-budget.test.ts > RC4-R02 inline image decode admission > keeps one cumulative budget across all messages in a conversation 12ms
+ ✓ tests/unit/core/inline-image-budget.test.ts > RC4-R02 inline image decode admission > checks encoded byte size before base64 decoding or allocating image bytes 2ms
+ ✓ tests/unit/core/inline-image-budget.test.ts > RC4-R02 inline image decode admission > validates image/gif header dimensions without decoding the raster 0ms
+ ✓ tests/unit/core/inline-image-budget.test.ts > RC4-R02 inline image decode admission > validates image/jpeg header dimensions without decoding the raster 0ms
+ ✓ tests/unit/core/inline-image-budget.test.ts > RC4-R02 inline image decode admission > validates image/webp header dimensions without decoding the raster 0ms
+ ✓ tests/unit/core/rc13-svg-raster-budget.test.ts > SEC-01 raster accounting using genuine 7, 8 and 9 pixel PNG files > applies the standalone raster limit inside SVG href and preserves a safe image 37ms
+ ✓ tests/unit/core/rc13-svg-raster-budget.test.ts > SEC-01 raster accounting using genuine 7, 8 and 9 pixel PNG files > applies the standalone raster limit inside SVG xlink:href and preserves a safe image 10ms
+ ✓ tests/unit/core/rc13-svg-raster-budget.test.ts > SEC-01 raster accounting using genuine 7, 8 and 9 pixel PNG files > validates MIME, bytes, dimensions, node type and supported encoding before producing an asset URL 22ms
+ ✓ tests/unit/core/rc13-svg-raster-budget.test.ts > SEC-01 raster accounting using genuine 7, 8 and 9 pixel PNG files > charges distinct rasters once within a wrapper and bounds repeated reference work 54ms
+ ✓ tests/unit/core/rc13-svg-raster-budget.test.ts > SEC-01 raster accounting using genuine 7, 8 and 9 pixel PNG files > enforces container byte and markup limits before raster decoding 2ms
+ ✓ tests/unit/core/rc13-svg-raster-budget.test.ts > SEC-01 raster accounting using genuine 7, 8 and 9 pixel PNG files > keeps the current path intact on budget failure and enforces the project sum in ZIP and schema 16ms
+ ✓ tests/unit/core/rc13-svg-raster-budget.test.ts > SEC-01 raster accounting using genuine 7, 8 and 9 pixel PNG files > recomputes costs on .pfproj import even with old metadata and content aliases 26ms
+ ✓ tests/unit/core/rc13-svg-raster-budget.test.ts > SEC-01 raster accounting using genuine 7, 8 and 9 pixel PNG files > shares the charged cost with ordinary inline images, the worker and the Mermaid quota 40ms
+ ✓ tests/unit/core/rc13-svg-raster-budget.test.ts > SEC-01 raster accounting using genuine 7, 8 and 9 pixel PNG files > retains a permitted raster in preview, standalone HTML and ordinary/book print payloads 97ms
+
+ Test Files  5 passed (5)
+      Tests  37 passed (37)
+   Start at  19:15:55
+   Duration  2.71s (environment 66%, import 17%, tests 9%, transform 8%)
+

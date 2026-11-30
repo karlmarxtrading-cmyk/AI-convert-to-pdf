@@ -1,0 +1,19 @@
+{
+  "archivedAt": "2026-11-29T20:52:50.508990+00:00",
+  "runId": "3ed3d63c-76a1-4851-b07c-357408cbab04",
+  "manifest": {
+    "app": "paperforma",
+    "version": "3.0.0-rc.14",
+    "profile": "production",
+    "candidateSha256": "03f3fa8c1d633ed9c69aaab6abe33e71ce47cb1687d5f786a7e7a470bf5cd2bd",
+    "distTreeSha256": "b56a9c0e40cc3788fb5ff24f7e9289328c409f502f70117ca483703654068df0",
+    "node": "v24.22.3",
+    "engines": {
+      "node": "24.22.3",
+      "npm": ">=11.6.0 <12"
+    }
+  },
+  "detachedZip": "RC14-03f3fa8c1d63-detached-qualification.zip",
+  "detachedSha256": "84d95f4768b4240b9a4a3de6313d54551c136b339b5647262c69f8b662d7dc6c",
+  "reason": "Pada G09, kedua kelompok Node dan Chromium kedua lulus. Chromium pertama gagal. Tiga pembacaan rumus mendahului pemuatan lengkap, dan rasio persentil ke-95 siap cetak trigonometri mencapai 1,212. Perbaikan menunggu dokumen aktif termuat sudah diuji pada salinan terpisah. Bukti kapasitas resmi dicadangkan untuk kandidat dengan perbaikan tersebut."
+}

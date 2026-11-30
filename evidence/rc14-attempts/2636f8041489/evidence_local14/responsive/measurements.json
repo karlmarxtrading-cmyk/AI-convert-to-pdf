@@ -1,0 +1,34 @@
+{
+  "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+  "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+  "engine": "HeadlessChrome/156.0.8078.108",
+  "observed": [
+    {
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "docLang": "id",
+      "uiLang": "id",
+      "status": "Revisi 1 · 2 halaman · 2 lintasan",
+      "paperWidth": 358,
+      "pages": 2,
+      "frameWidth": 390,
+      "paneWidth": 390,
+      "finalHeading": true
+    },
+    {
+      "width": 1366,
+      "height": 900,
+      "scrollWidth": 1366,
+      "docLang": "id",
+      "uiLang": "en",
+      "status": "Revision 1 · 2 pages · 2 passes",
+      "paperWidth": 595,
+      "pages": 2,
+      "frameWidth": 627,
+      "paneWidth": 627,
+      "finalHeading": true
+    }
+  ],
+  "pass": true
+}

@@ -1,0 +1,9 @@
+# Diagnostik sebelum pembekuan
+
+Uji eksplorasi ini menjalankan dist produksi masukan RC14. Source/harness pada area kerja dapat berubah selama pengukuran, sehingga setiap JSON menyimpan identitas yang dilihat saat proses dimulai. Bukti penerimaan RC15 memakai run tersendiri.
+
+- Firefox ESR 153.7.0 menyimpan PDF fisik dengan teks yang dibaca kembali sebagai `FF�GUARD�END`. Pemeriksaan isi menolak hasil itu. Firefox 161.0 yang diterbitkan Mozilla menghasilkan `FF-GUARD-END` dan lulus batas interaksi yang dapat dijalankan.
+- Uji awal 590 bagian mempertahankan hash sumber sampai komit IME. Chromium mengirim compositionstart dan compositionupdate tepercaya. Perintah komit CDP menghasilkan compositionend dengan isTrusted=false. Uji final memeriksa event dan sifat aktualnya, perubahan editor, dan sumber yang disimpan/dibuka kembali. Dialog IME perangkat keras dan dialog simpan OS tetap memerlukan pengujian perangkat.
+- WebKitGTK 2.54.3 tersedia. Weston 14.0.2 dan Xvfb gagal membuka soket layar di lingkungan ini. Probe AF_UNIX menghasilkan EPERM. Pemeriksaan UI Safari, Windows dan macOS membutuhkan lingkungan lain.
+
+Pilot editor bertahap mereproduksi dua ketidaksesuaian pada 590 bagian. Ctrl+A sempat mengecualikan LF terakhir. Sesudah Ctrl+Home, tombol panah pertama sempat berpindah dari batas elemen ke simpul teks pada offset UTF-16 yang sama. Selain itu, event paste dapat menargetkan anak editor sehingga jalur aplikasi untuk konversi dan pencatatan asal terlewati. Receipt `staged-trailing-lf` dan `staged-home-and-paste` memuat observasi sebelum perbaikan. Koordinat setelah scroll perlu dibaca sesudah browser mendapat kesempatan menggambar. Pada pilot `staged-complete` (dist 197ac824), klik fisik di pertengahan viewport dan pada glif paragraf 295 mencapai isi tengah. Seluruh 14 pemeriksaan lulus termasuk dua rekaman masukan asli dalam ZIP proyek.

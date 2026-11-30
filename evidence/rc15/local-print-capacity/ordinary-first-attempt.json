@@ -1,0 +1,20 @@
+{
+  "runId": "d3714e2d-2ec0-4892-aa95-63ec203b0d08",
+  "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+  "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+  "observation": "ordinary-large-print-1",
+  "firstObservationSha256": "431da486da1b7e6dd648a3e7005db25d73c9d025df62694e7d1dd7f75553a047",
+  "firstExitCode": 1,
+  "error": "Protocol error (Page.printToPDF): Printing failed",
+  "nativeReceiptCreated": false,
+  "loadSnapshotAfterFailure": {
+    "secondsSinceEpoch": 1796024119.7929566,
+    "loadAverage": [
+      10.50732421875,
+      9.8173828125,
+      5.263671875
+    ],
+    "logicalCpus": 9
+  },
+  "scope": "Shared non-timing functional window with other browser/PDF tasks; failure provenance retained. Root cause unconfirmed. Original command will be repeated unchanged in an isolated window."
+}

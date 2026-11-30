@@ -1,0 +1,14 @@
+Measuring g09-node-1; command log: evidence/rc13/acceptance/observations/g09-node-1.log
+2026-11-29T13:39:15.279192+00:00 g09-node-1 0 PASS 328
+Measuring g09-node-2; command log: evidence/rc13/acceptance/observations/g09-node-2.log
+2026-11-29T13:49:32.208123+00:00 g09-node-2 0 PASS 328
+Measuring g09-browser-1; command log: evidence/rc13/acceptance/observations/g09-browser-1.log
+2026-11-29T13:58:51.100621+00:00 g09-browser-1 0 PASS 300
+Measuring g09-browser-2; command log: evidence/rc13/acceptance/observations/g09-browser-2.log
+2026-11-29T14:20:48.817607+00:00 g09-browser-2 1 FAIL 300
+FAIL
+node-1.json PASS []
+node-2.json PASS []
+recovery-cohort-1.json PASS []
+recovery-cohort-2.json FAIL ["trig/previewMs exceeds a frozen threshold"]
+{"id":"G09","status":"FAIL","reason":"Frozen cohort/oracle requirements were not all met. See raw measurements in evidence/rc13/performance and g09-summary.json."}

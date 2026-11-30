@@ -1,0 +1,104 @@
+{
+  "started": "2026-11-29T12:23:49.690Z",
+  "command": "node evidence/rc13-work/template-languages/run.mjs",
+  "app": "paperforma",
+  "version": "3.0.0-rc.13",
+  "profile": "production",
+  "candidateSha256": "bea3e293336978ad6f8aebe9d6de79e2de50cfed6fd33ef428c8b1e4d664c1b8",
+  "distTreeSha256": "bc066e9c3704b70ac3d8bfe500ab693007e9c3d6c7efa49a787d035ab9890380",
+  "node": "v24.22.3",
+  "engines": {
+    "node": "24.22.3",
+    "npm": ">=11.6.0 <12"
+  },
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "system": "linux",
+  "rows": [
+    {
+      "lang": "id",
+      "template": "EDU-01",
+      "errors": [
+        "TypeError: Cannot read properties of null (reading 'lang')"
+      ],
+      "expected": {
+        "lang": "id",
+        "template": "EDU-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "inputSha256": "d68ef449316af5fd6d5a27e43b773fbe87fc697c3246fa801a3dcf724b3af359",
+      "editedSha256": "9c141acd9005da370fb2d44b52f4d031b180d197c6540cfa87b91532e46f3090",
+      "stage": "preview",
+      "status": "FAIL",
+      "error": "TimeoutError: Waiting failed: 30000ms exceeded\n    at new WaitTask (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/puppeteer-core/lib/puppeteer/common/WaitTask.js:46:34)\n    at IsolatedWorld.waitForFunction (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/puppeteer-core/lib/puppeteer/api/Realm.js:49:26)\n    at CdpFrame.waitForFunction (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/puppeteer-core/lib/puppeteer/api/Frame.js:585:43)\n    at CdpFrame.<anonymous> (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/puppeteer-core/lib/puppeteer/util/decorators.js:101:27)\n    at CdpPage.waitForFunction (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/puppeteer-core/lib/puppeteer/api/Page.js:1547:37)\n    at live (file:///workspace/scratch/a43bde8b2f56/work/candidate/evidence/rc13-work/template-languages/run.mjs:32:11)\n    at file:///workspace/scratch/a43bde8b2f56/work/candidate/evidence/rc13-work/template-languages/run.mjs:73:40",
+      "diagnostic": {
+        "editor": "# BEGIN-EDU-01-id\n\nFormula $x^2 + 1$.\n\n| Field | Value |\n| --- | ---: |\n| Sample | 42 |\n\n```text\n\n\treturn 42;  \n\n\n```\n\nEND-EDU-01-id!",
+        "live": "Lewati ke isi\nBEGIN-EDU-01-id\n\nFormula \n𝑥\n2\n+\n1\nx\n2\n+1.\n\nField\tValue\nSample\t42\n\n\treturn 42;  \n\n\n\nEND-EDU-01-id!",
+        "liveLang": "id",
+        "template": "EDU-01",
+        "notifications": "",
+        "publish": ""
+      }
+    },
+    {
+      "lang": "en",
+      "template": "EDU-01",
+      "errors": [
+        "TypeError: Cannot read properties of null (reading 'lang')"
+      ],
+      "expected": {
+        "lang": "en",
+        "template": "EDU-01",
+        "first": true,
+        "last": true,
+        "math": [
+          "x^2 + 1"
+        ],
+        "table": [
+          [
+            "Field",
+            "Value"
+          ],
+          [
+            "Sample",
+            "42"
+          ]
+        ],
+        "pre": [
+          "\n\treturn 42;  \n\n"
+        ]
+      },
+      "inputSha256": "ab638f2538b12b956966ec0a73716103367014a76556d002aab3d7509bc28b2e",
+      "editedSha256": "e36605f3160bfcfca29e6df5effa1f5f00b058739378c15d14fa95a6d02b4a7f",
+      "stage": "preview",
+      "status": "FAIL",
+      "error": "TimeoutError: Waiting failed: 30000ms exceeded\n    at new WaitTask (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/puppeteer-core/lib/puppeteer/common/WaitTask.js:46:34)\n    at IsolatedWorld.waitForFunction (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/puppeteer-core/lib/puppeteer/api/Realm.js:49:26)\n    at CdpFrame.waitForFunction (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/puppeteer-core/lib/puppeteer/api/Frame.js:585:43)\n    at CdpFrame.<anonymous> (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/puppeteer-core/lib/puppeteer/util/decorators.js:101:27)\n    at CdpPage.waitForFunction (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/puppeteer-core/lib/puppeteer/api/Page.js:1547:37)\n    at live (file:///workspace/scratch/a43bde8b2f56/work/candidate/evidence/rc13-work/template-languages/run.mjs:32:11)\n    at file:///workspace/scratch/a43bde8b2f56/work/candidate/evidence/rc13-work/template-languages/run.mjs:73:40",
+      "diagnostic": {
+        "editor": "# BEGIN-EDU-01-en\n\nFormula $x^2 + 1$.\n\n| Field | Value |\n| --- | ---: |\n| Sample | 42 |\n\n```text\n\n\treturn 42;  \n\n\n```\n\nEND-EDU-01-en!",
+        "live": "Skip to content\nBEGIN-EDU-01-en\n\nFormula \n𝑥\n2\n+\n1\nx\n2\n+1.\n\nField\tValue\nSample\t42\n\n\treturn 42;  \n\n\n\nEND-EDU-01-en!",
+        "liveLang": "en",
+        "template": "EDU-01",
+        "notifications": "",
+        "publish": ""
+      }
+    }
+  ],
+  "method": "Native production studio on local HTTP. New browser storage context per case. Import .md, select template and UI/content language, edit final character by keyboard, validate live frame, save .pfproj, export standalone HTML, reopen project in a fresh context, then open the actual downloaded HTML in Chromium offline. Expected contents established from public input.",
+  "finished": "2026-11-29T12:24:54.065Z"
+}

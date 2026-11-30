@@ -1,0 +1,105 @@
+{
+  "browser": "firefox/153.7.0",
+  "layout": "pass",
+  "pages": 3,
+  "default": [
+    [
+      {
+        "pass": true,
+        "matched": 0,
+        "total": 0,
+        "mode": "logical",
+        "firstMissing": null
+      },
+      {
+        "pass": true,
+        "matched": 0,
+        "total": 0,
+        "mode": "logical",
+        "firstMissing": null
+      }
+    ],
+    [
+      {
+        "pass": false,
+        "matched": 4,
+        "total": 10,
+        "mode": "logical",
+        "firstMissing": "θ=35°|cosθ|=0.819|sinθ|=0.574"
+      },
+      {
+        "pass": true,
+        "matched": 8,
+        "total": 8,
+        "mode": "logical",
+        "firstMissing": null
+      }
+    ],
+    [
+      {
+        "pass": false,
+        "matched": 3,
+        "total": 4,
+        "mode": "logical",
+        "firstMissing": "penutup-trigonometri"
+      },
+      {
+        "pass": true,
+        "matched": 0,
+        "total": 0,
+        "mode": "logical",
+        "firstMissing": null
+      }
+    ]
+  ],
+  "pilot": [
+    [
+      {
+        "pass": true,
+        "matched": 0,
+        "total": 0,
+        "mode": "logical",
+        "firstMissing": null
+      },
+      {
+        "pass": true,
+        "matched": 0,
+        "total": 0,
+        "mode": "logical",
+        "firstMissing": null
+      }
+    ],
+    [
+      {
+        "pass": true,
+        "matched": 10,
+        "total": 10,
+        "mode": "logical",
+        "firstMissing": null
+      },
+      {
+        "pass": true,
+        "matched": 8,
+        "total": 8,
+        "mode": "logical",
+        "firstMissing": null
+      }
+    ],
+    [
+      {
+        "pass": true,
+        "matched": 4,
+        "total": 4,
+        "mode": "logical",
+        "firstMissing": null
+      },
+      {
+        "pass": true,
+        "matched": 0,
+        "total": 0,
+        "mode": "logical",
+        "firstMissing": null
+      }
+    ]
+  ]
+}

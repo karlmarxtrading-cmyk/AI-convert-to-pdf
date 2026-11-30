@@ -1,0 +1,28 @@
+{
+  "at": "2026-11-29T12:13:09.029850+00:00",
+  "purpose": "G01 negative controls before freeze",
+  "checks": [
+    {
+      "case": "previous-candidate",
+      "inputArchives": [
+        "PAPERFORMA_STATIC_3.0.0-rc.12_SOURCE_DIST_EVIDENCE.zip",
+        "PAPERFORMA_RC12_AUDIT_DAN_BUKTI_20261129.zip",
+        "PAPERFORMA_STATIC_3.0.0-rc.12_SOURCE_DIST_EVIDENCE.zip"
+      ],
+      "exitCode": 1,
+      "expected": "different application file inventory",
+      "result": "ValueError: Detached candidate has a different application file inventory"
+    },
+    {
+      "case": "swapped-inputs",
+      "inputArchives": [
+        "PAPERFORMA_RC12_AUDIT_DAN_BUKTI_20261129.zip",
+        "PAPERFORMA_STATIC_3.0.0-rc.12_SOURCE_DIST_EVIDENCE.zip",
+        "PAPERFORMA_STATIC_3.0.0-rc.12_SOURCE_DIST_EVIDENCE.zip"
+      ],
+      "exitCode": 1,
+      "expected": "Unexpected input SHA-256",
+      "result": "ValueError: Unexpected input SHA-256 for PAPERFORMA_RC12_AUDIT_DAN_BUKTI_20261129.zip"
+    }
+  ]
+}

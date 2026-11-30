@@ -1,0 +1,7 @@
+positive true  
+old document true TimeoutError: Waiting failed: 20000ms exceeded 
+same bytes in another document true TimeoutError: Waiting failed: 20000ms exceeded 
+metadata changed after load true TimeoutError: Waiting failed: 20000ms exceeded 
+superseding edit true TimeoutError: Waiting failed: 20000ms exceeded 
+corrupt live article true Error: pratinjau kehilangan U+f8ff 
+corrupt downloaded article true Error: HTML: mata uang berubah 

@@ -1,0 +1,3 @@
+{"id":"U01","status":"PASS","facts":"evidence/rc14/u-facts/U01.json","observations":["book-headings-on-1","book-long-table-off-1","book-original-default-1","book-paragraphs-off-1","book-paragraphs-on-1","book-single-paragraph-off-1"]}
+{"id":"U04","status":"PASS","facts":"evidence/rc14/u-facts/U04.json","observations":["book-headings-on-1","book-long-table-off-1","book-original-default-1","book-paragraphs-off-1","book-paragraphs-on-1","book-single-paragraph-off-1"]}
+{"id":"U05","status":"PASS","facts":"evidence/rc14/u-facts/U05.json","observations":["book-headings-on-1","book-long-table-off-1","book-original-default-1","book-paragraphs-off-1","book-paragraphs-on-1","book-single-paragraph-off-1","offline-navigation-1","trig-new"]}

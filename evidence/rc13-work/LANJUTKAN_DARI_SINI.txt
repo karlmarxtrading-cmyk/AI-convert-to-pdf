@@ -1,0 +1,20 @@
+TITIK LANJUT PAPERFORMA 3.0.0-rc.13
+Root kerja: direktori ekstraksi yang berisi package.json.
+Putaran: c667e9c0-8c41-438f-9e8d-dcc85541f2b9
+Source: 60c73f8b68110e4270009fb5007caa4afa7c22abff34c32c8862f79b642fe8b2
+Distribusi: d8f75198693dbaa0afd7713f3fb0f6f1a9f091306f730bfdaec3282c275b05d3
+Putusan: NO_GO. 18 PASS, 5 BLOCKED, 1 FAIL, 0 NOT_RUN dari 24.
+
+Baca docs/RELEASE_REPORT.md, evidence/rc13/LEDGER.json dan evidence/rc13/acceptance/all-gates.json. STATUS_PEKERJAAN.json di folder ini memuat perintah, kode keluar dan path bukti. Cocokkan checksum arsip, cek node scripts/fingerprint.mjs, dan gunakan npm run verify:release untuk membaca putusan dari berkas aktual.
+
+Gerbang yang memerlukan tindak lanjut
+G09 FAIL: Frozen cohort/oracle requirements were not all met. See raw measurements in evidence/rc13/performance and g09-summary.json.
+G12 BLOCKED: Windows dan clipboard asli provider terpilih belum tersedia. Diperlukan HTML Format dan UnicodeText dari tindakan salin pengguna, oracle serta HTML hasil ekspor.
+G13 BLOCKED: Dialog cetak Windows belum dioperasikan untuk Save A, Cancel, Retry dan Save B. Diperlukan PDF A/B dan rekaman tindakan dari perangkat target.
+G14 BLOCKED: Belum ada sesi Windows dengan keyboard serta screen reader aktif untuk mencatat ucapan, fokus, recovery dan roundtrip proyek.
+G15 BLOCKED: Belum ada otorisasi push ke branch preview tertentu dan deployment Cloudflare Pages RC13 dalam mode preview biasa beserta URL tetap, ID, commit serta log build.
+G16 BLOCKED: Belum tersedia pasangan ID deployment produksi asal/tujuan yang diketahui baik, otorisasi rollback aktual dan otorisasi promotion terpisah. Perlu pemeriksaan index serta ekspor sesudah rollback.
+A07 menunggu 24 PASS yang sah. A08 dilaksanakan setelah A07, pada proyek Pages dan branch rehearsal yang diotorisasi. Kandidat belum dipublikasikan.
+
+Perangkat dan hosting: ikuti docs/ACCEPTANCE_PERANGKAT_HOSTING.md dan docs/DEPLOY_CLOUDFLARE.md. Gunakan formulir di evidence/rc13/external-forms dan jangan mengubah source saat menambah bukti pada putaran yang sama.
+Untuk pengulangan G09 dan buku privat, siapkan dua input autentik di luar ZIP sebagaimana docs/PERFORMANCE_REPORT.md dan docs/RELEASE_ACCEPTANCE.md. Source privat dan output privat tidak termasuk di paket. Ganti source/harness hanya setelah menyimpan putaran lama dan mulai identitas baru sesuai docs/RECOVERY.md.

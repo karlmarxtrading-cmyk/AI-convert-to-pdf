@@ -1,0 +1,16 @@
+id EDU-01 FAIL TimeoutError: Waiting failed: 30000ms exceeded
+    at new WaitTask (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/puppeteer-core/lib/puppeteer/common/WaitTask.js:46:34)
+    at IsolatedWorld.waitForFunction (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/puppeteer-core/lib/puppeteer/api/Realm.js:49:26)
+    at CdpFrame.waitForFunction (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/puppeteer-core/lib/puppeteer/api/Frame.js:585:43)
+    at CdpFrame.<anonymous> (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/puppeteer-core/lib/puppeteer/util/decorators.js:101:27)
+    at CdpPage.waitForFunction (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/puppeteer-core/lib/puppeteer/api/Page.js:1547:37)
+    at live (file:///workspace/scratch/a43bde8b2f56/work/candidate/evidence/rc13-work/template-languages/run.mjs:32:11)
+    at file:///workspace/scratch/a43bde8b2f56/work/candidate/evidence/rc13-work/template-languages/run.mjs:73:40
+en EDU-01 FAIL TimeoutError: Waiting failed: 30000ms exceeded
+    at new WaitTask (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/puppeteer-core/lib/puppeteer/common/WaitTask.js:46:34)
+    at IsolatedWorld.waitForFunction (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/puppeteer-core/lib/puppeteer/api/Realm.js:49:26)
+    at CdpFrame.waitForFunction (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/puppeteer-core/lib/puppeteer/api/Frame.js:585:43)
+    at CdpFrame.<anonymous> (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/puppeteer-core/lib/puppeteer/util/decorators.js:101:27)
+    at CdpPage.waitForFunction (file:///workspace/scratch/a43bde8b2f56/work/candidate/node_modules/puppeteer-core/lib/puppeteer/api/Page.js:1547:37)
+    at live (file:///workspace/scratch/a43bde8b2f56/work/candidate/evidence/rc13-work/template-languages/run.mjs:32:11)
+    at file:///workspace/scratch/a43bde8b2f56/work/candidate/evidence/rc13-work/template-languages/run.mjs:73:40

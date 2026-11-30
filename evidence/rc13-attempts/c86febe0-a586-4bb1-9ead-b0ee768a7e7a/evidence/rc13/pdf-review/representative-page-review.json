@@ -1,0 +1,36 @@
+{
+  "scope": "Peninjauan visual empat halaman dari tiga PDF publik yang telah dirender kembali pada run ini.",
+  "runId": "c86febe0-a586-4bb1-9ead-b0ee768a7e7a",
+  "distTreeSha256": "8867a1317bff93a913536c90c12da76afc01aad179a44a5976b5a14eed3b5988",
+  "at": "2026-11-29T12:55:54.830488+00:00",
+  "samples": [
+    {
+      "pdf": "examples/rc13/pdf/mixed-supported-BUS-01-A5-portrait.pdf",
+      "page": 14,
+      "pages": 21,
+      "pdfSha256": "4b181eed861f7d3eebacb46d982d6f6c0e427707cc1715386c8328dbea2be49e",
+      "observed": "Judul dan label PYTHON bersama definisi serta isi baris_001–014. Indentasi tampak. Baris komentar membungkus di area kode."
+    },
+    {
+      "pdf": "examples/rc13/pdf/mixed-supported-BUS-01-A5-portrait.pdf",
+      "page": 15,
+      "pages": 21,
+      "pdfSha256": "4b181eed861f7d3eebacb46d982d6f6c0e427707cc1715386c8328dbea2be49e",
+      "observed": "Label PYTHON · LANJUTAN mendahului baris_015. Margin memisahkan area teks dan nomor halaman."
+    },
+    {
+      "pdf": "examples/rc13/pdf/trigonometry-BUS-01-Letter-landscape.pdf",
+      "page": 4,
+      "pages": 21,
+      "pdfSha256": "f93ba9bd7b66e27eea2ec3595f704e012791d1c7ff10dda79d1b23c5d79ef12f",
+      "observed": "Tabel sudut istimewa, pecahan dalam rumus konversi dan tiga identitas di dalam kotak tampak utuh pada orientasi lanskap."
+    },
+    {
+      "pdf": "examples/rc13/pdf/conversation-BUS-01-Letter-portrait.pdf",
+      "page": 2,
+      "pages": 2,
+      "pdfSha256": "e617f4a425483bc7402933b16e4f62bb4db425c8e02e03900203447479e23119",
+      "observed": "Dialog, tanda minus, tabel dua kolom dan blok kode dengan jarak baris kosong terbaca."
+    }
+  ]
+}

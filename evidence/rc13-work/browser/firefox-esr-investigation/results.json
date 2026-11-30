@@ -1,0 +1,163 @@
+[
+  {
+    "family": "sans-serif",
+    "cv": "normal",
+    "text": "UPPER�CASE 0123456789 | 123 -123 -- = 0.819 cos θ = 0.819 | PENUTUP�EINSTEIN",
+    "expected": "UPPER-CASE 0123456789 | 123 -123 -- = 0.819 cos θ = 0.819 | PENUTUP-EINSTEIN",
+    "pass": false
+  },
+  {
+    "family": "sans-serif",
+    "cv": "tabular-nums",
+    "text": "UPPER�CASE ���������� | ��� -��� -- � �.��� cos θ � �.��� | PENUTUP�EINSTEIN",
+    "expected": "UPPER-CASE 0123456789 | 123 -123 -- = 0.819 cos θ = 0.819 | PENUTUP-EINSTEIN",
+    "pass": false
+  },
+  {
+    "family": "sans-serif",
+    "cv": "proportional-nums",
+    "text": "UPPER�CASE 0123456789 | 123 -123 -- = 0.819 cos θ = 0.819 | PENUTUP�EINSTEIN",
+    "expected": "UPPER-CASE 0123456789 | 123 -123 -- = 0.819 cos θ = 0.819 | PENUTUP-EINSTEIN",
+    "pass": false
+  },
+  {
+    "family": "Inter",
+    "cv": "normal",
+    "text": "UPPER�CASE 0123456789 | 123 �123 -- = 0.819 cos θ = 0.819 | PENUTUP�EINSTEIN",
+    "expected": "UPPER-CASE 0123456789 | 123 -123 -- = 0.819 cos θ = 0.819 | PENUTUP-EINSTEIN",
+    "pass": false
+  },
+  {
+    "family": "Inter",
+    "cv": "tabular-nums",
+    "text": "UPPER�CASE������������|���������������������cos�θ���������|�PENUTUP�EINSTEIN",
+    "expected": "UPPER-CASE 0123456789 | 123 -123 -- = 0.819 cos θ = 0.819 | PENUTUP-EINSTEIN",
+    "pass": false
+  },
+  {
+    "family": "Inter",
+    "cv": "proportional-nums",
+    "text": "UPPER�CASE 0123456789 | 123 �123 -- = 0.819 cos θ = 0.819 | PENUTUP�EINSTEIN",
+    "expected": "UPPER-CASE 0123456789 | 123 -123 -- = 0.819 cos θ = 0.819 | PENUTUP-EINSTEIN",
+    "pass": false
+  },
+  {
+    "f": "einstein-A4",
+    "key": "base",
+    "errors": [
+      {
+        "pass": false,
+        "missing": 1,
+        "first": "kodesebaris$pathdan\\[a\\]tidakdiubah.penutup-einstein."
+      },
+      {
+        "pass": false,
+        "missing": 2,
+        "first": "energidiam"
+      }
+    ],
+    "missing": 3
+  },
+  {
+    "f": "einstein-A4",
+    "key": "neutral",
+    "errors": [],
+    "missing": 0
+  },
+  {
+    "f": "einstein-A4",
+    "key": "normal",
+    "errors": [],
+    "missing": 0
+  },
+  {
+    "f": "trigonometry-A4",
+    "key": "base",
+    "errors": [
+      {
+        "pass": false,
+        "missing": 6,
+        "first": "θ=35°|cosθ|=0.819|sinθ|=0.574"
+      },
+      {
+        "pass": false,
+        "missing": 1,
+        "first": "penutup-trigonometri"
+      }
+    ],
+    "missing": 7
+  },
+  {
+    "f": "trigonometry-A4",
+    "key": "neutral",
+    "errors": [],
+    "missing": 0
+  },
+  {
+    "f": "trigonometry-A4",
+    "key": "normal",
+    "errors": [],
+    "missing": 0
+  },
+  {
+    "f": "small-mixed-A4",
+    "key": "base",
+    "errors": [
+      {
+        "pass": false,
+        "missing": 6,
+        "first": "bahasaindonesia,tiếngviệtcódấu,ελληνικάκείμενο,русскийтекст,"
+      },
+      {
+        "pass": false,
+        "missing": 72,
+        "first": "kolom1"
+      },
+      {
+        "pass": false,
+        "missing": 126,
+        "first": "nilai(rp)"
+      },
+      {
+        "pass": false,
+        "missing": 128,
+        "first": "r032"
+      },
+      {
+        "pass": false,
+        "missing": 28,
+        "first": "r064"
+      },
+      {
+        "pass": false,
+        "missing": 3,
+        "first": "dokumenselesai.kataterakhir:penutup-akhir-dokumen."
+      }
+    ],
+    "missing": 363
+  },
+  {
+    "f": "small-mixed-A4",
+    "key": "neutral",
+    "errors": [
+      {
+        "pass": false,
+        "missing": 6,
+        "first": "bahasaindonesia,tiếngviệtcódấu,ελληνικάκείμενο,русскийтекст,"
+      }
+    ],
+    "missing": 6
+  },
+  {
+    "f": "small-mixed-A4",
+    "key": "normal",
+    "errors": [
+      {
+        "pass": false,
+        "missing": 6,
+        "first": "bahasaindonesia,tiếngviệtcódấu,ελληνικάκείμενο,русскийтекст,"
+      }
+    ],
+    "missing": 6
+  }
+]

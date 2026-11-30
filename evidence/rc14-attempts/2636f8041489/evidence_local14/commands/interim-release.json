@@ -1,0 +1,20 @@
+{
+  "job": "interim-release",
+  "version": "3.0.0-rc.14",
+  "profile": "production",
+  "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+  "distTreeSha256": "cb1d2cdc0125eddf484578afcc6cf0c287f8a234979cb0ce4abb064cb9e4cc93",
+  "identityUnchanged": true,
+  "started": "2026-11-29T18:24:56.544757+00:00",
+  "finished": "2026-11-29T18:24:58.533832+00:00",
+  "seconds": 1.989,
+  "command": [
+    "npm",
+    "run",
+    "verify:release"
+  ],
+  "exitCode": 1,
+  "log": "evidence/local14/commands/interim-release.log",
+  "logSha256": "0b9329d7d0b56b2412e7f6c308eefdaa900620868698c526d0c102cfbdfc464a",
+  "environment": "Linux \u00b7 Node v24.22.3"
+}

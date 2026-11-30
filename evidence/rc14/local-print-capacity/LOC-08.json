@@ -1,0 +1,148 @@
+{
+  "runId": "b3a13466-2653-418e-b241-c6327784616d",
+  "candidateSha256": "7d6a041fb3e7260e7bbee39d3b2c7c3f2194ec99441f9fc8031cb90b484445c5",
+  "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+  "profile": "PF-LOCAL-1.0",
+  "id": "LOC-08",
+  "status": "BLOCKED",
+  "targetGates": [
+    {
+      "id": "G12",
+      "status": "BLOCKED",
+      "source": {
+        "path": "evidence/rc14/acceptance/receipts/G12.json",
+        "sha256": "9eb580eccddc5d2c1daab44a8783672cee54731cf033dc1051c86fe2118c9d36"
+      }
+    },
+    {
+      "id": "G13",
+      "status": "BLOCKED",
+      "source": {
+        "path": "evidence/rc14/acceptance/receipts/G13.json",
+        "sha256": "317f6bebfb1ff8c228ae2682e9c4b60ea857555b246aec06c83f15a2eff99dc5"
+      }
+    },
+    {
+      "id": "G14",
+      "status": "BLOCKED",
+      "source": {
+        "path": "evidence/rc14/acceptance/receipts/G14.json",
+        "sha256": "230b9cb6bea8c5ba5827c28a1d9d831b91138f0d33d6945340e24173ad8a6b54"
+      }
+    }
+  ],
+  "linuxHarness": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "physicalBookPdfs": [
+    {
+      "case": "headings-on",
+      "source": {
+        "path": "evidence/rc14/book/headings-on.json",
+        "sha256": "864ef20a87e2a7d810c7fe21e031c43a1323072c095a5ee4783c0ab40c255a60"
+      },
+      "status": "PASS",
+      "htmlSha256": "b03eb1a0e49828bcda1c56e19c8791f8498af0e11a4b2859e16202657f084ca4",
+      "bookHtmlSha256": "f5de0d901f4429f1463a8b40af3c9290694074f2ecb5053dba67af7626bfdc35",
+      "pdfSha256": "117ee81241e58284601799412db9c1cc5a017a263c13e47889dd20b382287ae5",
+      "bytes": 2554225,
+      "pages": 621,
+      "textBlocks": 438,
+      "sourceTextBlocks": 438,
+      "fontPayloads": 3,
+      "differences": []
+    },
+    {
+      "case": "long-table-off",
+      "source": {
+        "path": "evidence/rc14/book/long-table-off.json",
+        "sha256": "573142484d384eb2deb272a83f424fd57cb00e430daeff9128b23a8f38a1d180"
+      },
+      "status": "PASS",
+      "htmlSha256": "946931664967b4db7b8e2efb1a8ab57b49b11c087ede5c4c41eaab0810a8892d",
+      "bookHtmlSha256": "9f00cd76b29543a1b52dd22a6e44d75b07f98fd625ade43c26be3e00a1e29327",
+      "pdfSha256": "f5112111cc609434bd707f31570dedb66dda7839403cdbfe7f7b8092be79aaf6",
+      "bytes": 2359508,
+      "pages": 590,
+      "textBlocks": 2,
+      "sourceTextBlocks": 2,
+      "fontPayloads": 3,
+      "differences": []
+    },
+    {
+      "case": "original-default",
+      "source": {
+        "path": "evidence/rc14/book/original-default.json",
+        "sha256": "614cf7da663096474e9656cf7d541f8cc34f11df29b74c595672da6e464f2b11"
+      },
+      "status": "PASS",
+      "htmlSha256": "8a80e9c43a60135a6be4b3d4bdd02113023e2426f84bf5aa3e2f8a2047699a4b",
+      "bookHtmlSha256": "9557d65d205d307cd88dc264800a444c8ad0a44edbbd1eb0b05e943feddcd9f2",
+      "pdfSha256": "0a9ad02ba659137f20fd65a69b582c0f7c3f7d5ed414919cab7261cf2b606f28",
+      "bytes": 11079204,
+      "pages": 1284,
+      "textBlocks": 30039,
+      "sourceTextBlocks": 30039,
+      "fontPayloads": 6,
+      "differences": []
+    },
+    {
+      "case": "paragraphs-off",
+      "source": {
+        "path": "evidence/rc14/book/paragraphs-off.json",
+        "sha256": "f871274fafb9435b30964a652fd271adf8a9a1ee44d4140acc7bb621e7deb755"
+      },
+      "status": "PASS",
+      "htmlSha256": "4cd069039382fde3d11e8df7cea8badd8aa132d70135edea6703e6adb22d9043",
+      "bookHtmlSha256": "185c7da27d22315b3681d318e7715dd0ebe483a407d42a76ea503c3cd4817e16",
+      "pdfSha256": "41f4e8cd2a6c642a2820be0ae75eb9c92160433e767c4bc70fe090f1483eb83b",
+      "bytes": 2522355,
+      "pages": 628,
+      "textBlocks": 1092,
+      "sourceTextBlocks": 1092,
+      "fontPayloads": 3,
+      "differences": []
+    },
+    {
+      "case": "paragraphs-on",
+      "source": {
+        "path": "evidence/rc14/book/paragraphs-on.json",
+        "sha256": "64c24f032a4cec878e76f9f30ae0800bdb92c7bf40d9f2c99fa84cf24fa468e8"
+      },
+      "status": "PASS",
+      "htmlSha256": "44a5e932d29bae2a9c853b176a05093187eeea2a05da81c0304a69224a050589",
+      "bookHtmlSha256": "002eff5730eeb3d2979ba0170e6d3e7258ee6b248159b70b5012a9ed043cae3f",
+      "pdfSha256": "8b3425f9bdbdc0e7b92c523f339e751b70868b527a9cb3df202c6717a89cf607",
+      "bytes": 2522355,
+      "pages": 628,
+      "textBlocks": 1092,
+      "sourceTextBlocks": 1092,
+      "fontPayloads": 3,
+      "differences": []
+    },
+    {
+      "case": "single-paragraph-off",
+      "source": {
+        "path": "evidence/rc14/book/single-paragraph-off.json",
+        "sha256": "d62c4658d9d7acbd73ed1f659cb6adfa37542ae9102e813649bfce52e2f55aa5"
+      },
+      "status": "PASS",
+      "htmlSha256": "8766953b484f1440dae2288ad8ed594f151e9ea92859aec835f148a369ce567a",
+      "bookHtmlSha256": "92e937ba3449662cd64971edf5958d915925b3901ab61880a62e1898f3db4add",
+      "pdfSha256": "27014d5d456f9d3cfc7229d3a435c0219ed7a972cfba9b930a731be1731b3084",
+      "bytes": 2270453,
+      "pages": 600,
+      "textBlocks": 3,
+      "sourceTextBlocks": 3,
+      "fontPayloads": 3,
+      "differences": []
+    }
+  ],
+  "nativeLifecycle": {
+    "path": "evidence/rc14/lifecycle/print-boundary.json",
+    "sha256": "894e2f142ca811079d46db9497368c9e830c427f18e8aeab41e60594241aa4dc"
+  },
+  "ordinaryPrint": {
+    "path": "evidence/rc14/lifecycle/ordinary-large-print.json",
+    "sha256": "de22eadae706d3f77831d89bc00549d9f9888d877b4d1152c73060caaaf9ef55"
+  },
+  "hostObservedScope": "Local headless Chromium PDF bytes physically reopened by an independent oracle. The app's print lifecycle observes a request and closure or unknown status. Native destination, Save/Cancel and target assistive technology are covered separately by target-device receipts."
+}

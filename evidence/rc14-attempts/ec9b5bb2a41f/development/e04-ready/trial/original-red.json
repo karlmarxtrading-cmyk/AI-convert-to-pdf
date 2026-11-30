@@ -1,0 +1,29 @@
+{
+  "tool": "tests/e2e/run-e2e.mjs",
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "chrome": "/workspace/scratch/a43bde8b2f56/work/browser-install/distro/usr/lib/chromium/chromium-headless-shell",
+  "node": "v24.22.3",
+  "candidateSha256": "ec9b5bb2a41f6001d5bb4d88c2f60c27754b9f1fd5f7195f46c5b8aa8158b34b",
+  "distQaTreeSha256": "17845af1a7a900f97150a63a068db9526347be64fc6a935227bc4bcbc939cae7",
+  "at": "2026-11-29T21:10:02.227Z",
+  "summary": {
+    "total": 33,
+    "pass": 32,
+    "fail": 1
+  },
+  "evidenceSha256": "39a6306e5756e91d44e31d199419f40395a92848e6c0427ff59f6d8ab172f4f0",
+  "result": {
+    "id": "E04",
+    "matrix": [
+      "ST-QA-32",
+      "EN-003",
+      "ST-QA-16",
+      "ST-QA-05"
+    ],
+    "title": "PUA literal + mata uang + rumus + Unicode: pratinjau dan HTML mandiri mempertahankan karakter",
+    "status": "fail",
+    "ms": 20755,
+    "details": {},
+    "error": "TimeoutError: Waiting failed: 20000ms exceeded\n    at new WaitTask (file:///workspace/scratch/a43bde8b2f56/local14/candidate/node_modules/puppeteer-core/lib/puppeteer/common/WaitTask.js:46:34)\n    at IsolatedWorld.waitForFunction (file:///workspace/scratch/a43bde8b2f56/local14/candidate/node_modules/puppeteer-core/lib/puppeteer/api/Realm.js:49:26)\n    at CdpFrame.waitForFunction (file:///workspace/scratch/a43bde8b2f56/local14/candidate/node_modules/puppeteer-core/lib/puppeteer/api/Frame.js:585:43)\n    at CdpFrame.<anonymous> (file:///workspace/scratch/a43bde8b2f56/local14/candidate/node_modules/puppeteer-core/lib/puppeteer/util/decorators.js:101:27)\n    at CdpPage.waitForFunction (file:///workspace/scratch/a43bde8b2f56/local14/candidate/node_modules/puppeteer-core/lib/puppeteer/api/Page.js:1547:37)\n    at Object.run (file:///workspace/scratch/a43bde8b2f56/local14/candidate/tests/e2e/scenarios.mjs:195:15)\n    at async file:///workspace/scratch/a43bde8b2f56/local14/candidate/tests/e2e/run-e2e.mjs:20:24"
+  }
+}

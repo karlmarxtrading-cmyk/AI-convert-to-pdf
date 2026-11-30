@@ -1,0 +1,73 @@
+
+ RUN  v5.1.0 /workspace/scratch/a43bde8b2f56/work/candidate
+
+ ❯ tests/unit/render/code-whitespace.test.ts (3 tests | 1 failed | 2 skipped) 175ms
+   ❯ code whitespace from original input through final document parsing (3)
+     × retains a leading LF in the minimal Markdown through both print formats 170ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/unit/render/code-whitespace.test.ts > code whitespace from original input through final document parsing > retains a leading LF in the minimal Markdown through both print formats
+AssertionError: expected { source: '```text\n\nx\n```', …(7) } to deeply equal { source: '```text\n\nx\n```', …(8) }
+
+- Expected
++ Received
+
+  {
+    "ast": [
+      "
+  x",
+    ],
+-   "book": [
+-     "
+- x",
+-   ],
+    "expected": [
+      "
+  x",
+    ],
+-   "html": [
+-     "
+- x",
++   "html": "EXPORT_BLOCKED",
++   "issues": [
++     "INTEGRITY_CODE_CHANGED",
+    ],
+-   "issues": [],
+-   "print": [
+-     "
+- x",
+-   ],
++   "print": "PRINT_BLOCKED",
+    "render": [
+-     "
+- x",
++     "x",
+    ],
+    "source": "```text
+
+  x
+  ```",
+    "stage": [
+-     "
+- x",
++     "x",
+    ],
+  }
+
+ ❯ tests/unit/render/code-whitespace.test.ts:53:22
+     51|       outcomes.book = codeTexts(await composeBook(payload));
+     52|     } catch (error) { outcomes.print = errorCode(error); }
+     53|     expect(outcomes).toEqual({
+       |                      ^
+     54|       source, expected, ast: expected, stage: expected, render: expect…
+     55|       html: expected, print: expected, book: expected,
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 2 skipped (3)
+   Start at  19:10:23
+   Duration  2.34s (environment 56%, import 21%, transform 14%, tests 9%)
+

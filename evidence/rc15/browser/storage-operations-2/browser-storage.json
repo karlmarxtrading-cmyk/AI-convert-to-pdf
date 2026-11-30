@@ -1,0 +1,48 @@
+{
+  "build": {
+    "app": "paperforma",
+    "version": "3.0.0-rc.15",
+    "profile": "production",
+    "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+    "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+    "node": "v24.22.3",
+    "engines": {
+      "node": "24.22.3",
+      "npm": ">=11.6.0 <12"
+    }
+  },
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "tests": {
+    "narrow": {
+      "status": "PASS",
+      "viewport": 360,
+      "source": {
+        "viewport": 360,
+        "content": 360
+      },
+      "format": {
+        "viewport": 360,
+        "content": 360
+      },
+      "preview": {
+        "viewport": 360,
+        "content": 360
+      },
+      "clipboard": "navigator.clipboard.writeText + Ctrl+V; synthetic fixture in browser session",
+      "undoRedo": true,
+      "focusMessagesAndEdu": true
+    },
+    "optIn": {
+      "status": "PASS",
+      "freshContext": true,
+      "uncheckedBeforeExplicitOptIn": true,
+      "indexedDatabasesBeforeOptIn": 0
+    },
+    "conflict": {
+      "status": "PASS",
+      "bothReopened": true,
+      "secondTabStatus": "conflict"
+    }
+  },
+  "failure": "TimeoutError: Navigation timeout of 30000 ms exceeded\n    at new Deferred (file:///workspace/scratch/a43bde8b2f56/rc15/candidate/node_modules/puppeteer-core/lib/puppeteer/util/Deferred.js:57:34)\n    at Deferred.create (file:///workspace/scratch/a43bde8b2f56/rc15/candidate/node_modules/puppeteer-core/lib/puppeteer/util/Deferred.js:18:16)\n    at new LifecycleWatcher (file:///workspace/scratch/a43bde8b2f56/rc15/candidate/node_modules/puppeteer-core/lib/puppeteer/cdp/LifecycleWatcher.js:70:46)\n    at CdpFrame.waitForNavigation (file:///workspace/scratch/a43bde8b2f56/rc15/candidate/node_modules/puppeteer-core/lib/puppeteer/cdp/Frame.js:204:29)\n    at CdpFrame.<anonymous> (file:///workspace/scratch/a43bde8b2f56/rc15/candidate/node_modules/puppeteer-core/lib/puppeteer/util/decorators.js:101:27)\n    at CdpPage.waitForNavigation (file:///workspace/scratch/a43bde8b2f56/rc15/candidate/node_modules/puppeteer-core/lib/puppeteer/api/Page.js:618:43)\n    at CdpPage.reload (file:///workspace/scratch/a43bde8b2f56/rc15/candidate/node_modules/puppeteer-core/lib/puppeteer/cdp/Page.js:819:18)\n    at file:///workspace/scratch/a43bde8b2f56/rc15/candidate/evidence/rc15/browser/storage-operations.mjs:106:11\n    at runNextTicks (node:internal/process/task_queues:65:5)\n    at process.processImmediate (node:internal/timers:541:9)"
+}

@@ -1,0 +1,20 @@
+{
+  "archive": "RC14-03f3fa8c1d63-detached-qualification.zip",
+  "zipBytes": 286979419,
+  "zipSha256": "84d95f4768b4240b9a4a3de6313d54551c136b339b5647262c69f8b662d7dc6c",
+  "verifiedChecksums": 6589,
+  "identicalDistFiles": 186,
+  "build": {
+    "app": "paperforma",
+    "version": "3.0.0-rc.14",
+    "profile": "production",
+    "candidateSha256": "03f3fa8c1d633ed9c69aaab6abe33e71ce47cb1687d5f786a7e7a470bf5cd2bd",
+    "distTreeSha256": "b56a9c0e40cc3788fb5ff24f7e9289328c409f502f70117ca483703654068df0",
+    "node": "v24.22.3",
+    "engines": {
+      "node": "24.22.3",
+      "npm": ">=11.6.0 <12"
+    }
+  },
+  "status": "PASS"
+}

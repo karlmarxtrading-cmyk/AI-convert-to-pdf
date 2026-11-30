@@ -1,0 +1,300 @@
+{
+  "candidateSha256": "7d6a041fb3e7260e7bbee39d3b2c7c3f2194ec99441f9fc8031cb90b484445c5",
+  "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+  "checks": {
+    "doc01": true,
+    "doc02": true,
+    "sec01": true,
+    "sanitizer": true,
+    "zipImport": true,
+    "budget": true,
+    "negativeControls": true,
+    "nativeOutput": true
+  },
+  "support": [
+    {
+      "path": "evidence/local14/integrity/compat.json",
+      "sha256": "a8540da6b17f0610e22ad2751c617d48e006a2a49bb31111a4f9f243df2b452b"
+    },
+    {
+      "path": "evidence/local14/integrity/corpus-results.json",
+      "sha256": "5a5a07a88cf0caf0d96411963f007747304a12b897b67b0539039837ee1ed8b7"
+    },
+    {
+      "path": "evidence/local14/integrity/corpus.log",
+      "sha256": "97571ff33b3e9ac7c33bd60ea5593c73cd9f14d9710ddfc4ea58562a236dff55"
+    },
+    {
+      "path": "evidence/local14/integrity/matrix60.json",
+      "sha256": "97e19ab1d84d627511fd83c1b80fea5e942a006431cbbfb95d46b2f36f8e95d6"
+    },
+    {
+      "path": "evidence/local14/integrity/mixed/html-standalone/content.html",
+      "sha256": "da3c2647a5e895635956367ceba646f3194e6b5f8952b01d65c8b82f304d16d7"
+    },
+    {
+      "path": "evidence/local14/integrity/mixed/html-standalone/download/Clipboard-semantics.html",
+      "sha256": "da3c2647a5e895635956367ceba646f3194e6b5f8952b01d65c8b82f304d16d7"
+    },
+    {
+      "path": "evidence/local14/integrity/mixed/markdown-appendix.md",
+      "sha256": "35333e87440aafcabeed4573c13bf881a88916886ca858327a3c287c53ffddab"
+    },
+    {
+      "path": "evidence/local14/integrity/mixed/print/content.html",
+      "sha256": "92a1531f7e541001794e0b009c9e24316596b962fd5cd8916bb79fdd69c6fa9a"
+    },
+    {
+      "path": "evidence/local14/integrity/mixed/print/content.pdf",
+      "sha256": "3954e43e855a05c06e82019c29a9a1a06b03ab0c83119ab3699a9a0c4922387b"
+    },
+    {
+      "path": "evidence/local14/integrity/mixed/print-book/content.html",
+      "sha256": "6760c20a8ba3f5ce86c51045596533b073eee3b66f4dd3009719d4b45a30b52e"
+    },
+    {
+      "path": "evidence/local14/integrity/mixed/print-book/content.pdf",
+      "sha256": "6cf44a808b752caa518ab823846d41c1b3953b21ab10f06095cf1def73906229"
+    },
+    {
+      "path": "evidence/local14/integrity/mixed/print-book/download/Clipboard-semantics-cetak.html",
+      "sha256": "6760c20a8ba3f5ce86c51045596533b073eee3b66f4dd3009719d4b45a30b52e"
+    },
+    {
+      "path": "evidence/local14/integrity/mixed/public-input.html",
+      "sha256": "d9cc59cb996b5f77ae966e02941324b9d590c69fb3c1a22b90806ef412f212e7"
+    },
+    {
+      "path": "evidence/local14/integrity/mixed/result.json",
+      "sha256": "c4aaece6703a9d3fa62c5bb4c8fbbec980fc28610ccc0523c7507b0485d80522"
+    },
+    {
+      "path": "evidence/local14/integrity/mixed.log",
+      "sha256": "20ae420a8b00c75dd047daae7237a95450bb26d7c9b604fc6ba26a3ff909d264"
+    },
+    {
+      "path": "evidence/local14/integrity/pdf-inspection.json",
+      "sha256": "f181c0d841e9b651a4ebf42ae6cec0fe751ed99d125dd1fc8caf4261c90fcb3d"
+    },
+    {
+      "path": "evidence/local14/integrity/probes/corpus.json",
+      "sha256": "fc553b88112aa775aaa2a40a04e20c2c5e5693a8b59644b3f443453a5eceaf51"
+    },
+    {
+      "path": "evidence/local14/integrity/probes/corpus.test.ts",
+      "sha256": "f3d459e77ae8a9ded917a3c939182c5aa2d4894305a07f1d3aa3f658994a61c6"
+    },
+    {
+      "path": "evidence/local14/integrity/probes/pdf-review.py",
+      "sha256": "94d089de9bacc7bea27c5353f13043a83f9d900d6c36d14f5e1092be4f93acd9"
+    },
+    {
+      "path": "evidence/local14/integrity/probes/run.sh",
+      "sha256": "24fc598d63653ea40637074115e50e55a6f9d822199af149c7d277fdf6f24bd8"
+    },
+    {
+      "path": "evidence/local14/integrity/probes/safe-image.mjs",
+      "sha256": "41b63ebe479d264b341469a295daf47267a7990667b35bbd191fec57e1091c39"
+    },
+    {
+      "path": "evidence/local14/integrity/probes/summarize.py",
+      "sha256": "fc4e8166d3e009f295758f6fb7bbcbb571062d8224396953acf3b9170a546936"
+    },
+    {
+      "path": "evidence/local14/integrity/probes/templates.mjs",
+      "sha256": "5353983fe3d856c2c3c4f9221562d375de9636e5cce39868b3431f01d0e2dca3"
+    },
+    {
+      "path": "evidence/local14/integrity/probes/vitest.config.mts",
+      "sha256": "5eebc7f68b9848d2d910a9e40047a73e7f4331c71fddce45fa45a389b097a122"
+    },
+    {
+      "path": "evidence/local14/integrity/safe-image/eight.svg",
+      "sha256": "570e5dad76b4b67380ac9c9d124ef9c701e1506143ccfca9c416f7d5a62e7585"
+    },
+    {
+      "path": "evidence/local14/integrity/safe-image/public-project.pfproj",
+      "sha256": "f33dfcf30aa5e8880a90560cbf4d37f2490ba14183bc1c4a68cc60db727d9497"
+    },
+    {
+      "path": "evidence/local14/integrity/safe-image/result.json",
+      "sha256": "1bdcaa6be50a624ee4514f56635dfccb1fffba842b4d680953163ecbd67de6fa"
+    },
+    {
+      "path": "evidence/local14/integrity/safe-image/seven.svg",
+      "sha256": "bfd6a3a05acc56ad1ea279d6bf1b3feef18c132d525f623a21767f4c368e45c1"
+    },
+    {
+      "path": "evidence/local14/integrity/safe-image/standalone.html",
+      "sha256": "00ae8e25cba4bcb3b84feb1148cb6087775961c927fe6586ba8259ae471cbd7a"
+    },
+    {
+      "path": "evidence/local14/integrity/safe-image.log",
+      "sha256": "30a9ecb7a4a9b1e8bb04cbee3447e5e04bd7cbc8d635c77e94bc2057202efca2"
+    },
+    {
+      "path": "evidence/local14/integrity/templates/outputs/BUS-01-en/original.md",
+      "sha256": "c166487435958a7b2e907cc9ed16f054b902fcece5d4975dbd294f1595b6cb7c"
+    },
+    {
+      "path": "evidence/local14/integrity/templates/outputs/BUS-01-en/project.pfproj",
+      "sha256": "7576c704e1544936c1be1f729bd30c0bb227acc3b12cc88944deeb71956ea574"
+    },
+    {
+      "path": "evidence/local14/integrity/templates/outputs/BUS-01-en/standalone.html",
+      "sha256": "5b519f269947f233d2cb3012f4836a807ad04c8272552425be5b96eaa1f066f6"
+    },
+    {
+      "path": "evidence/local14/integrity/templates/outputs/BUS-01-id/original.md",
+      "sha256": "6075e2f892312fe7cabd11bdc1c7728801ed97812f4e2f874e58506dd2b11424"
+    },
+    {
+      "path": "evidence/local14/integrity/templates/outputs/BUS-01-id/project.pfproj",
+      "sha256": "1e7b2e27598ebd7794a2e03128c6db01e437cfb69864c0e893f639507303e2cb"
+    },
+    {
+      "path": "evidence/local14/integrity/templates/outputs/BUS-01-id/standalone.html",
+      "sha256": "3de7a4de36f27f9e408e29f6bf792f592b73cb3c7894d3531404d21ffa13be88"
+    },
+    {
+      "path": "evidence/local14/integrity/templates/outputs/CON-01-en/original.md",
+      "sha256": "f15d6aadc8159812bb1ad089450c1b7939063f6cbfc0ec6c739c33b5b8b3baa5"
+    },
+    {
+      "path": "evidence/local14/integrity/templates/outputs/CON-01-en/project.pfproj",
+      "sha256": "71b65cefc99031efec41f07b9ec78988834f50f0965b93e6ed00d515470732d5"
+    },
+    {
+      "path": "evidence/local14/integrity/templates/outputs/CON-01-en/standalone.html",
+      "sha256": "d7e1582b1dd9c4e88cd5670ffa64327414e36b5a439685515dcf112d073bbd4c"
+    },
+    {
+      "path": "evidence/local14/integrity/templates/outputs/CON-01-id/original.md",
+      "sha256": "5529115573782ee82ad829943c1fc8a5163eee3bbcbd760b9367bfe3277b18d9"
+    },
+    {
+      "path": "evidence/local14/integrity/templates/outputs/CON-01-id/project.pfproj",
+      "sha256": "ff581ce300fc08e15704f71576bc0146920c5932ac825b7cd39934ab42eb5d70"
+    },
+    {
+      "path": "evidence/local14/integrity/templates/outputs/CON-01-id/standalone.html",
+      "sha256": "56e3ca007d0a5426f915f33f1ca63a347bb6fdfd849dba9e7940797be15587c9"
+    },
+    {
+      "path": "evidence/local14/integrity/templates/outputs/EDT-01-en/original.md",
+      "sha256": "9356f9cf3221233574b88e8a6b5441c1bfe220022f16b00bd5c6355d2635ac3f"
+    },
+    {
+      "path": "evidence/local14/integrity/templates/outputs/EDT-01-en/project.pfproj",
+      "sha256": "7243e700f14a3b820965c74b92ae2aa75d0b74b89f3918c53420701c4f7173a2"
+    },
+    {
+      "path": "evidence/local14/integrity/templates/outputs/EDT-01-en/standalone.html",
+      "sha256": "2bf24a269b4045ba877f87b724e9ee19493348e67b5fc853cffc5db52c42295d"
+    },
+    {
+      "path": "evidence/local14/integrity/templates/outputs/EDT-01-id/original.md",
+      "sha256": "bb467989391ee632213f47e0201fb85343b7f349b544b50739d17509f2673287"
+    },
+    {
+      "path": "evidence/local14/integrity/templates/outputs/EDT-01-id/project.pfproj",
+      "sha256": "ecedf4515de935571a8ff837b9dca220fc8a488d919670803b34e1aee5c9e333"
+    },
+    {
+      "path": "evidence/local14/integrity/templates/outputs/EDT-01-id/standalone.html",
+      "sha256": "ad70d4b00d25314daa3e71e698a0b5d241b21961e4051c02b04ead7bbfe44db9"
+    },
+    {
+      "path": "evidence/local14/integrity/templates/outputs/EDU-01-en/original.md",
+      "sha256": "ab638f2538b12b956966ec0a73716103367014a76556d002aab3d7509bc28b2e"
+    },
+    {
+      "path": "evidence/local14/integrity/templates/outputs/EDU-01-en/project.pfproj",
+      "sha256": "5fd1ed6b8a2d67870219d7fb3d2e02ca444abaaf2b38b84f89c274c4193d5111"
+    },
+    {
+      "path": "evidence/local14/integrity/templates/outputs/EDU-01-en/standalone.html",
+      "sha256": "aceda6275dfba562f21468cb0a359017f22dca0bbf1d3d153a2e75c03f988503"
+    },
+    {
+      "path": "evidence/local14/integrity/templates/outputs/EDU-01-id/original.md",
+      "sha256": "d68ef449316af5fd6d5a27e43b773fbe87fc697c3246fa801a3dcf724b3af359"
+    },
+    {
+      "path": "evidence/local14/integrity/templates/outputs/EDU-01-id/project.pfproj",
+      "sha256": "46eb2cd11fd2eeea1e9dcb99c63b1b2c29237bba14b5731fbc67f8c03f437b4d"
+    },
+    {
+      "path": "evidence/local14/integrity/templates/outputs/EDU-01-id/standalone.html",
+      "sha256": "54b83ff9e5c194f30165290c54c2d83a6e2837cedc2918ca3e764fe8dc66f2bb"
+    },
+    {
+      "path": "evidence/local14/integrity/templates.log",
+      "sha256": "c07475e024ad3ba184b95b02fa3cebf126480b82219c0fde12cf426789bd95b9"
+    },
+    {
+      "path": "evidence/local14/integrity/units.json",
+      "sha256": "1ef1d9a492d462fba2cdb51ab784f113467c285e0c7b0c0ceda67450b3fbb5c8"
+    },
+    {
+      "path": "evidence/local14/integrity/units.log",
+      "sha256": "394563c22b602579465f4e2928c7e61309ea2cf4bba99288af2ea1ad08cb0630"
+    },
+    {
+      "path": "evidence/local14/integrity/templates/results.json",
+      "sha256": "d6ef4f6736c8ee52ff8b74c524026abf1f9463d606250394179f5288febac3dd"
+    }
+  ],
+  "environment": "Linux / x86_64 · HeadlessChrome/156.0.8078.108 · Node v24.22.3 · Vitest/jsdom · pdftotext + PyMuPDF",
+  "details": {
+    "unitTests": 66,
+    "independentDocRenderCases": 81,
+    "independentClipboardCases": 10,
+    "focusedWhitespaceBlocks": 60,
+    "independentNegativeControls": [
+      {
+        "mode": "leading LF removed",
+        "ok": false,
+        "issues": [
+          "INTEGRITY_CODE_CHANGED"
+        ]
+      },
+      {
+        "mode": "trailing spaces removed",
+        "ok": false,
+        "issues": [
+          "INTEGRITY_CODE_CHANGED"
+        ]
+      },
+      {
+        "mode": "changed text",
+        "ok": false,
+        "issues": [
+          "INTEGRITY_CODE_CHANGED"
+        ]
+      },
+      {
+        "mode": "swapped blocks",
+        "ok": false,
+        "issues": [
+          "INTEGRITY_CODE_CHANGED",
+          "INTEGRITY_CODE_CHANGED"
+        ]
+      }
+    ],
+    "nativeDocumentModes": [
+      "html-standalone",
+      "print",
+      "print-book"
+    ],
+    "verifiedPdfPages": 6,
+    "matchesHistoricalPageRasters": 6,
+    "safeImagePixelsCompared": [
+      "uploadPreview",
+      "projectReopen",
+      "offlineStandalone"
+    ],
+    "productionTemplateLanguageOutputs": 8,
+    "scope": "Public synthetic source and user-selected images. PDFs produced by the Chromium print pipeline. Native system print-dialog acceptance is recorded separately."
+  }
+}

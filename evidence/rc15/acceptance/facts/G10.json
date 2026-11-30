@@ -1,0 +1,32 @@
+{
+  "observations": [
+    "capacity-1"
+  ],
+  "checks": {
+    "fiveRepetitions": {
+      "evidence": "evidence/rc15/performance/capacity.json",
+      "pass": true
+    },
+    "measuredPages": {
+      "evidence": "evidence/rc15/performance/capacity.json",
+      "pass": true
+    },
+    "editSla": {
+      "evidence": "evidence/rc15/performance/capacity.json",
+      "pass": true
+    },
+    "cancelSla": {
+      "evidence": "evidence/rc15/performance/capacity.json",
+      "pass": true
+    },
+    "memorySamples": {
+      "evidence": "evidence/rc15/performance/capacity.json",
+      "pass": true
+    },
+    "memoryTrend": {
+      "evidence": "evidence/rc15/performance/capacity.json",
+      "pass": true
+    }
+  },
+  "capacity": "evidence/rc15/performance/capacity.json"
+}

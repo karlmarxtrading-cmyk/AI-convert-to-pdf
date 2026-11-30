@@ -1,0 +1,39 @@
+{
+  "purpose": "Isolated positive/negative CLI regression controls only. These are not measured performance cohorts or acceptance receipts. The temporary test inputs were discarded.",
+  "at": "2026-11-29T17:40:37.297919+00:00",
+  "before": {
+    "historicalBrowserSha256": "53a15d6c3a3d27dfb54c4ba60278b1683136f70cf1e67e989da7dfbd3d451ef0",
+    "actualBrowserSha256": "cda5016f3e446906cb5d109602e63659aa8ab0e8f3fc48723cb134e0986d340e",
+    "originalSupplementaryComparatorWouldRejectCurrentBrowser": true
+  },
+  "authenticatedRc12ZipSha256": "cd656b9aedea29fa7fec6996970b41a15ddbc2d803cf68b275205ca57ed9d5ff",
+  "nodeSha256": "acbe4b8d9153b841ed0697cbfc4f93e767386620edb745ab9358306c0a6f31aa",
+  "cases": [
+    {
+      "case": "matching measured runtimes on synthetic data",
+      "exitCode": 0,
+      "summary": "PASS",
+      "errors": {}
+    },
+    {
+      "case": "one stale browser digest from historical machine",
+      "exitCode": 1,
+      "summary": "FAIL",
+      "errors": {
+        "node-1.json": [
+          "Runtime binary mismatch: browserExecutableSha256"
+        ]
+      }
+    },
+    {
+      "case": "one changed node digest",
+      "exitCode": 1,
+      "summary": "FAIL",
+      "errors": {
+        "node-1.json": [
+          "Runtime binary mismatch: nodeExecutableSha256"
+        ]
+      }
+    }
+  ]
+}

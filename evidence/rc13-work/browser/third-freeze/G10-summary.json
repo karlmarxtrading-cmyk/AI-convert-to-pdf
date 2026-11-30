@@ -1,0 +1,141 @@
+{
+  "runId": "30df96fd-bd8e-4612-b816-2a3ae5de08bd",
+  "candidateSha256": "f53de3a16f0444e73d991940bc1f9d9bea118c8e3a34e79b348ff1b2b51d7d88",
+  "status": "FAIL",
+  "rows": [
+    {
+      "sections": 6,
+      "pages": 12,
+      "repeats": 5,
+      "gaps": [
+        {
+          "rep": 1,
+          "preview": 36,
+          "layout": 196,
+          "reedit": 79,
+          "failedChecks": []
+        },
+        {
+          "rep": 2,
+          "preview": 208,
+          "layout": 84,
+          "reedit": 74,
+          "failedChecks": []
+        },
+        {
+          "rep": 3,
+          "preview": 73,
+          "layout": 143,
+          "reedit": 68,
+          "failedChecks": []
+        },
+        {
+          "rep": 4,
+          "preview": 67,
+          "layout": 138,
+          "reedit": 69,
+          "failedChecks": []
+        },
+        {
+          "rep": 5,
+          "preview": 156,
+          "layout": 57,
+          "reedit": 254,
+          "failedChecks": []
+        }
+      ],
+      "heapDriftBytes": -2394480,
+      "heapDriftPass": true
+    },
+    {
+      "sections": 30,
+      "pages": 52,
+      "repeats": 5,
+      "gaps": [
+        {
+          "rep": 1,
+          "preview": 285,
+          "layout": 248,
+          "reedit": 190,
+          "failedChecks": []
+        },
+        {
+          "rep": 2,
+          "preview": 382,
+          "layout": 190,
+          "reedit": 164,
+          "failedChecks": []
+        },
+        {
+          "rep": 3,
+          "preview": 172,
+          "layout": 271,
+          "reedit": 186,
+          "failedChecks": []
+        },
+        {
+          "rep": 4,
+          "preview": 187,
+          "layout": 260,
+          "reedit": 251,
+          "failedChecks": []
+        },
+        {
+          "rep": 5,
+          "preview": 176,
+          "layout": 276,
+          "reedit": 186,
+          "failedChecks": []
+        }
+      ],
+      "heapDriftBytes": 2037868,
+      "heapDriftPass": true
+    },
+    {
+      "sections": 118,
+      "pages": 201,
+      "repeats": 5,
+      "gaps": [
+        {
+          "rep": 1,
+          "preview": 167,
+          "layout": 756,
+          "reedit": 541,
+          "failedChecks": []
+        },
+        {
+          "rep": 2,
+          "preview": 994,
+          "layout": 570,
+          "reedit": 1090,
+          "failedChecks": [
+            "responsiveness"
+          ]
+        },
+        {
+          "rep": 3,
+          "preview": 809,
+          "layout": 398,
+          "reedit": 591,
+          "failedChecks": []
+        },
+        {
+          "rep": 4,
+          "preview": 926,
+          "layout": 223,
+          "reedit": 534,
+          "failedChecks": []
+        },
+        {
+          "rep": 5,
+          "preview": 472,
+          "layout": 402,
+          "reedit": 735,
+          "failedChecks": []
+        }
+      ],
+      "heapDriftBytes": 5080744,
+      "heapDriftPass": true
+    }
+  ]
+}

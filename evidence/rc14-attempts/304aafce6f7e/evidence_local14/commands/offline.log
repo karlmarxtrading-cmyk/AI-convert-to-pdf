@@ -1,0 +1,19 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> paperforma@3.0.0-rc.14 test:offline
+> node tests/offline/run.mjs
+
+Phase online legacy import
+Phase online install
+Phase offline reload
+Phase first visit offline
+Phase offline restart
+Phase offline document
+offline preview verified
+offline PDF, HTML, ZIP, publication and project round-trip verified
+Phase online uninstalled document
+Phase online uninstalled document
+offline preview verified
+offline PDF, HTML, ZIP, publication and project round-trip verified
+Phase online recovery
+Phase install recovery/update

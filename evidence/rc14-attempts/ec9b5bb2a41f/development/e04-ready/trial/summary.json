@@ -1,0 +1,108 @@
+{
+  "scope": "scratch-only E04 repair and witness controls",
+  "identities": {
+    "before": {
+      "candidate": "ec9b5bb2a41f6001d5bb4d88c2f60c27754b9f1fd5f7195f46c5b8aa8158b34b",
+      "production": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+      "qa": "17845af1a7a900f97150a63a068db9526347be64fc6a935227bc4bcbc939cae7",
+      "unchangedTree": "6f08355e2002297b0683273e3039545cd3f2a747963e257f94bf5879e8f74f9a"
+    },
+    "scratch": {
+      "candidate": "7d6a041fb3e7260e7bbee39d3b2c7c3f2194ec99441f9fc8031cb90b484445c5",
+      "production": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+      "qa": "17845af1a7a900f97150a63a068db9526347be64fc6a935227bc4bcbc939cae7",
+      "unchangedTree": "6f08355e2002297b0683273e3039545cd3f2a747963e257f94bf5879e8f74f9a"
+    }
+  },
+  "onlyInputChanged": "tests/e2e/scenarios.mjs (E04 only)",
+  "patchSha256": "4e6cbd08c544a725dbbb7fb242a9265789bf9184da4daaf918afa64b2f97d1a3",
+  "nativeBrowser": "HeadlessChrome/156.0.8078.108",
+  "nativeExecutableSha256": "cda5016f3e446906cb5d109602e63659aa8ab0e8f3fc48723cb134e0986d340e",
+  "node": "v24.22.3",
+  "original": {
+    "full": {
+      "total": 33,
+      "pass": 32,
+      "fail": 1
+    },
+    "E04": "TimeoutError: Waiting failed: 20000ms exceeded"
+  },
+  "full": {
+    "total": 33,
+    "pass": 33,
+    "fail": 0
+  },
+  "standaloneRuns": [
+    1858,
+    2488,
+    1307
+  ],
+  "observedDuringLoad": {
+    "trusted": true,
+    "nativeState": "complete",
+    "heading": "Uji \ue000\ue001\ue004\uf8ff",
+    "revision": 1,
+    "view": "processing",
+    "meta": "d0318c0ad03cd26a21ba1483d8cbfa9efaf08ca589fb3344a626e602f8d8acb5"
+  },
+  "observedAfterReady": {
+    "hash": "d0318c0ad03cd26a21ba1483d8cbfa9efaf08ca589fb3344a626e602f8d8acb5",
+    "revision": 1,
+    "status": "ready"
+  },
+  "artifact": {
+    "htmlBytes": 953267,
+    "sourcePreserved": true,
+    "explicitGlyphDecision": true
+  },
+  "negativeControls": [
+    {
+      "case": "old document",
+      "observed": "TimeoutError: Waiting failed: 20000ms exceeded",
+      "mutations": 1
+    },
+    {
+      "case": "same bytes in another document",
+      "observed": "TimeoutError: Waiting failed: 20000ms exceeded",
+      "mutations": 1
+    },
+    {
+      "case": "metadata changed after load",
+      "observed": "TimeoutError: Waiting failed: 20000ms exceeded",
+      "mutations": 1
+    },
+    {
+      "case": "superseding edit",
+      "observed": "TimeoutError: Waiting failed: 20000ms exceeded",
+      "mutations": 1
+    },
+    {
+      "case": "corrupt live article",
+      "observed": "Error: pratinjau kehilangan U+f8ff",
+      "mutations": 1
+    },
+    {
+      "case": "corrupt downloaded article",
+      "observed": "Error: HTML: mata uang berubah",
+      "mutations": 1
+    }
+  ],
+  "lintExitCode": 0,
+  "typecheckExitCode": 0,
+  "support": {
+    "full.json": "47348cadae18334ed19a91ed35cbc155957dda7da1503bde33f3a05199876b3c",
+    "full.log": "b035b516f21dbe452910caa0d518b413373768005704c7a3a4d7c28e477b957d",
+    "identities.json": "69018bc9519ec9e230d0bee0a71f834979c85244d17985f823bb1c67c3cd25b6",
+    "lint.log": "de01456786a0be5356881e52026e7ddbabe0ca64a315ed2bf8033c091b701b05",
+    "negative-controls.json": "7d5c67eebbc274239a77f7368bc1becb7ff9f2cd0d062f939c0fd9c0a0fb2fc1",
+    "negative-controls.log": "4a8f0e490ac3477c54cb1f0cf44bf37eb82833de58f5ef9e00a10e99f84567a4",
+    "original-red.json": "11e44d2829e324cc3f18cf40893c40208b758390e4facad8ff07cb53bd480c1a",
+    "positive-1.json": "6ebb86f9b86ad50a8b08c8cb311557568af3aa29d60b52ae97b986cd1db48861",
+    "positive-1.log": "ea7be43d6781da6e21935d681bb29f377568ac4e04f4e6178dfa6a6658b717f7",
+    "positive-2.json": "666b4bdadafd45b504e57a94cdb4a2c1da89747f2b8b65716f0603e819e7156f",
+    "positive-2.log": "5bc90cda6ce4ea65a2a0f8b63fff310d4cd6191215e973b1c00a4966bf82fdbd",
+    "positive-3.json": "bd217adf2df5400d44f289fd9559ed0d5ad3f6f82b2c1d823e29f3381b4f53d9",
+    "positive-3.log": "8db62a8ddbd2f7d89f5adb03f1a057aa484c86b81537dee662ea6db68af12ddc",
+    "typecheck.log": "8f6ead7aba081c805ba70b3b2348954208346cd31c897bcda4214aa1a0f3b03e"
+  }
+}

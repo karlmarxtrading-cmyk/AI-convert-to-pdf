@@ -1,0 +1,4 @@
+PaperForma lokal 3.0.0-rc.14
+E04 mencatat waktu habis pada observer uji lama. Kandidat ec9b menandai revisi siap setelah load selesai, sedangkan uji mencarinya di dalam callback load. Hasil asli 32/33 dipertahankan. Pengujian baru membuktikan pemuatan dokumen dan komit revisi sebagai dua peristiwa berurutan sebelum mengulang kualifikasi.
+Lihat STATUS_PEKERJAAN.json dan release.json untuk status terukur. Periksa fixture serta candidateSha256 dan distTreeSha256 sebelum menggunakan bukti.
+Mulai kembali dari docs/ACCEPTANCE.md dan docs/local/OFFLINE.md. Untuk kriteria yang bergantung pada perangkat, baca gerbang G12–G14. Untuk hosting baca docs/DEPLOY_CLOUDFLARE.md.

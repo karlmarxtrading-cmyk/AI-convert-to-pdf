@@ -1,0 +1,19 @@
+{
+  "archivedAt": "2026-11-29T20:56:04.137209+00:00",
+  "runId": "0104596d-1f4b-414c-9aca-a11404b31e83",
+  "manifest": {
+    "app": "paperforma",
+    "version": "3.0.0-rc.14",
+    "profile": "production",
+    "candidateSha256": "304aafce6f7ebafaaef2bd1dec18808fb74b096705f09ff8baefefde37d45626",
+    "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+    "node": "v24.22.3",
+    "engines": {
+      "node": "24.22.3",
+      "npm": ">=11.6.0 <12"
+    }
+  },
+  "detachedZip": "RC14-304aafce6f7e-detached-qualification.zip",
+  "detachedSha256": "cf3c90961e89fff32f06f21dcda1f8a10dbef592b2b93d9887eec98d7e03033f",
+  "reason": "Lint menolak satu impor yang tidak dipakai pada uji regresi baru. Build pengembangan dan hasil uji yang sudah tersedia dipertahankan. Impor tersebut dihapus sebelum kualifikasi lengkap dimulai kembali."
+}

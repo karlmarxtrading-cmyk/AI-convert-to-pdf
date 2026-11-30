@@ -1,0 +1,24 @@
+[
+  {
+    "case": "old-candidate",
+    "sources": [
+      "PAPERFORMA_STATIC_3.0.0-rc.13_KANDIDAT_NO_GO.zip",
+      "PAPERFORMA_RC13_AUDIT_DAN_ARSITEKTUR_LOKAL_20261129.zip",
+      "PAPERFORMA_STATIC_3.0.0-rc.13_KANDIDAT_NO_GO.zip"
+    ],
+    "exitCode": 1,
+    "expected": "different application file inventory",
+    "actual": "ValueError: Detached candidate has a different application file inventory"
+  },
+  {
+    "case": "swapped",
+    "sources": [
+      "PAPERFORMA_RC13_AUDIT_DAN_ARSITEKTUR_LOKAL_20261129.zip",
+      "PAPERFORMA_STATIC_3.0.0-rc.13_KANDIDAT_NO_GO.zip",
+      "PAPERFORMA_STATIC_3.0.0-rc.13_KANDIDAT_NO_GO.zip"
+    ],
+    "exitCode": 1,
+    "expected": "Unexpected input SHA-256",
+    "actual": "ValueError: Unexpected input SHA-256 for PAPERFORMA_RC13_AUDIT_DAN_ARSITEKTUR_LOKAL_20261129.zip"
+  }
+]

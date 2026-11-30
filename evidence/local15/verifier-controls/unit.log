@@ -1,0 +1,44 @@
+✔ LOC-07 independently computes five synthetic samples per scheduled group (44.382106ms)
+▶ LOC-07 refuses missing/duplicate schedules, wrong bindings, nonfinite metrics and contradictory raw aggregates
+  ✔ one late heartbeat behind green flags (11.509452ms)
+  ✔ regression in print arithmetic (12.057947ms)
+  ✔ timing missing (12.78281ms)
+  ✔ null latency (11.007195ms)
+  ✔ NaN (10.605594ms)
+  ✔ Infinity (13.824796ms)
+  ✔ negative gap (15.712069ms)
+  ✔ missing repetition (18.869064ms)
+  ✔ duplicate repetition (9.554292ms)
+  ✔ duplicate size (15.669871ms)
+  ✔ wrong kind (12.178861ms)
+  ✔ foreign run (8.143496ms)
+  ✔ foreign source (10.446007ms)
+  ✔ foreign QA (7.7655ms)
+  ✔ version mismatch (11.075452ms)
+  ✔ threshold changed (9.507413ms)
+  ✔ regressed threshold in contract and raw (7.787272ms)
+  ✔ edited source lost (12.270253ms)
+  ✔ missing progress (9.268027ms)
+  ✔ wrong heap peak (14.325019ms)
+  ✔ incorrect heap drift (11.413743ms)
+  ✔ digest disagreement (16.394284ms)
+  ✔ lost font (19.296623ms)
+  ✔ missing ordered word (19.741374ms)
+  ✔ group median unchanged samples (8.759637ms)
+  ✔ false group completion (21.955228ms)
+  ✔ incorrect decision (13.079824ms)
+  ✔ missing negative control (22.275956ms)
+✔ LOC-07 refuses missing/duplicate schedules, wrong bindings, nonfinite metrics and contradictory raw aggregates (372.697539ms)
+✔ LOC-07 never promotes a contradicted summary even with unchanged support hashes (1.009395ms)
+✔ public historical RC14 data still fail three 1000-page heartbeats (140.432488ms)
+✔ physical replay requires identical actual file bytes and a matching reopen per repetition (210.514219ms)
+✔ the former summary-only rule and the release capacity rule disagree on a contradicted synthetic receipt (14.308629ms)
+✔ additional native controls reject pilot runs, old runs and summaries without native measurements (0.947339ms)
+ℹ tests 35
+ℹ suites 0
+ℹ pass 35
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 918.173577

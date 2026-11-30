@@ -1,0 +1,80 @@
+[
+  {
+    "name": "plain",
+    "html": "<p>Before</p><pre><code>x</code></pre><p>After</p>",
+    "expected": "x",
+    "markdown": "Before\n\n```\nx\n```\n\nAfter\n",
+    "rendered": "x",
+    "conversionIssues": [],
+    "exported": {
+      "status": "pass",
+      "codeText": "x"
+    }
+  },
+  {
+    "name": "one-trailing",
+    "html": "<p>Before</p><pre><code>x\n</code></pre><p>After</p>",
+    "expected": "x\n",
+    "markdown": "Before\n\n```\nx\n```\n\nAfter\n",
+    "rendered": "x",
+    "conversionIssues": [],
+    "exported": {
+      "status": "pass",
+      "codeText": "x"
+    }
+  },
+  {
+    "name": "two-trailing",
+    "html": "<p>Before</p><pre><code>x\n\n</code></pre><p>After</p>",
+    "expected": "x\n\n",
+    "markdown": "Before\n\n```\nx\n```\n\nAfter\n",
+    "rendered": "x",
+    "conversionIssues": [],
+    "exported": {
+      "status": "pass",
+      "codeText": "x"
+    }
+  },
+  {
+    "name": "one-leading",
+    "html": "<p>Before</p><pre><code>\nx</code></pre><p>After</p>",
+    "expected": "\nx",
+    "markdown": "Before\n\n```\n\nx\n```\n\nAfter\n",
+    "rendered": "x",
+    "conversionIssues": [],
+    "exported": {
+      "code": "EXPORT_BLOCKED",
+      "issues": [
+        "OUTER_FENCE",
+        "INTEGRITY_CODE_CHANGED"
+      ]
+    }
+  },
+  {
+    "name": "two-leading",
+    "html": "<p>Before</p><pre><code>\n\nx</code></pre><p>After</p>",
+    "expected": "\n\nx",
+    "markdown": "Before\n\n```\n\n\nx\n```\n\nAfter\n",
+    "rendered": "\nx",
+    "conversionIssues": [],
+    "exported": {
+      "code": "EXPORT_BLOCKED",
+      "issues": [
+        "OUTER_FENCE",
+        "INTEGRITY_CODE_CHANGED"
+      ]
+    }
+  },
+  {
+    "name": "inside",
+    "html": "<p>Before</p><pre><code>x\n\n  y</code></pre><p>After</p>",
+    "expected": "x\n\n  y",
+    "markdown": "Before\n\n```\nx\n\n  y\n```\n\nAfter\n",
+    "rendered": "x\n\n  y",
+    "conversionIssues": [],
+    "exported": {
+      "status": "pass",
+      "codeText": "x\n\n  y"
+    }
+  }
+]

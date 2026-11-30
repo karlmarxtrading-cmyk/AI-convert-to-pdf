@@ -1,0 +1,135 @@
+{
+  "candidateSha256": "304aafce6f7ebafaaef2bd1dec18808fb74b096705f09ff8baefefde37d45626",
+  "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+  "profile": "production",
+  "releaseId": "289bbaba18cde24cd78d284403dbeb1f748f4fd96d9ecb62b88158b89d6f71f4",
+  "version": "3.0.0-rc.14",
+  "inventory": {
+    "files": 183,
+    "bytes": 10268705
+  },
+  "checks": {
+    "inventoryHashes": true,
+    "installVerified": true,
+    "offlineReload": true,
+    "coldRestart": true,
+    "firstVisitOffline": true,
+    "localImport": true,
+    "edit": true,
+    "templateAndFonts": true,
+    "math": true,
+    "mermaid": true,
+    "pagination": true,
+    "htmlExport": true,
+    "zipExport": true,
+    "publicationExport": true,
+    "enhancedPublication": true,
+    "book": true,
+    "projectSaveRestore": true,
+    "pdfOutput": true,
+    "networkAllowlist": false,
+    "noProjectEgress": false,
+    "allTargetsObserved": false,
+    "failedInstallAtomic": false,
+    "updateWaits": false,
+    "rollback": false,
+    "cacheRepair": false,
+    "quota": false,
+    "storageDenied": false
+  },
+  "details": {
+    "legacyNetwork": {
+      "originalConsent": true,
+      "sourceUrlPreserved": true,
+      "liveRemoteImageSrcs": [],
+      "registeredWorker": false
+    },
+    "firstVisit": {
+      "originServerStopped": true,
+      "error": "net::ERR_INTERNET_DISCONNECTED at http://127.0.0.1:4582"
+    },
+    "restart": {
+      "priorPid": 131,
+      "newPid": 355,
+      "sameProfile": true,
+      "clearedHttpCacheBeforeShutdown": true,
+      "originServerStopped": true,
+      "networkEmulation": "Offline where the target supports emulation; per-target results are in network.json. Origin listener stopped for every target.",
+      "proxy": "unavailable loopback proxy for nonlocal hosts"
+    },
+    "document": {
+      "sourceSha256": "1562b93254bc0dc76c220aa60936363e53cb3a05a9597d754beefc6e951e5ffe",
+      "formula": "x2+1x^2+1",
+      "diagram": "#pf4xbnfg14-mmd-1{font-family:Inter,Arial,sans-serif;font-size:16px;fill:#000000;}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#pf4xbnfg14-mmd-1 .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#pf4xbnfg14-mmd-1 .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#pf4xbnfg14-mmd-1 .error-icon{fill:#552222;}#pf4xbnfg14-mmd-1 .error-text{fill:#552222;stroke:#552222;}#pf4xbnfg14-mmd-1 .edge-thickness-normal{stroke-width:1px;}#pf4xbnfg14-mmd-1 .edge-thickness-thick{stroke-width:3.5px;}#pf4xbnfg14-mmd-1 .edge-pattern-solid{stroke-dasharray:0;}#pf4xbnfg14-mmd-1 .edge-thickness-invisible{stroke-width:0;fill:none;}#pf4xbnfg14-mmd-1 .edge-pattern-dashed{stroke-dasharray:3;}#pf4xbnfg14-mmd-1 .edge-pattern-dotted{stroke-dasharray:2;}#pf4xbnfg14-mmd-1 .marker{fill:#666;stroke:#666;}#pf4xbnfg14-mmd-1 .marker.cross{stroke:#666;}#pf4xbnfg14-mmd-1 svg{font-family:Inter,Arial,sans-serif;font-size:16px;}#pf4xbnfg14-mmd-1 p{margin:0;}#pf4xbnfg14-mmd-1 .label{font-family:Inter,Arial,sans-serif;color:#000000;}#pf4xbnfg14-mmd-1 .cluster-label text{fill:#333;}#pf4xbnfg14-mmd-1 .cluster-label span{color:#333;}#pf4xbnfg14-mmd-1 .cluster-label span p{background-color:transparent;}#pf4xbnfg14-mmd-1 .label text,#pf4xbnfg14-mmd-1 span{fill:#000000;color:#000000;}#pf4xbnfg14-mmd-1 .node rect,#pf4xbnfg14-mmd-1 .node circle,#pf4xbnfg14-mmd-1 .node ellipse,#pf4xbnfg14-mmd-1 .node polygon,#pf4xbnfg14-mmd-1 .node path{fill:#eee;stroke:#999;stroke-width:1px;}#pf4xbnfg14-mmd-1 .rough-node .label text,#pf4xbnfg14-mmd-1 .node .label text,#pf4xbnfg14-mmd-1 .image-shape .label,#pf4xbnfg14-mmd-1 .icon-shape .label{text-anchor:middle;}#pf4xbnfg14-mmd-1 .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#pf4xbnfg14-mmd-1 .rough-node .label,#pf4xbnfg14-mmd-1 .node .label,#pf4xbnfg14-mmd-1 .image-shape .label,#pf4xbnfg14-mmd-1 .icon-shape .label{text-align:center;}#pf4xbnfg14-mmd-1 .node.clickable{cursor:pointer;}#pf4xbnfg14-mmd-1 .root .anchor path{fill:#666!important;stroke-width:0;stroke:#666;}#pf4xbnfg14-mmd-1 .arrowheadPath{fill:#333333;}#pf4xbnfg14-mmd-1 .edgePaths .path{stroke:#666;stroke-width:1px;}#pf4xbnfg14-mmd-1 .flowchart-link{stroke:#666;fill:none;}#pf4xbnfg14-mmd-1 .edgeLabel{background-color:white;text-align:center;}#pf4xbnfg14-mmd-1 .edgeLabel p{background-color:white;}#pf4xbnfg14-mmd-1 .edgeLabel rect{opacity:0.5;background-color:white;fill:white;}#pf4xbnfg14-mmd-1 .labelBkg{background-color:rgba(255, 255, 255, 0.5);}#pf4xbnfg14-mmd-1 .cluster rect{fill:hsl(0, 0%, 98.9215686275%);stroke:#707070;stroke-width:1px;}#pf4xbnfg14-mmd-1 .cluster text{fill:#333;}#pf4xbnfg14-mmd-1 .cluster span{color:#333;}#pf4xbnfg14-mmd-1 .node .collapsed-indicator{fill:#707070;stroke:none;opacity:0.6;}#pf4xbnfg14-mmd-1 .node .collapsed-separator{stroke:#707070;stroke-width:0.75px;}#pf4xbnfg14-mmd-1 div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:Inter,Arial,sans-serif;font-size:12px;background:hsl(-160, 0%, 93.3333333333%);border:1px solid #707070;border-radius:2px;pointer-events:none;z-index:100;}#pf4xbnfg14-mmd-1 .flowchartTitleText{text-anchor:middle;font-size:18px;fill:#000000;}#pf4xbnfg14-mmd-1 rect.text{fill:none;stroke-width:0;}#pf4xbnfg14-mmd-1 .icon-shape,#pf4xbnfg14-mmd-1 .image-shape{background-color:white;text-align:center;}#pf4xbnfg14-mmd-1 .icon-shape p,#pf4xbnfg14-mmd-1 .image-shape p{background-color:white;padding:2px;}#pf4xbnfg14-mmd-1 .icon-shape .label rect,#pf4xbnfg14-mmd-1 .image-shape .label rect{opacity:0.5;background-color:white;fill:white;}#pf4xbnfg14-mmd-1 .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#pf4xbnfg14-mmd-1 .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#pf4xbnfg14-mmd-1 .node .neo-node{stroke:#999;}#pf4xbnfg14-mmd-1 [data-look=\"neo\"].node rect,#pf4xbnfg14-mmd-1 [data-look=\"neo\"].cluster rect,#pf4xbnfg14-mmd-1 [data-look=\"neo\"].node polygon{stroke:url(#pf4xbnfg14-mmd-1-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#pf4xbnfg14-mmd-1 [data-look=\"neo\"].swimlane.cluster rect{filter:none;}#pf4xbnfg14-mmd-1 [data-look=\"neo\"].node path{stroke:url(#pf4xbnfg14-mmd-1-gradient);stroke-width:1px;}#pf4xbnfg14-mmd-1 [data-look=\"neo\"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#pf4xbnfg14-mmd-1 [data-look=\"neo\"].node .neo-line path{stroke:#999;filter:none;}#pf4xbnfg14-mmd-1 [data-look=\"neo\"].node circle{stroke:url(#pf4xbnfg14-mmd-1-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#pf4xbnfg14-mmd-1 [data-look=\"neo\"].node circle .state-start{fill:#000000;}#pf4xbnfg14-mmd-1 [data-look=\"neo\"].icon-shape .icon{fill:url(#pf4xbnfg14-mmd-1-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#pf4xbnfg14-mmd-1 [data-look=\"neo\"].icon-shape .icon-neo path{stroke:url(#pf4xbnfg14-mmd-1-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#pf4xbnfg14-mmd-1 :root{--mermaid-font-family:Inter,Arial,sans-serif;}StartFinish",
+      "fontFaces": [
+        "Inter",
+        "Source Serif 4",
+        "Source Serif 4",
+        "Source Serif 4",
+        "KaTeX_Main",
+        "KaTeX_Math",
+        "Source Serif 4"
+      ],
+      "imageWidth": 1,
+      "template": "EDT-01",
+      "text": true,
+      "pages": 1
+    },
+    "pdf": {
+      "bytes": 52679,
+      "sha256": "82730d8d1b31d24ed7b6512693fa8e965dff4c897bdbd76de454eeeb4d378658",
+      "flattenedSha256": "ed1be74d717703eb25bb6959b8c138df353181e994572fcc20b21e6aa1c1d9c9",
+      "contentChecked": true,
+      "method": "Chromium PDF from application-produced verified flattened print document"
+    },
+    "book": {
+      "htmlSha256": "c094d30573856ef8900fbe77751a6cc74136b6e352989c953cd4c93e079ae066",
+      "pdfSha256": "bc730d324a814c4a616d839fc27ba868139c4e53183bcd218da271c77ca97a82",
+      "pdfBytes": 56752,
+      "contentChecked": true
+    },
+    "outputs": [
+      {
+        "mode": "html-standalone",
+        "enhancements": false,
+        "bytes": 349463,
+        "sha256": "6086fb0cf4365badc8e3ab04524c18257b77d2dd520c71b1788ed1f536d6a2c3",
+        "htmlSha256": "6086fb0cf4365badc8e3ab04524c18257b77d2dd520c71b1788ed1f536d6a2c3",
+        "files": 1
+      },
+      {
+        "mode": "html-zip",
+        "enhancements": false,
+        "bytes": 219510,
+        "sha256": "1ca22ac3510d954b6f405c9b69aa709fc5511e4279aa80570814d7a87253ccdb",
+        "htmlSha256": "fca184f30cf1d4cea9e4de97166dc26ce35489a06ef0f63410955c06a783081f",
+        "files": 16
+      },
+      {
+        "mode": "html-publication",
+        "enhancements": false,
+        "bytes": 219544,
+        "sha256": "e1fb9234ba1ce82dd85edd057fbd41b2c3a5a2d43abcd7d3d2e3b8bbed9a9b64",
+        "htmlSha256": "6184a3c23235c1d00ea3a5c1e21b7846b13635f10a178396f23deeaa3f0872a4",
+        "files": 16
+      },
+      {
+        "mode": "html-publication",
+        "enhancements": true,
+        "bytes": 220426,
+        "sha256": "ae006a4072440cef733a164731206d6c4b43dbd30f4160e7af32407dbcc74e99",
+        "htmlSha256": "95d1da9ff276e52096dcd4c3c3999ee139eaff55e4e9fdad3bfd5dbaf22594fb",
+        "files": 17
+      }
+    ],
+    "projectBundle": {
+      "bytes": 3462,
+      "sha256": "fc77daf0e4cb501c94b4da7e625ae4463032307609360bbd2e6706e542ab6657",
+      "sourceSha256": "1562b93254bc0dc76c220aa60936363e53cb3a05a9597d754beefc6e951e5ffe"
+    }
+  },
+  "errors": [],
+  "status": "RUNNING",
+  "started": "2026-11-29T20:54:22.410Z",
+  "browser": "HeadlessChrome/156.0.8078.108"
+}

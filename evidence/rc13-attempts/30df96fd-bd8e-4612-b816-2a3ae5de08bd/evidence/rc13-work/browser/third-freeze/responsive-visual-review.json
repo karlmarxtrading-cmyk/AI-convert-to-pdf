@@ -1,0 +1,58 @@
+{
+  "candidateSha256": "f53de3a16f0444e73d991940bc1f9d9bea118c8e3a34e79b348ff1b2b51d7d88",
+  "distTreeSha256": "9d85b9964b6277df4d34c8a670a13297c7b3ece939ac4f07924af4708ea9c8c1",
+  "engine": "HeadlessChrome/156.0.8078.108",
+  "observed": [
+    {
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "docLang": "id",
+      "uiLang": "id",
+      "status": "Revisi 1 \u00b7 2 halaman \u00b7 2 lintasan",
+      "paperWidth": 358,
+      "pages": 2,
+      "frameWidth": 390,
+      "paneWidth": 390,
+      "finalHeading": true
+    },
+    {
+      "width": 1366,
+      "height": 900,
+      "scrollWidth": 1366,
+      "docLang": "id",
+      "uiLang": "en",
+      "status": "Revision 1 \u00b7 2 pages \u00b7 2 passes",
+      "paperWidth": 595,
+      "pages": 2,
+      "frameWidth": 627,
+      "paneWidth": 627,
+      "finalHeading": true
+    }
+  ],
+  "pass": true,
+  "method": "Screenshots captured from the production UI after source preview update and after final layout/fit-to-pane completion. Visual inspection across two viewports; each screen uses synthetic, non-private text.",
+  "visualObservations": [
+    "390\u00d7844 ID has grouped, readable navigation; the step strip continues horizontally. Switching from document to paged preview shows the table of contents and the second sheet begins below the viewport. The 358px sheet sits inside the 390px pane.",
+    "1366\u00d7900 EN shows source, preview and format options side by side. The 595px sheet fits the 627px pane. The table of contents entries and their page number column are visually distinct.",
+    "In document mode, the quadratic formula, two-column table, and final heading remain visible in both viewport samples."
+  ],
+  "screenshots": [
+    {
+      "file": "evidence/rc13/browser/ui/doc-1366.png",
+      "sha256": "aad943366212d8da68f696c831ae5dbd453acd5f7b3f11a39391eb5fb103dbff"
+    },
+    {
+      "file": "evidence/rc13/browser/ui/doc-390.png",
+      "sha256": "bc6ba48643ec0063732948083325a9bf83d6176e9c107305e2638afe329359d0"
+    },
+    {
+      "file": "evidence/rc13/browser/ui/pages-1366.png",
+      "sha256": "307e71d6e088b231971d8ac10e6d7facb526efd940b63c6a1f3e27725bb49bc0"
+    },
+    {
+      "file": "evidence/rc13/browser/ui/pages-390.png",
+      "sha256": "53fd124f754909c54c485c449333527c9e02790b81e8c557e2be3004efec312f"
+    }
+  ]
+}

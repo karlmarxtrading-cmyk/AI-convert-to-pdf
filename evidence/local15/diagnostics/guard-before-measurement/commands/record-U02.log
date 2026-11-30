@@ -1,0 +1,14 @@
+file:///workspace/scratch/a43bde8b2f56/rc15/candidate/scripts/acceptance-policy.mjs:27
+  if (!condition) throw Error(message);
+                        ^
+
+Error: Missing/stale acceptance run
+    at requireFact (file:///workspace/scratch/a43bde8b2f56/rc15/candidate/scripts/acceptance-policy.mjs:27:25)
+    at readStart (file:///workspace/scratch/a43bde8b2f56/rc15/candidate/scripts/acceptance.mjs:97:3)
+    at cli (file:///workspace/scratch/a43bde8b2f56/rc15/candidate/scripts/acceptance.mjs:245:15)
+    at file:///workspace/scratch/a43bde8b2f56/rc15/candidate/scripts/record-large-gates.mjs:45:5
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v24.22.3

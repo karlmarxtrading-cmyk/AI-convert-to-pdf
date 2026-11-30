@@ -1,0 +1,19 @@
+{
+  "runId": "c667e9c0-8c41-438f-9e8d-dcc85541f2b9",
+  "firstObservedExit": 1,
+  "secondObservedExit": 0,
+  "scope": "Persis filter application file pada docs/verification-tools/verify-rc13-input.py. Bukti non-aplikasi boleh berbeda.",
+  "onlyInSecond": [
+    "evidence/rc13/browser/ui/doc-1366.png",
+    "evidence/rc13/browser/ui/doc-390.png",
+    "evidence/rc13/browser/ui/pages-1366.png",
+    "evidence/rc13/browser/ui/pages-390.png"
+  ],
+  "onlyInFirst": [],
+  "changedSharedFiles": [],
+  "sharedApplicationFileCount": 598,
+  "cause": "Empat tangkapan layar UI dihasilkan setelah inventaris ZIP pertama diambil. G01 membandingkan subfolder browser/ui ini dengan salinan kerja.",
+  "resolution": "G01 dan G02 diulang setelah penulis tangkapan layar selesai, terhadap satu snapshot baru. Source, dist, kontrak, dan ambang pengujian tetap sama.",
+  "G01": "input-2",
+  "G02": "clean-build-2"
+}

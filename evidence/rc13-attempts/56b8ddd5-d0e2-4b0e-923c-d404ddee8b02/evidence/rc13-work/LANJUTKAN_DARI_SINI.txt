@@ -1,0 +1,1 @@
+Gunakan root ekstraksi yang berisi package.json. Periksa dist.build-manifest.json, evidence/rc13/acceptance/start.json dan status pekerjaan. Lanjutkan sesuai docs/RECOVERY.md.

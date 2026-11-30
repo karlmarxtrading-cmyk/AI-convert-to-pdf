@@ -1,0 +1,14 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> paperforma@3.0.0-rc.14 test:acceptance
+> node --test tests/scripts/release-acceptance.test.mjs tests/scripts/large-acceptance.test.mjs tests/scripts/trace-acceptance.test.mjs tests/scripts/local-acceptance.test.mjs
+
+✔ U01 and U04 reject failed one-shot, external assembly, partial and stale production artifacts with coherent hashes (10.1328ms)
+✔ one failed JSON cannot satisfy any of eight claimed PASS rows; aggregate always reports 24 dispositions (11.169176ms)
+✔ U06 positive capacity control, repeated observation and altered heap after coherently rebinding (6.86099ms)
+✔ U07 independent A/B TeX, modes and eighteen same-count mutations (2.328735ms)
+✔ U08 reopens physical ordered markers and both HTML routes; rebound empty PDF label and native paste discrepancy reject (2096.91463ms)
+✔ U05 full offline control and same-digest rebound mutations of source text, requests and link counts (8416.574428ms)
+✔ fails closed for partial local evidence and honors real failures with external blockers (3.980434ms)
+✔ a reserved browser shortcut alone cannot qualify the interaction gate (0.7325ms)
+✔ promotion rejects wrong rehearsal mode, missing proof, stale identity and altered build log (74.023893ms)

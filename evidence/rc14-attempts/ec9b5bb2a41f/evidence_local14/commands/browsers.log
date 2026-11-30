@@ -1,0 +1,10 @@
+Supplemental local-only browser pass; frozen application and tests. Remote settings and telemetry disabled, nonlocal browser HTTP/HTTPS routed to non-forwarding loopback rejection proxy.
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> paperforma@3.0.0-rc.14 test:browsers
+> node tests/e2e/cross-browser.mjs
+
+✓ Chromium HeadlessChrome/156.0.8078.108: preview worker, layout 12p pass (5763 ms), 50 bagian 86p pass (11266 ms) 
+✓ Firefox firefox/161.0: preview worker, layout 11p pass (16206 ms), 50 bagian 86p pass (25982 ms) 
+✗ webkit: TypeError: fetch failed
+{"engines":["chromium:pass","firefox:pass","webkit:fail"],"pass":false,"missing":[],"failed":["webkit"],"renderedHtmlIdenticalAcrossEngines":null,"exitCode":1}

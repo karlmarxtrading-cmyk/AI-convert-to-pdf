@@ -1,0 +1,18 @@
+[
+  {
+    "file": "PAPERFORMA_RC14_AUDIT_PENGARAHAN_DAN_PROMPT_20261130.zip",
+    "sha256": "be261f67cfcb77392a8db6f43a1389051c4c26292a5c92d4e46be785f96a306c",
+    "size": 5554645,
+    "files": 136,
+    "hashes": 135,
+    "crc": "all entries read successfully"
+  },
+  {
+    "file": "PAPERFORMA_LOCAL_3.0.0-rc.14_KANDIDAT_HOLD_SOURCE_DIST_EVIDENCE.zip",
+    "sha256": "a4a879ad7302679682b10686d1d00bdcabfe11bffc4bc5743c4adbff701df20f",
+    "size": 367337897,
+    "files": 8241,
+    "hashes": 8240,
+    "crc": "all entries read successfully"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "status": "FAIL",
+  "stage": "before acceptance start",
+  "runId": null,
+  "command": "npm run build:pages",
+  "raw": "build-prod.log",
+  "cause": "rc.14 remained in the HTML pf-version meta tag; build also refreshed generated third-party notices before computing its fingerprint.",
+  "action": "Update the active HTML tag to rc.15. Preserve generated notices and begin a new stable production and QA build. No gate had been collected."
+}

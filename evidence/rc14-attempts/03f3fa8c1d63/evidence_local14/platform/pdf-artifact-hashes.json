@@ -1,0 +1,122 @@
+{
+  "candidateSha256": "03f3fa8c1d633ed9c69aaab6abe33e71ce47cb1687d5f786a7e7a470bf5cd2bd",
+  "distTreeSha256": "b56a9c0e40cc3788fb5ff24f7e9289328c409f502f70117ca483703654068df0",
+  "distQaTreeSha256": "058c3afc373b8c75f3923b476b4072171a0e2052cd1b9130f14868d998f20954",
+  "verificationResultSha256": "49969ed49e7b775a4cbae99abb4a5c1acafe6cba2afaf6daf249243ccfdcea97",
+  "pdfs": [
+    {
+      "case": "small-mixed-A4",
+      "engine": "Chrome HeadlessChrome/156.0.8078.108",
+      "pages": 10,
+      "bytes": 343488,
+      "sha256": "547c3a4d920ab1564084d1833ef1668bcca6cca781a5efc52c3e0b8e03769f7a",
+      "path": "evidence/pdf/small-mixed-A4.chrome.pdf"
+    },
+    {
+      "case": "small-mixed-A4",
+      "engine": "Firefox firefox/161.0",
+      "pages": 10,
+      "bytes": 425009,
+      "sha256": "80b1e608fdb08a0b5ff475c413b8c767fd3c13afb19786cc7bd0f809f16a3a4a",
+      "path": "evidence/pdf/small-mixed-A4.firefox.pdf"
+    },
+    {
+      "case": "trigonometry-A4",
+      "engine": "Chrome HeadlessChrome/156.0.8078.108",
+      "pages": 3,
+      "bytes": 61268,
+      "sha256": "a0c438b71056ab84b32a45013feeaef9f023784637fa2a669a7c181ec552f8ca",
+      "path": "evidence/pdf/trigonometry-A4.chrome.pdf"
+    },
+    {
+      "case": "trigonometry-A4",
+      "engine": "Firefox firefox/161.0",
+      "pages": 3,
+      "bytes": 106562,
+      "sha256": "dbd3482087a07598ca81e01224cfeec0360c6685ef62695d009756705cde61b0",
+      "path": "evidence/pdf/trigonometry-A4.firefox.pdf"
+    },
+    {
+      "case": "einstein-A4",
+      "engine": "Chrome HeadlessChrome/156.0.8078.108",
+      "pages": 1,
+      "bytes": 51140,
+      "sha256": "c367f4d64c857b5c03fe9eceecff5405181b5654d2ed24e91e8f2f3976ee5a95",
+      "path": "evidence/pdf/einstein-A4.chrome.pdf"
+    },
+    {
+      "case": "einstein-A4",
+      "engine": "Firefox firefox/161.0",
+      "pages": 1,
+      "bytes": 88500,
+      "sha256": "6dac0ad3464c402c9a818ba95a620994ef4c426c8a835885bb7b8e9f2f73bd4e",
+      "path": "evidence/pdf/einstein-A4.firefox.pdf"
+    },
+    {
+      "case": "small-mixed-Letter-landscape",
+      "engine": "Chrome HeadlessChrome/156.0.8078.108",
+      "pages": 13,
+      "bytes": 350117,
+      "sha256": "0af6b461e4981709f4af19ee8b9b5d3d34439edd5baf96da630eac28d84b9e64",
+      "path": "evidence/pdf/small-mixed-Letter-landscape.chrome.pdf"
+    },
+    {
+      "case": "small-mixed-Letter-landscape",
+      "engine": "Firefox firefox/161.0",
+      "pages": 13,
+      "bytes": 435118,
+      "sha256": "dd614715e87acbd367d39eac141048f082802c7f4f90e20e294e67dc5b917772",
+      "path": "evidence/pdf/small-mixed-Letter-landscape.firefox.pdf"
+    },
+    {
+      "case": "small-mixed-A5",
+      "engine": "Chrome HeadlessChrome/156.0.8078.108",
+      "pages": 20,
+      "bytes": 366757,
+      "sha256": "34f687987861f28b39ed1f0ef321776e4412a3573249b27efb5b6d7c6de2db1b",
+      "path": "evidence/pdf/small-mixed-A5.chrome.pdf"
+    },
+    {
+      "case": "small-mixed-A5",
+      "engine": "Firefox firefox/161.0",
+      "pages": 20,
+      "bytes": 460760,
+      "sha256": "1be4cb62dba2391f00ce7d1dd3a16911cf8f5215f06332527045faa6d689e0fb",
+      "path": "evidence/pdf/small-mixed-A5.firefox.pdf"
+    },
+    {
+      "case": "medium-30",
+      "engine": "Chrome HeadlessChrome/156.0.8078.108",
+      "pages": 62,
+      "bytes": 770069,
+      "sha256": "ea28d0840f7c9b7e14a187ff4d0aafeae0c1d5e4e37520647b789a8946117fdd",
+      "path": "evidence/pdf/medium-30.chrome.pdf"
+    },
+    {
+      "case": "medium-30",
+      "engine": "Firefox firefox/161.0",
+      "pages": 62,
+      "bytes": 976978,
+      "sha256": "c31ac5bed499173e88a852f0823e4a74c9e756e2bc9da28c968df8e945565d2d",
+      "path": "evidence/pdf/medium-30.firefox.pdf"
+    },
+    {
+      "case": "large-115",
+      "engine": "Chrome HeadlessChrome/156.0.8078.108",
+      "pages": 195,
+      "bytes": 1649918,
+      "sha256": "a52c55a95271cc01009045a66fdb516e71025d5f81e356b41079fa9507d7cf57",
+      "path": "evidence/pdf/large-115.chrome.pdf"
+    },
+    {
+      "case": "large-115",
+      "engine": "Firefox firefox/161.0",
+      "pages": 195,
+      "bytes": 2141547,
+      "sha256": "19b918155cdc6d94bef2c239fca9569b41b16f7538e8bdb39a725148a179eff2",
+      "path": "evidence/pdf/large-115.firefox.pdf"
+    }
+  ],
+  "totalBytes": 8227231,
+  "totalPages": 608
+}

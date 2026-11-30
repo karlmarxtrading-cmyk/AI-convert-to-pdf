@@ -1,0 +1,14 @@
+[
+  {
+    "at": "2026-11-30T07:33:44.027186+00:00",
+    "availableCores": 9,
+    "busyFraction": 0.5653,
+    "loadAverageOneMinute": 22.04
+  },
+  {
+    "at": "2026-11-30T07:33:49.028339+00:00",
+    "availableCores": 9,
+    "busyFraction": 0.6538,
+    "loadAverageOneMinute": 21.16
+  }
+]

@@ -1,0 +1,96 @@
+{
+  "kind": "Unreleased development comparison, public 590-section source, same Chromium CPU set 6\u20138. Earlier loaded experiments are retained.",
+  "order": [
+    "dist-last",
+    "dist-reuse",
+    "dist-reuse",
+    "dist-last"
+  ],
+  "sourceSha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+  "articleSha256": "7155ec4e82efd707870c99aaa60e3747c6024b1acf85837d5ac2cfefc47e31c1",
+  "outlineSha256": "df03a617b7dc7f092f941f4e8865df628463b32a72f88f65ba449869c8672f01",
+  "blocks": 5902,
+  "allEqual": true,
+  "snapshots": {
+    "dist-last": {
+      "treeFileListSha256": "83f6e0830a825857a1ad2b9ceed300a9ac0d0cff0638bcb77a0906f9697ff8d1",
+      "arms": 2,
+      "readyMs": [
+        10079,
+        8384
+      ],
+      "medianReadyMs": 9231.5,
+      "largestGapMs": [
+        1404,
+        1120
+      ],
+      "workerCount": [
+        1,
+        1
+      ]
+    },
+    "dist-reuse": {
+      "treeFileListSha256": "bb09d159fe7397c288dba6a1a64ee62549ee8d9cd94f8c7fc4be4d1fb0ea0b83",
+      "arms": 2,
+      "readyMs": [
+        6425,
+        6477
+      ],
+      "medianReadyMs": 6451.0,
+      "largestGapMs": [
+        655,
+        637
+      ],
+      "workerCount": [
+        2,
+        2
+      ]
+    }
+  },
+  "whole": {
+    "sections": 590,
+    "actualPages": 1000,
+    "previewMs": 7769,
+    "layoutMs": 46789,
+    "readyMs": 54558,
+    "firstProgressMs": 647,
+    "maxProgressGapMs": 2667,
+    "maxEventLoopGapMs": {
+      "preview": 1221,
+      "layout": 499
+    },
+    "flatOutputVerification": {
+      "status": "pass",
+      "pages": 1000,
+      "inventory": [],
+      "structure": [],
+      "lostBlocks": 0
+    },
+    "pdfSha256": "3f531467529589f0b45a4a2f560e2cfd7de169becc2652ea46f2d6c45a4edf96",
+    "pdfBytes": 8471391,
+    "physicalReadback": "reuse-isolated-590-review.json"
+  },
+  "sourcePatches": {
+    "independent-worker": {
+      "sha256": "f895bc53ae9763735b141418a330df512fb2a5cc013c223bf16e937f409f106a",
+      "files": [
+        "src/engine/analyze.ts",
+        "src/engine/handler.ts",
+        "src/engine/engine.worker.ts",
+        "src/engine/parallel-source.ts",
+        "src/engine/source-model.ts",
+        "tests/unit/engine/parallel-source.test.ts"
+      ],
+      "candidateMatchesStaging": true
+    },
+    "prelayout": {
+      "sha256": "4eedf68b6e3a88c8cc5e76e30f900d0866ca7132ebebd845b5f811f7847c7eff",
+      "files": [
+        "src/render/print-client.ts",
+        "src/render/paginate.ts"
+      ],
+      "candidateMatchesStaging": true
+    }
+  },
+  "protocolNote": "This n=2 ABBA comparison diagnoses an implementation change. Final qualification uses the complete frozen protocols."
+}

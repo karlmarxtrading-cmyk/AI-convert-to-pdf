@@ -1,0 +1,4 @@
+PaperForma lokal 3.0.0-rc.14
+Kualifikasi selesai. Putusan NO_GO. Lihat docs/RELEASE_REPORT.md dan receipt setiap gerbang.
+Lihat STATUS_PEKERJAAN.json dan release.json untuk status terukur. Periksa fixture serta candidateSha256 dan distTreeSha256 sebelum menggunakan bukti.
+Mulai kembali dari docs/ACCEPTANCE.md dan docs/local/OFFLINE.md. Untuk kriteria yang bergantung pada perangkat, baca gerbang G12–G14. Untuk hosting baca docs/DEPLOY_CLOUDFLARE.md.

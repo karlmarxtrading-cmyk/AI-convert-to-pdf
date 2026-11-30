@@ -1,0 +1,40 @@
+{
+  "finding": "DOC-02",
+  "baselineZipSha256": "cd656b9aedea29fa7fec6996970b41a15ddbc2d803cf68b275205ca57ed9d5ff",
+  "environment": "Linux, Node 24.22.3, Vitest 5.1.0, jsdom; clipboard HTML conversion API, standalone HTML and print/book payload DOM",
+  "baseline": {
+    "command": "node_modules/.bin/vitest run tests/unit/render/tmp-doc02-before.test.ts",
+    "source": "Copy baseline-test-source.txt to tests/unit/render/tmp-doc02-before.test.ts inside the extracted RC12 project; create evidence/rc13-work/doc02 before running.",
+    "exitCode": 1,
+    "pass": 2,
+    "fail": 4,
+    "skip": 0,
+    "observation": "One and two trailing LF disappeared without an issue. One and two leading LF failed integrity at export (DOC-01)."
+  },
+  "candidateProbe": {
+    "command": "node_modules/.bin/vitest run --config evidence/rc13-work/doc02/vitest.config.mts evidence/rc13-work/doc02/probe.test.ts",
+    "exitCode": 0,
+    "pass": 6,
+    "fail": 0,
+    "skip": 0,
+    "oracle": "The original input DOM is parsed independently before conversion. Each output is compared directly with its PRE textContent."
+  },
+  "focusedRegression": {
+    "command": "node_modules/.bin/vitest run tests/unit/render/rc13-clipboard-code.test.ts tests/unit/render/rc11-clipboard-guard.test.ts tests/unit/render/rc11-clipboard-fidelity.test.ts tests/unit/render/rc12-clipboard-semantics.test.ts tests/unit/core/rc6-clipboard.test.ts tests/unit/core/rc7-clipboard-math.test.ts",
+    "exitCode": 0,
+    "pass": 78,
+    "fail": 0,
+    "skip": 0
+  },
+  "sha256": {
+    "before.json": "097ba75e4a93b18ddbd815a6aab5dcb43494d93520ddfe2ebf22866d07ec48fc",
+    "after.json": "9864b9db65e0b3d80167a45037106f14c08a55c9d4768420aa4d8c9a57ba321a",
+    "before.log": "7f36337d872ea8b8ddb494bf7f311d2c9b8d4c5278dac47d181e75b4f390e983",
+    "after.log": "d9ef1d36afb4a3a139e9e0ab33119deddc42eedbae8b7121079285d5c1f33b84",
+    "regressions.log": "0bf75e73a55e1f86c1c17e2c1cf52b624590200e532f752198c98c4b0987bf51"
+  },
+  "subsequentChecks": {
+    "literalMathLikeAttributesInsidePre": "pass; annotated spans and code with data-pf-formula retained as literal code, ordinary math outside PRE preserved",
+    "literalCarriageReturnEntity": "CLIPBOARD_INTEGRITY; raw HTML and plain editor text preserved. HTML input containing &#13; inside PRE needs manual review."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "scope": "Peninjauan visual empat halaman publik yang benar-benar dirender ulang pada putaran ini.",
+  "runId": "c667e9c0-8c41-438f-9e8d-dcc85541f2b9",
+  "distTreeSha256": "d8f75198693dbaa0afd7713f3fb0f6f1a9f091306f730bfdaec3282c275b05d3",
+  "at": "2026-11-29T14:44:29.801123+00:00",
+  "samples": [
+    {
+      "pdf": "examples/rc13/pdf/mixed-supported-BUS-01-A5-portrait.pdf",
+      "page": 14,
+      "pages": 21,
+      "pdfSha256": "71202c1a20282a6af36f6ad444879ebdaf77d82487d04a3937ab3ce5172e656c",
+      "observed": "Judul dan label Python, definisi dan baris_001–014 terbaca. Indentasi serta pembungkusan komentar sesuai kotak kode."
+    },
+    {
+      "pdf": "examples/rc13/pdf/mixed-supported-BUS-01-A5-portrait.pdf",
+      "page": 15,
+      "pages": 21,
+      "pdfSha256": "71202c1a20282a6af36f6ad444879ebdaf77d82487d04a3937ab3ce5172e656c",
+      "observed": "Awal halaman membawa label lanjutan dan baris_015 dengan margin bawah yang jelas."
+    },
+    {
+      "pdf": "examples/rc13/pdf/trigonometry-BUS-01-Letter-landscape.pdf",
+      "page": 4,
+      "pages": 21,
+      "pdfSha256": "e597d8119a9f008a92d7107307193dc7375873a8588d369e58f4420fe1f6e6a0",
+      "observed": "Tabel sudut muat pada halaman lanskap, pecahan konversi serta identitas trigonometri tampak utuh."
+    },
+    {
+      "pdf": "examples/rc13/pdf/conversation-BUS-01-Letter-portrait.pdf",
+      "page": 2,
+      "pages": 2,
+      "pdfSha256": "7f98ac6de2898e0eb59ddb15eab138f9360d8f4e9e48c6bcd5903fa31c6af650",
+      "observed": "Tanda minus, tabel dua kolom, blok kode dengan jarak baris kosong dan penutup dialog tampak."
+    }
+  ]
+}

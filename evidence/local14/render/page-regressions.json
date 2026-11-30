@@ -1,0 +1,237 @@
+{
+  "runId": "b3a13466-2653-418e-b241-c6327784616d",
+  "checkpointSha256": "0c865d82209dc89788b1857aeb53d12c16d5f95ca4bdf3f9b1f6686092645418",
+  "before": {
+    "candidateSha256": "7d6a041fb3e7260e7bbee39d3b2c7c3f2194ec99441f9fc8031cb90b484445c5",
+    "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+    "distQaTreeSha256": "17845af1a7a900f97150a63a068db9526347be64fc6a935227bc4bcbc939cae7"
+  },
+  "after": {
+    "candidateSha256": "7d6a041fb3e7260e7bbee39d3b2c7c3f2194ec99441f9fc8031cb90b484445c5",
+    "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+    "distQaTreeSha256": "17845af1a7a900f97150a63a068db9526347be64fc6a935227bc4bcbc939cae7"
+  },
+  "node": "v24.22.3",
+  "native": {
+    "name": "Chromium 156.0.8078.108",
+    "sha256": "cda5016f3e446906cb5d109602e63659aa8ab0e8f3fc48723cb134e0986d340e"
+  },
+  "all": [
+    {
+      "file": "tests/local14/layout-progress.mjs",
+      "command": "node tests/local14/layout-progress.mjs",
+      "testSha256": "6f960e11ac62ca77f549fec127b870f7cbfd4c718a929a59aeab33ed15c43d87",
+      "startedAt": "2026-11-29T21:18:29.334Z",
+      "finishedAt": "2026-11-29T21:18:35.982Z",
+      "exitCode": 0,
+      "output": {
+        "pass": true,
+        "join": {
+          "revision": 2,
+          "id": 2,
+          "joinedId": 2,
+          "prior": "Document findings checked",
+          "fromChecks": "Page check for revision 2 (302 blocks) · Document findings checked",
+          "joined": "Page check for revision 2 (302 blocks) · Document findings checked",
+          "firstWrites": 1,
+          "repeatedWrites": 0,
+          "screen": "center",
+          "description": "render-state"
+        },
+        "finalRevision": 3,
+        "finalJob": 3
+      }
+    },
+    {
+      "file": "tests/local14/layout-lifecycle.mjs",
+      "command": "node tests/local14/layout-lifecycle.mjs",
+      "testSha256": "bcc493e34720bfd40f6cabc0abebb3fd2d858d7d9daf80b21fb3d1dd71c94bed",
+      "startedAt": "2026-11-29T21:18:35.982Z",
+      "finishedAt": "2026-11-29T21:18:41.783Z",
+      "exitCode": 0,
+      "output": {
+        "pass": true,
+        "oldId": 1,
+        "newId": 2,
+        "afterEdit": {
+          "proof": null,
+          "frames": 0,
+          "installed": 1,
+          "released": 1
+        }
+      }
+    },
+    {
+      "file": "tests/local14/foreground-pages.mjs",
+      "command": "node tests/local14/foreground-pages.mjs",
+      "testSha256": "9ccd314c3be7fb4b5b1a044a54f004ed49e0f6b76d42288154093752cddad864",
+      "startedAt": "2026-11-29T21:18:41.783Z",
+      "finishedAt": "2026-11-29T21:18:55.452Z",
+      "exitCode": 0,
+      "output": {
+        "pass": true,
+        "behindModal": {
+          "state": "none",
+          "frames": 0
+        },
+        "events": [
+          {
+            "event": "started",
+            "live": 1,
+            "modal": true
+          },
+          {
+            "event": "source",
+            "live": 1
+          },
+          {
+            "event": "released",
+            "live": 0
+          }
+        ],
+        "resumed": {
+          "pages": 52,
+          "proof": "pass",
+          "previous": 2,
+          "current": 3,
+          "frames": 1
+        },
+        "explicit": {
+          "id": 4,
+          "observed": 4,
+          "status": "running"
+        },
+        "completed": {
+          "status": "done",
+          "id": 4,
+          "verified": "pass",
+          "frames": 1
+        },
+        "empty": {
+          "source": "",
+          "status": "none",
+          "frames": 0
+        }
+      }
+    },
+    {
+      "file": "tests/local14/preview-ready.mjs",
+      "command": "node tests/local14/preview-ready.mjs",
+      "testSha256": "9b64ee79eb3a18465573091e76b718b4ffa7e62c76da9bba7b79fc1c8eb4f1e0",
+      "startedAt": "2026-11-29T21:18:55.452Z",
+      "finishedAt": "2026-11-29T21:19:05.577Z",
+      "exitCode": 0,
+      "output": {
+        "pass": true,
+        "firstMarker": {
+          "text": " · raw 1f4b9345ef · rev 1",
+          "state": "complete",
+          "sourceHead": "# **Kumpulan Rumus Trigonometri Lengkap**\n\nBerikut kumpulan rumus trigon",
+          "visibleHash": "b16346112b728527a493ccef99a33a94ccdc0201eb1d01c753538068ca7f0874",
+          "hash": "b16346112b728527a493ccef99a33a94ccdc0201eb1d01c753538068ca7f0874",
+          "mathCount": 231,
+          "article": true,
+          "mathSha256": "18e95cfc86746f088967c37ad7172a09b448fd0fc367220711d6006294ec87a3"
+        },
+        "sameHashAssignments": 1,
+        "anchors": true,
+        "actions": [
+          {
+            "kind": "join",
+            "ready": "processing"
+          },
+          {
+            "kind": "edit",
+            "ready": "processing"
+          },
+          {
+            "kind": "undo",
+            "ready": "processing"
+          },
+          {
+            "kind": "new",
+            "ready": "processing"
+          },
+          {
+            "kind": "bad",
+            "ready": "processing"
+          }
+        ],
+        "blankReopened": true,
+        "retried": true
+      }
+    },
+    {
+      "file": "tests/e2e/medium-print-projection.mjs",
+      "command": "PF_PROJECTION_DIST=dist PF_PROJECTION_OUTPUT=evidence/local14/render/medium-print-projection node tests/e2e/medium-print-projection.mjs",
+      "testSha256": "14704c9be645a5ce61a4a490911080aad37423135eb8ed5d5821a620c05df59f",
+      "startedAt": "2026-11-29T21:19:05.578Z",
+      "finishedAt": "2026-11-29T21:19:44.805Z",
+      "exitCode": 0,
+      "output": {
+        "pass": true,
+        "result": {
+          "browser": "HeadlessChrome/156.0.8078.108",
+          "sourceChars": 145136,
+          "checks": [
+            {
+              "mode": "worker",
+              "action": "cancel",
+              "status": "PASS",
+              "requests": 1,
+              "frames": 0
+            },
+            {
+              "mode": "worker",
+              "action": "stale",
+              "status": "PASS",
+              "requests": 2,
+              "frames": 0
+            },
+            {
+              "mode": "worker",
+              "action": "validate",
+              "status": "PASS",
+              "pages": 52,
+              "blocks": 351,
+              "hash": "eac808b9d7205917889486b3fdf2629d253ac9af1a341f8847e369c78b10e800"
+            },
+            {
+              "mode": "fallback",
+              "action": "validate",
+              "status": "PASS",
+              "pages": 52,
+              "blocks": 351,
+              "hash": "eac808b9d7205917889486b3fdf2629d253ac9af1a341f8847e369c78b10e800"
+            }
+          ],
+          "status": "PASS"
+        },
+        "resultsSha256": "3f6bd08438cb2d384bca1d884ea82c26126ee9a1c93bf5b20fb881279422fbee"
+      }
+    },
+    {
+      "files": [
+        "tests/unit/render/book-page-tick.test.ts",
+        "tests/unit/render/print-projection.test.ts",
+        "tests/unit/ui/rc7-recovery.test.ts",
+        "tests/unit/ui/studio-controls.test.ts",
+        "tests/unit/ui/save-recovery.test.ts"
+      ],
+      "command": "node node_modules/vitest/vitest.mjs run --no-fsModuleCache tests/unit/render/book-page-tick.test.ts tests/unit/render/print-projection.test.ts tests/unit/ui/rc7-recovery.test.ts tests/unit/ui/studio-controls.test.ts tests/unit/ui/save-recovery.test.ts",
+      "testSha256": [
+        "ea4fa0fd77ead6a73cba561d0a3629b1d1e33ac0a5dba9c740605a3e53cd8a8c",
+        "a288758b3de1a52f6d8656fa8659af472fd83134fa08c3f31367f09eac1f8d6e",
+        "439ffc5f6efb5db18e0adf747539b23993f0285aa292dc7bac6b65f5b81eb986",
+        "74df3001038adce5ba56e20d0896d2c9873c1e27c3ced528e9c8f8e7a602740a",
+        "c44e5d4c5cfc5d62183385f35b181efdf365dd2866323c4ccb06d61b3a345728"
+      ],
+      "startedAt": "2026-11-29T21:19:44.805Z",
+      "finishedAt": "2026-11-29T21:19:57.954Z",
+      "exitCode": 0,
+      "output": {
+        "pass": true
+      }
+    }
+  ]
+}

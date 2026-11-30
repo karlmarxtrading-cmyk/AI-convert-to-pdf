@@ -1,0 +1,5 @@
++ ["node", "scripts/acceptance.mjs", "observe", "print-boundary-1", "--out", "evidence/rc14/lifecycle/print-boundary.json", "--", "node", "tests/e2e/local-print-lifecycle.mjs"]
+Measuring print-boundary-1; command log: evidence/rc14/acceptance/observations/print-boundary-1.log
++ ["node", "scripts/acceptance.mjs", "observe", "ordinary-large-print-1", "--out", "evidence/rc14/lifecycle/ordinary-large-print.json", "--", "node", "tests/e2e/rc13-large-print.mjs", "evidence/rc14/lifecycle/ordinary-large-print.json"]
+Measuring ordinary-large-print-1; command log: evidence/rc14/acceptance/observations/ordinary-large-print-1.log
+{"section": "print-lifecycle", "unsuccessfulCommands": []}

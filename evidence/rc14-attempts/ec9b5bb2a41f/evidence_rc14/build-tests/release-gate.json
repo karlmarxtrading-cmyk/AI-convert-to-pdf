@@ -1,0 +1,86 @@
+{
+  "tool": "tests/e2e/release-gate.mjs",
+  "candidateSha256": "ec9b5bb2a41f6001d5bb4d88c2f60c27754b9f1fd5f7195f46c5b8aa8158b34b",
+  "at": "2026-11-29T21:03:27.094Z",
+  "pass": true,
+  "results": [
+    {
+      "case": "bersih (kontrol)",
+      "verifierPassed": true,
+      "expected": "pass",
+      "ok": true
+    },
+    {
+      "case": "panggilan backend /api/pdf",
+      "verifierPassed": false,
+      "expected": "fail",
+      "ok": true
+    },
+    {
+      "case": "teks harga di HTML",
+      "verifierPassed": false,
+      "expected": "fail",
+      "ok": true
+    },
+    {
+      "case": "kait QA di build produksi",
+      "verifierPassed": false,
+      "expected": "fail",
+      "ok": true
+    },
+    {
+      "case": "_worker.js",
+      "verifierPassed": false,
+      "expected": "fail",
+      "ok": true
+    },
+    {
+      "case": "functions/",
+      "verifierPassed": false,
+      "expected": "fail",
+      "ok": true
+    },
+    {
+      "case": "print.html hilang",
+      "verifierPassed": false,
+      "expected": "fail",
+      "ok": true
+    },
+    {
+      "case": "_headers tanpa CSP",
+      "verifierPassed": false,
+      "expected": "fail",
+      "ok": true
+    },
+    {
+      "case": "Worker analisis hilang",
+      "verifierPassed": false,
+      "expected": "fail",
+      "ok": true
+    },
+    {
+      "case": "sumber daya eksternal",
+      "verifierPassed": false,
+      "expected": "fail",
+      "ok": true
+    },
+    {
+      "case": "identitas versi hilang",
+      "verifierPassed": false,
+      "expected": "fail",
+      "ok": true
+    },
+    {
+      "case": "HTML source belum dibangun",
+      "verifierPassed": false,
+      "expected": "fail",
+      "ok": true
+    },
+    {
+      "case": "aset entry hilang",
+      "verifierPassed": false,
+      "expected": "fail",
+      "ok": true
+    }
+  ]
+}

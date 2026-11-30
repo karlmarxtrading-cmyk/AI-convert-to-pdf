@@ -1,0 +1,69 @@
+{
+  "fixture": {
+    "bytes": 2852736,
+    "sha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+    "sections": 590
+  },
+  "root": "immutable RC14",
+  "dist": "dist-qa",
+  "distTreeSha256": "17845af1a7a900f97150a63a068db9526347be64fc6a935227bc4bcbc939cae7",
+  "sourceSha256": "7d6a041fb3e7260e7bbee39d3b2c7c3f2194ec99441f9fc8031cb90b484445c5",
+  "browser": "156.0.8078.108",
+  "browserSha256": "cda5016f3e446906cb5d109602e63659aa8ab0e8f3fc48723cb134e0986d340e",
+  "node": "v24.22.3",
+  "affinity": "Cpus_allowed_list:\t4-6",
+  "arms": [
+    {
+      "name": "A",
+      "wallMs": 6239.233400000001,
+      "maxEventLoopGapMs": 1310.199999999255,
+      "trace": {
+        "path": "A.trace.json.gz",
+        "sha256": "76bb744b5a979f3d265cfb3570bcd69aeb92560c04ad2be10f61ebeee0ccf36b",
+        "bytes": 3392750
+      },
+      "raw": "A.json",
+      "rawSha256": "c940c9866a4fb7866e0d33fd14afab090f2bef42b51b368cb801bef9d1cf45b0"
+    },
+    {
+      "name": "negative-control",
+      "wallMs": 4916.165107999999,
+      "maxEventLoopGapMs": 388.70000000018626,
+      "trace": {
+        "path": "negative-control.trace.json.gz",
+        "sha256": "d634cff080f49927fbd42a1ecd3398523aa00000a280772b5cde56b7f5ff7d13",
+        "bytes": 2641767
+      },
+      "raw": "negative-control.json",
+      "rawSha256": "b5f859bcecc181c27877e77949cd4d97d34708549cdb4fd4e85c860eb989b5e2"
+    },
+    {
+      "name": "single-full-text",
+      "wallMs": 5068.072561000001,
+      "maxEventLoopGapMs": 728.4000000003725,
+      "trace": {
+        "path": "single-full-text.trace.json.gz",
+        "sha256": "04422727030e9501cb9fd7f3c68b965251e1307846bbfa7e1e898c3db06f9908",
+        "bytes": 2622953
+      },
+      "raw": "single-full-text.json",
+      "rawSha256": "c94499c03d116a13e31ac8d88008abdaf9ae5aa0360b130560d8e5c71e384f6d"
+    },
+    {
+      "name": "single-full-text-plain",
+      "wallMs": 4663.0172109999985,
+      "maxEventLoopGapMs": 470.79999999981374,
+      "trace": null,
+      "raw": "single-full-text-plain.json",
+      "rawSha256": "7134403480b4d1e281e4a4c15745555107ddfa3e02d213cbfd4f9efc808aceb0"
+    },
+    {
+      "name": "A-plain",
+      "wallMs": 4736.404811,
+      "maxEventLoopGapMs": 557.2000000001863,
+      "trace": null,
+      "raw": "A-plain.json",
+      "rawSha256": "0a00c3b378b319737bcf372e94f9964993e5fdb0e9b72134c019578213aed62a"
+    }
+  ]
+}

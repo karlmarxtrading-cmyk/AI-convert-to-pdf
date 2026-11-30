@@ -1,0 +1,347 @@
+{
+  "schema": 1,
+  "diagnosticOnly": true,
+  "decisionAuthority": false,
+  "at": "2026-11-29T22:44:46.958740+00:00",
+  "runId": "b3a13466-2653-418e-b241-c6327784616d",
+  "candidateSha256": "7d6a041fb3e7260e7bbee39d3b2c7c3f2194ec99441f9fc8031cb90b484445c5",
+  "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+  "officialExtendedSha256": "db9f934cf620e74ddef286fa28b0b2b4e23050d67c70911d401c77a77cc4e291",
+  "fixture": {
+    "generator": "scripts/generate-stress.mjs",
+    "sections": 590,
+    "officialPhysicalPages": 1000,
+    "sourceSha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+    "sourceBytes": 2852736
+  },
+  "affinity": "4-5",
+  "harness": "External scratch wrapper; original setSource, waitReady, QA static dist and browser launcher; 200 ms heap reads; 16 ms main-page heartbeat. Trace categories include devtools.timeline, blink.user_timing, toplevel and V8/GC. Trial 1 fresh state, trial 2 after new-project/discard and collection on same page. No private source.",
+  "diagnosticWrapperSha256": "12bfd51d22656ecf1aeda95b8100baf4bc4da747ee63d0ebdb7f3ed0ca13088a",
+  "limitations": "Two CPU-affined, instrumented initial previews, without the preceding complete multi-size/pagination/export lifecycle. Absolute diagnostic timings are not contractual measurements. Main thread trace shows recorded slices only; scheduler delay, observer delivery, and unsampled work cannot be inferred from uncovered time. Exclusive slice names count their innermost active timeline event; generic runs and unattributed time are retained. No raw trace or user document included.",
+  "official1000": [
+    {
+      "rep": 1,
+      "pages": 1000,
+      "gapsMs": {
+        "preview": 605,
+        "layout": 728,
+        "pdf": 423,
+        "reedit": 948,
+        "cancel": 887
+      },
+      "responsiveness": true
+    },
+    {
+      "rep": 2,
+      "pages": 1000,
+      "gapsMs": {
+        "preview": 719,
+        "layout": 797,
+        "pdf": 353,
+        "reedit": 694,
+        "cancel": 942
+      },
+      "responsiveness": true
+    },
+    {
+      "rep": 3,
+      "pages": 1000,
+      "gapsMs": {
+        "preview": 1097,
+        "layout": 843,
+        "pdf": 414,
+        "reedit": 990,
+        "cancel": 952
+      },
+      "responsiveness": false
+    },
+    {
+      "rep": 4,
+      "pages": 1000,
+      "gapsMs": {
+        "preview": 1044,
+        "layout": 762,
+        "pdf": 502,
+        "reedit": 661,
+        "cancel": 873
+      },
+      "responsiveness": false
+    },
+    {
+      "rep": 5,
+      "pages": 1000,
+      "gapsMs": {
+        "preview": 1047,
+        "layout": 645,
+        "pdf": 399,
+        "reedit": 785,
+        "cancel": 822
+      },
+      "responsiveness": false
+    }
+  ],
+  "trials": [
+    {
+      "trial": 1,
+      "traceFile": "trace-1.json",
+      "traceBytes": 45074682,
+      "traceSha256": "dff6f46570e663161a1e4d14aafa485d3f75fd318486dd3fc6457d7b40ed67ec",
+      "fullTraceEvents": 195235,
+      "mainThreadEvents": 116421,
+      "heartbeatSamples": 373,
+      "previewWallMs": 9605,
+      "maxHeartbeatMs": 1188.3,
+      "heartbeatOver1000": true,
+      "largestGapWindowMsAfterBegin": [
+        178.8,
+        1367.1
+      ],
+      "nativeMarkersMsAfterBegin": [
+        [
+          "srcdoc-assignment",
+          8912.4
+        ],
+        [
+          "native-iframe-load",
+          9546.6
+        ]
+      ],
+      "intersectingPageLongTasks": [
+        {
+          "startMsAfterBegin": 194.1,
+          "durationMs": 220
+        },
+        {
+          "startMsAfterBegin": 1212.2,
+          "durationMs": 118
+        }
+      ],
+      "mainDuringLargestGap": {
+        "totalMs": 1188.3,
+        "exclusiveTopMs": {
+          "Layout": 549.81,
+          "Receive mojo message": 181.32,
+          "Commit": 120.97,
+          "FunctionCall": 109.96,
+          "PrePaint": 82.28,
+          "UpdateLayoutTree": 46.61,
+          "v8.callFunction": 33.68,
+          "(outside recorded slices)": 15.59,
+          "ThreadControllerImpl::RunTask": 10.61,
+          "V8.GC_MC_INCREMENTAL_EMBEDDER_TRACING": 6.29,
+          "DoDigest": 5.04,
+          "Paint": 4.82
+        },
+        "allExclusiveMs": 1188.3
+      },
+      "mainAcrossPreview": {
+        "totalMs": 9611.49,
+        "exclusiveTopMs": {
+          "(outside recorded slices)": 6108.73,
+          "RunMicrotasks": 838.81,
+          "Layout": 646.09,
+          "Receive mojo message": 374.42,
+          "FunctionCall": 348.27,
+          "Commit": 305.91,
+          "ThreadControllerImpl::RunTask": 167.31,
+          "v8.callFunction": 140.97,
+          "ParseHTML": 128.15,
+          "PrePaint": 118.73,
+          "UpdateLayoutTree": 103.91,
+          "TimerFire": 34.62
+        },
+        "allExclusiveMs": 9611.49
+      },
+      "largestSelectedOverlappingSlices": [
+        {
+          "name": "RunTask",
+          "startMsAfterBegin": 414.58,
+          "fullSliceMs": 797.47
+        },
+        {
+          "name": "ThreadControllerImpl::RunTask",
+          "startMsAfterBegin": 414.59,
+          "fullSliceMs": 797.41
+        },
+        {
+          "name": "Layout",
+          "startMsAfterBegin": 459.71,
+          "fullSliceMs": 565.49
+        },
+        {
+          "name": "RunTask",
+          "startMsAfterBegin": 194.18,
+          "fullSliceMs": 220.12
+        },
+        {
+          "name": "ThreadControllerImpl::RunTask",
+          "startMsAfterBegin": 194.18,
+          "fullSliceMs": 220.01
+        },
+        {
+          "name": "RunTask",
+          "startMsAfterBegin": 1212.33,
+          "fullSliceMs": 118.44
+        },
+        {
+          "name": "ThreadControllerImpl::RunTask",
+          "startMsAfterBegin": 1212.33,
+          "fullSliceMs": 118.36
+        },
+        {
+          "name": "FunctionCall",
+          "startMsAfterBegin": 1212.37,
+          "fullSliceMs": 116.15
+        },
+        {
+          "name": "PrePaint",
+          "startMsAfterBegin": 1030.4,
+          "fullSliceMs": 74.25
+        },
+        {
+          "name": "UpdateLayoutTree",
+          "startMsAfterBegin": 414.66,
+          "fullSliceMs": 45.04
+        }
+      ],
+      "engineMetricsMs": {
+        "analyze-worker": 6346,
+        "engine-render": 3864,
+        "finish": 382,
+        "integrity": 313,
+        "compose": 408
+      }
+    },
+    {
+      "trial": 2,
+      "traceFile": "trace-2.json",
+      "traceBytes": 43139383,
+      "traceSha256": "3137c51c49e0445cf57d56a56020450353e8c1ac3d39137b196b3db481864665",
+      "fullTraceEvents": 183616,
+      "mainThreadEvents": 114640,
+      "heartbeatSamples": 313,
+      "previewWallMs": 7775,
+      "maxHeartbeatMs": 631.1,
+      "heartbeatOver1000": false,
+      "largestGapWindowMsAfterBegin": [
+        49.2,
+        680.3
+      ],
+      "nativeMarkersMsAfterBegin": [
+        [
+          "srcdoc-assignment",
+          7146.5
+        ],
+        [
+          "native-iframe-load",
+          7711.1
+        ]
+      ],
+      "intersectingPageLongTasks": [
+        {
+          "startMsAfterBegin": 58.7,
+          "durationMs": 108
+        }
+      ],
+      "mainDuringLargestGap": {
+        "totalMs": 631.1,
+        "exclusiveTopMs": {
+          "Layout": 270.83,
+          "Receive mojo message": 78.78,
+          "PrePaint": 72.26,
+          "UpdateLayoutTree": 56.06,
+          "FunctionCall": 38.81,
+          "Commit": 33.76,
+          "v8.callFunction": 27.64,
+          "(outside recorded slices)": 9.42,
+          "V8.GC_MC_INCREMENTAL_EMBEDDER_TRACING": 7.08,
+          "ThreadControllerImpl::RunTask": 6.09,
+          "V8.GC_MC_INCREMENTAL_START": 5.76,
+          "Paint": 5.63
+        },
+        "allExclusiveMs": 631.1
+      },
+      "mainAcrossPreview": {
+        "totalMs": 7778.79,
+        "exclusiveTopMs": {
+          "(outside recorded slices)": 5029.63,
+          "RunMicrotasks": 726.7,
+          "Layout": 331.33,
+          "FunctionCall": 273.89,
+          "Receive mojo message": 216.19,
+          "ThreadControllerImpl::RunTask": 215.97,
+          "Commit": 206.96,
+          "v8.callFunction": 139.92,
+          "ParseHTML": 120.23,
+          "PrePaint": 109.99,
+          "UpdateLayoutTree": 106.65,
+          "TimerFire": 44.45
+        },
+        "allExclusiveMs": 7778.79
+      },
+      "largestSelectedOverlappingSlices": [
+        {
+          "name": "RunTask",
+          "startMsAfterBegin": 167.46,
+          "fullSliceMs": 466.16
+        },
+        {
+          "name": "ThreadControllerImpl::RunTask",
+          "startMsAfterBegin": 167.46,
+          "fullSliceMs": 466.11
+        },
+        {
+          "name": "Layout",
+          "startMsAfterBegin": 234.49,
+          "fullSliceMs": 281.19
+        },
+        {
+          "name": "RunTask",
+          "startMsAfterBegin": 58.62,
+          "fullSliceMs": 108.81
+        },
+        {
+          "name": "ThreadControllerImpl::RunTask",
+          "startMsAfterBegin": 58.62,
+          "fullSliceMs": 108.75
+        },
+        {
+          "name": "PrePaint",
+          "startMsAfterBegin": 520.99,
+          "fullSliceMs": 72.25
+        },
+        {
+          "name": "UpdateLayoutTree",
+          "startMsAfterBegin": 167.52,
+          "fullSliceMs": 66.92
+        },
+        {
+          "name": "RunTask",
+          "startMsAfterBegin": 633.69,
+          "fullSliceMs": 46.17
+        },
+        {
+          "name": "ThreadControllerImpl::RunTask",
+          "startMsAfterBegin": 633.69,
+          "fullSliceMs": 46.14
+        },
+        {
+          "name": "FunctionCall",
+          "startMsAfterBegin": 633.73,
+          "fullSliceMs": 43.77
+        }
+      ],
+      "engineMetricsMs": {
+        "analyze-worker": 5368,
+        "engine-render": 3078,
+        "finish": 278,
+        "integrity": 276,
+        "compose": 407
+      }
+    }
+  ],
+  "distQaTreeSha256": "17845af1a7a900f97150a63a068db9526347be64fc6a935227bc4bcbc939cae7",
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "thresholdCrossedInDiagnostic": true,
+  "interpretation": "A threshold crossing is a fresh diagnostic observation if present; it does not identify the cause of an earlier contractual failure. The trace findings refer to each specific diagnostic interval."
+}

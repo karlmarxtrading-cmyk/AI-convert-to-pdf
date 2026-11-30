@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/a43bde8b2f56/work/candidate/docs/verification-tools/verify-rc13-input.py", line 66, in <module>
+    main()
+  File "/workspace/scratch/a43bde8b2f56/work/candidate/docs/verification-tools/verify-rc13-input.py", line 54, in main
+    raise ValueError('Detached candidate has a different application file inventory')
+ValueError: Detached candidate has a different application file inventory

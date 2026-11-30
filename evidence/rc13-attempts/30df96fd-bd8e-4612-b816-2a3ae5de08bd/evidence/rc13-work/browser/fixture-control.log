@@ -1,0 +1,13 @@
+✔ PF-R4-06 sign removal never passes as the same quantity (1.665726ms)
+✔ PF-R4-06 raw fallback cannot pass reversed blocks or reuse the same occurrence (0.397694ms)
+✔ PF-R4-06 unsupported glyph omission requires an explicit caller decision (0.506033ms)
+✔ PF-R4-06 prosa and cells around math/images are included in the oracle (209.140991ms)
+✔ the printable memory fixture keeps the full mixed layout and the negative control retains both private glyphs (1.979746ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1557.437796

@@ -1,0 +1,28 @@
+PaperForma Lokal 3.0.0-rc.15 — catatan kelanjutan
+
+Kualifikasi selesai sampai batas bukti target yang tersedia
+Keputusan saat pencatatan: NO_GO
+Run: d3714e2d-2ec0-4892-aa95-63ec203b0d08
+SHA-256 source: 89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6
+SHA-256 dist: ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594
+
+Gerbang terbuka
+LOC-08  BLOCKED
+LOC-09  BLOCKED
+G12     BLOCKED
+G13     BLOCKED
+G14     BLOCKED
+G15     BLOCKED
+G16     BLOCKED
+A07     BLOCKED
+A08     NOT_RUN
+
+Langkah verifikasi berikutnya
+1. Gunakan pohon source, test, fixture dan dist yang menjadi identitas di bawah. Simpan hasil percobaan sebelumnya. Bila salah satu input kualifikasi berubah, jalankan kualifikasi baru dengan run ID baru.
+2. Lihat docs/TESTING.md dan docs/verification-tools/ untuk membangun ulang. Gunakan Node 24.22.3, npm sesuai .npmrc dan toolchain PDF yang dikunci. Jalankan verify:legacy dan verify:release setelah build produksi dan QA. Cocokkan hasil dengan matriks 49 baris.
+3. Untuk G12–G14, buka evidence/rc15/external-forms/ di Windows target bersama operator provider. Lengkapi provenance clipboard, kedua MIME, Save A–Cancel–Retry–Save B beserta bytes, keyboard, pembaca layar dan roundtrip proyek.
+4. Untuk G15, tentukan proyek Cloudflare Pages, repo, commit dan batas otorisasi preview. Rekam URL HTTPS, deployment ID, log build dan hash aset. Untuk G16, pemilik menetapkan deployment produksi asal/tujuan, jendela rollback dan otorisasi promosi. Ikuti docs/DEPLOY_CLOUDFLARE.md.
+5. Sesudah setiap bukti baru, impor melalui prosedur gerbang. Ulangi kedua verifier beserta matriks. A07 dan rehearsal A08 mengikuti prasyarat kontrak. Pertahankan HOLD selama satu syarat wajib masih FAIL, BLOCKED atau NOT_RUN.
+6. Periksa arsip yang benar-benar diterima dengan docs/verification-tools/verify-delivery.py. Sertifikat ekstraksi, hash ZIP final dan log verifikasi berada di paket bukti pendamping.
+
+Sumber keputusan: evidence/local15/release.json dan evidence/rc15/acceptance/all-gates.json.

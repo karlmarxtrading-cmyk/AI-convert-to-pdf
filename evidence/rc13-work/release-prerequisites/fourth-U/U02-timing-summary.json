@@ -1,0 +1,81 @@
+{
+  "runId": "c667e9c0-8c41-438f-9e8d-dcc85541f2b9",
+  "candidateSha256": "60c73f8b68110e4270009fb5007caa4afa7c22abff34c32c8862f79b642fe8b2",
+  "distTreeSha256": "d8f75198693dbaa0afd7713f3fb0f6f1a9f091306f730bfdaec3282c275b05d3",
+  "firstFreezeSimultaneous": {
+    "cancel-stages": {
+      "targetStages": 11,
+      "maximumEventLoopGapMs": 1446.1,
+      "maximumCancelToIdleMs": 59.1,
+      "maxFirstProgressMs": 1620
+    },
+    "large-cancel": {
+      "targetStages": 11,
+      "maximumEventLoopGapMs": 3109.7,
+      "maximumCancelToIdleMs": 442.2,
+      "maxFirstProgressMs": 1655.1
+    }
+  },
+  "firstFreezeReserved": {
+    "cancel-stages": {
+      "targetStages": 11,
+      "maximumEventLoopGapMs": 523.7,
+      "maximumCancelToIdleMs": 46.2,
+      "maxFirstProgressMs": 479.6
+    },
+    "large-cancel": {
+      "targetStages": 11,
+      "maximumEventLoopGapMs": 1127.1,
+      "maximumCancelToIdleMs": 160,
+      "maxFirstProgressMs": 1539.8
+    }
+  },
+  "secondFreezeReserved": {
+    "cancel-stages": {
+      "targetStages": 11,
+      "maximumEventLoopGapMs": 543.2,
+      "maximumCancelToIdleMs": 33.4,
+      "maxFirstProgressMs": 604.7
+    },
+    "large-cancel": {
+      "targetStages": 11,
+      "maximumEventLoopGapMs": 327.7,
+      "maximumCancelToIdleMs": 182.6,
+      "maxFirstProgressMs": 1481.3
+    }
+  },
+  "finalReserved": {
+    "cancel-stages": {
+      "targetStages": 11,
+      "maximumEventLoopGapMs": 323.4,
+      "maximumCancelToIdleMs": 42.4,
+      "maxFirstProgressMs": 973.5
+    },
+    "large-cancel": {
+      "targetStages": 11,
+      "maximumEventLoopGapMs": 508.4,
+      "maximumCancelToIdleMs": 142.9,
+      "maxFirstProgressMs": 1722.7
+    }
+  },
+  "limitsMs": {
+    "maximumEventLoopGapMs": 1000,
+    "maximumCancelToIdleMs": 2000,
+    "maxFirstProgressMs": 2000
+  },
+  "finalDecision": "PASS",
+  "thirdFreezeReserved": {
+    "cancel-stages": {
+      "targetStages": 11,
+      "maximumEventLoopGapMs": 594.7,
+      "maximumCancelToIdleMs": 41,
+      "maxFirstProgressMs": 692.7
+    },
+    "large-cancel": {
+      "targetStages": 11,
+      "maximumEventLoopGapMs": 388.1,
+      "maximumCancelToIdleMs": 158.9,
+      "maxFirstProgressMs": 1949.9
+    }
+  }
+}

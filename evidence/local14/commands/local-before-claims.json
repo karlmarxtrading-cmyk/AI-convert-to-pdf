@@ -1,0 +1,20 @@
+{
+  "job": "local-before-claims",
+  "version": "3.0.0-rc.14",
+  "profile": "production",
+  "candidateSha256": "7d6a041fb3e7260e7bbee39d3b2c7c3f2194ec99441f9fc8031cb90b484445c5",
+  "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+  "identityUnchanged": true,
+  "started": "2026-11-29T22:44:33.232591+00:00",
+  "finished": "2026-11-29T22:45:37.819839+00:00",
+  "seconds": 64.587,
+  "command": [
+    "npm",
+    "run",
+    "verify:release"
+  ],
+  "exitCode": 1,
+  "log": "evidence/local14/commands/local-before-claims.log",
+  "logSha256": "461907b0e686d21f4c1818bb80357abb49327f68d0a8606820bf18660d1d93af",
+  "environment": "Linux \u00b7 Node v24.22.3"
+}

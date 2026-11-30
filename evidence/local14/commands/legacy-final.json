@@ -1,0 +1,20 @@
+{
+  "job": "legacy-final",
+  "version": "3.0.0-rc.14",
+  "profile": "production",
+  "candidateSha256": "7d6a041fb3e7260e7bbee39d3b2c7c3f2194ec99441f9fc8031cb90b484445c5",
+  "distTreeSha256": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+  "identityUnchanged": true,
+  "started": "2026-11-29T22:43:22.688403+00:00",
+  "finished": "2026-11-29T22:44:33.023796+00:00",
+  "seconds": 70.335,
+  "command": [
+    "npm",
+    "run",
+    "verify:legacy"
+  ],
+  "exitCode": 1,
+  "log": "evidence/local14/commands/legacy-final.log",
+  "logSha256": "85195066b3ec940aacd5149144b88b1631b786c74e9c1e56b619b6537cdc8b55",
+  "environment": "Linux \u00b7 Node v24.22.3"
+}

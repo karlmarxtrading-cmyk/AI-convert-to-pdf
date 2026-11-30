@@ -1,0 +1,24 @@
+{
+  "candidate": "bea3e293336978ad6f8aebe9d6de79e2de50cfed6fd33ef428c8b1e4d664c1b8",
+  "browser": "Debian Chromium headless shell 156.0.8078.108",
+  "executableName": "chromium-headless-shell",
+  "executableSha256": "cda5016f3e446906cb5d109602e63659aa8ab0e8f3fc48723cb134e0986d340e",
+  "command": "node tests/e2e/rc12-clipboard-semantics.mjs evidence/rc13-work/doc01/native-final",
+  "exitCode": 0,
+  "summary": {
+    "routes": 3,
+    "pass": 3,
+    "fail": 0,
+    "skip": 0
+  },
+  "inspection": {
+    "method": "All six pages in these two public fixture PDFs were rasterized using PyMuPDF and examined visually; word extents checked against media dimensions. See actual PDF files and pdf-structure.json. This records headless printing on Linux, not the Windows OS dialog.",
+    "pages": 6,
+    "wordsOutsidePage": 0,
+    "observations": [
+      "Both PDFs have three pages: cover, contents, document body. Normal print lists page 2 in the contents for both headings; they share the same numbered document page. Book mode renders the navigable contents without page numbers.",
+      "No clipping, overlapping content or broken glyphs seen in the six reviewed pages. Source line breaks, formulas, two distinct code boxes, indentation, table columns and the final code line remain visible in both versions.",
+      "The loss or survival of invisible trailing whitespace is established by the exact offline DOM comparison in result.json. Raster appearance alone cannot establish it."
+    ]
+  }
+}

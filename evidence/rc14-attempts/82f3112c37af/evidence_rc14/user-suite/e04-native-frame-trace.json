@@ -1,0 +1,517 @@
+{
+  "scope": "Direct import of the exact E04 file, sampling the GUI model, srcdoc assignment and native iframe load on final unmodified builds.",
+  "sourceSha256": "9aefb605d0312a1dddfb7061f8064b6bc87c0cfcd09f5d1e543b6b158026e350",
+  "run": {
+    "schema": 1,
+    "runId": "24344e55-035d-4551-ab0d-cf349242bda8",
+    "at": "2026-11-29T17:53:33.262Z",
+    "identity": {
+      "candidateSha256": "82f3112c37af51895d143d2906f697b7e2d44a1d696af61edfcfd2813b3bf70a",
+      "distTreeSha256": "a5a1b51743ed74706d0837749be4d81b94629c36d09a5dbb32076eba3064f54f",
+      "version": "3.0.0-rc.14",
+      "browserDriverSha256": "ab5f5a9ea1d8bfb40da6267aaf7bd9d6ef00343f14e544822b0c2fa38a20fa01",
+      "browserProcedureSha256": "8bab7df86397ea5287c8a589603aa51da1c196f78ce1c1cce4a4db30f5161c7f",
+      "fixtureSha256": "c9752e18e0543e3cc18380bf6c08e1b3707974bd2b3649a5c22913cf5230370f",
+      "trigSourceSha256": "1f4b9345ef5a092c40e66290821f110cee2656a093a889c0f51800bdd54bb16f",
+      "attachedHarnessSha256": "08082400e3cabc11aed2c40debf0ce91d0d7b2a276c57b67400aa5e3502fcfbf",
+      "benchmarkHarnessSha256": "9148d2171ab0b47ecd5fa01971a61b2210da1e9de26f8dd92fe4d68561fb70a1",
+      "oracleSha256": "5fc50ac50f7514df26b99583cf709521e8df67917c6ef1dc7f52336e11783c4d",
+      "harnessSha256": "beae776d796bbdd9e1ec973f5940e5ddbb301b91a5e84185ab32dea001007d0a",
+      "settingsSha256": "abbe39f8b456fc9d2b8f95e16f08062e38864bae6e507ac20b1ba78be01b737e",
+      "referenceHtmlSha256": "a82ecec4f37617d9730b1aeaf427c446c1e0f1acaa3ea9ffa37372f0126108ff",
+      "lockfileSha256": "a480086af4d3d2b9947baf7e48a8bf2d70d68d6ed5770116d94e60f77975afaf"
+    },
+    "environment": {
+      "platform": "linux",
+      "osRelease": "6.18.57",
+      "arch": "x64",
+      "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+      "logicalCpuCount": 9,
+      "node": "v24.22.3",
+      "nodeExecutableSha256": "acbe4b8d9153b841ed0697cbfc4f93e767386620edb745ab9358306c0a6f31aa"
+    }
+  },
+  "qaIdentity": {
+    "app": "paperforma",
+    "version": "3.0.0-rc.14",
+    "profile": "qa",
+    "candidateSha256": "82f3112c37af51895d143d2906f697b7e2d44a1d696af61edfcfd2813b3bf70a",
+    "distTreeSha256": "9575331701a3476f34da7d491e1995f970ed21dd22e8c4536357ada0cf20aeb5",
+    "node": "v24.22.3",
+    "engines": {
+      "node": "24.22.3",
+      "npm": ">=11.6.0 <12"
+    }
+  },
+  "cases": [
+    {
+      "dir": "dist-qa",
+      "trial": 1,
+      "events": [
+        {
+          "event": "before-import",
+          "ms": 0.5,
+          "publicHash": " · raw e3b0c44298 · rev 0",
+          "model": {
+            "sourceContainsTitle": false,
+            "revision": 0,
+            "view": "ready",
+            "viewRevision": 0
+          },
+          "nativeDocumentState": "complete",
+          "allFourPrivateUseCharacters": false,
+          "visibleTitle": null,
+          "bodyIncludesCurrency": false
+        },
+        {
+          "event": "srcdoc-assigned",
+          "ms": 381.4,
+          "publicHash": " · raw 16ef31b7d7 · rev 1",
+          "model": {
+            "sourceContainsTitle": true,
+            "revision": 1,
+            "view": "ready",
+            "viewRevision": 1
+          },
+          "nativeDocumentState": "complete",
+          "allFourPrivateUseCharacters": false,
+          "visibleTitle": null,
+          "bodyIncludesCurrency": false
+        },
+        {
+          "event": "public-revision-mutated",
+          "ms": 381.7,
+          "publicHash": " · raw 16ef31b7d7 · rev 1",
+          "model": {
+            "sourceContainsTitle": true,
+            "revision": 1,
+            "view": "ready",
+            "viewRevision": 1
+          },
+          "nativeDocumentState": "complete",
+          "allFourPrivateUseCharacters": false,
+          "visibleTitle": null,
+          "bodyIncludesCurrency": false
+        },
+        {
+          "event": "native-iframe-load",
+          "ms": 606.1,
+          "publicHash": " · raw 16ef31b7d7 · rev 1",
+          "model": {
+            "sourceContainsTitle": true,
+            "revision": 1,
+            "view": "ready",
+            "viewRevision": 1
+          },
+          "nativeDocumentState": "complete",
+          "allFourPrivateUseCharacters": true,
+          "visibleTitle": "Uji ",
+          "bodyIncludesCurrency": true
+        },
+        {
+          "event": "standard-ready-observed",
+          "ms": 620.4,
+          "publicHash": " · raw 16ef31b7d7 · rev 1",
+          "model": {
+            "sourceContainsTitle": true,
+            "revision": 1,
+            "view": "ready",
+            "viewRevision": 1
+          },
+          "nativeDocumentState": "complete",
+          "allFourPrivateUseCharacters": true,
+          "visibleTitle": "Uji ",
+          "bodyIncludesCurrency": true
+        },
+        {
+          "event": "after-native-commit",
+          "ms": 642,
+          "publicHash": " · raw 16ef31b7d7 · rev 1",
+          "model": {
+            "sourceContainsTitle": true,
+            "revision": 1,
+            "view": "ready",
+            "viewRevision": 1
+          },
+          "nativeDocumentState": "complete",
+          "allFourPrivateUseCharacters": true,
+          "visibleTitle": "Uji ",
+          "bodyIncludesCurrency": true
+        }
+      ],
+      "finalAllFour": true,
+      "finalCurrency": true
+    },
+    {
+      "dir": "dist-qa",
+      "trial": 2,
+      "events": [
+        {
+          "event": "before-import",
+          "ms": 0.4,
+          "publicHash": " · raw e3b0c44298 · rev 0",
+          "model": {
+            "sourceContainsTitle": false,
+            "revision": 0,
+            "view": "ready",
+            "viewRevision": 0
+          },
+          "nativeDocumentState": "complete",
+          "allFourPrivateUseCharacters": false,
+          "visibleTitle": null,
+          "bodyIncludesCurrency": false
+        },
+        {
+          "event": "srcdoc-assigned",
+          "ms": 402.2,
+          "publicHash": " · raw d80618afd9 · rev 1",
+          "model": {
+            "sourceContainsTitle": true,
+            "revision": 1,
+            "view": "ready",
+            "viewRevision": 1
+          },
+          "nativeDocumentState": "complete",
+          "allFourPrivateUseCharacters": false,
+          "visibleTitle": null,
+          "bodyIncludesCurrency": false
+        },
+        {
+          "event": "public-revision-mutated",
+          "ms": 402.3,
+          "publicHash": " · raw d80618afd9 · rev 1",
+          "model": {
+            "sourceContainsTitle": true,
+            "revision": 1,
+            "view": "ready",
+            "viewRevision": 1
+          },
+          "nativeDocumentState": "complete",
+          "allFourPrivateUseCharacters": false,
+          "visibleTitle": null,
+          "bodyIncludesCurrency": false
+        },
+        {
+          "event": "standard-ready-observed",
+          "ms": 428.3,
+          "publicHash": " · raw d80618afd9 · rev 1",
+          "model": {
+            "sourceContainsTitle": true,
+            "revision": 1,
+            "view": "ready",
+            "viewRevision": 1
+          },
+          "nativeDocumentState": "interactive",
+          "allFourPrivateUseCharacters": true,
+          "visibleTitle": "Uji ",
+          "bodyIncludesCurrency": true
+        },
+        {
+          "event": "native-iframe-load",
+          "ms": 469.3,
+          "publicHash": " · raw d80618afd9 · rev 1",
+          "model": {
+            "sourceContainsTitle": true,
+            "revision": 1,
+            "view": "ready",
+            "viewRevision": 1
+          },
+          "nativeDocumentState": "complete",
+          "allFourPrivateUseCharacters": true,
+          "visibleTitle": "Uji ",
+          "bodyIncludesCurrency": true
+        },
+        {
+          "event": "after-native-commit",
+          "ms": 493.5,
+          "publicHash": " · raw d80618afd9 · rev 1",
+          "model": {
+            "sourceContainsTitle": true,
+            "revision": 1,
+            "view": "ready",
+            "viewRevision": 1
+          },
+          "nativeDocumentState": "complete",
+          "allFourPrivateUseCharacters": true,
+          "visibleTitle": "Uji ",
+          "bodyIncludesCurrency": true
+        }
+      ],
+      "finalAllFour": true,
+      "finalCurrency": true
+    },
+    {
+      "dir": "dist-qa",
+      "trial": 3,
+      "events": [
+        {
+          "event": "before-import",
+          "ms": 0.5,
+          "publicHash": " · raw e3b0c44298 · rev 0",
+          "model": {
+            "sourceContainsTitle": false,
+            "revision": 0,
+            "view": "ready",
+            "viewRevision": 0
+          },
+          "nativeDocumentState": "complete",
+          "allFourPrivateUseCharacters": false,
+          "visibleTitle": null,
+          "bodyIncludesCurrency": false
+        },
+        {
+          "event": "srcdoc-assigned",
+          "ms": 444.5,
+          "publicHash": " · raw 51ee0de3d8 · rev 1",
+          "model": {
+            "sourceContainsTitle": true,
+            "revision": 1,
+            "view": "ready",
+            "viewRevision": 1
+          },
+          "nativeDocumentState": "complete",
+          "allFourPrivateUseCharacters": false,
+          "visibleTitle": null,
+          "bodyIncludesCurrency": false
+        },
+        {
+          "event": "public-revision-mutated",
+          "ms": 444.7,
+          "publicHash": " · raw 51ee0de3d8 · rev 1",
+          "model": {
+            "sourceContainsTitle": true,
+            "revision": 1,
+            "view": "ready",
+            "viewRevision": 1
+          },
+          "nativeDocumentState": "complete",
+          "allFourPrivateUseCharacters": false,
+          "visibleTitle": null,
+          "bodyIncludesCurrency": false
+        },
+        {
+          "event": "native-iframe-load",
+          "ms": 566.1,
+          "publicHash": " · raw 51ee0de3d8 · rev 1",
+          "model": {
+            "sourceContainsTitle": true,
+            "revision": 1,
+            "view": "ready",
+            "viewRevision": 1
+          },
+          "nativeDocumentState": "complete",
+          "allFourPrivateUseCharacters": true,
+          "visibleTitle": "Uji ",
+          "bodyIncludesCurrency": true
+        },
+        {
+          "event": "standard-ready-observed",
+          "ms": 585.6,
+          "publicHash": " · raw 51ee0de3d8 · rev 1",
+          "model": {
+            "sourceContainsTitle": true,
+            "revision": 1,
+            "view": "ready",
+            "viewRevision": 1
+          },
+          "nativeDocumentState": "complete",
+          "allFourPrivateUseCharacters": true,
+          "visibleTitle": "Uji ",
+          "bodyIncludesCurrency": true
+        },
+        {
+          "event": "after-native-commit",
+          "ms": 606,
+          "publicHash": " · raw 51ee0de3d8 · rev 1",
+          "model": {
+            "sourceContainsTitle": true,
+            "revision": 1,
+            "view": "ready",
+            "viewRevision": 1
+          },
+          "nativeDocumentState": "complete",
+          "allFourPrivateUseCharacters": true,
+          "visibleTitle": "Uji ",
+          "bodyIncludesCurrency": true
+        }
+      ],
+      "finalAllFour": true,
+      "finalCurrency": true
+    },
+    {
+      "dir": "dist",
+      "trial": 1,
+      "events": [
+        {
+          "event": "before-import",
+          "ms": 0.2,
+          "publicHash": " · raw e3b0c44298 · rev 0",
+          "model": null,
+          "nativeDocumentState": "complete",
+          "allFourPrivateUseCharacters": false,
+          "visibleTitle": null,
+          "bodyIncludesCurrency": false
+        },
+        {
+          "event": "srcdoc-assigned",
+          "ms": 463.8,
+          "publicHash": " · raw 9e689a262f · rev 1",
+          "model": null,
+          "nativeDocumentState": "complete",
+          "allFourPrivateUseCharacters": false,
+          "visibleTitle": null,
+          "bodyIncludesCurrency": false
+        },
+        {
+          "event": "public-revision-mutated",
+          "ms": 463.9,
+          "publicHash": " · raw 9e689a262f · rev 1",
+          "model": null,
+          "nativeDocumentState": "complete",
+          "allFourPrivateUseCharacters": false,
+          "visibleTitle": null,
+          "bodyIncludesCurrency": false
+        },
+        {
+          "event": "native-iframe-load",
+          "ms": 687.5,
+          "publicHash": " · raw 9e689a262f · rev 1",
+          "model": null,
+          "nativeDocumentState": "complete",
+          "allFourPrivateUseCharacters": true,
+          "visibleTitle": "Uji ",
+          "bodyIncludesCurrency": true
+        },
+        {
+          "event": "after-native-commit",
+          "ms": 703.3,
+          "publicHash": " · raw 9e689a262f · rev 1",
+          "model": null,
+          "nativeDocumentState": "complete",
+          "allFourPrivateUseCharacters": true,
+          "visibleTitle": "Uji ",
+          "bodyIncludesCurrency": true
+        }
+      ],
+      "finalAllFour": true,
+      "finalCurrency": true
+    },
+    {
+      "dir": "dist",
+      "trial": 2,
+      "events": [
+        {
+          "event": "before-import",
+          "ms": 0.4,
+          "publicHash": " · raw e3b0c44298 · rev 0",
+          "model": null,
+          "nativeDocumentState": "complete",
+          "allFourPrivateUseCharacters": false,
+          "visibleTitle": null,
+          "bodyIncludesCurrency": false
+        },
+        {
+          "event": "srcdoc-assigned",
+          "ms": 444.4,
+          "publicHash": " · raw 6945e89e22 · rev 1",
+          "model": null,
+          "nativeDocumentState": "complete",
+          "allFourPrivateUseCharacters": false,
+          "visibleTitle": null,
+          "bodyIncludesCurrency": false
+        },
+        {
+          "event": "public-revision-mutated",
+          "ms": 444.5,
+          "publicHash": " · raw 6945e89e22 · rev 1",
+          "model": null,
+          "nativeDocumentState": "complete",
+          "allFourPrivateUseCharacters": false,
+          "visibleTitle": null,
+          "bodyIncludesCurrency": false
+        },
+        {
+          "event": "native-iframe-load",
+          "ms": 587.3,
+          "publicHash": " · raw 6945e89e22 · rev 1",
+          "model": null,
+          "nativeDocumentState": "complete",
+          "allFourPrivateUseCharacters": true,
+          "visibleTitle": "Uji ",
+          "bodyIncludesCurrency": true
+        },
+        {
+          "event": "after-native-commit",
+          "ms": 603.9,
+          "publicHash": " · raw 6945e89e22 · rev 1",
+          "model": null,
+          "nativeDocumentState": "complete",
+          "allFourPrivateUseCharacters": true,
+          "visibleTitle": "Uji ",
+          "bodyIncludesCurrency": true
+        }
+      ],
+      "finalAllFour": true,
+      "finalCurrency": true
+    },
+    {
+      "dir": "dist",
+      "trial": 3,
+      "events": [
+        {
+          "event": "before-import",
+          "ms": 5.5,
+          "publicHash": " · raw e3b0c44298 · rev 0",
+          "model": null,
+          "nativeDocumentState": "complete",
+          "allFourPrivateUseCharacters": false,
+          "visibleTitle": null,
+          "bodyIncludesCurrency": false
+        },
+        {
+          "event": "srcdoc-assigned",
+          "ms": 1128.7,
+          "publicHash": " · raw 85c5e2eb97 · rev 1",
+          "model": null,
+          "nativeDocumentState": "complete",
+          "allFourPrivateUseCharacters": false,
+          "visibleTitle": null,
+          "bodyIncludesCurrency": false
+        },
+        {
+          "event": "public-revision-mutated",
+          "ms": 1128.8,
+          "publicHash": " · raw 85c5e2eb97 · rev 1",
+          "model": null,
+          "nativeDocumentState": "complete",
+          "allFourPrivateUseCharacters": false,
+          "visibleTitle": null,
+          "bodyIncludesCurrency": false
+        },
+        {
+          "event": "native-iframe-load",
+          "ms": 1240.9,
+          "publicHash": " · raw 85c5e2eb97 · rev 1",
+          "model": null,
+          "nativeDocumentState": "complete",
+          "allFourPrivateUseCharacters": true,
+          "visibleTitle": "Uji ",
+          "bodyIncludesCurrency": true
+        },
+        {
+          "event": "after-native-commit",
+          "ms": 1254.8,
+          "publicHash": " · raw 85c5e2eb97 · rev 1",
+          "model": null,
+          "nativeDocumentState": "complete",
+          "allFourPrivateUseCharacters": true,
+          "visibleTitle": "Uji ",
+          "bodyIncludesCurrency": true
+        }
+      ],
+      "finalAllFour": true,
+      "finalCurrency": true
+    }
+  ],
+  "pass": true
+}

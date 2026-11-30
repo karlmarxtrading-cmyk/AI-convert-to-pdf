@@ -1,0 +1,2 @@
++ ["node", "scripts/acceptance.mjs", "observe", "book-original-default-1", "--out", "evidence/rc14/book/original-default.json", "--", "node", "docs/verification-tools/capture-product-book.mjs", "original-default"]
+Measuring book-original-default-1; command log: evidence/rc14/acceptance/observations/book-original-default-1.log

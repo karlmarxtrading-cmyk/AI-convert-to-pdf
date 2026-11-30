@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "source": {
+    "filename": "PAPERFORMA_LOCAL_3.0.0-rc.14_KANDIDAT_HOLD_SOURCE_DIST_EVIDENCE.zip",
+    "sha256": "a4a879ad7302679682b10686d1d00bdcabfe11bffc4bc5743c4adbff701df20f",
+    "bytes": 367337897,
+    "files": 8241,
+    "verifiedChecksums": 8240,
+    "pathsAndCRC": "PASS"
+  },
+  "audit": {
+    "filename": "PAPERFORMA_RC14_AUDIT_PENGARAHAN_DAN_PROMPT_20261130.zip",
+    "sha256": "be261f67cfcb77392a8db6f43a1389051c4c26292a5c92d4e46be785f96a306c",
+    "bytes": 5554645,
+    "files": 136,
+    "verifiedChecksums": 135,
+    "pathsAndCRC": "PASS"
+  },
+  "candidateArchive": {
+    "filename": "PAPERFORMA_RC15_QUALIFICATION_89e198c8a028ba4f.zip",
+    "sha256": "6aeec8f0942e89a4899f0b00aab0de5abef691b50addf1f506564a5d2caa5702",
+    "bytes": 414144534,
+    "files": 8441,
+    "verifiedChecksums": 8440,
+    "pathsAndCRC": "PASS"
+  },
+  "matchingApplicationFiles": 671,
+  "unchangedReferenceDigests": {
+    "fixtures/rc6/user-trigonometry.md": "1f4b9345ef5a092c40e66290821f110cee2656a093a889c0f51800bdd54bb16f",
+    "fixtures/rc6/user-trigonometry.expected.json": "5fc50ac50f7514df26b99583cf709521e8df67917c6ef1dc7f52336e11783c4d",
+    "examples/reference-rc6/RUMUS TRIGONOMETRI 1.html": "a82ecec4f37617d9730b1aeaf427c446c1e0f1acaa3ea9ffa37372f0126108ff",
+    "fixtures/rc9/headings-217850.md": "a65fea105cf59350cdd0a12f336e5b5d43f3b5378ba4148fb06c8e05778b6043",
+    "fixtures/rc9/long-table-217850.md": "dc36b244e653be7c2594261e6849850e03ef875a5be565234057d02f6ca3d620",
+    "fixtures/rc9/paragraphs-217850.md": "7ae082466becd7b1776b354a2abf28d0a7947108613f8f1a2fc813e3df3454b6",
+    "fixtures/rc9/single-paragraph-217850.md": "b3a64a1dedd54b8e250f0bf4dcbf2121196fb27b54e6b72f40d21171d4e0f812",
+    "examples/rc7/pdf/trigonometry-BUS-A4.pdf": "494f3051f259de1e4fc8dab7a6b66eeb76fb82e19131511febfac33b7d62097f",
+    "examples/rc7/pdf/trigonometry-CON-Letter-landscape.pdf": "b2329cac42625d21890d96d5f8303c7729d835e66b6cb67651b550c754977891",
+    "examples/rc7/pdf/trigonometry-EDT-A5.pdf": "a85eb01646b45de711c55903ab988b3a57e51840a325980a7145eb432eb915e7",
+    "examples/rc7/pdf/trigonometry-EDU-A4.pdf": "566e969471591d0de7a25e73a5f0917fac596e3e4837e303fd62b599bd48fc44"
+  }
+}

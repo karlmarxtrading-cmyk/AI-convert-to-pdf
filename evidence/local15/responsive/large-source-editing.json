@@ -1,0 +1,290 @@
+{
+  "status": "PASS",
+  "runId": "d3714e2d-2ec0-4892-aa95-63ec203b0d08",
+  "version": "3.0.0-rc.15",
+  "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+  "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+  "qaDistTreeSha256": "deddf51e06534024f58456e7b4efc07471a7bd6e04df95cc9fbd0f6facfe9dd2",
+  "started": "2026-11-30T07:31:38.833Z",
+  "results": [
+    {
+      "profile": "production",
+      "width": 390,
+      "profileDistTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+      "registeredCss": {
+        "path": "/assets/main-DqHd9Lpi.css",
+        "sha256": "55275b99a674fd32ca62671cdc5faa6629ef126ca72ba35e130970047a45f546",
+        "id": "1ad38e0de216c3c22ba812977abf55ee60a77f7ae390c05b6101f79f8468c1b3"
+      },
+      "empty": {
+        "width": 366,
+        "height": 602.75,
+        "innerWidth": 349,
+        "innerHeight": 601,
+        "font": "monospace",
+        "gutter": "stable",
+        "bidi": "normal",
+        "direction": "ltr",
+        "contain": "size layout paint",
+        "overflow": "scroll"
+      },
+      "small": {
+        "width": 366,
+        "height": 597.75,
+        "innerWidth": 364,
+        "innerHeight": 596,
+        "font": "\"JetBrains Mono\", ui-monospace, Consolas, monospace",
+        "gutter": "auto",
+        "bidi": "normal",
+        "direction": "ltr",
+        "contain": "none",
+        "overflow": "auto"
+      },
+      "big": {
+        "width": 366,
+        "height": 597.75,
+        "innerWidth": 349,
+        "innerHeight": 596,
+        "font": "monospace",
+        "gutter": "stable",
+        "bidi": "normal",
+        "direction": "ltr",
+        "contain": "size layout paint",
+        "overflow": "scroll"
+      },
+      "rtl": "שלום",
+      "selectAll": true,
+      "scrollAndSelection": {
+        "x": 5860,
+        "y": 17785,
+        "selection": "END",
+        "fallback": true
+      },
+      "edit": {
+        "caret": 67835,
+        "focus": true,
+        "ime": [
+          "compositionstart",
+          "compositionupdate",
+          "compositionupdate",
+          "compositionend"
+        ],
+        "model": null
+      },
+      "sourceSha256": "7553adabf83243e636b2127ef080e0c65e5087f7e5f4016a2907dc81b6b709cc",
+      "fullSourceAndBundleExact": true,
+      "bundleSha256": "40e6564429fe99401b3c65a1def7ca4ff7b087b9c87dd88a82827b4f308fa553",
+      "errors": []
+    },
+    {
+      "profile": "production",
+      "width": 1366,
+      "profileDistTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+      "registeredCss": {
+        "path": "/assets/main-DqHd9Lpi.css",
+        "sha256": "55275b99a674fd32ca62671cdc5faa6629ef126ca72ba35e130970047a45f546",
+        "id": "1ad38e0de216c3c22ba812977abf55ee60a77f7ae390c05b6101f79f8468c1b3"
+      },
+      "empty": {
+        "width": 384.796875,
+        "height": 691.75,
+        "innerWidth": 368,
+        "innerHeight": 690,
+        "font": "monospace",
+        "gutter": "stable",
+        "bidi": "normal",
+        "direction": "ltr",
+        "contain": "size layout paint",
+        "overflow": "scroll"
+      },
+      "small": {
+        "width": 384.796875,
+        "height": 691.75,
+        "innerWidth": 383,
+        "innerHeight": 690,
+        "font": "\"JetBrains Mono\", ui-monospace, Consolas, monospace",
+        "gutter": "auto",
+        "bidi": "normal",
+        "direction": "ltr",
+        "contain": "none",
+        "overflow": "auto"
+      },
+      "big": {
+        "width": 384.796875,
+        "height": 691.75,
+        "innerWidth": 368,
+        "innerHeight": 690,
+        "font": "monospace",
+        "gutter": "stable",
+        "bidi": "normal",
+        "direction": "ltr",
+        "contain": "size layout paint",
+        "overflow": "scroll"
+      },
+      "rtl": "שלום",
+      "selectAll": true,
+      "scrollAndSelection": {
+        "x": 5841,
+        "y": 17691,
+        "selection": "END",
+        "fallback": true
+      },
+      "edit": {
+        "caret": 67835,
+        "focus": true,
+        "ime": [
+          "compositionstart",
+          "compositionupdate",
+          "compositionupdate",
+          "compositionend"
+        ],
+        "model": null
+      },
+      "sourceSha256": "7553adabf83243e636b2127ef080e0c65e5087f7e5f4016a2907dc81b6b709cc",
+      "fullSourceAndBundleExact": true,
+      "bundleSha256": "2c93f5c3d8df1de3475290a048b7748905f45abdf818b9a240cad90c11bdad15",
+      "errors": []
+    },
+    {
+      "profile": "qa",
+      "width": 390,
+      "profileDistTreeSha256": "deddf51e06534024f58456e7b4efc07471a7bd6e04df95cc9fbd0f6facfe9dd2",
+      "registeredCss": {
+        "path": "/assets/main-DqHd9Lpi.css",
+        "sha256": "55275b99a674fd32ca62671cdc5faa6629ef126ca72ba35e130970047a45f546",
+        "id": "056105d7527a1125681a17cbd9d4504053302ef8e3bd13d02930c0fd31167219"
+      },
+      "empty": {
+        "width": 366,
+        "height": 602.75,
+        "innerWidth": 349,
+        "innerHeight": 601,
+        "font": "monospace",
+        "gutter": "stable",
+        "bidi": "normal",
+        "direction": "ltr",
+        "contain": "size layout paint",
+        "overflow": "scroll"
+      },
+      "small": {
+        "width": 366,
+        "height": 597.75,
+        "innerWidth": 364,
+        "innerHeight": 596,
+        "font": "\"JetBrains Mono\", ui-monospace, Consolas, monospace",
+        "gutter": "auto",
+        "bidi": "normal",
+        "direction": "ltr",
+        "contain": "none",
+        "overflow": "auto"
+      },
+      "big": {
+        "width": 366,
+        "height": 597.75,
+        "innerWidth": 349,
+        "innerHeight": 596,
+        "font": "monospace",
+        "gutter": "stable",
+        "bidi": "normal",
+        "direction": "ltr",
+        "contain": "size layout paint",
+        "overflow": "scroll"
+      },
+      "rtl": "שלום",
+      "selectAll": true,
+      "scrollAndSelection": {
+        "x": 5860,
+        "y": 17785,
+        "selection": "END",
+        "fallback": true
+      },
+      "edit": {
+        "caret": 67835,
+        "focus": true,
+        "ime": [
+          "compositionstart",
+          "compositionupdate",
+          "compositionupdate",
+          "compositionend"
+        ],
+        "model": true
+      },
+      "sourceSha256": "7553adabf83243e636b2127ef080e0c65e5087f7e5f4016a2907dc81b6b709cc",
+      "fullSourceAndBundleExact": true,
+      "bundleSha256": "ee6a6e801cc726b025a1bd1ec9ca3b68a4c17937155ab6548efb38722aa643b5",
+      "errors": []
+    },
+    {
+      "profile": "qa",
+      "width": 1366,
+      "profileDistTreeSha256": "deddf51e06534024f58456e7b4efc07471a7bd6e04df95cc9fbd0f6facfe9dd2",
+      "registeredCss": {
+        "path": "/assets/main-DqHd9Lpi.css",
+        "sha256": "55275b99a674fd32ca62671cdc5faa6629ef126ca72ba35e130970047a45f546",
+        "id": "056105d7527a1125681a17cbd9d4504053302ef8e3bd13d02930c0fd31167219"
+      },
+      "empty": {
+        "width": 384.796875,
+        "height": 691.75,
+        "innerWidth": 368,
+        "innerHeight": 690,
+        "font": "monospace",
+        "gutter": "stable",
+        "bidi": "normal",
+        "direction": "ltr",
+        "contain": "size layout paint",
+        "overflow": "scroll"
+      },
+      "small": {
+        "width": 384.796875,
+        "height": 691.75,
+        "innerWidth": 383,
+        "innerHeight": 690,
+        "font": "\"JetBrains Mono\", ui-monospace, Consolas, monospace",
+        "gutter": "auto",
+        "bidi": "normal",
+        "direction": "ltr",
+        "contain": "none",
+        "overflow": "auto"
+      },
+      "big": {
+        "width": 384.796875,
+        "height": 691.75,
+        "innerWidth": 368,
+        "innerHeight": 690,
+        "font": "monospace",
+        "gutter": "stable",
+        "bidi": "normal",
+        "direction": "ltr",
+        "contain": "size layout paint",
+        "overflow": "scroll"
+      },
+      "rtl": "שלום",
+      "selectAll": true,
+      "scrollAndSelection": {
+        "x": 5841,
+        "y": 17691,
+        "selection": "END",
+        "fallback": true
+      },
+      "edit": {
+        "caret": 67835,
+        "focus": true,
+        "ime": [
+          "compositionstart",
+          "compositionupdate",
+          "compositionupdate",
+          "compositionend"
+        ],
+        "model": true
+      },
+      "sourceSha256": "7553adabf83243e636b2127ef080e0c65e5087f7e5f4016a2907dc81b6b709cc",
+      "fullSourceAndBundleExact": true,
+      "bundleSha256": "43a562b757c9bda6e20347b79814d355a36cd04de1a85869076d7834f350a603",
+      "errors": []
+    }
+  ],
+  "errors": [],
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "finished": "2026-11-30T07:32:02.073Z"
+}

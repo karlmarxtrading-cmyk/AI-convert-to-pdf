@@ -1,0 +1,42 @@
+{
+  "fixture": {
+    "bytes": 2852736,
+    "sha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+    "sections": 590
+  },
+  "root": "same release code except the measured editor changes; tracing and field hooks off",
+  "dist": "dist-qa",
+  "distTreeSha256": "f41199bd308725a137699d4ccb5b8264b1d71616d5becae8da877c4d191f87b0",
+  "sourceSha256": "0a22ae9bfe63b0d5beec5f5521818c435ce1ded7bb5ed28a846c43a083aecd72",
+  "browser": "156.0.8078.108",
+  "playwright": "1.62.1",
+  "browserSha256": "cda5016f3e446906cb5d109602e63659aa8ab0e8f3fc48723cb134e0986d340e",
+  "node": "v24.22.3",
+  "affinity": "Cpus_allowed_list:\t4-6",
+  "arms": [
+    {
+      "name": "fresh",
+      "wallMs": 5180.085395,
+      "maxEventLoopGapMs": 420.09999999962747,
+      "trace": null,
+      "raw": "fresh.json",
+      "rawSha256": "29f65b03551373948546d67c06b207b57d1b702f059971d8a43c65c658d9c571"
+    },
+    {
+      "name": "history",
+      "wallMs": 4393.427583999999,
+      "maxEventLoopGapMs": 363.5,
+      "trace": null,
+      "raw": "history.json",
+      "rawSha256": "45e2aa37674d571365ac0ed78d587bfbc17ff06559316968ed61324875769c73"
+    },
+    {
+      "name": "post-pdf",
+      "wallMs": 4842.304357000001,
+      "maxEventLoopGapMs": 352.6000000014901,
+      "trace": null,
+      "raw": "post-pdf.json",
+      "rawSha256": "998bb060630c06bdc788308a92cf327120454212a14578a847dd203d269e9357"
+    }
+  ]
+}

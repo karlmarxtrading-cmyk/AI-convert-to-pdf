@@ -1,0 +1,16 @@
+[
+  {
+    "file": "PAPERFORMA_RC13_AUDIT_DAN_ARSITEKTUR_LOKAL_20261129.zip",
+    "sha256": "aa6bf05475da31263ef0f941f50fe8335f6c5a7193f01f2e77e4d4c2013cd239",
+    "bytes": 779199,
+    "checksums": 49,
+    "crc": true
+  },
+  {
+    "file": "PAPERFORMA_STATIC_3.0.0-rc.13_KANDIDAT_NO_GO.zip",
+    "sha256": "d09e731be69dc7ce501beb4c2dd9ef201c832746ba93b3695ea515f4f85d6b92",
+    "bytes": 221795540,
+    "checksums": 5437,
+    "crc": true
+  }
+]

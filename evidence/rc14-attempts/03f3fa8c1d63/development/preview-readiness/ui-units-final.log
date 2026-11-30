@@ -1,0 +1,12 @@
+
+ RUN  v5.1.0 /workspace/scratch/a43bde8b2f56/local14/fixes/preview-ready/candidate
+
+
+ Test Files  3 passed (3)
+      Tests  9 passed (9)
+   Start at  03:52:03
+   Duration  12.36s (tests 68%, environment 29%, transform 1%, import 1%)
+
+    Isolate  3 workers spawned · ~1.33s startup each (spawn + environment, per file)
+             at least ~2.65s faster with isolate: false — reuses workers across files instead of one per file
+

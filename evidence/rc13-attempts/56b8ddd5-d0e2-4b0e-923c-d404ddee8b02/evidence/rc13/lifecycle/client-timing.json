@@ -1,0 +1,203 @@
+{
+  "build": {
+    "app": "paperforma",
+    "version": "3.0.0-rc.13",
+    "profile": "production",
+    "candidateSha256": "bea3e293336978ad6f8aebe9d6de79e2de50cfed6fd33ef428c8b1e4d664c1b8",
+    "distTreeSha256": "bc066e9c3704b70ac3d8bfe500ab693007e9c3d6c7efa49a787d035ab9890380",
+    "node": "v24.22.3",
+    "engines": {
+      "node": "24.22.3",
+      "npm": ">=11.6.0 <12"
+    }
+  },
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "method": "Bundled candidate print-client.ts, real browser messages and timers, controlled responders. Full Paged.js jobs and real UI cancellation are separate evidence.",
+  "rows": [
+    {
+      "kind": "no-ready",
+      "code": "FRAME_STARTUP_TIMEOUT",
+      "progress": [],
+      "elapsedMs": 523,
+      "remainingFrames": 0,
+      "pass": true
+    },
+    {
+      "kind": "repeat",
+      "code": "FRAME_STALLED",
+      "progress": [
+        {
+          "phase": "paginate",
+          "pages": 7,
+          "at": 118
+        }
+      ],
+      "elapsedMs": 534,
+      "remainingFrames": 0,
+      "pass": true
+    },
+    {
+      "kind": "total",
+      "code": "FRAME_DEADLINE",
+      "progress": [
+        {
+          "phase": "paginate",
+          "pages": 1,
+          "at": 147
+        },
+        {
+          "phase": "paginate",
+          "pages": 2,
+          "at": 208
+        },
+        {
+          "phase": "paginate",
+          "pages": 3,
+          "at": 256
+        },
+        {
+          "phase": "paginate",
+          "pages": 4,
+          "at": 321
+        },
+        {
+          "phase": "paginate",
+          "pages": 5,
+          "at": 399
+        },
+        {
+          "phase": "paginate",
+          "pages": 6,
+          "at": 467
+        },
+        {
+          "phase": "paginate",
+          "pages": 7,
+          "at": 516
+        },
+        {
+          "phase": "paginate",
+          "pages": 8,
+          "at": 582
+        },
+        {
+          "phase": "paginate",
+          "pages": 9,
+          "at": 647
+        },
+        {
+          "phase": "paginate",
+          "pages": 10,
+          "at": 730
+        },
+        {
+          "phase": "paginate",
+          "pages": 11,
+          "at": 779
+        },
+        {
+          "phase": "paginate",
+          "pages": 12,
+          "at": 841
+        },
+        {
+          "phase": "paginate",
+          "pages": 13,
+          "at": 906
+        }
+      ],
+      "elapsedMs": 956,
+      "remainingFrames": 0,
+      "pass": true
+    },
+    {
+      "kind": "stale",
+      "result": "official",
+      "progress": [],
+      "elapsedMs": 343,
+      "remainingFrames": 0,
+      "pass": true
+    },
+    {
+      "kind": "near",
+      "result": "official",
+      "progress": [
+        {
+          "phase": "paginate",
+          "pages": 1,
+          "at": 183
+        },
+        {
+          "phase": "paginate",
+          "pages": 2,
+          "at": 292
+        },
+        {
+          "phase": "paginate",
+          "pages": 3,
+          "at": 402
+        },
+        {
+          "phase": "paginate",
+          "pages": 4,
+          "at": 512
+        },
+        {
+          "phase": "paginate",
+          "pages": 5,
+          "at": 632
+        },
+        {
+          "phase": "paginate",
+          "pages": 6,
+          "at": 734
+        },
+        {
+          "phase": "paginate",
+          "pages": 7,
+          "at": 845
+        },
+        {
+          "phase": "paginate",
+          "pages": 8,
+          "at": 952
+        },
+        {
+          "phase": "paginate",
+          "pages": 9,
+          "at": 1074
+        },
+        {
+          "phase": "paginate",
+          "pages": 10,
+          "at": 1172
+        },
+        {
+          "phase": "paginate",
+          "pages": 11,
+          "at": 1288
+        }
+      ],
+      "elapsedMs": 1379,
+      "remainingFrames": 0,
+      "pass": true
+    }
+  ],
+  "visibilityProtocol": "Controlled CDP freeze/resume and focus emulation, not a native OS switch",
+  "backgroundOutcome": "official",
+  "visibility": [
+    {
+      "state": "visible",
+      "ms": 4004.1999999997206
+    },
+    {
+      "state": "hidden",
+      "ms": 4244.399999999907
+    },
+    {
+      "state": "visible",
+      "ms": 4660.199999999721
+    }
+  ],
+  "pass": true
+}

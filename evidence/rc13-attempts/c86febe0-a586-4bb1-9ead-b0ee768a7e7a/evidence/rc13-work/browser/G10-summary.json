@@ -1,0 +1,59 @@
+{
+  "runId": "c86febe0-a586-4bb1-9ead-b0ee768a7e7a",
+  "candidateSha256": "e3123530e0ad6dd0112e5585fd444030777cb2cddd38b9662714af03d06aeced",
+  "status": "FAIL",
+  "rows": [
+    {
+      "sections": 6,
+      "pages": 12,
+      "repeats": 5,
+      "layoutMaxEventLoopGapMs": [
+        76,
+        133,
+        191,
+        62,
+        147
+      ],
+      "checksFailed": [],
+      "drift": -2327964,
+      "driftPass": true
+    },
+    {
+      "sections": 30,
+      "pages": 52,
+      "repeats": 5,
+      "layoutMaxEventLoopGapMs": [
+        305,
+        197,
+        170,
+        219,
+        198
+      ],
+      "checksFailed": [],
+      "drift": 3659668,
+      "driftPass": true
+    },
+    {
+      "sections": 118,
+      "pages": 201,
+      "repeats": 5,
+      "layoutMaxEventLoopGapMs": [
+        897,
+        790,
+        1183,
+        992,
+        947
+      ],
+      "checksFailed": [
+        {
+          "rep": 3,
+          "checks": [
+            "responsiveness"
+          ]
+        }
+      ],
+      "drift": -173352,
+      "driftPass": true
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "runId": "0104596d-1f4b-414c-9aca-a11404b31e83",
+  "source": "304aafce6f7ebafaaef2bd1dec18808fb74b096705f09ff8baefefde37d45626",
+  "dist": "f0683c92e666559fb94f26b431b5e182b2ddc56075af956eefff5f300099b1da",
+  "closedAt": "2026-11-29T20:56:03.873210+00:00",
+  "decision": "NO_GO",
+  "legacy": [
+    {
+      "id": "G01",
+      "status": "NOT_RUN",
+      "reason": "Pengukuran resmi disimpan untuk kandidat yang telah diperbaiki.",
+      "evidence": null
+    },
+    {
+      "id": "G02",
+      "status": "NOT_RUN",
+      "reason": "Pengukuran resmi disimpan untuk kandidat yang telah diperbaiki.",
+      "evidence": null
+    },
+    {
+      "id": "G03",
+      "status": "NOT_RUN",
+      "reason": "Pengukuran resmi disimpan untuk kandidat yang telah diperbaiki.",
+      "evidence": null
+    },
+    {
+      "id": "G04",
+      "status": "NOT_RUN",
+      "reason": "Pengukuran resmi disimpan untuk kandidat yang telah diperbaiki.",
+      "evidence": null
+    },
+    {
+      "id": "G05",
+      "status": "NOT_RUN",
+      "reason": "Pengukuran resmi disimpan untuk kandidat yang telah diperbaiki.",
+      "evidence": null
+    },
+    {
+      "id": "G06",
+      "status": "NOT_RUN",
+      "reason": "Pengukuran resmi disimpan untuk kandidat yang telah diperbaiki.",
+      "evidence": null
+    },
+    {
+      "id": "G07",
+      "status": "NOT_RUN",
+      "reason": "Pengukuran resmi disimpan untuk kandidat yang telah diperbaiki.",
+      "evidence": null
+    },
+    {
+      "id": "G08",
+      "status": "NOT_RUN",
+      "reason": "Pengukuran resmi disimpan untuk kandidat yang telah diperbaiki.",
+      "evidence": null
+    },
+    {
+      "id": "G09",
+      "status": "NOT_RUN",
+      "reason": "Pengukuran resmi disimpan untuk kandidat yang telah diperbaiki.",
+      "evidence": null
+    },
+    {
+      "id": "G10",
+      "status": "NOT_RUN",
+      "reason": "Pengukuran resmi disimpan untuk kandidat yang telah diperbaiki.",
+      "evidence": null
+    },
+    {
+      "id": "G11",
+      "status": "NOT_RUN",
+      "reason": "Pengukuran resmi disimpan untuk kandidat yang telah diperbaiki.",
+      "evidence": null
+    },
+    {
+      "id": "G12",
+      "status": "BLOCKED",
+      "reason": "Host pengukuran Linux. Sesi Windows serta ekspor clipboard asli dari provider yang disyaratkan belum tersedia. Pengujian browser lokal memakai fixture terkontrol.",
+      "evidence": "evidence/rc14/acceptance/receipts/G12.json"
+    },
+    {
+      "id": "G13",
+      "status": "BLOCKED",
+      "reason": "Dialog Save A, Cancel, Retry dan Save B pada Windows belum dioperasikan; tidak tersedia dua berkas PDF yang disimpan dari dialog OS target. PDF otomatis lokal diperiksa terpisah.",
+      "evidence": "evidence/rc14/acceptance/receipts/G13.json"
+    },
+    {
+      "id": "G14",
+      "status": "BLOCKED",
+      "reason": "Belum tersedia sesi Windows dengan keyboard dan pembaca layar native serta rekaman ucapan, fokus, recovery dan roundtrip proyek.",
+      "evidence": "evidence/rc14/acceptance/receipts/G14.json"
+    },
+    {
+      "id": "G15",
+      "status": "BLOCKED",
+      "reason": "Receipt deployment preview Cloudflare Pages biasa, URL tetap, commit dan log build belum tersedia; tidak ada push/deploy dalam run ini.",
+      "evidence": "evidence/rc14/acceptance/receipts/G15.json"
+    },
+    {
+      "id": "G16",
+      "status": "BLOCKED",
+      "reason": "Pasangan deployment produksi asal/tujuan, otorisasi rollback, pemeriksaan pascarollback dan promotion independen belum tersedia; rollback belum dijalankan.",
+      "evidence": "evidence/rc14/acceptance/receipts/G16.json"
+    },
+    {
+      "id": "U01",
+      "status": "NOT_RUN",
+      "reason": "Pengukuran resmi disimpan untuk kandidat yang telah diperbaiki.",
+      "evidence": null
+    },
+    {
+      "id": "U02",
+      "status": "NOT_RUN",
+      "reason": "Pengukuran resmi disimpan untuk kandidat yang telah diperbaiki.",
+      "evidence": null
+    },
+    {
+      "id": "U03",
+      "status": "NOT_RUN",
+      "reason": "Pengukuran resmi disimpan untuk kandidat yang telah diperbaiki.",
+      "evidence": null
+    },
+    {
+      "id": "U04",
+      "status": "NOT_RUN",
+      "reason": "Pengukuran resmi disimpan untuk kandidat yang telah diperbaiki.",
+      "evidence": null
+    },
+    {
+      "id": "U05",
+      "status": "NOT_RUN",
+      "reason": "Pengukuran resmi disimpan untuk kandidat yang telah diperbaiki.",
+      "evidence": null
+    },
+    {
+      "id": "U06",
+      "status": "NOT_RUN",
+      "reason": "Pengukuran resmi disimpan untuk kandidat yang telah diperbaiki.",
+      "evidence": null
+    },
+    {
+      "id": "U07",
+      "status": "NOT_RUN",
+      "reason": "Pengukuran resmi disimpan untuk kandidat yang telah diperbaiki.",
+      "evidence": null
+    },
+    {
+      "id": "U08",
+      "status": "NOT_RUN",
+      "reason": "Pengukuran resmi disimpan untuk kandidat yang telah diperbaiki.",
+      "evidence": null
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "fixture": {
+    "bytes": 2852736,
+    "sha256": "eefd116818e339f7129735b07f43acb1080ea529c3726899108c7ee3db2a5cde",
+    "sections": 590
+  },
+  "root": "editor fix plus identical local stage marks",
+  "dist": "dist-qa",
+  "distTreeSha256": "52416b0cea41af91da13d314ff06fb6361b712ee9dab7262e90aaa6ad3f9c4e7",
+  "sourceSha256": "9191c24626bd8c8ef76a56bad4b89af5f6a661a18af742c65de8af1a1a78f41e",
+  "browser": "156.0.8078.108",
+  "playwright": "1.62.1",
+  "browserSha256": "cda5016f3e446906cb5d109602e63659aa8ab0e8f3fc48723cb134e0986d340e",
+  "node": "v24.22.3",
+  "affinity": "Cpus_allowed_list:\t4-6",
+  "arms": [
+    {
+      "name": "fresh",
+      "wallMs": 5185.145477,
+      "maxEventLoopGapMs": 482.09999999962747,
+      "trace": {
+        "path": "fresh.trace.json.gz",
+        "sha256": "b03ac7efb26629fd6fa134dbcc551470ef1db96155f832fe04832717a626a9ec",
+        "bytes": 2690911
+      },
+      "raw": "fresh.json",
+      "rawSha256": "dbf514706e8a633730c00d704f2946eddd06164ea5e221a952de1e2807007fde"
+    },
+    {
+      "name": "history",
+      "wallMs": 5338.642007000002,
+      "maxEventLoopGapMs": 618.2999999988824,
+      "trace": {
+        "path": "history.trace.json.gz",
+        "sha256": "42a5b5c883d5834f59951ce45bed20e9cfd7e5d3b234cfb2df58f0a762b3d325",
+        "bytes": 2753633
+      },
+      "raw": "history.json",
+      "rawSha256": "973ecf558ebc84edeaa7f1839bca50f343ace6325dbb7f3b8abcf3e268e2d083"
+    },
+    {
+      "name": "post-pdf",
+      "wallMs": 5396.826266999997,
+      "maxEventLoopGapMs": 686.5,
+      "trace": {
+        "path": "post-pdf.trace.json.gz",
+        "sha256": "9b9845a4eb2ac917297e63f7504d961e0bda37aa8de594bd6e17d93e605cce32",
+        "bytes": 2734818
+      },
+      "raw": "post-pdf.json",
+      "rawSha256": "c52666069768e0fe5db6b47931032a15b6d654b4a9047515574905962df1a9ba"
+    }
+  ]
+}

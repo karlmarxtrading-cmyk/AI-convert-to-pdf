@@ -1,0 +1,12 @@
+{
+  "observations": [
+    "lifecycle-timing-isolated",
+    "lifecycle-default-isolated",
+    "lifecycle-large-isolated"
+  ],
+  "files": {
+    "browser": "evidence/rc13/lifecycle/isolated/cancel-stages.json",
+    "large": "evidence/rc13/lifecycle/isolated/large-cancel.json",
+    "control": "evidence/rc13/lifecycle/isolated/client-timing.json"
+  }
+}

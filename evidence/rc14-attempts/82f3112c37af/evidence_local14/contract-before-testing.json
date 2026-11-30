@@ -1,0 +1,289 @@
+{
+  "profile": "PF-LOCAL-1.0",
+  "interaction": "PF-INTERAKSI-1.0",
+  "createdBeforeTests": true,
+  "criteria": [
+    {
+      "id": "LOC-01",
+      "requirement": "Semua mesin terpetakan ke perangkat, tanpa API/fallback server; periksa source, dist dan request alur nyata.",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "LOC-02",
+      "requirement": "Hanya aset rilis yang diperlukan; dokumen/judul/aset/payload keluaran tidak dikirim sebagai request, URL atau telemetry.",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "LOC-03",
+      "requirement": "Mode ketat mengimpor aset lokal atau menolak referensi remote dengan jelas; tidak ada pengecualian remote image/diagram tersembunyi.",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "LOC-04",
+      "requirement": "Setelah instalasi/cache lengkap yang didefinisikan, seluruh alur dijual bekerja tanpa jaringan, termasuk lazy chunks, frame, font dan print. Cold start diuji terpisah.",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "LOC-05",
+      "requirement": "Regresi DOC-01/DOC-02/SEC-01, sanitasi, ZIP/impor, resource budget dan kontrol negatif dipertahankan.",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "LOC-06",
+      "requirement": "Save, reopen, export/import, quota/error/conflict/recovery diuji; batas storage lokal dijelaskan.",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "LOC-07",
+      "requirement": "G09 serta kapasitas sesuai janji dipenuhi melalui optimasi lokal; progress, cancel dan recovery diuji.",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "LOC-08",
+      "requirement": "Bukti browser/OS/aksesibilitas sesuai kontrak; batas kontrol aplikasi terhadap layanan printer/OS dijelaskan.",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "LOC-09",
+      "requirement": "Artefak statis tanpa backend/private key; build, header, deploy dan rollback sesuai jalur distribusi aktual.",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "LOC-10",
+      "requirement": "Jika produk dijual, penawaran, verifikasi dana, ledger pemilik dan pemenuhan pesanan dapat dijalankan tanpa backend renderer.",
+      "required": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "LOC-11",
+      "requirement": "Hanya jika dipilih, verifikasi signature/skema/scope dan key custody diuji serta batas revocation/waktu/anti-salin diterangkan.",
+      "required": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "LOC-12",
+      "requirement": "Pisahkan rancangan, implementasi, bukti baru/historis serta NOT_RUN. Revisi teks tidak dihitung sebagai PASS runtime.",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "IG-01",
+      "requirement": "F12",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "IG-02",
+      "requirement": "Ctrl+Shift+I",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "IG-03",
+      "requirement": "Ctrl+Shift+J",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "IG-04",
+      "requirement": "Ctrl+Shift+C",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "IG-05",
+      "requirement": "Ctrl+U",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "IG-06",
+      "requirement": "Ctrl+S",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "IG-07",
+      "requirement": "Right click",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "IG-08",
+      "requirement": "Drag",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "IG-09",
+      "requirement": "Text selection",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "IG-10",
+      "requirement": "Print",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "IG-11",
+      "requirement": "Ctrl+A",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "G01",
+      "requirement": "Identitas arsip dan manifest sumber",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "G02",
+      "requirement": "Ekstraksi bersih, build, tes dan HTTP",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "G03",
+      "requirement": "Unduhan HTML empat template",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "G04",
+      "requirement": "Wrapper, prosa dan struktur",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "G05",
+      "requirement": "Rumus, mode, KaTeX dan MathML",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "G06",
+      "requirement": "Penolakan perubahan isi",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "G07",
+      "requirement": "Teks, glif dan font PDF",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "G08",
+      "requirement": "Kode lintas halaman dan indentasi",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "G09",
+      "requirement": "Performa terhadap RC6 dalam empat cohort",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "G10",
+      "requirement": "Kapasitas, respons, pembatalan dan memori",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "G11",
+      "requirement": "Kontrol negatif verifier",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "G12",
+      "requirement": "Clipboard penyedia pada Windows",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "G13",
+      "requirement": "Dialog cetak sistem pada Windows",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "G14",
+      "requirement": "Keyboard, fokus, recovery dan pembaca layar",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "G15",
+      "requirement": "Deployment HTTPS preview biasa",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "G16",
+      "requirement": "Rollback produksi dan otorisasi promosi",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "U01",
+      "requirement": "Cetak buku melalui UI",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "U02",
+      "requirement": "Respons, pembatalan dan pembersihan",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "U03",
+      "requirement": "Akuntansi percobaan dan fase layout",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "U04",
+      "requirement": "Keutuhan PDF enam buku besar",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "U05",
+      "requirement": "Navigasi dan isi HTML luring",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "U06",
+      "requirement": "Penolakan bukti kapasitas kontradiktif",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "U07",
+      "requirement": "Urutan dan konteks mode TeX",
+      "required": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "U08",
+      "requirement": "Nomor fisik daftar berurut",
+      "required": true,
+      "status": "NOT_RUN"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> paperforma@3.0.0-rc.14 lint
+> oxlint -c .oxlintrc.json --deny-warnings src tests scripts
+
+tests/local14/preview-ready.mjs:4:42: error eslint(no-unused-vars): Identifier 'waitReady' is imported but never used. help: Consider removing this import.

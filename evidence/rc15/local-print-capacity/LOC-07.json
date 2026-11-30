@@ -1,0 +1,1202 @@
+{
+  "runId": "d3714e2d-2ec0-4892-aa95-63ec203b0d08",
+  "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+  "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+  "profile": "PF-LOCAL-1.0",
+  "id": "LOC-07",
+  "status": "PASS",
+  "policy": {
+    "path": "tests/bench/performance-protocol.json",
+    "sha256": "abbe39f8b456fc9d2b8f95e16f08062e38864bae6e507ac20b1ba78be01b737e"
+  },
+  "gates": [
+    {
+      "id": "G09",
+      "status": "PASS",
+      "source": {
+        "path": "evidence/rc15/acceptance/receipts/G09.json",
+        "sha256": "ec3a2f49a67655d1fb187f475b5e3ffa2602307c44d412a67bbf5b13338cc983"
+      }
+    },
+    {
+      "id": "G10",
+      "status": "PASS",
+      "source": {
+        "path": "evidence/rc15/acceptance/receipts/G10.json",
+        "sha256": "837f3f879e0b273f7ad870e6de9e045882238feba068bcb3f08c742504b7d87e"
+      }
+    },
+    {
+      "id": "U02",
+      "status": "PASS",
+      "source": {
+        "path": "evidence/rc15/acceptance/receipts/U02.json",
+        "sha256": "d0adbc86f2d863177367e4928517a237d0ee2bee3af7b9febc188e3fca8ff0de"
+      }
+    }
+  ],
+  "formal": {
+    "source": {
+      "path": "evidence/rc15/performance/capacity.json",
+      "sha256": "1738670fb0b53189744e4dd0affec318196f04482c6ed47ba78772b9e681bda9"
+    },
+    "groups": [
+      {
+        "sections": 6,
+        "pagesObserved": [
+          12
+        ],
+        "scheduled": 5,
+        "physicalPdfs": 5,
+        "allThresholdsAndPhysical": 5,
+        "closedProjectHeapDriftBytes": 762632,
+        "heapDriftPass": true,
+        "retainedExamples": [
+          {
+            "path": "examples/rc15/capacity/formal/stress-6-rep1.pdf",
+            "sha256": "33fb0b714eb9ff41d90a89ef8d031573ed62498d4975dd6dcdf4fcbe038f6897"
+          },
+          {
+            "path": "examples/rc15/capacity/formal/stress-6-rep2.pdf",
+            "sha256": "87c86e43cd5cb3459d0112c05c31ce422e27a19d0d6bf0050c0c120b9c54d722"
+          },
+          {
+            "path": "examples/rc15/capacity/formal/stress-6-rep3.pdf",
+            "sha256": "a93a5f1b0694ca9f025538205c9b582467174af62e579ca781e4173f31501e9b"
+          },
+          {
+            "path": "examples/rc15/capacity/formal/stress-6-rep4.pdf",
+            "sha256": "fb94f9bc79b62dcf0fafc93f38ded54c0425f068bdf3e8f8bffcf70f292f32d1"
+          },
+          {
+            "path": "examples/rc15/capacity/formal/stress-6-rep5.pdf",
+            "sha256": "4516aa7e0919194c770794c12ba6dbd43fa3380c3f269c29bd71e87b289b429d"
+          }
+        ],
+        "repetitions": [
+          {
+            "rep": 1,
+            "pages": 12,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 2,
+            "pages": 12,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 3,
+            "pages": 12,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 4,
+            "pages": 12,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 5,
+            "pages": 12,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "sections": 30,
+        "pagesObserved": [
+          52
+        ],
+        "scheduled": 5,
+        "physicalPdfs": 5,
+        "allThresholdsAndPhysical": 5,
+        "closedProjectHeapDriftBytes": 586808,
+        "heapDriftPass": true,
+        "retainedExamples": [
+          {
+            "path": "examples/rc15/capacity/formal/stress-30-rep1.pdf",
+            "sha256": "5a395c5e4c07a35803c51c1997f4eb14e9b3c18fe2ae7e7ccd577745c607c5e5"
+          },
+          {
+            "path": "examples/rc15/capacity/formal/stress-30-rep2.pdf",
+            "sha256": "d7ca04b18877e7943aa0ba6f2206e81e457f2133ca7c83b17a4d88e2371a9ab0"
+          },
+          {
+            "path": "examples/rc15/capacity/formal/stress-30-rep3.pdf",
+            "sha256": "f032fb3b1f63b728b7c1d60148e8d4728d69882913f97234d2e4e2e2eb0b6482"
+          },
+          {
+            "path": "examples/rc15/capacity/formal/stress-30-rep4.pdf",
+            "sha256": "b284439c26358db80e70e4bcbe8230b687c82f4b25aa5f86d78799d65a087b76"
+          },
+          {
+            "path": "examples/rc15/capacity/formal/stress-30-rep5.pdf",
+            "sha256": "43ac58a80ed339ff4a22fe4c26ce861920f1b5bc2852f41865ba547897a69e56"
+          }
+        ],
+        "repetitions": [
+          {
+            "rep": 1,
+            "pages": 52,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 2,
+            "pages": 52,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 3,
+            "pages": 52,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 4,
+            "pages": 52,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 5,
+            "pages": 52,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "sections": 118,
+        "pagesObserved": [
+          201
+        ],
+        "scheduled": 5,
+        "physicalPdfs": 5,
+        "allThresholdsAndPhysical": 5,
+        "closedProjectHeapDriftBytes": 514088,
+        "heapDriftPass": true,
+        "retainedExamples": [
+          {
+            "path": "examples/rc15/capacity/formal/stress-118-rep1.pdf",
+            "sha256": "1e5b96a5bd9d0883eef3f0b4883ea95fbb71f55d24c5d5285f66062f380cecbf"
+          },
+          {
+            "path": "examples/rc15/capacity/formal/stress-118-rep2.pdf",
+            "sha256": "17bb3eb60f7a8445b3a8971ee199660be3e58614c383238943c406e7917a9df6"
+          },
+          {
+            "path": "examples/rc15/capacity/formal/stress-118-rep3.pdf",
+            "sha256": "d6eb2ace8131e04637c2931a6969cde90dc9fde05bbd2c100d704ee9295b1d22"
+          },
+          {
+            "path": "examples/rc15/capacity/formal/stress-118-rep4.pdf",
+            "sha256": "b3709b36aa34660d5e7022607d56536c5cfe3051945daed6534f42c6505495ea"
+          },
+          {
+            "path": "examples/rc15/capacity/formal/stress-118-rep5.pdf",
+            "sha256": "fb1881fa091e5e0658eaf7335a67fb2f6192480cd05908c6b60ba77370759b23"
+          }
+        ],
+        "repetitions": [
+          {
+            "rep": 1,
+            "pages": 201,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 2,
+            "pages": 201,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 3,
+            "pages": 201,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 4,
+            "pages": 201,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 5,
+            "pages": 201,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          }
+        ],
+        "pass": true
+      }
+    ],
+    "negativeControls": {
+      "alteredSection": true,
+      "alteredSignedCell": true,
+      "alteredInternalWord": true,
+      "incorrectPageCount": true
+    },
+    "pass": true
+  },
+  "extended": {
+    "source": {
+      "path": "evidence/rc15/performance/capacity-extended.json",
+      "sha256": "eff40be44c6d2935a86aba261e2a069f577d47c929fbd88c09f5088c9dda48eb"
+    },
+    "groups": [
+      {
+        "sections": 6,
+        "pagesObserved": [
+          12
+        ],
+        "scheduled": 5,
+        "physicalPdfs": 5,
+        "allThresholdsAndPhysical": 5,
+        "closedProjectHeapDriftBytes": 761516,
+        "heapDriftPass": true,
+        "retainedExamples": [
+          {
+            "path": "examples/rc15/capacity/extended/stress-6-rep1.pdf",
+            "sha256": "f41d34a159b3a64a1f6a9cc851c0dc586b7fb5f6cc895ad990e93c6e6d40ee0e"
+          },
+          {
+            "path": "examples/rc15/capacity/extended/stress-6-rep2.pdf",
+            "sha256": "3a5a8fc2879f369a1a54ce5860fc8462fe134e00fdbc6e59fb03115901f831ea"
+          },
+          {
+            "path": "examples/rc15/capacity/extended/stress-6-rep3.pdf",
+            "sha256": "82cd208795b3cb5d455c2401210cf030b26eb1da969c3303de76a20ee26a742e"
+          },
+          {
+            "path": "examples/rc15/capacity/extended/stress-6-rep4.pdf",
+            "sha256": "5b1303839b4746d5b8790ee3a19438a6d0da200b881bb58194f291b550911731"
+          },
+          {
+            "path": "examples/rc15/capacity/extended/stress-6-rep5.pdf",
+            "sha256": "a5fc0e8f43218192757c49a9cea7d6f3c30b8e5f82a1bd43db687ddddd73e184"
+          }
+        ],
+        "repetitions": [
+          {
+            "rep": 1,
+            "pages": 12,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 2,
+            "pages": 12,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 3,
+            "pages": 12,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 4,
+            "pages": 12,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 5,
+            "pages": 12,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "sections": 30,
+        "pagesObserved": [
+          52
+        ],
+        "scheduled": 5,
+        "physicalPdfs": 5,
+        "allThresholdsAndPhysical": 5,
+        "closedProjectHeapDriftBytes": 591740,
+        "heapDriftPass": true,
+        "retainedExamples": [
+          {
+            "path": "examples/rc15/capacity/extended/stress-30-rep1.pdf",
+            "sha256": "e355862885d0b6816feef728816e81e435c4a6f711471697c612ea33fc4f4f69"
+          },
+          {
+            "path": "examples/rc15/capacity/extended/stress-30-rep2.pdf",
+            "sha256": "cf8abeb796f494bd91b7698a46a0801144c737ecdf414a0b46447c996a61c5d6"
+          },
+          {
+            "path": "examples/rc15/capacity/extended/stress-30-rep3.pdf",
+            "sha256": "1b868c4629bcc6d7745e26c8741f4f31d1095d795f2352d419246cc9cf5a98ee"
+          },
+          {
+            "path": "examples/rc15/capacity/extended/stress-30-rep4.pdf",
+            "sha256": "5e1cd878da15682fea7378f04958936f2fd8ca0325406b9017e3bad1608db7fc"
+          },
+          {
+            "path": "examples/rc15/capacity/extended/stress-30-rep5.pdf",
+            "sha256": "407e80de31de1839ae9d9d8cdbd312c10847a6c035d33c5062d02b1e715531fc"
+          }
+        ],
+        "repetitions": [
+          {
+            "rep": 1,
+            "pages": 52,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 2,
+            "pages": 52,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 3,
+            "pages": 52,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 4,
+            "pages": 52,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 5,
+            "pages": 52,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "sections": 59,
+        "pagesObserved": [
+          101
+        ],
+        "scheduled": 5,
+        "physicalPdfs": 5,
+        "allThresholdsAndPhysical": 5,
+        "closedProjectHeapDriftBytes": 569228,
+        "heapDriftPass": true,
+        "retainedExamples": [
+          {
+            "path": "examples/rc15/capacity/extended/stress-59-rep1.pdf",
+            "sha256": "c210f8b61075010f10e2c729eea2a9289d3415ec4da76f1646aee9b1d8ba8837"
+          },
+          {
+            "path": "examples/rc15/capacity/extended/stress-59-rep2.pdf",
+            "sha256": "417da6bc4386ceafa0d0acc31a155498b39dd48804fc1d07c55cd0be5068edaa"
+          },
+          {
+            "path": "examples/rc15/capacity/extended/stress-59-rep3.pdf",
+            "sha256": "d6236f993dada5e3ff03a5c8fe292ebd70f45fb1d2aab7c3c07b7bc25c3d68a1"
+          },
+          {
+            "path": "examples/rc15/capacity/extended/stress-59-rep4.pdf",
+            "sha256": "06a5d0cacc662b894434a4741b68640ccf6a3cede0f06057b49ede6ab561118c"
+          },
+          {
+            "path": "examples/rc15/capacity/extended/stress-59-rep5.pdf",
+            "sha256": "05aef13a3cd2659e8649bea397dbea24535e6dd6cc3460abc65f8c35cc2ca1ea"
+          }
+        ],
+        "repetitions": [
+          {
+            "rep": 1,
+            "pages": 101,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 2,
+            "pages": 101,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 3,
+            "pages": 101,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 4,
+            "pages": 101,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 5,
+            "pages": 101,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "sections": 118,
+        "pagesObserved": [
+          201
+        ],
+        "scheduled": 5,
+        "physicalPdfs": 5,
+        "allThresholdsAndPhysical": 5,
+        "closedProjectHeapDriftBytes": 555396,
+        "heapDriftPass": true,
+        "retainedExamples": [
+          {
+            "path": "examples/rc15/capacity/extended/stress-118-rep1.pdf",
+            "sha256": "ba825c4ea7f53c716b4ca31aee4859180f8b5db65e89583a0f992dc43df3ff29"
+          },
+          {
+            "path": "examples/rc15/capacity/extended/stress-118-rep2.pdf",
+            "sha256": "16972a3b343497cf35f1ce31911b1b7e63d63ee63b1240fe414a248950bc6e21"
+          },
+          {
+            "path": "examples/rc15/capacity/extended/stress-118-rep3.pdf",
+            "sha256": "77359a73734530f1e5553d9da2445d3b6202edd9c5c5c90b61684c656b240cca"
+          },
+          {
+            "path": "examples/rc15/capacity/extended/stress-118-rep4.pdf",
+            "sha256": "1f9aee7c7419f4047b65f07a62bbce09cecc9df7bc1b7bf0669e25c2f2eaeff5"
+          },
+          {
+            "path": "examples/rc15/capacity/extended/stress-118-rep5.pdf",
+            "sha256": "5ca87144c0dc94d94646379594bedff6061a8afb478198fda1a88bb10439edf9"
+          }
+        ],
+        "repetitions": [
+          {
+            "rep": 1,
+            "pages": 201,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 2,
+            "pages": 201,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 3,
+            "pages": 201,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 4,
+            "pages": 201,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 5,
+            "pages": 201,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "sections": 295,
+        "pagesObserved": [
+          501
+        ],
+        "scheduled": 5,
+        "physicalPdfs": 5,
+        "allThresholdsAndPhysical": 5,
+        "closedProjectHeapDriftBytes": 598872,
+        "heapDriftPass": true,
+        "retainedExamples": [
+          {
+            "path": "examples/rc15/capacity/extended/stress-295-rep1.pdf",
+            "sha256": "61008c00afb332b0f8ae70de590a85c1c4b09ee09bc7f30a2d07f07292be69ad"
+          },
+          {
+            "path": "examples/rc15/capacity/extended/stress-295-rep2.pdf",
+            "sha256": "3143b52235057505c47620b45d4c9a3c99ebdb3c9ab7411ecf82ed2185ad8893"
+          },
+          {
+            "path": "examples/rc15/capacity/extended/stress-295-rep3.pdf",
+            "sha256": "60c7ce0b10e5ab31fa484cfffb36ea9a90fe0af8e4d1edda429a1bbb0d2b17cd"
+          },
+          {
+            "path": "examples/rc15/capacity/extended/stress-295-rep4.pdf",
+            "sha256": "6db8b779590b65fccbdb8fdce38e70a17e5c06b2cad31e1a0318cc2e602c5a8e"
+          },
+          {
+            "path": "examples/rc15/capacity/extended/stress-295-rep5.pdf",
+            "sha256": "f8435847f740bb82ae3cf24dff5332a16b5b6df8a4e19c023516488bc30ed6f1"
+          }
+        ],
+        "repetitions": [
+          {
+            "rep": 1,
+            "pages": 501,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 2,
+            "pages": 501,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 3,
+            "pages": 501,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 4,
+            "pages": 501,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 5,
+            "pages": 501,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "sections": 590,
+        "pagesObserved": [
+          1000
+        ],
+        "scheduled": 5,
+        "physicalPdfs": 5,
+        "allThresholdsAndPhysical": 5,
+        "closedProjectHeapDriftBytes": 4055156,
+        "heapDriftPass": true,
+        "retainedExamples": [
+          {
+            "path": "examples/rc15/capacity/extended/stress-590-rep1.pdf",
+            "sha256": "71d45828b7febd077116685e16654d1e5e4aac6946997ab09fe501daad04cc64"
+          },
+          {
+            "path": "examples/rc15/capacity/extended/stress-590-rep2.pdf",
+            "sha256": "f4f8138074b1f580abada74ffbbba80768e64d64a74c8455351df3a1d570c3b6"
+          },
+          {
+            "path": "examples/rc15/capacity/extended/stress-590-rep3.pdf",
+            "sha256": "e4d72dde14ff9d8602f030bf9fabec8fd1ce77b8a514ad4e26f36298849beead"
+          },
+          {
+            "path": "examples/rc15/capacity/extended/stress-590-rep4.pdf",
+            "sha256": "b7a58f7323b1b0d3cd94e32b08ec1a1233e8a38593630fca0e44e0f350ffe359"
+          },
+          {
+            "path": "examples/rc15/capacity/extended/stress-590-rep5.pdf",
+            "sha256": "0cb5b84e406a8fa1fbc9839418023931888616518f958bbd30da16087ecbcdc8"
+          }
+        ],
+        "repetitions": [
+          {
+            "rep": 1,
+            "pages": 1000,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 2,
+            "pages": 1000,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 3,
+            "pages": 1000,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 4,
+            "pages": 1000,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          },
+          {
+            "rep": 5,
+            "pages": 1000,
+            "pdf": true,
+            "checks": {
+              "completion": true,
+              "pdf": true,
+              "preview": true,
+              "reedit": true,
+              "printReady": true,
+              "firstProgress": true,
+              "progressGap": true,
+              "responsiveness": true,
+              "cancel": true,
+              "heap": true
+            },
+            "pass": true
+          }
+        ],
+        "pass": true
+      }
+    ],
+    "negativeControls": {
+      "alteredSection": true,
+      "alteredSignedCell": true,
+      "alteredInternalWord": true,
+      "incorrectPageCount": true
+    },
+    "pass": true
+  }
+}

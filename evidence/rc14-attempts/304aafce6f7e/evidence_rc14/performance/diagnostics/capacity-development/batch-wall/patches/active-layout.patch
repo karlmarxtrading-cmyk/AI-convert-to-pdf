@@ -1,0 +1,219 @@
+--- a/src/ui/main.ts
++++ b/src/ui/main.ts
+@@ -80,7 +80,7 @@
+   layout: {
+     hash: '', jobId: 0, status: 'none' as 'none' | 'running' | 'done' | 'failed',
+     issues: [] as Issue[], result: null as R.PaginationResult | null, abort: null as AbortController | null,
+-    promise: null as Promise<void> | null,
++    promise: null as Promise<void> | null, phaseText: '', showDetails: false,
+   },
+   payloadCache: null as R.PrintPayload | null,
+   reports: { html: null as C.PreflightReport | null, print: null as C.PreflightReport | null, book: null as C.PreflightReport | null },
+@@ -921,7 +921,7 @@
+     tu = performance.now(); renderChecks(); metric('checks', tu);
+     tu = performance.now(); renderAssets(); updateReadiness(); updateRenderState(); metric('ui', tu);
+     metric('refresh', t0);
+-    if (!$('#p-pages').hidden) void requestLayout('tab');
++    if (!$('#p-pages').hidden) void requestLayout('refresh');
+   } catch (e) {
+     if (!S.revGuard.isCurrent(tok)) return;
+     if (e instanceof EngineError && (e.code === 'ENGINE_STALE' || e.code === 'ENGINE_ABORTED')) return; // digantikan revisi lebih baru
+@@ -984,7 +984,7 @@
+ /* =============================== pengelola paginasi (UI-03, EN-010) =============================== */
+ function abortLayout(): void {
+   if (S.layout.abort) S.layout.abort.abort();
+-  S.layout.abort = null; S.layout.promise = null;
++  S.layout.abort = null; S.layout.promise = null; S.layout.phaseText = ''; S.layout.showDetails = false;
+   if (S.layout.status === 'running') S.layout.status = 'none';
+   const stage = $('#p-pages');
+   stage.querySelectorAll('iframe').forEach((f) => f.remove());
+@@ -996,33 +996,56 @@
+   return `${pick('Halaman', 'Pages')}: ${progress.phase}${count ? ` · ${count}` : ''}`;
+ }
+ 
++function displayLayoutProgress(): void {
++  const { snapshot, rendered, hash } = S.view;
++  if (!snapshot || !rendered || S.layout.status !== 'running' || S.layout.hash !== hash || !S.layout.phaseText) return;
++  const count = rendered.blocks.length;
++  const text = S.layout.showDetails
++    ? pick(`Pemeriksaan revisi ${snapshot.revision} (${count} blok) · ${S.layout.phaseText}`,
++           `Page check for revision ${snapshot.revision} (${count} ${count === 1 ? 'block' : 'blocks'}) · ${S.layout.phaseText}`)
++    : S.layout.phaseText;
++  const status = $('#render-state');
++  if (status.textContent !== text) status.textContent = text;
++}
++
+ /** Meminta paginasi snapshot aktif. Permintaan untuk hash yang sama berbagi satu pekerjaan. */
+-function requestLayout(why: 'tab' | 'button' | 'publish'): Promise<void> {
++function requestLayout(why: 'refresh' | 'tab' | 'button' | 'publish'): Promise<void> {
+   const v = S.view;
+   if (v.status !== 'ready' || !v.snapshot || !v.rendered) return Promise.resolve();
+   const shown = !!$('#p-pages').querySelector('iframe');
+   // Hasil untuk hash yang sama dipakai ulang; bila hasil berasal dari persiapan cetak (frame tersembunyi milik sesi cetak),
+   // tampilan halaman dibuat sekali saat diminta.
+   if (S.layout.hash === v.hash && ((S.layout.status === 'failed' && why !== 'button') || (S.layout.status === 'done' && (shown || why === 'publish')))) return Promise.resolve();
+-  if (S.layout.hash === v.hash && S.layout.status === 'running' && S.layout.promise) return S.layout.promise;
++  if (S.layout.hash === v.hash && S.layout.status === 'running' && S.layout.promise) {
++    // An explicit visit joins the existing job and shows its current snapshot and phase.
++    if (why === 'button' || why === 'tab') {
++      S.layout.showDetails = true;
++      displayLayoutProgress();
++    }
++    return S.layout.promise;
++  }
+   abortLayout();
+   const jobId = ++S.layout.jobId;
+   const ctrl = new AbortController();
+   const snapshot = v.snapshot, rendered = v.rendered, hash = v.hash;
+-  Object.assign(S.layout, { hash, status: 'running', issues: [], result: null, abort: ctrl });
++  Object.assign(S.layout, { hash, status: 'running', issues: [], result: null, abort: ctrl,
++    showDetails: why === 'button' || why === 'tab', phaseText: pick('Menyiapkan halaman…', 'Preparing pages…') });
++  const report = (text: string) => {
++    if (ctrl.signal.aborted || jobId !== S.layout.jobId) return;
++    S.layout.phaseText = text;
++    displayLayoutProgress();
++  };
+   const stage = $('#p-pages');
+   $('#pages-empty').hidden = true;
+-  $('#render-state').textContent = pick('Menyiapkan halaman…', 'Preparing pages…');
++  displayLayoutProgress();
+   const t0 = performance.now();
+   const run = (async () => {
+     try {
+-      const payload = await getPayload(snapshot, rendered, ctrl.signal, text => {
+-        if (jobId === S.layout.jobId) $('#render-state').textContent = text;
+-      });
++      const payload = await getPayload(snapshot, rendered, ctrl.signal, report);
+       if (ctrl.signal.aborted || jobId !== S.layout.jobId) return;
+       const { result, frame } = await R.paginateInFrame(payload, {
+         mount: stage, keepFrame: true, signal: ctrl.signal,
+-        onProgress: (pr) => { if (jobId === S.layout.jobId) $('#render-state').textContent = printProgressText(pr); },
++        onProgress: pr => report(printProgressText(pr)),
+       });
+       if (ctrl.signal.aborted || jobId !== S.layout.jobId) { frame?.remove(); return; }
+       metric('layout', t0);
+@@ -1096,6 +1119,7 @@
+   const payload = await R.buildPrintPayload(snapshot, rendered, { signal, onProgress: phase => {
+     if (signal?.aborted || !report) return;
+     const labels = {
++      preflight: pick('Temuan naskah sudah diperiksa', 'Document findings checked'),
+       source: pick('Sumber sudah diperiksa', 'Source checked'),
+       article: pick('Artikel sudah disiapkan', 'Article prepared'),
+       fonts: pick('Fon sudah dimuat', 'Fonts loaded'),
+@@ -1112,12 +1136,19 @@
+   return payload;
+ }
+ 
++let checkWithNotice: Promise<void> | null = null;
+ async function runLayoutCheck(): Promise<void> {
+   const owner = S.project;
+   if (S.view.status !== 'ready') { await refresh(); }
+   if (owner !== S.project || S.view.status !== 'ready') return;
+-  ($('#t-pages') as HTMLButtonElement).click(); // memanggil requestLayout yang sama (dedupe)
+-  await requestLayout('button');
++  const check = requestLayout('button');
++  setMobilePanel('center');
++  ($('#t-pages') as HTMLButtonElement).click();
++  if (checkWithNotice === check) return;
++  checkWithNotice = check;
++  await check;
++  if (checkWithNotice !== check) return;
++  checkWithNotice = null;
+   if (owner !== S.project) return;
+   const n = issueCount(S.reports.print);
+   notify(S.layout.status === 'failed' ? 'error' : 'info', S.layout.status === 'done'
+--- a/src/render/print-payload.ts
++++ b/src/render/print-payload.ts
+@@ -21,7 +21,7 @@
+ 
+ export interface PrintPayloadOptions {
+   fontSource?: FontSource; renderMermaid?: boolean; signal?: AbortSignal;
+-  onProgress?: (phase: 'source' | 'article' | 'fonts' | 'document') => void;
++  onProgress?: (phase: 'preflight' | 'source' | 'article' | 'fonts' | 'document') => void;
+   fontTimeoutMs?: number; imageTimeoutMs?: number; maxPasses?: number;
+ }
+ 
+@@ -30,6 +30,7 @@
+   const s = snapshot.settings;
+   const early = verdictOf(body.issues);
+   if (early.status === 'blocked') throw new PrintBlockedError(dedupeIssues(body.issues), early);
++  o.onProgress?.('preflight');
+   const hasDom = typeof window !== 'undefined' && typeof document !== 'undefined' && !(globalThis as { process?: unknown }).process;
+   // Preparing a large input includes several independent DOM and source
+   // projections. Release the event loop between completed stages so input,
+--- a/index.html
++++ b/index.html
+@@ -197,7 +197,7 @@
+           <p class="hint" data-i18n="open.formats"></p>
+         </div>
+       </div>
+-      <div role="tabpanel" id="p-pages" aria-labelledby="t-pages" class="preview-stage pages-stage" hidden>
++      <div role="tabpanel" id="p-pages" aria-labelledby="t-pages" aria-describedby="render-state" class="preview-stage pages-stage" hidden>
+         <div id="pages-empty" class="empty-state">
+           <p data-i18n="pages.hint"></p>
+           <button class="btn btn-primary" type="button" data-action="run-layout-check" data-i18n="checks.layout"></button>
+--- /dev/null
++++ b/tests/local14/layout-progress.mjs
+@@ -0,0 +1,62 @@
++// Exercise the user action after Pages has started a job for a newer revision.
++import assert from 'node:assert/strict';
++import { launch, openStudio, page, setSource, waitReady } from '../e2e/lib.mjs';
++import { generateStress } from '../../scripts/generate-stress.mjs';
++
++const env = await launch({ port: Number(process.env.PF_PROGRESS_TEST_PORT || 4399) });
++try {
++  const p = await page(env, { width: 400, height: 800, lang: 'en' });
++  await openStudio(p, env.base);
++  await setSource(p, '# Warmup');
++  await waitReady(p);
++  await p.evaluate(() => document.querySelector('#t-pages').click());
++  await p.waitForFunction(() => window.__pf.state().layout.status === 'done');
++
++  await p.evaluate(() => {
++    const startRevision = window.__pf.state().revision;
++    const status = document.querySelector('#render-state');
++    const check = document.querySelector('#p-checks .layout-btn');
++    const observer = new MutationObserver(() => {
++      const before = window.__pf.state();
++      if (before.revision === startRevision || before.view.revision !== before.revision || before.layout.status !== 'running') return;
++      observer.disconnect();
++      const prior = status.textContent;
++      const writes = new MutationObserver(() => {});
++      writes.observe(status, { childList: true, subtree: true, characterData: true });
++      document.querySelector('#t-checks').click();
++      check.click();
++      const joined = status.textContent;
++      const firstWrites = writes.takeRecords().length;
++      check.click();
++      const repeatedWrites = writes.takeRecords().length;
++      writes.disconnect();
++      window.observedJoin = { revision: before.revision, id: before.layout.jobId, joinedId: window.__pf.state().layout.jobId,
++        prior, joined, firstWrites, repeatedWrites, screen: document.querySelector('#main-ws').dataset.mobile,
++        description: document.querySelector('#p-pages').getAttribute('aria-describedby') };
++    });
++    observer.observe(status, { childList: true, subtree: true, characterData: true });
++  });
++  await setSource(p, generateStress(30));
++  await p.waitForFunction(() => !!window.observedJoin);
++  const join = await p.evaluate(() => window.observedJoin);
++  assert.equal(join.id, join.joinedId);
++  assert.equal(join.screen, 'center');
++  assert.equal(join.description, 'render-state');
++  assert.equal(join.joined, `Page check for revision ${join.revision} (302 blocks) · ${join.prior}`);
++  assert.ok(join.firstWrites > 0);
++  assert.equal(join.repeatedWrites, 0);
++
++  // Replacing an in-flight revision must clear its detailed status and old job.
++  await setSource(p, '# Replacement\n\nA short current revision.');
++  await waitReady(p);
++  await p.waitForFunction(() => {
++    const s = window.__pf.state();
++    return s.layout.status === 'done' && s.layout.hash === s.view.hash;
++  });
++  const final = await p.evaluate(() => ({ state: window.__pf.state(), text: document.querySelector('#render-state').textContent }));
++  assert.ok(final.state.layout.jobId > join.id);
++  assert.equal(final.state.layout.verification.status, 'pass');
++  assert.match(final.text, new RegExp('Revision ' + final.state.revision));
++  assert.deepEqual(p.log.errors, []);
++  console.log(JSON.stringify({ pass: true, join, finalRevision: final.state.revision, finalJob: final.state.layout.jobId }));
++} finally { await env.close(); }

@@ -1,0 +1,107 @@
+{
+  "rule": "Two independent executions of the same 33 scenarios. Counts describe each attempt within its execution.",
+  "attempts": {
+    "ui-e2e": {
+      "artifact": "evidence/rc14/user-suite/ui-e2e.json",
+      "sha256": "83de56241dbd2a7c0ca7dc70f8f53c96329afa279bf99bb3b6bb2f34dc9cdcea",
+      "observation": "evidence/rc14/acceptance/observations/ui-e2e-1.json",
+      "observationSha256": "d3c5b714847ec103bb19d8be78e8549956c6210a5230f355adccd62f538f61a9",
+      "runId": "d4a5f2e0-056e-4b54-8f94-8801e02d653e",
+      "source": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+      "qaTree": "14f5ad77bfa6d9878424f1df711a4ba17dca0bc30007bef0a09ebe8b0ef4a8a8",
+      "exitCode": 1,
+      "summary": {
+        "total": 33,
+        "pass": 32,
+        "fail": 1
+      },
+      "E26": {
+        "id": "E26",
+        "matrix": [
+          "MESIN-36",
+          "ST-QA-26",
+          "F.1"
+        ],
+        "title": "Responsivitas: jeda maksimum event loop utama selama analisis 196 halaman (Worker vs fallback)",
+        "status": "fail",
+        "ms": 20645,
+        "details": {},
+        "error": "Error: jeda event loop dengan Worker 462 ms ≥ 400 ms\n    at assert (file:///workspace/scratch/a43bde8b2f56/local14/candidate/tests/e2e/scenarios.mjs:10:44)\n    at Object.run (file:///workspace/scratch/a43bde8b2f56/local14/candidate/tests/e2e/scenarios.mjs:943:7)\n    at async file:///workspace/scratch/a43bde8b2f56/local14/candidate/tests/e2e/run-e2e.mjs:20:24"
+      }
+    },
+    "ui-e2e-quiet": {
+      "artifact": "evidence/rc14/user-suite/ui-e2e-quiet.json",
+      "sha256": "20962e9bf79f384fdbd3d43e1af7d2368c45bd49d8211f558845970b2b2ea661",
+      "observation": "evidence/rc14/acceptance/observations/ui-e2e-quiet-2.json",
+      "observationSha256": "920a10ef264347d257eeaa88c10ba72fe19d6f0ca2a73e4357324c79c0b75b40",
+      "runId": "d4a5f2e0-056e-4b54-8f94-8801e02d653e",
+      "source": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+      "qaTree": "14f5ad77bfa6d9878424f1df711a4ba17dca0bc30007bef0a09ebe8b0ef4a8a8",
+      "exitCode": 0,
+      "summary": {
+        "total": 33,
+        "pass": 33,
+        "fail": 0
+      },
+      "E26": {
+        "id": "E26",
+        "matrix": [
+          "MESIN-36",
+          "ST-QA-26",
+          "F.1"
+        ],
+        "title": "Responsivitas: jeda maksimum event loop utama selama analisis 196 halaman (Worker vs fallback)",
+        "status": "pass",
+        "ms": 6077,
+        "details": {
+          "worker": {
+            "mode": "worker",
+            "readyMs": 1615,
+            "maxEventLoopGapMs": 161,
+            "topLongTasksMs": [
+              86,
+              54,
+              51
+            ],
+            "timerLatencyMs": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "digest": {
+              "length": 651918,
+              "sha256": "55e384e6dc2f8faa3529d3e6a525032c2f8b885f2ca5dd98b4063fa6c93f0277"
+            },
+            "integrityErrors": 0
+          },
+          "fallback": {
+            "mode": "fallback",
+            "readyMs": 2440,
+            "maxEventLoopGapMs": 1407,
+            "topLongTasksMs": [
+              675,
+              470,
+              57,
+              50
+            ],
+            "timerLatencyMs": [
+              0,
+              11,
+              12,
+              0,
+              0
+            ],
+            "digest": {
+              "length": 651918,
+              "sha256": "55e384e6dc2f8faa3529d3e6a525032c2f8b885f2ca5dd98b4063fa6c93f0277"
+            },
+            "integrityErrors": 0
+          },
+          "env": "Chrome headless Linux container (bukan perangkat referensi)"
+        }
+      }
+    }
+  }
+}

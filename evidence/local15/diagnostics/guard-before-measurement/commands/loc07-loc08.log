@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/a43bde8b2f56/rc15/candidate/docs/verification-tools/verify-capacity-and-print.py", line 159, in <module>
+    main()
+  File "/workspace/scratch/a43bde8b2f56/rc15/candidate/docs/verification-tools/verify-capacity-and-print.py", line 117, in main
+    admission = [gate(id, start) for id in ["G09", "G10", "U02"]]
+                 ^^^^^^^^^^^^^^^
+  File "/workspace/scratch/a43bde8b2f56/rc15/candidate/docs/verification-tools/verify-capacity-and-print.py", line 105, in gate
+    receipt = read(path)
+              ^^^^^^^^^^
+  File "/workspace/scratch/a43bde8b2f56/rc15/candidate/docs/verification-tools/verify-capacity-and-print.py", line 20, in read
+    return json.loads(path.read_bytes())
+                      ^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/79c8b3d73462/audit_rc14_20261130/toolchain_locked/env/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/79c8b3d73462/audit_rc14_20261130/toolchain_locked/env/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/a43bde8b2f56/rc15/candidate/evidence/rc15/acceptance/receipts/G09.json'

@@ -1,0 +1,11 @@
+primary fallback FAIL [
+  {
+    phase: 'physical PDF after real cancellation',
+    error: 'Error: spawnSync pdftotext ENOBUFS\n' +
+      '    at Object.spawnSync (node:internal/child_process:1191:20)\n' +
+      '    at spawnSync (node:child_process:929:24)\n' +
+      '    at execFileSync (node:child_process:972:15)\n' +
+      '    at verifiedPdf (file:///workspace/scratch/a43bde8b2f56/rc15/candidate/tests/offline/native-proof.mjs:35:16)\n' +
+      '    at async file:///workspace/scratch/a43bde8b2f56/rc15/offline-dev/primary-fallback-590-native-v1.mjs:122:14'
+  }
+]

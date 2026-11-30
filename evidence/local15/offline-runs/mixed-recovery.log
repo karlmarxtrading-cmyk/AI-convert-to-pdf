@@ -1,0 +1,9 @@
+index install A
+index B permanent
+index refused old asset
+index new worker installed
+entry install A
+entry B permanent
+entry refused old asset
+entry new worker installed
+mixed-recovery PASS []

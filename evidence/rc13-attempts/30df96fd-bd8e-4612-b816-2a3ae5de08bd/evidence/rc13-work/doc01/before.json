@@ -1,0 +1,25 @@
+{
+  "environment": "Vitest / jsdom",
+  "observations": {
+    "minimal": {
+      "source": "```text\n\nx\n```",
+      "expected": [
+        "\nx"
+      ],
+      "ast": [
+        "\nx"
+      ],
+      "stage": [
+        "x"
+      ],
+      "render": [
+        "x"
+      ],
+      "issues": [
+        "INTEGRITY_CODE_CHANGED"
+      ],
+      "html": "EXPORT_BLOCKED",
+      "print": "PRINT_BLOCKED"
+    }
+  }
+}

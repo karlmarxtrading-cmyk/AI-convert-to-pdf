@@ -1,0 +1,75 @@
+
+ RUN  v5.1.0 /workspace/scratch/a43bde8b2f56/work/candidate
+
+ ❯ tests/unit/render/tmp-doc02-before.test.ts (6 tests | 4 failed) 525ms
+   × one-trailing 51ms
+   × two-trailing 133ms
+   × one-leading 61ms
+   × two-leading 32ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 4 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/unit/render/tmp-doc02-before.test.ts > one-trailing
+AssertionError: expected 'x' to be 'x\n' // Object.is equality
+
+- Expected
++ Received
+
+  x
+-
+
+ ❯ tests/unit/render/tmp-doc02-before.test.ts:16:19
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/4]⎯
+
+ FAIL  tests/unit/render/tmp-doc02-before.test.ts > two-trailing
+AssertionError: expected 'x' to be 'x\n\n' // Object.is equality
+
+- Expected
++ Received
+
+  x
+-
+-
+
+ ❯ tests/unit/render/tmp-doc02-before.test.ts:16:19
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/4]⎯
+
+ FAIL  tests/unit/render/tmp-doc02-before.test.ts > one-leading
+AssertionError: expected 'x' to be '\nx' // Object.is equality
+
+- Expected
++ Received
+
+-
+  x
+
+ ❯ tests/unit/render/tmp-doc02-before.test.ts:16:19
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/4]⎯
+
+ FAIL  tests/unit/render/tmp-doc02-before.test.ts > two-leading
+AssertionError: expected '\nx' to be '\n\nx' // Object.is equality
+
+- Expected
++ Received
+
+-
+
+  x
+
+ ❯ tests/unit/render/tmp-doc02-before.test.ts:16:19
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/4]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  4 failed | 2 passed (6)
+   Start at  19:09:54
+   Duration  3.21s (environment 43%, transform 27%, tests 18%, import 13%)
+

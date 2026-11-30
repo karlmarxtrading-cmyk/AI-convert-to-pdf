@@ -1,0 +1,10 @@
+{"argv": ["npm", "run", "test:browsers"], "started": "2026-11-29T12:52:12.215464+00:00", "identity": {"candidateSha256": "e3123530e0ad6dd0112e5585fd444030777cb2cddd38b9662714af03d06aeced", "distTreeSha256": "8867a1317bff93a913536c90c12da76afc01aad179a44a5976b5a14eed3b5988"}}
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> paperforma@3.0.0-rc.13 test:browsers
+> node tests/e2e/cross-browser.mjs
+
+✓ Chromium HeadlessChrome/156.0.8078.108: preview worker, layout 12p pass (3739 ms), 50 bagian 86p pass (12641 ms) 
+✓ Firefox firefox/161.0: preview worker, layout 11p pass (32430 ms), 50 bagian 86p pass (27890 ms) 
+✗ webkit: TypeError: fetch failed
+{"engines":["chromium:pass","firefox:pass","webkit:fail"],"pass":false,"missing":[],"failed":["webkit"],"renderedHtmlIdenticalAcrossEngines":null,"exitCode":1}

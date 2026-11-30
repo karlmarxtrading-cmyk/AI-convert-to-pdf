@@ -1,0 +1,3 @@
++ ["node", "scripts/acceptance.mjs", "observe", "capacity-extended-1", "--out", "evidence/rc15/performance/capacity-extended.json", "--out", "examples/rc15/capacity/extended", "--", "node", "tests/e2e/perf-matrix.mjs", "--sizes", "6,30,59,118,295,590", "--reps", "5"]
+Measuring capacity-extended-1; command log: evidence/rc15/acceptance/observations/capacity-extended-1.log
+{"section": "capacity-extended", "unsuccessfulCommands": []}

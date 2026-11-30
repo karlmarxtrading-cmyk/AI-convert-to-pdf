@@ -1,0 +1,31 @@
+{
+  "build": {
+    "app": "paperforma",
+    "version": "3.0.0-rc.15",
+    "profile": "production",
+    "candidateSha256": "89e198c8a028ba4fee7be8e368df7dce0d097d59ae00fa59494ebca54a8767f6",
+    "distTreeSha256": "ebad79c87a991cd1bb28e0f95cd69a75a8a7577c82656e489580d594f730e594",
+    "node": "v24.22.3",
+    "engines": {
+      "node": "24.22.3",
+      "npm": ">=11.6.0 <12"
+    }
+  },
+  "browser": "HeadlessChrome/156.0.8078.108",
+  "sourceFile": "fixtures/rc9/paragraphs-217850.md",
+  "sourceSha256": "7ae082466becd7b1776b354a2abf28d0a7947108613f8f1a2fc813e3df3454b6",
+  "pdfSha256": "b28054f02d9283db01cde4df50b0f56f8caa8813920230f698d4f7fbf6a0eeaa",
+  "pages": 628,
+  "verifiedFooterPages": 628,
+  "oracleTokens": 217844,
+  "confirmedTokens": 217844,
+  "orderedTokensSha256": "5a3e027acfac6e6b5c6c2b4c60534db60d3cca9cd589d1332aa495a0b768187a",
+  "verification": {
+    "status": "pass",
+    "pages": 628,
+    "inventory": [],
+    "structure": [],
+    "lostBlocks": 0
+  },
+  "pass": true
+}

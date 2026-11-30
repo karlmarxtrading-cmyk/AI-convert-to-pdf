@@ -1,0 +1,20 @@
+{
+  "gate": "G12",
+  "runId": "30df96fd-bd8e-4612-b816-2a3ae5de08bd",
+  "candidateSha256": "f53de3a16f0444e73d991940bc1f9d9bea118c8e3a34e79b348ff1b2b51d7d88",
+  "distTreeSha256": "9d85b9964b6277df4d34c8a670a13297c7b3ece939ac4f07924af4708ea9c8c1",
+  "operator": "",
+  "observedAt": "",
+  "platform": "",
+  "browser": "",
+  "provider": "",
+  "copyMethod": "",
+  "browserMimeTypes": [],
+  "notes": {
+    "targetWindows": "",
+    "realClipboard": "",
+    "bothMimeTypes": "",
+    "sourceProvenance": "",
+    "otherDeclaredPlatforms": ""
+  }
+}

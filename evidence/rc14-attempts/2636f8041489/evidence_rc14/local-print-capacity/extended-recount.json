@@ -1,0 +1,657 @@
+{
+  "runId": "d4a5f2e0-056e-4b54-8f94-8801e02d653e",
+  "candidateSha256": "2636f8041489b8a03ffaf921c55c3f5a2d4051ba1bcd9f11034be14925c29f6e",
+  "source": {
+    "path": "evidence/rc14/performance/capacity-extended.json",
+    "sha256": "e7491a81fc0ca27dd5937d5674e905eb85b45fd02aceab4d24f14a3e28cce549"
+  },
+  "groups": [
+    {
+      "sections": 6,
+      "pagesObserved": [
+        12
+      ],
+      "scheduled": 5,
+      "physicalPdfs": 5,
+      "allThresholdsAndPhysical": 5,
+      "closedProjectHeapDriftBytes": 2067080,
+      "heapDriftPass": true,
+      "retainedExamples": [],
+      "repetitions": [
+        {
+          "rep": 1,
+          "pages": 12,
+          "pdf": true,
+          "checks": {
+            "completion": true,
+            "pdf": true,
+            "preview": true,
+            "reedit": true,
+            "printReady": true,
+            "firstProgress": true,
+            "progressGap": true,
+            "responsiveness": true,
+            "cancel": true,
+            "heap": true
+          },
+          "pass": true
+        },
+        {
+          "rep": 2,
+          "pages": 12,
+          "pdf": true,
+          "checks": {
+            "completion": true,
+            "pdf": true,
+            "preview": true,
+            "reedit": true,
+            "printReady": true,
+            "firstProgress": true,
+            "progressGap": true,
+            "responsiveness": true,
+            "cancel": true,
+            "heap": true
+          },
+          "pass": true
+        },
+        {
+          "rep": 3,
+          "pages": 12,
+          "pdf": true,
+          "checks": {
+            "completion": true,
+            "pdf": true,
+            "preview": true,
+            "reedit": true,
+            "printReady": true,
+            "firstProgress": true,
+            "progressGap": true,
+            "responsiveness": true,
+            "cancel": true,
+            "heap": true
+          },
+          "pass": true
+        },
+        {
+          "rep": 4,
+          "pages": 12,
+          "pdf": true,
+          "checks": {
+            "completion": true,
+            "pdf": true,
+            "preview": true,
+            "reedit": true,
+            "printReady": true,
+            "firstProgress": true,
+            "progressGap": true,
+            "responsiveness": true,
+            "cancel": true,
+            "heap": true
+          },
+          "pass": true
+        },
+        {
+          "rep": 5,
+          "pages": 12,
+          "pdf": true,
+          "checks": {
+            "completion": true,
+            "pdf": true,
+            "preview": true,
+            "reedit": true,
+            "printReady": true,
+            "firstProgress": true,
+            "progressGap": true,
+            "responsiveness": true,
+            "cancel": true,
+            "heap": true
+          },
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "sections": 30,
+      "pagesObserved": [
+        52
+      ],
+      "scheduled": 5,
+      "physicalPdfs": 5,
+      "allThresholdsAndPhysical": 5,
+      "closedProjectHeapDriftBytes": -1073596,
+      "heapDriftPass": true,
+      "retainedExamples": [],
+      "repetitions": [
+        {
+          "rep": 1,
+          "pages": 52,
+          "pdf": true,
+          "checks": {
+            "completion": true,
+            "pdf": true,
+            "preview": true,
+            "reedit": true,
+            "printReady": true,
+            "firstProgress": true,
+            "progressGap": true,
+            "responsiveness": true,
+            "cancel": true,
+            "heap": true
+          },
+          "pass": true
+        },
+        {
+          "rep": 2,
+          "pages": 52,
+          "pdf": true,
+          "checks": {
+            "completion": true,
+            "pdf": true,
+            "preview": true,
+            "reedit": true,
+            "printReady": true,
+            "firstProgress": true,
+            "progressGap": true,
+            "responsiveness": true,
+            "cancel": true,
+            "heap": true
+          },
+          "pass": true
+        },
+        {
+          "rep": 3,
+          "pages": 52,
+          "pdf": true,
+          "checks": {
+            "completion": true,
+            "pdf": true,
+            "preview": true,
+            "reedit": true,
+            "printReady": true,
+            "firstProgress": true,
+            "progressGap": true,
+            "responsiveness": true,
+            "cancel": true,
+            "heap": true
+          },
+          "pass": true
+        },
+        {
+          "rep": 4,
+          "pages": 52,
+          "pdf": true,
+          "checks": {
+            "completion": true,
+            "pdf": true,
+            "preview": true,
+            "reedit": true,
+            "printReady": true,
+            "firstProgress": true,
+            "progressGap": true,
+            "responsiveness": true,
+            "cancel": true,
+            "heap": true
+          },
+          "pass": true
+        },
+        {
+          "rep": 5,
+          "pages": 52,
+          "pdf": true,
+          "checks": {
+            "completion": true,
+            "pdf": true,
+            "preview": true,
+            "reedit": true,
+            "printReady": true,
+            "firstProgress": true,
+            "progressGap": true,
+            "responsiveness": true,
+            "cancel": true,
+            "heap": true
+          },
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "sections": 59,
+      "pagesObserved": [
+        101
+      ],
+      "scheduled": 5,
+      "physicalPdfs": 5,
+      "allThresholdsAndPhysical": 5,
+      "closedProjectHeapDriftBytes": -1207000,
+      "heapDriftPass": true,
+      "retainedExamples": [],
+      "repetitions": [
+        {
+          "rep": 1,
+          "pages": 101,
+          "pdf": true,
+          "checks": {
+            "completion": true,
+            "pdf": true,
+            "preview": true,
+            "reedit": true,
+            "printReady": true,
+            "firstProgress": true,
+            "progressGap": true,
+            "responsiveness": true,
+            "cancel": true,
+            "heap": true
+          },
+          "pass": true
+        },
+        {
+          "rep": 2,
+          "pages": 101,
+          "pdf": true,
+          "checks": {
+            "completion": true,
+            "pdf": true,
+            "preview": true,
+            "reedit": true,
+            "printReady": true,
+            "firstProgress": true,
+            "progressGap": true,
+            "responsiveness": true,
+            "cancel": true,
+            "heap": true
+          },
+          "pass": true
+        },
+        {
+          "rep": 3,
+          "pages": 101,
+          "pdf": true,
+          "checks": {
+            "completion": true,
+            "pdf": true,
+            "preview": true,
+            "reedit": true,
+            "printReady": true,
+            "firstProgress": true,
+            "progressGap": true,
+            "responsiveness": true,
+            "cancel": true,
+            "heap": true
+          },
+          "pass": true
+        },
+        {
+          "rep": 4,
+          "pages": 101,
+          "pdf": true,
+          "checks": {
+            "completion": true,
+            "pdf": true,
+            "preview": true,
+            "reedit": true,
+            "printReady": true,
+            "firstProgress": true,
+            "progressGap": true,
+            "responsiveness": true,
+            "cancel": true,
+            "heap": true
+          },
+          "pass": true
+        },
+        {
+          "rep": 5,
+          "pages": 101,
+          "pdf": true,
+          "checks": {
+            "completion": true,
+            "pdf": true,
+            "preview": true,
+            "reedit": true,
+            "printReady": true,
+            "firstProgress": true,
+            "progressGap": true,
+            "responsiveness": true,
+            "cancel": true,
+            "heap": true
+          },
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "sections": 118,
+      "pagesObserved": [
+        201
+      ],
+      "scheduled": 5,
+      "physicalPdfs": 5,
+      "allThresholdsAndPhysical": 5,
+      "closedProjectHeapDriftBytes": 604600,
+      "heapDriftPass": true,
+      "retainedExamples": [],
+      "repetitions": [
+        {
+          "rep": 1,
+          "pages": 201,
+          "pdf": true,
+          "checks": {
+            "completion": true,
+            "pdf": true,
+            "preview": true,
+            "reedit": true,
+            "printReady": true,
+            "firstProgress": true,
+            "progressGap": true,
+            "responsiveness": true,
+            "cancel": true,
+            "heap": true
+          },
+          "pass": true
+        },
+        {
+          "rep": 2,
+          "pages": 201,
+          "pdf": true,
+          "checks": {
+            "completion": true,
+            "pdf": true,
+            "preview": true,
+            "reedit": true,
+            "printReady": true,
+            "firstProgress": true,
+            "progressGap": true,
+            "responsiveness": true,
+            "cancel": true,
+            "heap": true
+          },
+          "pass": true
+        },
+        {
+          "rep": 3,
+          "pages": 201,
+          "pdf": true,
+          "checks": {
+            "completion": true,
+            "pdf": true,
+            "preview": true,
+            "reedit": true,
+            "printReady": true,
+            "firstProgress": true,
+            "progressGap": true,
+            "responsiveness": true,
+            "cancel": true,
+            "heap": true
+          },
+          "pass": true
+        },
+        {
+          "rep": 4,
+          "pages": 201,
+          "pdf": true,
+          "checks": {
+            "completion": true,
+            "pdf": true,
+            "preview": true,
+            "reedit": true,
+            "printReady": true,
+            "firstProgress": true,
+            "progressGap": true,
+            "responsiveness": true,
+            "cancel": true,
+            "heap": true
+          },
+          "pass": true
+        },
+        {
+          "rep": 5,
+          "pages": 201,
+          "pdf": true,
+          "checks": {
+            "completion": true,
+            "pdf": true,
+            "preview": true,
+            "reedit": true,
+            "printReady": true,
+            "firstProgress": true,
+            "progressGap": true,
+            "responsiveness": true,
+            "cancel": true,
+            "heap": true
+          },
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "sections": 295,
+      "pagesObserved": [
+        501
+      ],
+      "scheduled": 5,
+      "physicalPdfs": 5,
+      "allThresholdsAndPhysical": 4,
+      "closedProjectHeapDriftBytes": 804460,
+      "heapDriftPass": true,
+      "retainedExamples": [
+        {
+          "path": "examples/rc14/capacity/stress-295-rep1.pdf",
+          "sha256": "2acdaeabb16bc4884f551bbd81d96da73e8d78d4e115c185043ed250e5c13d2f"
+        }
+      ],
+      "repetitions": [
+        {
+          "rep": 1,
+          "pages": 501,
+          "pdf": true,
+          "checks": {
+            "completion": true,
+            "pdf": true,
+            "preview": true,
+            "reedit": true,
+            "printReady": true,
+            "firstProgress": true,
+            "progressGap": true,
+            "responsiveness": true,
+            "cancel": true,
+            "heap": true
+          },
+          "pass": true
+        },
+        {
+          "rep": 2,
+          "pages": 501,
+          "pdf": true,
+          "checks": {
+            "completion": true,
+            "pdf": true,
+            "preview": true,
+            "reedit": true,
+            "printReady": true,
+            "firstProgress": true,
+            "progressGap": true,
+            "responsiveness": true,
+            "cancel": true,
+            "heap": true
+          },
+          "pass": true
+        },
+        {
+          "rep": 3,
+          "pages": 501,
+          "pdf": true,
+          "checks": {
+            "completion": true,
+            "pdf": true,
+            "preview": true,
+            "reedit": true,
+            "printReady": true,
+            "firstProgress": false,
+            "progressGap": true,
+            "responsiveness": true,
+            "cancel": true,
+            "heap": true
+          },
+          "pass": false
+        },
+        {
+          "rep": 4,
+          "pages": 501,
+          "pdf": true,
+          "checks": {
+            "completion": true,
+            "pdf": true,
+            "preview": true,
+            "reedit": true,
+            "printReady": true,
+            "firstProgress": true,
+            "progressGap": true,
+            "responsiveness": true,
+            "cancel": true,
+            "heap": true
+          },
+          "pass": true
+        },
+        {
+          "rep": 5,
+          "pages": 501,
+          "pdf": true,
+          "checks": {
+            "completion": true,
+            "pdf": true,
+            "preview": true,
+            "reedit": true,
+            "printReady": true,
+            "firstProgress": true,
+            "progressGap": true,
+            "responsiveness": true,
+            "cancel": true,
+            "heap": true
+          },
+          "pass": true
+        }
+      ],
+      "pass": false
+    },
+    {
+      "sections": 590,
+      "pagesObserved": [
+        1000
+      ],
+      "scheduled": 5,
+      "physicalPdfs": 5,
+      "allThresholdsAndPhysical": 0,
+      "closedProjectHeapDriftBytes": 3335036,
+      "heapDriftPass": true,
+      "retainedExamples": [
+        {
+          "path": "examples/rc14/capacity/stress-590-rep1.pdf",
+          "sha256": "cc348dc88f4514c400f3dff8316dd40820a86ac15a973c807f2cd64aebe2341b"
+        }
+      ],
+      "repetitions": [
+        {
+          "rep": 1,
+          "pages": 1000,
+          "pdf": true,
+          "checks": {
+            "completion": true,
+            "pdf": true,
+            "preview": true,
+            "reedit": true,
+            "printReady": true,
+            "firstProgress": true,
+            "progressGap": true,
+            "responsiveness": false,
+            "cancel": true,
+            "heap": true
+          },
+          "pass": false
+        },
+        {
+          "rep": 2,
+          "pages": 1000,
+          "pdf": true,
+          "checks": {
+            "completion": true,
+            "pdf": true,
+            "preview": true,
+            "reedit": true,
+            "printReady": false,
+            "firstProgress": false,
+            "progressGap": true,
+            "responsiveness": false,
+            "cancel": true,
+            "heap": true
+          },
+          "pass": false
+        },
+        {
+          "rep": 3,
+          "pages": 1000,
+          "pdf": true,
+          "checks": {
+            "completion": true,
+            "pdf": true,
+            "preview": true,
+            "reedit": true,
+            "printReady": false,
+            "firstProgress": false,
+            "progressGap": true,
+            "responsiveness": false,
+            "cancel": true,
+            "heap": true
+          },
+          "pass": false
+        },
+        {
+          "rep": 4,
+          "pages": 1000,
+          "pdf": true,
+          "checks": {
+            "completion": true,
+            "pdf": true,
+            "preview": true,
+            "reedit": true,
+            "printReady": false,
+            "firstProgress": false,
+            "progressGap": true,
+            "responsiveness": false,
+            "cancel": true,
+            "heap": true
+          },
+          "pass": false
+        },
+        {
+          "rep": 5,
+          "pages": 1000,
+          "pdf": true,
+          "checks": {
+            "completion": true,
+            "pdf": true,
+            "preview": true,
+            "reedit": true,
+            "printReady": false,
+            "firstProgress": false,
+            "progressGap": true,
+            "responsiveness": true,
+            "cancel": true,
+            "heap": true
+          },
+          "pass": false
+        }
+      ],
+      "pass": false
+    }
+  ],
+  "negativeControls": {
+    "alteredSection": true,
+    "alteredSignedCell": true,
+    "alteredInternalWord": true,
+    "incorrectPageCount": true
+  },
+  "pass": false
+}
